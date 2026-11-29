@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-11-28T23:25:02Z",
+ "generated": "2026-11-29T00:03:06Z",
  "window_days": 7,
  "language": "en",
  "count": 986,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 342432,
+   "url": "https://athenaglauxintelligence.news/event/342432.html",
+   "title": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
+   "section": "Energy & Environment",
+   "first_reported": "2026-11-28T19:36:00Z",
+   "last_reported": "2026-11-28T21:47:53Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 4.4,
+   "risk_band": "elevated",
+   "confidence_pct": 68,
+   "status": "peaking"
+  },
   {
    "id": 341870,
    "url": "https://athenaglauxintelligence.news/event/341870.html",
@@ -27,27 +41,13 @@
    "title": "Netanyahu offers Eisenkot first turn in proposed unity government",
    "section": "Geopolitics",
    "first_reported": "2026-11-28T16:21:19Z",
-   "last_reported": "2026-11-28T22:07:02Z",
-   "outlets": 13,
-   "countries": 11,
-   "risk_score": 1.7,
+   "last_reported": "2026-11-28T22:26:07Z",
+   "outlets": 15,
+   "countries": 13,
+   "risk_score": 1.9,
    "risk_band": "low",
    "confidence_pct": 93,
-   "status": "fading"
-  },
-  {
-   "id": 341875,
-   "url": "https://athenaglauxintelligence.news/event/341875.html",
-   "title": "Erdogan tells Greek president Türkiye has no hesitation to make Aegean 'sea of peace'",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-28T15:45:49Z",
-   "last_reported": "2026-11-28T18:35:23Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "emerging"
+   "status": "peaking"
   },
   {
    "id": 340837,
@@ -182,11 +182,11 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-11-28T11:10:12Z",
    "last_reported": "2026-11-28T14:07:55Z",
-   "outlets": 6,
-   "countries": 3,
-   "risk_score": 0.9,
+   "outlets": 7,
+   "countries": 4,
+   "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 74,
+   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -290,15 +290,15 @@
   {
    "id": 340263,
    "url": "https://athenaglauxintelligence.news/event/340263.html",
-   "title": "US Army detonation of 4,500 kg. lead-azide in Iowa had near-zero environmental impact, EPA claims",
+   "title": "EPA: No elevated lead in drinking water from Army's Iowa detonation",
    "section": "Energy & Environment",
    "first_reported": "2026-11-28T09:57:12Z",
-   "last_reported": "2026-11-28T17:32:26Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 4.2,
+   "last_reported": "2026-11-28T23:23:40Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 4.3,
    "risk_band": "elevated",
-   "confidence_pct": 82,
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -419,10 +419,10 @@
    "title": "Explosion at a middle school in Afghanistan kills at least 10, injures 110",
    "section": "Accidents & emergencies",
    "first_reported": "2026-11-28T03:09:24Z",
-   "last_reported": "2026-11-28T20:04:04Z",
-   "outlets": 45,
+   "last_reported": "2026-11-28T20:40:49Z",
+   "outlets": 47,
    "countries": 24,
-   "risk_score": 6.3,
+   "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 92,
    "status": "fading"
@@ -573,12 +573,12 @@
    "title": "Earthquake, multiple aftershocks rattle Los Angeles",
    "section": "Energy & Environment",
    "first_reported": "2026-11-27T23:35:11Z",
-   "last_reported": "2026-11-28T22:11:45Z",
-   "outlets": 6,
+   "last_reported": "2026-11-28T22:13:42Z",
+   "outlets": 8,
    "countries": 6,
-   "risk_score": 5.6,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 85,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -593,6 +593,20 @@
    "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 91,
+   "status": "fading"
+  },
+  {
+   "id": 337594,
+   "url": "https://athenaglauxintelligence.news/event/337594.html",
+   "title": "UK charity honoring WWII veteran who raised millions during pandemic to be disbanded",
+   "section": "Health & Science",
+   "first_reported": "2026-11-27T23:02:04Z",
+   "last_reported": "2026-11-28T16:57:38Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 6.2,
+   "risk_band": "high",
+   "confidence_pct": 75,
    "status": "fading"
   },
   {
@@ -755,13 +769,13 @@
    "title": "INEC’s Mock Accreditation Begins In Lagos",
    "section": "Geopolitics",
    "first_reported": "2026-11-27T17:44:18Z",
-   "last_reported": "2026-11-28T18:28:22Z",
-   "outlets": 7,
+   "last_reported": "2026-11-28T19:46:57Z",
+   "outlets": 8,
    "countries": 1,
-   "risk_score": 0.8,
+   "risk_score": 0.7,
    "risk_band": "low",
-   "confidence_pct": 73,
-   "status": "peaking"
+   "confidence_pct": 74,
+   "status": "fading"
   },
   {
    "id": 337175,
@@ -1035,13 +1049,13 @@
    "title": "Greek President Received by Erdogan During Visit to Istanbul",
    "section": "Geopolitics",
    "first_reported": "2026-11-27T14:05:02Z",
-   "last_reported": "2026-11-28T15:59:50Z",
-   "outlets": 4,
+   "last_reported": "2026-11-28T18:35:23Z",
+   "outlets": 6,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 69,
-   "status": "spreading"
+   "confidence_pct": 76,
+   "status": "fading"
   },
   {
    "id": 333282,
@@ -1049,12 +1063,12 @@
    "title": "Wilson vows to ‘bring back hope’ after historic victory in Vic election – as it happened",
    "section": "Geopolitics",
    "first_reported": "2026-11-27T14:00:13Z",
-   "last_reported": "2026-11-28T13:06:42Z",
+   "last_reported": "2026-11-28T23:26:43Z",
    "outlets": 3,
    "countries": 2,
    "risk_score": 0.7,
    "risk_band": "low",
-   "confidence_pct": 60,
+   "confidence_pct": 61,
    "status": "fading"
   },
   {
@@ -1340,16 +1354,16 @@
   {
    "id": 336265,
    "url": "https://athenaglauxintelligence.news/event/336265.html",
-   "title": "Airstrike on Myanmar wedding venue kills around 20: witnesses",
+   "title": "Myanmar airstrikes kill at least 30, including 20 at wedding venue",
    "section": "Geopolitics",
    "first_reported": "2026-11-27T10:45:39Z",
-   "last_reported": "2026-11-28T18:05:30Z",
-   "outlets": 13,
-   "countries": 10,
-   "risk_score": 6.2,
+   "last_reported": "2026-11-28T23:10:08Z",
+   "outlets": 14,
+   "countries": 11,
+   "risk_score": 6.0,
    "risk_band": "high",
-   "confidence_pct": 89,
-   "status": "spreading"
+   "confidence_pct": 88,
+   "status": "peaking"
   },
   {
    "id": 332165,
@@ -1651,12 +1665,12 @@
    "title": "DMK to support delimitation bill",
    "section": "Accidents & emergencies",
    "first_reported": "2026-11-27T07:36:27Z",
-   "last_reported": "2026-11-28T15:54:01Z",
+   "last_reported": "2026-11-28T19:16:12Z",
    "outlets": 8,
    "countries": 1,
    "risk_score": 0.8,
    "risk_band": "low",
-   "confidence_pct": 69,
+   "confidence_pct": 70,
    "status": "fading"
   },
   {
@@ -1848,8 +1862,8 @@
    "section": "Geopolitics",
    "first_reported": "2026-11-27T04:28:49Z",
    "last_reported": "2026-11-28T19:36:20Z",
-   "outlets": 20,
-   "countries": 14,
+   "outlets": 21,
+   "countries": 15,
    "risk_score": 3.8,
    "risk_band": "moderate",
    "confidence_pct": 88,
@@ -2197,13 +2211,13 @@
    "title": "Latest on DWP State Pensions and benefits online services after ‘cyber incident’",
    "section": "Technology & Cyber",
    "first_reported": "2026-11-27T00:00:00Z",
-   "last_reported": "2026-11-28T17:00:44Z",
+   "last_reported": "2026-11-28T20:00:47Z",
    "outlets": 14,
    "countries": 6,
-   "risk_score": 4.3,
+   "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 328773,
@@ -2743,10 +2757,10 @@
    "title": "Thailand presses Myanmar over arsenic mining pollution",
    "section": "Energy & Environment",
    "first_reported": "2026-11-26T17:00:01Z",
-   "last_reported": "2026-11-28T00:12:15Z",
-   "outlets": 11,
+   "last_reported": "2026-11-28T15:45:15Z",
+   "outlets": 12,
    "countries": 8,
-   "risk_score": 3.6,
+   "risk_score": 3.5,
    "risk_band": "moderate",
    "confidence_pct": 91,
    "status": "fading"
@@ -2968,8 +2982,8 @@
    "section": "Geopolitics",
    "first_reported": "2026-11-26T15:38:27Z",
    "last_reported": "2026-11-28T22:11:00Z",
-   "outlets": 15,
-   "countries": 11,
+   "outlets": 16,
+   "countries": 12,
    "risk_score": 1.2,
    "risk_band": "low",
    "confidence_pct": 93,
@@ -6775,13 +6789,13 @@
    "title": "Tanker with 7,000 tonnes of diesel capsizes near Spain’s Ibiza island",
    "section": "Geopolitics",
    "first_reported": "2026-11-25T07:37:04Z",
-   "last_reported": "2026-11-28T18:35:23Z",
-   "outlets": 28,
+   "last_reported": "2026-11-28T22:31:17Z",
+   "outlets": 29,
    "countries": 18,
-   "risk_score": 4.6,
+   "risk_score": 4.4,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 311607,
@@ -7332,16 +7346,16 @@
   {
    "id": 334793,
    "url": "https://athenaglauxintelligence.news/event/334793.html",
-   "title": "CHINA DIARIES: Where Students Build the Future",
+   "title": "ABB highlights China's role in global R&D and innovation",
    "section": "Geopolitics",
    "first_reported": "2026-11-25T00:00:00Z",
-   "last_reported": "2026-11-28T17:37:39Z",
-   "outlets": 22,
-   "countries": 17,
-   "risk_score": 2.3,
+   "last_reported": "2026-11-28T19:50:00Z",
+   "outlets": 23,
+   "countries": 18,
+   "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 82,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 315742,
@@ -8598,7 +8612,7 @@
    "last_reported": "2026-11-28T17:07:53Z",
    "outlets": 44,
    "countries": 15,
-   "risk_score": 4.0,
+   "risk_score": 3.9,
    "risk_band": "moderate",
    "confidence_pct": 87,
    "status": "fading"
@@ -13796,20 +13810,6 @@
    "risk_band": "none detected",
    "confidence_pct": 58,
    "status": "fading"
-  },
-  {
-   "id": 285643,
-   "url": "https://athenaglauxintelligence.news/event/285643.html",
-   "title": "Fidan Blames Greek and Israeli Lobbies for Blocking S-400 Sanctions Relief",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-21T23:36:30Z",
-   "last_reported": "2026-11-22T10:59:59Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 3.5,
-   "risk_band": "moderate",
-   "confidence_pct": 65,
-   "status": "peaking"
   }
  ]
 }
