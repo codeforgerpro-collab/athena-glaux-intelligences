@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-11-29T00:03:06Z",
+ "generated": "2026-11-29T00:45:54Z",
  "window_days": 7,
  "language": "fr",
- "count": 986,
+ "count": 987,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -41,10 +41,10 @@
    "title": "Netanyahu offers Eisenkot first turn in proposed unity government",
    "section": "Géopolitique",
    "first_reported": "2026-11-28T16:21:19Z",
-   "last_reported": "2026-11-28T22:26:07Z",
-   "outlets": 15,
+   "last_reported": "2026-11-28T22:55:22Z",
+   "outlets": 17,
    "countries": 13,
-   "risk_score": 1.9,
+   "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 93,
    "status": "peaking"
@@ -204,20 +204,6 @@
    "status": "fading"
   },
   {
-   "id": 341618,
-   "url": "https://athenaglauxintelligence.news/fr/event/341618.html",
-   "title": "INDIA bloc announces joint opposition to Delimitation Bill, Modi confident of getting it passed",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-11-28T10:44:38Z",
-   "last_reported": "2026-11-28T16:35:20Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.9,
-   "risk_band": "low",
-   "confidence_pct": 55,
-   "status": "emerging"
-  },
-  {
    "id": 340545,
    "url": "https://athenaglauxintelligence.news/fr/event/340545.html",
    "title": "8 die as minivan plunges into a gorge in Uttarakhand’s Pauri Garhwal district; 4 injured",
@@ -304,16 +290,16 @@
   {
    "id": 339426,
    "url": "https://athenaglauxintelligence.news/fr/event/339426.html",
-   "title": "‘Jess we can’: Inside the room where Wilson made history",
+   "title": "What Jess Wilson will bring to Victoria",
    "section": "Géopolitique",
    "first_reported": "2026-11-28T08:44:23Z",
-   "last_reported": "2026-11-28T18:47:43Z",
+   "last_reported": "2026-11-28T23:16:08Z",
    "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 58,
-   "status": "fading"
+   "confidence_pct": 63,
+   "status": "peaking"
   },
   {
    "id": 339104,
@@ -532,11 +518,11 @@
    "section": "Commerce et industrie",
    "first_reported": "2026-11-28T00:35:25Z",
    "last_reported": "2026-11-28T10:19:07Z",
-   "outlets": 9,
-   "countries": 7,
+   "outlets": 10,
+   "countries": 8,
    "risk_score": 0.8,
    "risk_band": "low",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "fading"
   },
   {
@@ -713,8 +699,8 @@
    "title": "OpenAI accuses Apple of stealing trade secrets in countersuit",
    "section": "Technologie et cyber",
    "first_reported": "2026-11-27T19:44:38Z",
-   "last_reported": "2026-11-28T14:01:00Z",
-   "outlets": 23,
+   "last_reported": "2026-11-28T17:46:47Z",
+   "outlets": 24,
    "countries": 12,
    "risk_score": 1.5,
    "risk_band": "low",
@@ -1358,11 +1344,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-27T10:45:39Z",
    "last_reported": "2026-11-28T23:10:08Z",
-   "outlets": 14,
+   "outlets": 15,
    "countries": 11,
    "risk_score": 6.0,
-   "risk_band": "high",
-   "confidence_pct": 88,
+   "risk_band": "elevated",
+   "confidence_pct": 89,
    "status": "peaking"
   },
   {
@@ -1391,6 +1377,20 @@
    "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 65,
+   "status": "fading"
+  },
+  {
+   "id": 333873,
+   "url": "https://athenaglauxintelligence.news/fr/event/333873.html",
+   "title": "The Oura Ring 5 just got its biggest discount ever for Black Friday",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-11-27T10:30:00Z",
+   "last_reported": "2026-11-28T21:00:00Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -1749,9 +1749,9 @@
    "title": "Hackers breach US Air Force flagship Cloud One computing platform",
    "section": "Technologie et cyber",
    "first_reported": "2026-11-27T06:13:30Z",
-   "last_reported": "2026-11-28T11:49:20Z",
-   "outlets": 32,
-   "countries": 19,
+   "last_reported": "2026-11-28T22:41:33Z",
+   "outlets": 33,
+   "countries": 20,
    "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 93,
@@ -1870,6 +1870,20 @@
    "status": "fading"
   },
   {
+   "id": 332335,
+   "url": "https://athenaglauxintelligence.news/fr/event/332335.html",
+   "title": "Who is Raul John Aju, the Kerala teen whose selfie with Putin is going viral and runs an AI startup at 16",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-11-27T04:17:01Z",
+   "last_reported": "2026-11-28T15:11:06Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
    "id": 330292,
    "url": "https://athenaglauxintelligence.news/fr/event/330292.html",
    "title": "Explosions rock Russian plant producing components for Iskander missile fuel",
@@ -1951,6 +1965,20 @@
    "risk_score": 3.7,
    "risk_band": "moderate",
    "confidence_pct": 86,
+   "status": "fading"
+  },
+  {
+   "id": 338713,
+   "url": "https://athenaglauxintelligence.news/fr/event/338713.html",
+   "title": "JSE targets secondary listing of Dangote Refinery in Johannesburg",
+   "section": "Économie et marchés",
+   "first_reported": "2026-11-27T02:55:00Z",
+   "last_reported": "2026-11-28T06:16:33Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 2.6,
+   "risk_band": "moderate",
+   "confidence_pct": 54,
    "status": "fading"
   },
   {
@@ -6420,20 +6448,6 @@
    "status": "fading"
   },
   {
-   "id": 315612,
-   "url": "https://athenaglauxintelligence.news/fr/event/315612.html",
-   "title": "Cards overtake cash at eurozone points of sale – ECB report",
-   "section": "Économie et marchés",
-   "first_reported": "2026-11-25T10:00:00Z",
-   "last_reported": "2026-11-27T00:48:12Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 70,
-   "status": "fading"
-  },
-  {
    "id": 320387,
    "url": "https://athenaglauxintelligence.news/fr/event/320387.html",
    "title": "Trump administration pressured Intel into accepting gov’t stake in company, lawsuit documents allege",
@@ -6445,6 +6459,20 @@
    "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 72,
+   "status": "fading"
+  },
+  {
+   "id": 315612,
+   "url": "https://athenaglauxintelligence.news/fr/event/315612.html",
+   "title": "Cards overtake cash at eurozone points of sale – ECB report",
+   "section": "Économie et marchés",
+   "first_reported": "2026-11-25T10:00:00Z",
+   "last_reported": "2026-11-27T00:48:12Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 70,
    "status": "fading"
   },
   {
@@ -13795,20 +13823,6 @@
    "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 60,
-   "status": "fading"
-  },
-  {
-   "id": 286376,
-   "url": "https://athenaglauxintelligence.news/fr/event/286376.html",
-   "title": "India vs New Zealand 1st Test: Six talking points from Wellington as Bumrah, Rahul and Pant shine",
-   "section": "Entreprises",
-   "first_reported": "2026-11-22T00:41:16Z",
-   "last_reported": "2026-11-23T10:57:45Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 58,
    "status": "fading"
   }
  ]
