@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-11-29T14:54:19Z",
+ "generated": "2026-11-29T15:42:06Z",
  "window_days": 7,
  "language": "fr",
- "count": 1000,
+ "count": 1005,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -14,12 +14,12 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-11-29T09:15:10Z",
    "last_reported": "2026-11-29T11:15:05Z",
-   "outlets": 4,
+   "outlets": 5,
    "countries": 1,
-   "risk_score": 5.0,
+   "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 63,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 344985,
@@ -36,20 +36,6 @@
    "status": "peaking"
   },
   {
-   "id": 345365,
-   "url": "https://athenaglauxintelligence.news/fr/event/345365.html",
-   "title": "Board of Peace 'encouraged' by Israel's commitment to Trump Gaza plan",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-29T08:57:38Z",
-   "last_reported": "2026-11-29T11:56:05Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 57,
-   "status": "emerging"
-  },
-  {
    "id": 344500,
    "url": "https://athenaglauxintelligence.news/fr/event/344500.html",
    "title": "Spain votes in high-stakes election as Sanchez fights to stay in power",
@@ -62,6 +48,20 @@
    "risk_band": "none detected",
    "confidence_pct": 83,
    "status": "peaking"
+  },
+  {
+   "id": 345365,
+   "url": "https://athenaglauxintelligence.news/fr/event/345365.html",
+   "title": "Board of Peace 'encouraged' by Israel's commitment to Trump Gaza plan",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-29T05:56:17Z",
+   "last_reported": "2026-11-29T11:56:05Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 69,
+   "status": "emerging"
   },
   {
    "id": 344927,
@@ -84,11 +84,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-29T04:58:53Z",
    "last_reported": "2026-11-29T07:30:18Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 5.3,
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -112,11 +112,11 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-11-29T02:43:25Z",
    "last_reported": "2026-11-29T14:50:00Z",
-   "outlets": 4,
+   "outlets": 5,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 76,
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -178,15 +178,15 @@
   {
    "id": 344652,
    "url": "https://athenaglauxintelligence.news/fr/event/344652.html",
-   "title": "Dhruv Jurel’s 88 shows finetuned fight and finesse in shepherding India’s tail",
+   "title": "'My parents came out of India for first time': Jurel after his 88 helps India recover",
    "section": "Énergie et environnement",
    "first_reported": "2026-11-29T00:18:20Z",
    "last_reported": "2026-11-29T09:25:12Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 65,
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 75,
    "status": "fading"
   },
   {
@@ -196,12 +196,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-28T22:14:07Z",
    "last_reported": "2026-11-29T13:26:13Z",
-   "outlets": 21,
+   "outlets": 22,
    "countries": 14,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 93,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 343343,
@@ -237,10 +237,10 @@
    "title": "UN Chief: No Middle East Peace Without Palestinian Self-Determination",
    "section": "Géopolitique",
    "first_reported": "2026-11-28T18:59:21Z",
-   "last_reported": "2026-11-29T11:01:39Z",
+   "last_reported": "2026-11-29T14:24:43Z",
    "outlets": 6,
    "countries": 3,
-   "risk_score": 3.7,
+   "risk_score": 3.5,
    "risk_band": "moderate",
    "confidence_pct": 80,
    "status": "fading"
@@ -266,7 +266,7 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-11-28T18:35:24Z",
    "last_reported": "2026-11-29T12:05:31Z",
-   "outlets": 29,
+   "outlets": 30,
    "countries": 18,
    "risk_score": 3.0,
    "risk_band": "moderate",
@@ -280,11 +280,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-28T18:18:41Z",
    "last_reported": "2026-11-29T09:03:46Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 4.6,
-   "risk_band": "elevated",
-   "confidence_pct": 73,
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 3.9,
+   "risk_band": "moderate",
+   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -358,6 +358,20 @@
    "status": "fading"
   },
   {
+   "id": 341970,
+   "url": "https://athenaglauxintelligence.news/fr/event/341970.html",
+   "title": "2027: SDP urges Nigerians to choose competent, credible leaders",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-28T17:24:59Z",
+   "last_reported": "2026-11-29T11:48:29Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 58,
+   "status": "fading"
+  },
+  {
    "id": 343416,
    "url": "https://athenaglauxintelligence.news/fr/event/343416.html",
    "title": "Netanyahu proposes rotational govt as he fights for survival",
@@ -397,6 +411,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
+   "id": 342083,
+   "url": "https://athenaglauxintelligence.news/fr/event/342083.html",
+   "title": "Spain’s snap election — why it matters and who might win",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-28T15:35:19Z",
+   "last_reported": "2026-11-29T14:45:16Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.3,
+   "risk_band": "low",
+   "confidence_pct": 66,
    "status": "fading"
   },
   {
@@ -596,6 +624,20 @@
    "status": "fading"
   },
   {
+   "id": 341478,
+   "url": "https://athenaglauxintelligence.news/fr/event/341478.html",
+   "title": "Sifuna Says Linda Mwananchi US Tour Goes Beyond Fundraising as Team Engages Kenyans in Dallas",
+   "section": "Entreprises",
+   "first_reported": "2026-11-28T12:30:59Z",
+   "last_reported": "2026-11-29T09:00:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 54,
+   "status": "fading"
+  },
+  {
    "id": 340345,
    "url": "https://athenaglauxintelligence.news/fr/event/340345.html",
    "title": "Iran’s supreme leader adviser warns Iraq not to become ‘tool of Trump’",
@@ -608,6 +650,20 @@
    "risk_band": "low",
    "confidence_pct": 87,
    "status": "fading"
+  },
+  {
+   "id": 341470,
+   "url": "https://athenaglauxintelligence.news/fr/event/341470.html",
+   "title": "Spain could vote far-right for first time since Franco dictatorship",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-28T12:00:20Z",
+   "last_reported": "2026-11-29T09:02:03Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 83,
+   "status": "peaking"
   },
   {
    "id": 340884,
@@ -669,14 +725,14 @@
    "id": 340476,
    "url": "https://athenaglauxintelligence.news/fr/event/340476.html",
    "title": "Sea Tribunal rejects Argentina’s request to halt Malvinas oil drilling",
-   "section": "Accidents et urgences",
+   "section": "Énergie et environnement",
    "first_reported": "2026-11-28T11:10:12Z",
    "last_reported": "2026-11-29T13:53:50Z",
    "outlets": 8,
    "countries": 5,
-   "risk_score": 1.3,
+   "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 81,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -876,6 +932,20 @@
    "status": "fading"
   },
   {
+   "id": 338500,
+   "url": "https://athenaglauxintelligence.news/fr/event/338500.html",
+   "title": "Petrol bomb hurled at BNP MP MA Malique's house in Sylhet",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-11-28T08:40:25Z",
+   "last_reported": "2026-11-28T15:37:17Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.2,
+   "risk_band": "low",
+   "confidence_pct": 60,
+   "status": "emerging"
+  },
+  {
    "id": 339788,
    "url": "https://athenaglauxintelligence.news/fr/event/339788.html",
    "title": "US hotline to report cartel activities slammed as foreign interference by Mexico",
@@ -974,20 +1044,6 @@
    "status": "fading"
   },
   {
-   "id": 339247,
-   "url": "https://athenaglauxintelligence.news/fr/event/339247.html",
-   "title": "Binance gets preliminary approval to establish Asia hub in Bhutan",
-   "section": "Économie et marchés",
-   "first_reported": "2026-11-28T07:43:00Z",
-   "last_reported": "2026-11-29T01:39:20Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 81,
-   "status": "fading"
-  },
-  {
    "id": 338281,
    "url": "https://athenaglauxintelligence.news/fr/event/338281.html",
    "title": "Supreme Court refuses to entertain plea to reduce minimum age for contesting elections",
@@ -1016,6 +1072,20 @@
    "status": "fading"
   },
   {
+   "id": 339247,
+   "url": "https://athenaglauxintelligence.news/fr/event/339247.html",
+   "title": "Binance gets preliminary approval to establish Asia hub in Bhutan",
+   "section": "Économie et marchés",
+   "first_reported": "2026-11-28T05:59:00Z",
+   "last_reported": "2026-11-29T01:39:20Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 85,
+   "status": "fading"
+  },
+  {
    "id": 338694,
    "url": "https://athenaglauxintelligence.news/fr/event/338694.html",
    "title": "2027: We’ll give Nigerians petrol for N200/litre without subsidy — SDP’s Adebayo",
@@ -1041,6 +1111,20 @@
    "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 75,
+   "status": "fading"
+  },
+  {
+   "id": 338185,
+   "url": "https://athenaglauxintelligence.news/fr/event/338185.html",
+   "title": "‘Spain Deserves a President Like You,’ De la Espriella Backs Vox Ahead of Spanish Election",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-28T05:36:00Z",
+   "last_reported": "2026-11-28T17:52:09Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 77,
    "status": "fading"
   },
   {
@@ -1077,13 +1161,13 @@
    "title": "Ukraine ready for ceasefire along current front line, Zelensky says",
    "section": "Géopolitique",
    "first_reported": "2026-11-28T03:42:20Z",
-   "last_reported": "2026-11-29T13:58:57Z",
-   "outlets": 6,
-   "countries": 3,
-   "risk_score": 1.8,
+   "last_reported": "2026-11-29T14:01:04Z",
+   "outlets": 7,
+   "countries": 4,
+   "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 82,
-   "status": "peaking"
+   "confidence_pct": 86,
+   "status": "spreading"
   },
   {
    "id": 337396,
@@ -1240,32 +1324,32 @@
    "status": "fading"
   },
   {
+   "id": 337662,
+   "url": "https://athenaglauxintelligence.news/fr/event/337662.html",
+   "title": "Clayton says he has Labuschagne’s support after making Australia squad for New Zealand Tests",
+   "section": "Économie et marchés",
+   "first_reported": "2026-11-27T23:34:38Z",
+   "last_reported": "2026-11-29T05:58:44Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
+   "status": "fading"
+  },
+  {
    "id": 337896,
    "url": "https://athenaglauxintelligence.news/fr/event/337896.html",
    "title": "Russia says downed more than 1,000 Ukrainian drones",
    "section": "Géopolitique",
    "first_reported": "2026-11-27T23:05:03Z",
    "last_reported": "2026-11-29T10:07:00Z",
-   "outlets": 17,
+   "outlets": 16,
    "countries": 11,
    "risk_score": 6.4,
    "risk_band": "high",
    "confidence_pct": 93,
    "status": "peaking"
-  },
-  {
-   "id": 337594,
-   "url": "https://athenaglauxintelligence.news/fr/event/337594.html",
-   "title": "UK charity honoring WWII veteran who raised millions during pandemic to be disbanded",
-   "section": "Santé et science",
-   "first_reported": "2026-11-27T23:02:04Z",
-   "last_reported": "2026-11-28T16:57:38Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 6.2,
-   "risk_band": "high",
-   "confidence_pct": 75,
-   "status": "fading"
   },
   {
    "id": 336579,
@@ -1590,20 +1674,6 @@
    "status": "fading"
   },
   {
-   "id": 334761,
-   "url": "https://athenaglauxintelligence.news/fr/event/334761.html",
-   "title": "Rescue operation completed in Nizhyn after Russian attack: death toll rises to seven – video",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-11-27T15:24:00Z",
-   "last_reported": "2026-11-28T09:38:00Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 5.2,
-   "risk_band": "elevated",
-   "confidence_pct": 58,
-   "status": "fading"
-  },
-  {
    "id": 336080,
    "url": "https://athenaglauxintelligence.news/fr/event/336080.html",
    "title": "N. Korea, Russia hold economic cooperation meeting, agree to boost joint projects",
@@ -1923,6 +1993,20 @@
    "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 53,
+   "status": "fading"
+  },
+  {
+   "id": 344979,
+   "url": "https://athenaglauxintelligence.news/fr/event/344979.html",
+   "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-11-27T12:15:37Z",
+   "last_reported": "2026-11-29T09:18:40Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 2.0,
+   "risk_band": "low",
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -2570,6 +2654,20 @@
    "status": "fading"
   },
   {
+   "id": 331210,
+   "url": "https://athenaglauxintelligence.news/fr/event/331210.html",
+   "title": "Jio partners with WhatsApp for international travel eSIMs: Will Indian travellers benefit? What we know so far",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-11-27T05:31:09Z",
+   "last_reported": "2026-11-29T12:36:46Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 77,
+   "status": "fading"
+  },
+  {
    "id": 330911,
    "url": "https://athenaglauxintelligence.news/fr/event/330911.html",
    "title": "TCN announces 10-hour planned power outage in parts of Abuja",
@@ -2642,15 +2740,15 @@
   {
    "id": 330089,
    "url": "https://athenaglauxintelligence.news/fr/event/330089.html",
-   "title": "Lyon’s replacement revealed as bolter gets nod for Tests against New Zealand",
+   "title": "Lyon's international future in doubt after being dropped for New Zealand series",
    "section": "Entreprises",
    "first_reported": "2026-11-27T04:30:00Z",
-   "last_reported": "2026-11-28T02:50:47Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 2.5,
+   "last_reported": "2026-11-29T05:48:16Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 2.4,
    "risk_band": "moderate",
-   "confidence_pct": 80,
+   "confidence_pct": 81,
    "status": "fading"
   },
   {
@@ -2992,7 +3090,7 @@
   {
    "id": 331258,
    "url": "https://athenaglauxintelligence.news/fr/event/331258.html",
-   "title": "Karachi building collapse death toll rises to 15",
+   "title": "Karachi building collapse death toll rises to 16 as more bodies recovered",
    "section": "Accidents et urgences",
    "first_reported": "2026-11-27T00:50:55Z",
    "last_reported": "2026-11-29T11:21:15Z",
@@ -3090,13 +3188,13 @@
   {
    "id": 328890,
    "url": "https://athenaglauxintelligence.news/fr/event/328890.html",
-   "title": "OPEC+ set to keep oil production targets steady",
+   "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
    "section": "Énergie et environnement",
    "first_reported": "2026-11-26T23:49:35Z",
-   "last_reported": "2026-11-29T08:35:59Z",
+   "last_reported": "2026-11-29T09:11:31Z",
    "outlets": 7,
    "countries": 7,
-   "risk_score": 1.1,
+   "risk_score": 1.2,
    "risk_band": "low",
    "confidence_pct": 86,
    "status": "fading"
@@ -3916,15 +4014,15 @@
   {
    "id": 323783,
    "url": "https://athenaglauxintelligence.news/fr/event/323783.html",
-   "title": "Lawal strengthens Zamfara Forest Guards, reaffirms decision not to negotiate with bandits",
+   "title": "Lawal pledges more projects as APC Campaign visits Shinkafi",
    "section": "Géopolitique",
    "first_reported": "2026-11-26T14:57:36Z",
-   "last_reported": "2026-11-27T22:00:43Z",
-   "outlets": 5,
+   "last_reported": "2026-11-29T12:35:00Z",
+   "outlets": 6,
    "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 63,
+   "risk_score": 3.0,
+   "risk_band": "moderate",
+   "confidence_pct": 67,
    "status": "fading"
   },
   {
@@ -6546,6 +6644,20 @@
    "status": "fading"
   },
   {
+   "id": 346540,
+   "url": "https://athenaglauxintelligence.news/fr/event/346540.html",
+   "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-25T15:04:31Z",
+   "last_reported": "2026-11-29T13:34:10Z",
+   "outlets": 28,
+   "countries": 17,
+   "risk_score": 6.2,
+   "risk_band": "high",
+   "confidence_pct": 92,
+   "status": "fading"
+  },
+  {
    "id": 316053,
    "url": "https://athenaglauxintelligence.news/fr/event/316053.html",
    "title": "Full list of Poundland stores in London as retail chain collapses into administration",
@@ -7574,11 +7686,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-25T08:32:59Z",
    "last_reported": "2026-11-29T13:08:23Z",
-   "outlets": 7,
-   "countries": 7,
-   "risk_score": 1.2,
+   "outlets": 8,
+   "countries": 8,
+   "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 85,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -8662,7 +8774,7 @@
   {
    "id": 334881,
    "url": "https://athenaglauxintelligence.news/fr/event/334881.html",
-   "title": "We’d be ‘stupid’ not to: Poland defends $300M military AI deal with Palantir",
+   "title": "Poland Signs $300 Million Military AI Deal With Palantir",
    "section": "Géopolitique",
    "first_reported": "2026-11-24T20:15:01Z",
    "last_reported": "2026-11-27T19:52:24Z",
@@ -13963,48 +14075,6 @@
    "risk_score": 1.2,
    "risk_band": "low",
    "confidence_pct": 82,
-   "status": "fading"
-  },
-  {
-   "id": 290308,
-   "url": "https://athenaglauxintelligence.news/fr/event/290308.html",
-   "title": "Delta system outage delays 1,300+ US flights",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-11-22T15:31:57Z",
-   "last_reported": "2026-11-23T17:42:50Z",
-   "outlets": 26,
-   "countries": 13,
-   "risk_score": 3.6,
-   "risk_band": "moderate",
-   "confidence_pct": 92,
-   "status": "fading"
-  },
-  {
-   "id": 290389,
-   "url": "https://athenaglauxintelligence.news/fr/event/290389.html",
-   "title": "Hyderabad on high alert after email threatens 26/11-style terror attacks",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-22T15:25:06Z",
-   "last_reported": "2026-11-23T09:21:00Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 6.6,
-   "risk_band": "high",
-   "confidence_pct": 69,
-   "status": "fading"
-  },
-  {
-   "id": 304336,
-   "url": "https://athenaglauxintelligence.news/fr/event/304336.html",
-   "title": "AI boom looms over Warsh's Fed as inflation worries grow",
-   "section": "Économie et marchés",
-   "first_reported": "2026-11-22T15:00:00Z",
-   "last_reported": "2026-11-24T11:34:19Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 67,
    "status": "fading"
   }
  ]
