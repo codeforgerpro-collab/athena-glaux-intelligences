@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-11-29T11:52:55Z",
+ "generated": "2026-11-29T12:42:24Z",
  "window_days": 7,
  "language": "fr",
- "count": 994,
+ "count": 995,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 344927,
+   "url": "https://athenaglauxintelligence.news/fr/event/344927.html",
+   "title": "Philippines challenges Chinese vessel over ‘illegal’ survey off Ilocos Norte",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-11-29T05:42:39Z",
+   "last_reported": "2026-11-29T07:54:29Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 62,
+   "status": "emerging"
+  },
   {
    "id": 344697,
    "url": "https://athenaglauxintelligence.news/fr/event/344697.html",
@@ -24,15 +38,15 @@
   {
    "id": 343766,
    "url": "https://athenaglauxintelligence.news/fr/event/343766.html",
-   "title": "13 killed in road crash in Jharkhand's Ramgarh",
+   "title": "13 killed as ‘speeding’ SUV rams into another vehicle in Jharkhand’s Ramgarh",
    "section": "Accidents et urgences",
    "first_reported": "2026-11-29T02:10:15Z",
-   "last_reported": "2026-11-29T04:00:20Z",
-   "outlets": 4,
+   "last_reported": "2026-11-29T06:05:56Z",
+   "outlets": 5,
    "countries": 1,
    "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 62,
+   "confidence_pct": 65,
    "status": "fading"
   },
   {
@@ -98,12 +112,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-28T22:14:07Z",
    "last_reported": "2026-11-29T09:15:55Z",
-   "outlets": 13,
-   "countries": 10,
+   "outlets": 15,
+   "countries": 12,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 91,
-   "status": "spreading"
+   "confidence_pct": 92,
+   "status": "fading"
   },
   {
    "id": 343343,
@@ -167,9 +181,9 @@
    "title": "Iran used Elon Musk's Starlink in attacks on US - reports",
    "section": "Technologie et cyber",
    "first_reported": "2026-11-28T18:35:24Z",
-   "last_reported": "2026-11-29T05:15:35Z",
-   "outlets": 23,
-   "countries": 16,
+   "last_reported": "2026-11-29T08:20:36Z",
+   "outlets": 27,
+   "countries": 17,
    "risk_score": 2.8,
    "risk_band": "moderate",
    "confidence_pct": 90,
@@ -299,6 +313,20 @@
    "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 65,
+   "status": "fading"
+  },
+  {
+   "id": 340759,
+   "url": "https://athenaglauxintelligence.news/fr/event/340759.html",
+   "title": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-28T15:13:16Z",
+   "last_reported": "2026-11-29T09:40:51Z",
+   "outlets": 8,
+   "countries": 5,
+   "risk_score": 5.2,
+   "risk_band": "elevated",
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -450,9 +478,9 @@
    "last_reported": "2026-11-29T07:52:00Z",
    "outlets": 4,
    "countries": 1,
-   "risk_score": 4.9,
+   "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 65,
+   "confidence_pct": 64,
    "status": "fading"
   },
   {
@@ -629,13 +657,13 @@
    "title": "\"Our 3 MPs Will Vote In Favour\": BRS Announces Support For Delimitation Bill",
    "section": "Géopolitique",
    "first_reported": "2026-11-28T10:07:22Z",
-   "last_reported": "2026-11-28T13:43:36Z",
-   "outlets": 3,
+   "last_reported": "2026-11-29T10:35:35Z",
+   "outlets": 4,
    "countries": 1,
-   "risk_score": 0.8,
+   "risk_score": 0.7,
    "risk_band": "low",
-   "confidence_pct": 55,
-   "status": "emerging"
+   "confidence_pct": 60,
+   "status": "fading"
   },
   {
    "id": 339114,
@@ -688,9 +716,9 @@
    "last_reported": "2026-11-29T06:22:00Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 63,
+   "risk_score": 2.7,
+   "risk_band": "moderate",
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -741,8 +769,8 @@
    "title": "Musk says Google interested in renting more computing power from SpaceX",
    "section": "Technologie et cyber",
    "first_reported": "2026-11-28T08:31:02Z",
-   "last_reported": "2026-11-29T04:12:30Z",
-   "outlets": 14,
+   "last_reported": "2026-11-29T07:55:00Z",
+   "outlets": 16,
    "countries": 9,
    "risk_score": 0.0,
    "risk_band": "none detected",
@@ -867,12 +895,12 @@
    "title": "‘We the Leaders’ welcomes delimitation proposal",
    "section": "Accidents et urgences",
    "first_reported": "2026-11-28T04:51:21Z",
-   "last_reported": "2026-11-28T19:13:14Z",
+   "last_reported": "2026-11-29T08:59:38Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 56,
+   "confidence_pct": 55,
    "status": "fading"
   },
   {
@@ -887,6 +915,20 @@
    "risk_score": 0.7,
    "risk_band": "low",
    "confidence_pct": 87,
+   "status": "fading"
+  },
+  {
+   "id": 337692,
+   "url": "https://athenaglauxintelligence.news/fr/event/337692.html",
+   "title": "Ukraine ready for ceasefire along current front line, Zelensky says",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-28T03:42:20Z",
+   "last_reported": "2026-11-29T10:25:29Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 68,
    "status": "fading"
   },
   {
@@ -1049,8 +1091,8 @@
    "title": "Earthquake, multiple aftershocks rattle Los Angeles",
    "section": "Énergie et environnement",
    "first_reported": "2026-11-27T23:35:11Z",
-   "last_reported": "2026-11-29T09:02:03Z",
-   "outlets": 27,
+   "last_reported": "2026-11-29T12:15:56Z",
+   "outlets": 28,
    "countries": 19,
    "risk_score": 5.8,
    "risk_band": "elevated",
@@ -1064,7 +1106,7 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-27T23:05:03Z",
    "last_reported": "2026-11-29T10:07:00Z",
-   "outlets": 16,
+   "outlets": 17,
    "countries": 11,
    "risk_score": 6.4,
    "risk_band": "high",
@@ -1175,12 +1217,12 @@
    "title": "Meloni is furious that Zelensky didn’t warn her before Ukraine’s strike on Russian ships in Libya",
    "section": "Géopolitique",
    "first_reported": "2026-11-27T20:17:03Z",
-   "last_reported": "2026-11-29T04:42:41Z",
-   "outlets": 9,
+   "last_reported": "2026-11-29T07:36:55Z",
+   "outlets": 10,
    "countries": 8,
-   "risk_score": 4.5,
+   "risk_score": 4.3,
    "risk_band": "elevated",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "fading"
   },
   {
@@ -2057,12 +2099,12 @@
    "title": "Russian forces kill last resident of Tiahynka in Kherson region",
    "section": "Énergie et environnement",
    "first_reported": "2026-11-27T09:06:00Z",
-   "last_reported": "2026-11-29T00:28:00Z",
-   "outlets": 3,
+   "last_reported": "2026-11-29T04:07:36Z",
+   "outlets": 4,
    "countries": 1,
    "risk_score": 3.9,
    "risk_band": "moderate",
-   "confidence_pct": 55,
+   "confidence_pct": 60,
    "status": "fading"
   },
   {
@@ -2197,12 +2239,12 @@
    "title": "Spain wraps up its campaign: Sánchez appeals for a \"progressive majority\", Feijóo for \"change\"",
    "section": "Géopolitique",
    "first_reported": "2026-11-27T08:00:35Z",
-   "last_reported": "2026-11-29T08:49:35Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.9,
+   "last_reported": "2026-11-29T10:31:44Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 76,
+   "confidence_pct": 81,
    "status": "fading"
   },
   {
@@ -3640,12 +3682,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-26T15:38:27Z",
    "last_reported": "2026-11-29T04:36:45Z",
-   "outlets": 39,
-   "countries": 24,
-   "risk_score": 1.9,
+   "outlets": 40,
+   "countries": 25,
+   "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 93,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 323785,
@@ -5045,6 +5087,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 64,
+   "status": "fading"
+  },
+  {
+   "id": 321985,
+   "url": "https://athenaglauxintelligence.news/fr/event/321985.html",
+   "title": "Sara Duterte says she borrowed P5M to cover The Hague travels, impeachment preps",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-26T07:04:53Z",
+   "last_reported": "2026-11-29T11:32:25Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 3.6,
+   "risk_band": "moderate",
+   "confidence_pct": 56,
    "status": "fading"
   },
   {
@@ -7106,20 +7162,6 @@
    "status": "fading"
   },
   {
-   "id": 320387,
-   "url": "https://athenaglauxintelligence.news/fr/event/320387.html",
-   "title": "Trump administration pressured Intel into accepting gov’t stake in company, lawsuit documents allege",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-11-25T10:00:00Z",
-   "last_reported": "2026-11-27T12:05:01Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 72,
-   "status": "fading"
-  },
-  {
    "id": 315612,
    "url": "https://athenaglauxintelligence.news/fr/event/315612.html",
    "title": "Cards overtake cash at eurozone points of sale – ECB report",
@@ -7131,6 +7173,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 77,
+   "status": "fading"
+  },
+  {
+   "id": 320387,
+   "url": "https://athenaglauxintelligence.news/fr/event/320387.html",
+   "title": "Trump administration pressured Intel into accepting gov’t stake in company, lawsuit documents allege",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-11-25T10:00:00Z",
+   "last_reported": "2026-11-27T12:05:01Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 72,
    "status": "fading"
   },
   {
@@ -13879,48 +13935,6 @@
    "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 67,
-   "status": "fading"
-  },
-  {
-   "id": 289529,
-   "url": "https://athenaglauxintelligence.news/fr/event/289529.html",
-   "title": "NBC strengthen commitment to finance mining sector, empower small-scale miners",
-   "section": "Économie et marchés",
-   "first_reported": "2026-11-22T12:39:28Z",
-   "last_reported": "2026-11-24T09:02:28Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 58,
-   "status": "fading"
-  },
-  {
-   "id": 289115,
-   "url": "https://athenaglauxintelligence.news/fr/event/289115.html",
-   "title": "Rain, Storms and Strong Winds Kick Off Week",
-   "section": "Énergie et environnement",
-   "first_reported": "2026-11-22T12:38:09Z",
-   "last_reported": "2026-11-23T06:51:04Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 4.6,
-   "risk_band": "elevated",
-   "confidence_pct": 60,
-   "status": "fading"
-  },
-  {
-   "id": 289365,
-   "url": "https://athenaglauxintelligence.news/fr/event/289365.html",
-   "title": "Former Serbian President Aleksandar Vučić says he has received death threats from criminal groups",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-22T12:16:23Z",
-   "last_reported": "2026-11-23T15:03:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 2.4,
-   "risk_band": "moderate",
-   "confidence_pct": 69,
    "status": "fading"
   }
  ]
