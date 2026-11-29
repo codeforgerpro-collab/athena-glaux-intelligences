@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-11-29T18:52:55Z",
+ "generated": "2026-11-29T19:39:14Z",
  "window_days": 7,
  "language": "fr",
- "count": 1006,
+ "count": 1012,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -14,12 +14,12 @@
    "section": "Accidents et urgences",
    "first_reported": "2026-11-29T13:22:12Z",
    "last_reported": "2026-11-29T18:48:06Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 1.2,
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 72,
-   "status": "fading"
+   "confidence_pct": 78,
+   "status": "peaking"
   },
   {
    "id": 346553,
@@ -28,12 +28,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-29T12:42:00Z",
    "last_reported": "2026-11-29T17:12:24Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 5.6,
-   "risk_band": "elevated",
-   "confidence_pct": 79,
-   "status": "peaking"
+   "outlets": 8,
+   "countries": 5,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 82,
+   "status": "fading"
   },
   {
    "id": 346885,
@@ -134,6 +134,20 @@
    "status": "fading"
   },
   {
+   "id": 344611,
+   "url": "https://athenaglauxintelligence.news/fr/event/344611.html",
+   "title": "DAP pushes to synchronise Penang election with GE16 as federal polls loom",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-29T05:15:00Z",
+   "last_reported": "2026-11-29T05:56:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 60,
+   "status": "fading"
+  },
+  {
    "id": 344697,
    "url": "https://athenaglauxintelligence.news/fr/event/344697.html",
    "title": "Iran says US drone struck fishing boat in Hormuz",
@@ -145,6 +159,20 @@
    "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 89,
+   "status": "fading"
+  },
+  {
+   "id": 344498,
+   "url": "https://athenaglauxintelligence.news/fr/event/344498.html",
+   "title": "Beach Boys co-founder Mike Love dies aged 85",
+   "section": "Culture et personnalités",
+   "first_reported": "2026-11-29T04:04:00Z",
+   "last_reported": "2026-11-29T14:15:52Z",
+   "outlets": 44,
+   "countries": 22,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 92,
    "status": "fading"
   },
   {
@@ -223,7 +251,7 @@
    "title": "Rahul Gandhi, Kharge, Sonia Gandhi head to Chennai to seek Stalin’s support against Centre’s delimitation plan",
    "section": "Géopolitique",
    "first_reported": "2026-11-29T01:31:59Z",
-   "last_reported": "2026-11-29T16:09:41Z",
+   "last_reported": "2026-11-29T18:04:49Z",
    "outlets": 10,
    "countries": 1,
    "risk_score": 1.1,
@@ -248,13 +276,13 @@
   {
    "id": 344114,
    "url": "https://athenaglauxintelligence.news/fr/event/344114.html",
-   "title": "OPEC+ braces for difficult 2027 oil output talks",
+   "title": "OPEC+ Braces For Difficult 2027 Oil Output Talks",
    "section": "Énergie et environnement",
    "first_reported": "2026-11-29T01:13:00Z",
    "last_reported": "2026-11-29T16:55:47Z",
-   "outlets": 10,
-   "countries": 9,
-   "risk_score": 1.0,
+   "outlets": 11,
+   "countries": 10,
+   "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 90,
    "status": "fading"
@@ -279,12 +307,12 @@
    "title": "Switzerland votes to ease restrictions on weapon exports",
    "section": "Géopolitique",
    "first_reported": "2026-11-28T23:59:58Z",
-   "last_reported": "2026-11-29T15:15:09Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-11-29T17:38:58Z",
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 2.3,
    "risk_band": "moderate",
-   "confidence_pct": 67,
+   "confidence_pct": 74,
    "status": "fading"
   },
   {
@@ -293,13 +321,27 @@
    "title": "Netanyahu and Eisenkot hold talks on unity government as both keep Arab parties out",
    "section": "Géopolitique",
    "first_reported": "2026-11-28T22:14:07Z",
-   "last_reported": "2026-11-29T17:49:45Z",
-   "outlets": 28,
-   "countries": 16,
-   "risk_score": 2.0,
-   "risk_band": "low",
+   "last_reported": "2026-11-29T19:27:16Z",
+   "outlets": 31,
+   "countries": 18,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
    "confidence_pct": 91,
    "status": "peaking"
+  },
+  {
+   "id": 344310,
+   "url": "https://athenaglauxintelligence.news/fr/event/344310.html",
+   "title": "Conservatives should not repair damage from USAID with taxpayer money — RDIF CEO",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-11-28T21:33:00Z",
+   "last_reported": "2026-11-29T18:36:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.2,
+   "risk_band": "elevated",
+   "confidence_pct": 61,
+   "status": "fading"
   },
   {
    "id": 343343,
@@ -420,11 +462,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-28T18:03:08Z",
    "last_reported": "2026-11-29T15:37:32Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 84,
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -447,12 +489,12 @@
    "title": "Cyberattack on SAT administrator College Board exposed user data, organisation says",
    "section": "Technologie et cyber",
    "first_reported": "2026-11-28T17:45:59Z",
-   "last_reported": "2026-11-28T22:14:00Z",
-   "outlets": 3,
+   "last_reported": "2026-11-29T16:32:50Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 5.2,
+   "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 67,
+   "confidence_pct": 69,
    "status": "fading"
   },
   {
@@ -523,6 +565,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 75,
+   "status": "fading"
+  },
+  {
+   "id": 345121,
+   "url": "https://athenaglauxintelligence.news/fr/event/345121.html",
+   "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-28T17:10:33Z",
+   "last_reported": "2026-11-29T17:32:10Z",
+   "outlets": 9,
+   "countries": 8,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -620,7 +676,21 @@
    "countries": 9,
    "risk_score": 5.4,
    "risk_band": "elevated",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
+   "status": "fading"
+  },
+  {
+   "id": 342278,
+   "url": "https://athenaglauxintelligence.news/fr/event/342278.html",
+   "title": "Ruto warns scrapping SHA, affordable housing would reverse Kenya’s progress",
+   "section": "Économie et marchés",
+   "first_reported": "2026-11-28T15:00:00Z",
+   "last_reported": "2026-11-29T13:26:23Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 1.5,
+   "risk_band": "low",
+   "confidence_pct": 55,
    "status": "fading"
   },
   {
@@ -895,7 +965,7 @@
    "title": "DMK gets separate Lok Sabha seating after support to delimitation bill, moves away from Congress",
    "section": "Géopolitique",
    "first_reported": "2026-11-28T10:50:37Z",
-   "last_reported": "2026-11-29T02:27:05Z",
+   "last_reported": "2026-11-29T16:47:01Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 0.0,
@@ -1270,16 +1340,16 @@
   {
    "id": 340314,
    "url": "https://athenaglauxintelligence.news/fr/event/340314.html",
-   "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+   "title": "Strong turnout as Spain votes with far right close to power",
    "section": "Géopolitique",
    "first_reported": "2026-11-28T05:01:10Z",
-   "last_reported": "2026-11-29T16:28:26Z",
-   "outlets": 5,
-   "countries": 3,
+   "last_reported": "2026-11-29T16:40:41Z",
+   "outlets": 6,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
-   "status": "fading"
+   "confidence_pct": 85,
+   "status": "peaking"
   },
   {
    "id": 341412,
@@ -2682,6 +2752,20 @@
    "status": "fading"
   },
   {
+   "id": 333154,
+   "url": "https://athenaglauxintelligence.news/fr/event/333154.html",
+   "title": "DMK to support delimitation bill",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-11-27T07:36:27Z",
+   "last_reported": "2026-11-29T09:24:36Z",
+   "outlets": 9,
+   "countries": 1,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
    "id": 332321,
    "url": "https://athenaglauxintelligence.news/fr/event/332321.html",
    "title": "AirAsia delays M'sia staff salary payments to end of month to conserve cash",
@@ -3286,15 +3370,15 @@
   {
    "id": 331258,
    "url": "https://athenaglauxintelligence.news/fr/event/331258.html",
-   "title": "Karachi building collapse death toll rises to 16 as more bodies recovered",
+   "title": "Karachi Building Collapse Death Toll Rises to 16",
    "section": "Accidents et urgences",
    "first_reported": "2026-11-27T00:50:55Z",
-   "last_reported": "2026-11-29T11:38:26Z",
-   "outlets": 12,
-   "countries": 8,
+   "last_reported": "2026-11-29T13:04:01Z",
+   "outlets": 13,
+   "countries": 9,
    "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "fading"
   },
   {
@@ -6848,7 +6932,7 @@
    "last_reported": "2026-11-29T15:38:27Z",
    "outlets": 29,
    "countries": 17,
-   "risk_score": 6.0,
+   "risk_score": 6.1,
    "risk_band": "high",
    "confidence_pct": 92,
    "status": "fading"
@@ -7318,15 +7402,15 @@
   {
    "id": 330190,
    "url": "https://athenaglauxintelligence.news/fr/event/330190.html",
-   "title": "Iran denies responsibility for Kuwait drone strike that killed two Italians",
+   "title": "Two Italians killed in alleged Iranian drone attack on Kuwait; Tehran denies involvement",
    "section": "Géopolitique",
    "first_reported": "2026-11-25T12:20:00Z",
-   "last_reported": "2026-11-28T13:42:53Z",
-   "outlets": 14,
-   "countries": 11,
-   "risk_score": 6.5,
+   "last_reported": "2026-11-29T13:30:51Z",
+   "outlets": 18,
+   "countries": 14,
+   "risk_score": 6.6,
    "risk_band": "high",
-   "confidence_pct": 92,
+   "confidence_pct": 93,
    "status": "fading"
   },
   {
@@ -7649,6 +7733,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 77,
+   "status": "fading"
+  },
+  {
+   "id": 312159,
+   "url": "https://athenaglauxintelligence.news/fr/event/312159.html",
+   "title": "Man, 90s, dies in Donegal house fire",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-11-25T10:00:00Z",
+   "last_reported": "2026-11-29T14:45:12Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 4.1,
+   "risk_band": "elevated",
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -8007,10 +8105,10 @@
    "title": "Voting begins in Spain's general election",
    "section": "Géopolitique",
    "first_reported": "2026-11-25T07:37:04Z",
-   "last_reported": "2026-11-29T13:12:47Z",
+   "last_reported": "2026-11-29T19:27:15Z",
    "outlets": 30,
    "countries": 19,
-   "risk_score": 4.3,
+   "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 88,
    "status": "fading"
@@ -8567,13 +8665,13 @@
    "title": "China says 'reunification' cannot be stopped, after Taiwan election",
    "section": "Géopolitique",
    "first_reported": "2026-11-25T00:00:00Z",
-   "last_reported": "2026-11-29T14:40:28Z",
-   "outlets": 26,
+   "last_reported": "2026-11-29T19:08:40Z",
+   "outlets": 27,
    "countries": 19,
-   "risk_score": 1.6,
+   "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 83,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 315742,
@@ -13594,8 +13692,8 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-23T04:25:00Z",
    "last_reported": "2026-11-29T18:48:06Z",
-   "outlets": 15,
-   "countries": 8,
+   "outlets": 16,
+   "countries": 9,
    "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 92,
@@ -14076,20 +14174,6 @@
    "risk_band": "none detected",
    "confidence_pct": 62,
    "status": "peaking"
-  },
-  {
-   "id": 294343,
-   "url": "https://athenaglauxintelligence.news/fr/event/294343.html",
-   "title": "Oman road accident: Four killed, 17 injured in bus-truck collision",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-11-22T19:28:38Z",
-   "last_reported": "2026-11-23T10:41:07Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 4.9,
-   "risk_band": "elevated",
-   "confidence_pct": 74,
-   "status": "fading"
   }
  ]
 }
