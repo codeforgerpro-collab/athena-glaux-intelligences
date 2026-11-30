@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-11-30T15:37:38Z",
+ "generated": "2026-11-30T16:17:51Z",
  "window_days": 7,
  "language": "en",
- "count": 983,
+ "count": 984,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 352342,
+   "url": "https://athenaglauxintelligence.news/event/352342.html",
+   "title": "India's factory output grows 13.2% in October 2026 as manufacturing rises 14.3% YoY",
+   "section": "Trade & Industry",
+   "first_reported": "2026-11-30T10:35:08Z",
+   "last_reported": "2026-11-30T12:29:09Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 54,
+   "status": "fading"
+  },
   {
    "id": 353234,
    "url": "https://athenaglauxintelligence.news/event/353234.html",
@@ -14,11 +28,11 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-11-30T09:53:21Z",
    "last_reported": "2026-11-30T13:30:07Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.0,
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 62,
+   "confidence_pct": 69,
    "status": "fading"
   },
   {
@@ -78,20 +92,6 @@
    "status": "fading"
   },
   {
-   "id": 352454,
-   "url": "https://athenaglauxintelligence.news/event/352454.html",
-   "title": "Thailand passes Clean Air Act to tackle pollution",
-   "section": "Energy & Environment",
-   "first_reported": "2026-11-30T07:53:21Z",
-   "last_reported": "2026-11-30T12:19:18Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 3.7,
-   "risk_band": "moderate",
-   "confidence_pct": 68,
-   "status": "fading"
-  },
-  {
    "id": 351946,
    "url": "https://athenaglauxintelligence.news/event/351946.html",
    "title": "Iran threatens to target US data centers in Middle East if war resumes",
@@ -112,12 +112,26 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-11-30T07:38:53Z",
    "last_reported": "2026-11-30T11:47:37Z",
-   "outlets": 6,
-   "countries": 3,
-   "risk_score": 5.7,
+   "outlets": 7,
+   "countries": 4,
+   "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 79,
-   "status": "peaking"
+   "confidence_pct": 83,
+   "status": "fading"
+  },
+  {
+   "id": 352454,
+   "url": "https://athenaglauxintelligence.news/event/352454.html",
+   "title": "Thailand passes Clean Air Act to tackle pollution",
+   "section": "Energy & Environment",
+   "first_reported": "2026-11-30T07:29:28Z",
+   "last_reported": "2026-11-30T12:19:18Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 3.6,
+   "risk_band": "moderate",
+   "confidence_pct": 75,
+   "status": "fading"
   },
   {
    "id": 351256,
@@ -167,12 +181,12 @@
    "title": "Israel probes alleged attacks on foreign journalists in West Bank",
    "section": "Technology & Cyber",
    "first_reported": "2026-11-30T06:16:36Z",
-   "last_reported": "2026-11-30T14:19:39Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 1.2,
+   "last_reported": "2026-11-30T15:42:33Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 2.0,
    "risk_band": "low",
-   "confidence_pct": 75,
+   "confidence_pct": 83,
    "status": "peaking"
   },
   {
@@ -210,11 +224,11 @@
    "section": "Energy & Environment",
    "first_reported": "2026-11-30T03:43:51Z",
    "last_reported": "2026-11-30T14:19:44Z",
-   "outlets": 13,
-   "countries": 11,
+   "outlets": 15,
+   "countries": 12,
    "risk_score": 7.3,
    "risk_band": "high",
-   "confidence_pct": 92,
+   "confidence_pct": 93,
    "status": "emerging"
   },
   {
@@ -223,13 +237,13 @@
    "title": "Partido Popular and Vox Win Elections in Spain",
    "section": "Geopolitics",
    "first_reported": "2026-11-30T03:17:40Z",
-   "last_reported": "2026-11-30T08:26:20Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-11-30T08:43:18Z",
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "emerging"
+   "confidence_pct": 74,
+   "status": "fading"
   },
   {
    "id": 353456,
@@ -286,6 +300,20 @@
    "risk_band": "low",
    "confidence_pct": 74,
    "status": "emerging"
+  },
+  {
+   "id": 352243,
+   "url": "https://athenaglauxintelligence.news/event/352243.html",
+   "title": "Hamas urges real ceasefire in Gaza and repeats commitment to disarm",
+   "section": "Geopolitics",
+   "first_reported": "2026-11-30T02:24:56Z",
+   "last_reported": "2026-11-30T11:08:41Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 69,
+   "status": "fading"
   },
   {
    "id": 349746,
@@ -406,11 +434,11 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-11-29T23:36:22Z",
    "last_reported": "2026-11-30T11:31:06Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 5.7,
+   "outlets": 10,
+   "countries": 7,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -448,11 +476,11 @@
    "section": "Trade & Industry",
    "first_reported": "2026-11-29T23:00:03Z",
    "last_reported": "2026-11-30T09:35:58Z",
-   "outlets": 5,
-   "countries": 4,
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 76,
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -498,20 +526,6 @@
    "status": "fading"
   },
   {
-   "id": 349404,
-   "url": "https://athenaglauxintelligence.news/event/349404.html",
-   "title": "Kremlin says Europe hindering Ukraine peace prospects",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-29T20:47:26Z",
-   "last_reported": "2026-11-29T23:39:20Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 71,
-   "status": "fading"
-  },
-  {
    "id": 349706,
    "url": "https://athenaglauxintelligence.news/event/349706.html",
    "title": "From Trump to Meloni, far-right leaders congratulate Spain's Feijoo on election win",
@@ -520,7 +534,7 @@
    "last_reported": "2026-11-30T12:45:41Z",
    "outlets": 31,
    "countries": 20,
-   "risk_score": 2.4,
+   "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 93,
    "status": "fading"
@@ -848,20 +862,6 @@
    "status": "fading"
   },
   {
-   "id": 346903,
-   "url": "https://athenaglauxintelligence.news/event/346903.html",
-   "title": "Netanyahu's manoeuvre fails as Eisenkot eyes minority government",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-29T14:34:13Z",
-   "last_reported": "2026-11-30T13:31:49Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 68,
-   "status": "fading"
-  },
-  {
    "id": 347255,
    "url": "https://athenaglauxintelligence.news/event/347255.html",
    "title": "Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election",
@@ -882,11 +882,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-11-29T14:21:17Z",
    "last_reported": "2026-11-30T11:44:33Z",
-   "outlets": 11,
-   "countries": 7,
+   "outlets": 12,
+   "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 83,
+   "confidence_pct": 84,
    "status": "fading"
   },
   {
@@ -916,6 +916,20 @@
    "risk_band": "low",
    "confidence_pct": 61,
    "status": "fading"
+  },
+  {
+   "id": 346170,
+   "url": "https://athenaglauxintelligence.news/event/346170.html",
+   "title": "One Bulgarian Injured in Marseille Football Clashes Remains Hospitalised in France",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-11-29T13:45:46Z",
+   "last_reported": "2026-11-30T15:12:46Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 73,
+   "status": "peaking"
   },
   {
    "id": 346315,
@@ -1150,8 +1164,8 @@
    "last_reported": "2026-11-30T12:19:14Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 2.0,
-   "risk_band": "moderate",
+   "risk_score": 1.9,
+   "risk_band": "low",
    "confidence_pct": 63,
    "status": "fading"
   },
@@ -1240,6 +1254,20 @@
    "status": "fading"
   },
   {
+   "id": 345108,
+   "url": "https://athenaglauxintelligence.news/event/345108.html",
+   "title": "‘Why become partners in sin’: Rohit Pawar’s open letter to Supriya Sule on Delimitation Bill",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-11-29T08:47:25Z",
+   "last_reported": "2026-11-30T09:22:42Z",
+   "outlets": 5,
+   "countries": 1,
+   "risk_score": 0.7,
+   "risk_band": "low",
+   "confidence_pct": 65,
+   "status": "peaking"
+  },
+  {
    "id": 345467,
    "url": "https://athenaglauxintelligence.news/event/345467.html",
    "title": "Türkiye reiterates unwavering support for Palestinian people on international solidarity day",
@@ -1307,6 +1335,34 @@
    "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 83,
+   "status": "fading"
+  },
+  {
+   "id": 348222,
+   "url": "https://athenaglauxintelligence.news/event/348222.html",
+   "title": "RBI may hike repo rate by 50 bps in December",
+   "section": "Economy & Markets",
+   "first_reported": "2026-11-29T07:09:54Z",
+   "last_reported": "2026-11-30T11:19:27Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 2.7,
+   "risk_band": "moderate",
+   "confidence_pct": 65,
+   "status": "fading"
+  },
+  {
+   "id": 345392,
+   "url": "https://athenaglauxintelligence.news/event/345392.html",
+   "title": "Duterte trial a first for Asia: Why the International Criminal Court rarely tries leaders",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-11-29T06:43:23Z",
+   "last_reported": "2026-11-30T15:10:02Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 3.5,
+   "risk_band": "moderate",
+   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -2043,11 +2099,11 @@
    "title": "Netanyahu proposes 1-year rotation as prime minister with Eisenkot: Israeli media",
    "section": "Geopolitics",
    "first_reported": "2026-11-28T17:20:00Z",
-   "last_reported": "2026-11-30T07:59:48Z",
-   "outlets": 45,
+   "last_reported": "2026-11-30T13:31:49Z",
+   "outlets": 47,
    "countries": 23,
-   "risk_score": 1.8,
-   "risk_band": "low",
+   "risk_score": 3.1,
+   "risk_band": "moderate",
    "confidence_pct": 91,
    "status": "fading"
   },
@@ -2464,9 +2520,9 @@
    "section": "Health & Science",
    "first_reported": "2026-11-28T11:27:34Z",
    "last_reported": "2026-11-30T11:42:03Z",
-   "outlets": 20,
-   "countries": 15,
-   "risk_score": 6.7,
+   "outlets": 22,
+   "countries": 16,
+   "risk_score": 6.6,
    "risk_band": "high",
    "confidence_pct": 93,
    "status": "fading"
@@ -2917,6 +2973,20 @@
    "risk_score": 3.4,
    "risk_band": "moderate",
    "confidence_pct": 91,
+   "status": "fading"
+  },
+  {
+   "id": 354282,
+   "url": "https://athenaglauxintelligence.news/event/354282.html",
+   "title": "PM Shehbaz leaves for Russia visit to boost bilateral ties",
+   "section": "Geopolitics",
+   "first_reported": "2026-11-28T05:14:10Z",
+   "last_reported": "2026-11-30T15:00:52Z",
+   "outlets": 11,
+   "countries": 8,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 85,
    "status": "fading"
   },
   {
@@ -3401,7 +3471,7 @@
    "title": "Spanish right, far right end Sanchez era in snap vote",
    "section": "Geopolitics",
    "first_reported": "2026-11-27T18:00:00Z",
-   "last_reported": "2026-11-30T04:48:00Z",
+   "last_reported": "2026-11-30T11:05:27Z",
    "outlets": 11,
    "countries": 8,
    "risk_score": 1.0,
@@ -3631,6 +3701,20 @@
    "risk_score": 2.2,
    "risk_band": "moderate",
    "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
+   "id": 354185,
+   "url": "https://athenaglauxintelligence.news/event/354185.html",
+   "title": "North Korea's Kim Jong Un to visit China 'soon' at invitation of Xi",
+   "section": "Geopolitics",
+   "first_reported": "2026-11-27T14:47:38Z",
+   "last_reported": "2026-11-30T08:47:27Z",
+   "outlets": 24,
+   "countries": 16,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -4112,15 +4196,15 @@
   {
    "id": 351439,
    "url": "https://athenaglauxintelligence.news/event/351439.html",
-   "title": "JK to lead AU, UN, IGAD team in South Sudan peace efforts",
+   "title": "Sudanese Analyst Says PM Abiy’s Dialogue Initiative Wins Broad Public and Political Support in Sudan",
    "section": "Geopolitics",
    "first_reported": "2026-11-27T10:55:59Z",
-   "last_reported": "2026-11-30T06:17:49Z",
-   "outlets": 8,
-   "countries": 7,
-   "risk_score": 5.7,
+   "last_reported": "2026-11-30T11:50:07Z",
+   "outlets": 9,
+   "countries": 8,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -4423,7 +4507,7 @@
    "title": "Sensex today | Stock Market Live: Sensex, Nifty trade higher on global cues, FII buying; GDP data in focus",
    "section": "Economy & Markets",
    "first_reported": "2026-11-27T08:11:03Z",
-   "last_reported": "2026-11-30T10:58:48Z",
+   "last_reported": "2026-11-30T13:08:35Z",
    "outlets": 9,
    "countries": 4,
    "risk_score": 1.1,
@@ -6698,20 +6782,6 @@
    "risk_band": "low",
    "confidence_pct": 77,
    "status": "emerging"
-  },
-  {
-   "id": 322360,
-   "url": "https://athenaglauxintelligence.news/event/322360.html",
-   "title": "Channel 4 accused of 'playing with fire' with Huw Edwards documentary",
-   "section": "Culture & People",
-   "first_reported": "2026-11-26T11:28:47Z",
-   "last_reported": "2026-11-30T14:40:03Z",
-   "outlets": 15,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 80,
-   "status": "fading"
   },
   {
    "id": 323972,
@@ -13565,7 +13635,7 @@
    "title": "Drone hits Azadi camp minutes after missile strike",
    "section": "Geopolitics",
    "first_reported": "2026-11-23T17:10:48Z",
-   "last_reported": "2026-11-29T08:13:58Z",
+   "last_reported": "2026-11-30T13:22:16Z",
    "outlets": 8,
    "countries": 4,
    "risk_score": 5.3,
@@ -13711,62 +13781,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 83,
-   "status": "fading"
-  },
-  {
-   "id": 300201,
-   "url": "https://athenaglauxintelligence.news/event/300201.html",
-   "title": "DR Congo halts cobalt exports again amid drop in prices",
-   "section": "Trade & Industry",
-   "first_reported": "2026-11-23T16:13:19Z",
-   "last_reported": "2026-11-24T21:20:51Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 4.5,
-   "risk_band": "elevated",
-   "confidence_pct": 77,
-   "status": "fading"
-  },
-  {
-   "id": 301813,
-   "url": "https://athenaglauxintelligence.news/event/301813.html",
-   "title": "Eight weeks of part-time work for €3k up for grabs as Census 2027 jobs open",
-   "section": "Economy & Markets",
-   "first_reported": "2026-11-23T16:07:01Z",
-   "last_reported": "2026-11-24T07:53:57Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 60,
-   "status": "fading"
-  },
-  {
-   "id": 298543,
-   "url": "https://athenaglauxintelligence.news/event/298543.html",
-   "title": "UK defence secretary wants to find out what happened with Starlink and Starshield in Ukraine",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-11-23T15:45:00Z",
-   "last_reported": "2026-11-24T05:00:11Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.8,
-   "risk_band": "low",
-   "confidence_pct": 68,
-   "status": "fading"
-  },
-  {
-   "id": 300075,
-   "url": "https://athenaglauxintelligence.news/event/300075.html",
-   "title": "Microsoft Azure flaw exploited to steal customers' API credentials",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-11-23T15:45:00Z",
-   "last_reported": "2026-11-24T12:04:37Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 4.5,
-   "risk_band": "elevated",
-   "confidence_pct": 76,
    "status": "fading"
   }
  ]
