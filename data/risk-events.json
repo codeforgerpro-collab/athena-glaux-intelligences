@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-11-30T18:51:48Z",
+ "generated": "2026-11-30T19:11:06Z",
  "window_days": 7,
  "language": "en",
- "count": 970,
+ "count": 969,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -210,11 +210,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-11-30T07:52:33Z",
    "last_reported": "2026-11-30T15:50:44Z",
-   "outlets": 8,
+   "outlets": 9,
    "countries": 6,
-   "risk_score": 6.6,
+   "risk_score": 6.7,
    "risk_band": "high",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "emerging"
   },
   {
@@ -336,11 +336,25 @@
    "section": "Economy & Markets",
    "first_reported": "2026-11-30T04:57:49Z",
    "last_reported": "2026-11-30T16:09:40Z",
-   "outlets": 9,
+   "outlets": 10,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 85,
+   "status": "fading"
+  },
+  {
+   "id": 351650,
+   "url": "https://athenaglauxintelligence.news/event/351650.html",
+   "title": "Art Basel Miami 2026 Cheat Sheet",
+   "section": "Economy & Markets",
+   "first_reported": "2026-11-30T04:51:57Z",
+   "last_reported": "2026-11-30T14:09:35Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
    "status": "fading"
   },
   {
@@ -447,12 +461,12 @@
    "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
    "section": "Business",
    "first_reported": "2026-11-30T01:35:53Z",
-   "last_reported": "2026-11-30T14:42:41Z",
-   "outlets": 4,
+   "last_reported": "2026-11-30T18:48:50Z",
+   "outlets": 5,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 71,
+   "confidence_pct": 74,
    "status": "fading"
   },
   {
@@ -1100,6 +1114,20 @@
    "status": "spreading"
   },
   {
+   "id": 346657,
+   "url": "https://athenaglauxintelligence.news/event/346657.html",
+   "title": "We won’t back down until Nigeria is safe -Shettima, assures Benue citizens",
+   "section": "Trade & Industry",
+   "first_reported": "2026-11-29T13:24:47Z",
+   "last_reported": "2026-11-30T18:41:29Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 51,
+   "status": "peaking"
+  },
+  {
    "id": 346315,
    "url": "https://athenaglauxintelligence.news/event/346315.html",
    "title": "Bangladesh rescues 317 people from Malaysia-bound boat",
@@ -1368,15 +1396,15 @@
   {
    "id": 345498,
    "url": "https://athenaglauxintelligence.news/event/345498.html",
-   "title": "Iran claims US building military bases in Kenya, Horn of Africa, over escalating attacks in Middle East",
+   "title": "US bases in region useless as result of Iran's attacks: IRGC",
    "section": "Geopolitics",
    "first_reported": "2026-11-29T09:33:30Z",
    "last_reported": "2026-11-30T14:02:57Z",
-   "outlets": 3,
+   "outlets": 4,
    "countries": 2,
-   "risk_score": 0.9,
+   "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 66,
+   "confidence_pct": 68,
    "status": "fading"
   },
   {
@@ -3909,7 +3937,7 @@
    "outlets": 26,
    "countries": 19,
    "risk_score": 2.0,
-   "risk_band": "moderate",
+   "risk_band": "low",
    "confidence_pct": 86,
    "status": "fading"
   },
@@ -13543,48 +13571,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
-   "id": 300073,
-   "url": "https://athenaglauxintelligence.news/event/300073.html",
-   "title": "Armenia and Romania signed a declaration of strategic partnership",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-23T19:10:02Z",
-   "last_reported": "2026-11-24T20:56:11Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 79,
-   "status": "fading"
-  },
-  {
-   "id": 299384,
-   "url": "https://athenaglauxintelligence.news/event/299384.html",
-   "title": "2 Bus Drivers Killed in Ohio Head-On Crash, 9 Others Injured",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-11-23T19:09:00Z",
-   "last_reported": "2026-11-25T06:00:27Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 4.8,
-   "risk_band": "elevated",
-   "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 298718,
-   "url": "https://athenaglauxintelligence.news/event/298718.html",
-   "title": "Israel’s Eisenkot and left-wing party agree coalition deal",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-23T18:59:07Z",
-   "last_reported": "2026-11-27T06:46:42Z",
-   "outlets": 8,
-   "countries": 7,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 90,
    "status": "fading"
   }
  ]
