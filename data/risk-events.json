@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-11-30T22:48:06Z",
+ "generated": "2026-11-30T23:30:57Z",
  "window_days": 7,
  "language": "en",
- "count": 976,
+ "count": 979,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -83,13 +83,13 @@
    "title": "Lebanon arrests Syria ex-general wanted by France",
    "section": "Accidents & emergencies",
    "first_reported": "2026-11-30T13:57:02Z",
-   "last_reported": "2026-11-30T19:37:09Z",
-   "outlets": 5,
-   "countries": 4,
+   "last_reported": "2026-11-30T21:07:11Z",
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 79,
-   "status": "peaking"
+   "confidence_pct": 83,
+   "status": "emerging"
   },
   {
    "id": 353826,
@@ -131,6 +131,34 @@
    "risk_score": 1.0,
    "risk_band": "low",
    "confidence_pct": 65,
+   "status": "emerging"
+  },
+  {
+   "id": 353227,
+   "url": "https://athenaglauxintelligence.news/event/353227.html",
+   "title": "Be careful of unscrupulous people during circulation of Heritage Series banknotes – BoG warns",
+   "section": "Economy & Markets",
+   "first_reported": "2026-11-30T11:26:40Z",
+   "last_reported": "2026-11-30T15:01:25Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 58,
+   "status": "fading"
+  },
+  {
+   "id": 354755,
+   "url": "https://athenaglauxintelligence.news/event/354755.html",
+   "title": "Saab Spy Plane Joins Ukraine’s Fight, Strengthening F-16 Operations",
+   "section": "Geopolitics",
+   "first_reported": "2026-11-30T11:25:03Z",
+   "last_reported": "2026-11-30T19:05:08Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 64,
    "status": "emerging"
   },
   {
@@ -352,9 +380,9 @@
    "last_reported": "2026-11-30T17:58:23Z",
    "outlets": 6,
    "countries": 1,
-   "risk_score": 1.6,
+   "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 67,
+   "confidence_pct": 66,
    "status": "fading"
   },
   {
@@ -420,12 +448,12 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-11-30T06:16:36Z",
    "last_reported": "2026-11-30T15:42:33Z",
-   "outlets": 9,
-   "countries": 7,
-   "risk_score": 2.0,
-   "risk_band": "moderate",
-   "confidence_pct": 85,
-   "status": "peaking"
+   "outlets": 10,
+   "countries": 8,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 353234,
@@ -476,11 +504,11 @@
    "section": "Economy & Markets",
    "first_reported": "2026-11-30T04:57:49Z",
    "last_reported": "2026-11-30T17:45:00Z",
-   "outlets": 12,
-   "countries": 5,
+   "outlets": 13,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -1016,6 +1044,34 @@
    "status": "fading"
   },
   {
+   "id": 348517,
+   "url": "https://athenaglauxintelligence.news/event/348517.html",
+   "title": "Raya Holding to acquire GPX Egypt in $145m deal",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-11-29T18:45:14Z",
+   "last_reported": "2026-11-30T11:30:25Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 61,
+   "status": "fading"
+  },
+  {
+   "id": 352595,
+   "url": "https://athenaglauxintelligence.news/event/352595.html",
+   "title": "Gov. Yusuf approves new appointments into State APC Campaign Council",
+   "section": "Trade & Industry",
+   "first_reported": "2026-11-29T18:30:36Z",
+   "last_reported": "2026-11-30T20:39:43Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 53,
+   "status": "fading"
+  },
+  {
    "id": 348773,
    "url": "https://athenaglauxintelligence.news/event/348773.html",
    "title": "Vox Party Gains as Spain Swings Right, Testing European Politics",
@@ -1232,11 +1288,11 @@
    "section": "Trade & Industry",
    "first_reported": "2026-11-29T15:37:55Z",
    "last_reported": "2026-11-30T18:59:36Z",
-   "outlets": 8,
+   "outlets": 9,
    "countries": 3,
-   "risk_score": 3.7,
+   "risk_score": 3.5,
    "risk_band": "moderate",
-   "confidence_pct": 83,
+   "confidence_pct": 84,
    "status": "fading"
   },
   {
@@ -1674,6 +1730,20 @@
    "status": "fading"
   },
   {
+   "id": 346473,
+   "url": "https://athenaglauxintelligence.news/event/346473.html",
+   "title": "India’s GDP grew at 7.9% in July-September quarter, says Centre",
+   "section": "Economy & Markets",
+   "first_reported": "2026-11-29T09:32:48Z",
+   "last_reported": "2026-11-30T12:48:23Z",
+   "outlets": 5,
+   "countries": 1,
+   "risk_score": 0.7,
+   "risk_band": "low",
+   "confidence_pct": 66,
+   "status": "fading"
+  },
+  {
    "id": 345622,
    "url": "https://athenaglauxintelligence.news/event/345622.html",
    "title": "DWP deploys 600 staff to operate helpline after cyber attack",
@@ -1806,8 +1876,8 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-11-29T06:45:19Z",
    "last_reported": "2026-11-30T21:11:00Z",
-   "outlets": 17,
-   "countries": 10,
+   "outlets": 18,
+   "countries": 11,
    "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 87,
@@ -2604,8 +2674,8 @@
    "section": "Energy & Environment",
    "first_reported": "2026-11-28T17:14:12Z",
    "last_reported": "2026-11-30T19:09:55Z",
-   "outlets": 24,
-   "countries": 18,
+   "outlets": 26,
+   "countries": 19,
    "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 91,
@@ -3216,15 +3286,15 @@
   {
    "id": 339426,
    "url": "https://athenaglauxintelligence.news/event/339426.html",
-   "title": "What Jess Wilson will bring to Victoria",
+   "title": "Jess Wilson in a hurry to reform Victoria after historic election win",
    "section": "Geopolitics",
    "first_reported": "2026-11-28T08:44:23Z",
-   "last_reported": "2026-11-29T21:23:53Z",
+   "last_reported": "2026-11-30T20:28:09Z",
    "outlets": 8,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 76,
+   "confidence_pct": 77,
    "status": "fading"
   },
   {
@@ -3924,6 +3994,20 @@
    "countries": 3,
    "risk_score": 5.0,
    "risk_band": "elevated",
+   "confidence_pct": 71,
+   "status": "fading"
+  },
+  {
+   "id": 337167,
+   "url": "https://athenaglauxintelligence.news/event/337167.html",
+   "title": "Nearchos Reaches Greece, Adding a Second Belharra Frigate to the Navy",
+   "section": "Geopolitics",
+   "first_reported": "2026-11-27T18:40:57Z",
+   "last_reported": "2026-11-30T14:02:55Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
    "confidence_pct": 71,
    "status": "fading"
   },
@@ -13627,48 +13711,6 @@
    "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 80,
-   "status": "fading"
-  },
-  {
-   "id": 300558,
-   "url": "https://athenaglauxintelligence.news/event/300558.html",
-   "title": "Several Russian aircraft flew into air defense zone: South Korea",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-23T23:13:37Z",
-   "last_reported": "2026-11-25T09:30:53Z",
-   "outlets": 23,
-   "countries": 14,
-   "risk_score": 4.9,
-   "risk_band": "elevated",
-   "confidence_pct": 92,
-   "status": "fading"
-  },
-  {
-   "id": 303606,
-   "url": "https://athenaglauxintelligence.news/event/303606.html",
-   "title": "Johor-Singapore RTS Link fare announcement expected in January",
-   "section": "Trade & Industry",
-   "first_reported": "2026-11-23T23:00:00Z",
-   "last_reported": "2026-11-29T03:00:13Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
-   "id": 300926,
-   "url": "https://athenaglauxintelligence.news/event/300926.html",
-   "title": "U.S. adds Megaspeed to trade blacklist over export control concerns amid Nvidia controversy",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-11-23T22:53:00Z",
-   "last_reported": "2026-11-24T13:39:51Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 2.3,
-   "risk_band": "moderate",
-   "confidence_pct": 81,
    "status": "fading"
   }
  ]
