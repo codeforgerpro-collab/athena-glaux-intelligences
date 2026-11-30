@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-11-30T00:05:12Z",
+ "generated": "2026-11-30T00:48:46Z",
  "window_days": 7,
  "language": "fr",
- "count": 1017,
+ "count": 1020,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -125,7 +125,7 @@
    "title": "Iran nuclear chief: IAEA cannot demand inspections without condemning attacks",
    "section": "Énergie et environnement",
    "first_reported": "2026-11-29T13:19:17Z",
-   "last_reported": "2026-11-29T17:22:44Z",
+   "last_reported": "2026-11-29T18:42:12Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 0.8,
@@ -176,6 +176,20 @@
    "status": "emerging"
   },
   {
+   "id": 346899,
+   "url": "https://athenaglauxintelligence.news/fr/event/346899.html",
+   "title": "Netanyahu may be invited to join government after formation",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-29T12:26:06Z",
+   "last_reported": "2026-11-29T19:24:08Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 69,
+   "status": "emerging"
+  },
+  {
    "id": 345790,
    "url": "https://athenaglauxintelligence.news/fr/event/345790.html",
    "title": "Russia strikes Kharkiv, injuring 13 people, including one-year-old child",
@@ -202,6 +216,20 @@
    "risk_band": "low",
    "confidence_pct": 54,
    "status": "emerging"
+  },
+  {
+   "id": 346670,
+   "url": "https://athenaglauxintelligence.news/fr/event/346670.html",
+   "title": "BoG reduces transaction limits following cyberattacks and banking disruptions",
+   "section": "Économie et marchés",
+   "first_reported": "2026-11-29T09:34:03Z",
+   "last_reported": "2026-11-29T19:28:35Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 4.3,
+   "risk_band": "elevated",
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 345622,
@@ -658,7 +686,7 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-11-28T18:35:24Z",
    "last_reported": "2026-11-29T20:33:00Z",
-   "outlets": 36,
+   "outlets": 37,
    "countries": 21,
    "risk_score": 3.1,
    "risk_band": "moderate",
@@ -783,26 +811,12 @@
    "title": "Netanyahu proposes 1-year rotation as prime minister with Eisenkot: Israeli media",
    "section": "Géopolitique",
    "first_reported": "2026-11-28T17:20:00Z",
-   "last_reported": "2026-11-29T19:27:16Z",
+   "last_reported": "2026-11-29T21:40:28Z",
    "outlets": 35,
    "countries": 20,
    "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 91,
-   "status": "peaking"
-  },
-  {
-   "id": 342207,
-   "url": "https://athenaglauxintelligence.news/fr/event/342207.html",
-   "title": "Over 1,000 migrants rescued off Greek coast",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-11-28T17:17:14Z",
-   "last_reported": "2026-11-29T19:25:44Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 76,
    "status": "peaking"
   },
   {
@@ -1035,12 +1049,26 @@
    "title": "Eight countries urge Palestinian Authority to hold elections by early 2027",
    "section": "Géopolitique",
    "first_reported": "2026-11-28T13:32:07Z",
-   "last_reported": "2026-11-29T16:14:08Z",
-   "outlets": 12,
-   "countries": 8,
+   "last_reported": "2026-11-29T21:52:36Z",
+   "outlets": 13,
+   "countries": 9,
    "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 93,
+   "confidence_pct": 94,
+   "status": "fading"
+  },
+  {
+   "id": 342463,
+   "url": "https://athenaglauxintelligence.news/fr/event/342463.html",
+   "title": "Saudi Arabia briefly issues danger alerts for Jazan, Khamis Mushait",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-28T13:25:51Z",
+   "last_reported": "2026-11-29T16:29:03Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.3,
+   "risk_band": "low",
+   "confidence_pct": 70,
    "status": "fading"
   },
   {
@@ -1134,11 +1162,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-28T12:00:20Z",
    "last_reported": "2026-11-29T23:02:55Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 1.1,
+   "outlets": 9,
+   "countries": 7,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 85,
+   "confidence_pct": 89,
    "status": "peaking"
   },
   {
@@ -1232,12 +1260,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-28T11:00:00Z",
    "last_reported": "2026-11-29T21:14:48Z",
-   "outlets": 16,
+   "outlets": 17,
    "countries": 10,
-   "risk_score": 6.5,
+   "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 340523,
@@ -1414,11 +1442,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-28T08:44:23Z",
    "last_reported": "2026-11-29T21:23:53Z",
-   "outlets": 7,
+   "outlets": 8,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 75,
+   "confidence_pct": 76,
    "status": "fading"
   },
   {
@@ -1665,12 +1693,12 @@
    "title": "OCC shutters United Fidelity Bank, marking biggest US bank failure in 2 years",
    "section": "Économie et marchés",
    "first_reported": "2026-11-28T04:51:06Z",
-   "last_reported": "2026-11-29T02:03:19Z",
-   "outlets": 9,
+   "last_reported": "2026-11-29T23:57:41Z",
+   "outlets": 10,
    "countries": 7,
    "risk_score": 0.7,
    "risk_band": "low",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "fading"
   },
   {
@@ -1937,6 +1965,20 @@
    "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 79,
+   "status": "fading"
+  },
+  {
+   "id": 336174,
+   "url": "https://athenaglauxintelligence.news/fr/event/336174.html",
+   "title": "Twin brothers stabbed in alleged Sydney road rage attack",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-11-27T21:53:41Z",
+   "last_reported": "2026-11-29T22:19:08Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.1,
+   "risk_band": "moderate",
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -3794,7 +3836,7 @@
    "section": "Énergie et environnement",
    "first_reported": "2026-11-26T23:49:35Z",
    "last_reported": "2026-11-29T19:31:05Z",
-   "outlets": 9,
+   "outlets": 10,
    "countries": 8,
    "risk_score": 6.0,
    "risk_band": "elevated",
@@ -3807,12 +3849,12 @@
    "title": "Greece faces migrant influx as 1,700 arrive in Crete",
    "section": "Accidents et urgences",
    "first_reported": "2026-11-26T23:43:26Z",
-   "last_reported": "2026-11-29T19:27:16Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 4.5,
-   "risk_band": "elevated",
-   "confidence_pct": 91,
+   "last_reported": "2026-11-29T23:35:25Z",
+   "outlets": 18,
+   "countries": 14,
+   "risk_score": 3.9,
+   "risk_band": "moderate",
+   "confidence_pct": 93,
    "status": "fading"
   },
   {
@@ -4933,6 +4975,20 @@
    "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 93,
+   "status": "fading"
+  },
+  {
+   "id": 326974,
+   "url": "https://athenaglauxintelligence.news/fr/event/326974.html",
+   "title": "Ahead Of Sheikh Hasina's Return, Ex-Pentagon Official's Warning For Dhaka",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-26T13:02:36Z",
+   "last_reported": "2026-11-29T18:02:01Z",
+   "outlets": 6,
+   "countries": 2,
+   "risk_score": 3.5,
+   "risk_band": "moderate",
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -13725,20 +13781,6 @@
    "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 93,
-   "status": "fading"
-  },
-  {
-   "id": 295112,
-   "url": "https://athenaglauxintelligence.news/fr/event/295112.html",
-   "title": "Israel likely to lose Gaza genocide case if ICJ follows Myanmar ruling, Tel Aviv scholar says",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-11-23T06:36:32Z",
-   "last_reported": "2026-11-26T22:06:13Z",
-   "outlets": 11,
-   "countries": 6,
-   "risk_score": 7.0,
-   "risk_band": "high",
-   "confidence_pct": 86,
    "status": "fading"
   },
   {
