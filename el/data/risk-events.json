@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-11-29T23:23:14Z",
+ "generated": "2026-11-30T00:05:12Z",
  "window_days": 7,
  "language": "el",
- "count": 1020,
+ "count": 1017,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -19,6 +19,20 @@
    "risk_score": 1.3,
    "risk_band": "low",
    "confidence_pct": 68,
+   "status": "emerging"
+  },
+  {
+   "id": 347250,
+   "url": "https://athenaglauxintelligence.news/el/event/347250.html",
+   "title": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut Zeeshan Ali begins journey back to Earth",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-11-29T16:47:19Z",
+   "last_reported": "2026-11-29T23:18:10Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 77,
    "status": "emerging"
   },
   {
@@ -162,20 +176,6 @@
    "status": "emerging"
   },
   {
-   "id": 346885,
-   "url": "https://athenaglauxintelligence.news/el/event/346885.html",
-   "title": "Wildlife conservancy head arrested over elephant tusks and lion skin",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-11-29T12:03:18Z",
-   "last_reported": "2026-11-29T15:38:28Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 4.1,
-   "risk_band": "elevated",
-   "confidence_pct": 62,
-   "status": "peaking"
-  },
-  {
    "id": 345790,
    "url": "https://athenaglauxintelligence.news/el/event/345790.html",
    "title": "Russia strikes Kharkiv, injuring 13 people, including one-year-old child",
@@ -209,26 +209,12 @@
    "title": "Minister warns cyber attacks could become more frequent after DWP incident",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-11-29T09:15:10Z",
-   "last_reported": "2026-11-29T15:02:10Z",
+   "last_reported": "2026-11-29T18:43:24Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 4.9,
+   "risk_score": 4.6,
    "risk_band": "elevated",
-   "confidence_pct": 63,
-   "status": "emerging"
-  },
-  {
-   "id": 344985,
-   "url": "https://athenaglauxintelligence.news/el/event/344985.html",
-   "title": "Death toll from Myanmar weekend airstrikes rises to 50",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-11-29T09:02:03Z",
-   "last_reported": "2026-11-29T15:24:44Z",
-   "outlets": 12,
-   "countries": 10,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
-   "confidence_pct": 89,
+   "confidence_pct": 67,
    "status": "fading"
   },
   {
@@ -414,20 +400,6 @@
    "status": "fading"
   },
   {
-   "id": 344498,
-   "url": "https://athenaglauxintelligence.news/el/event/344498.html",
-   "title": "Beach Boys co-founder Mike Love dies aged 85",
-   "section": "Πολιτισμός & Πρόσωπα",
-   "first_reported": "2026-11-29T04:04:00Z",
-   "last_reported": "2026-11-29T19:23:57Z",
-   "outlets": 46,
-   "countries": 24,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 92,
-   "status": "peaking"
-  },
-  {
    "id": 343997,
    "url": "https://athenaglauxintelligence.news/el/event/343997.html",
    "title": "Financial firms to discuss expanding stock stabilization fund",
@@ -536,7 +508,7 @@
    "countries": 1,
    "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 70,
+   "confidence_pct": 69,
    "status": "fading"
   },
   {
@@ -588,11 +560,11 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-28T23:59:58Z",
    "last_reported": "2026-11-29T22:49:30Z",
-   "outlets": 8,
+   "outlets": 9,
    "countries": 8,
-   "risk_score": 2.2,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 86,
+   "confidence_pct": 88,
    "status": "fading"
   },
   {
@@ -840,12 +812,12 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-28T17:10:33Z",
    "last_reported": "2026-11-29T22:20:07Z",
-   "outlets": 12,
+   "outlets": 13,
    "countries": 10,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 91,
-   "status": "fading"
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 92,
+   "status": "peaking"
   },
   {
    "id": 341500,
@@ -954,7 +926,7 @@
    "last_reported": "2026-11-29T16:31:57Z",
    "outlets": 18,
    "countries": 9,
-   "risk_score": 5.3,
+   "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "fading"
@@ -1161,12 +1133,12 @@
    "title": "Spain could vote far-right for first time since Franco dictatorship",
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-28T12:00:20Z",
-   "last_reported": "2026-11-29T09:02:03Z",
-   "outlets": 6,
-   "countries": 4,
+   "last_reported": "2026-11-29T23:02:55Z",
+   "outlets": 7,
+   "countries": 5,
    "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 83,
+   "confidence_pct": 85,
    "status": "peaking"
   },
   {
@@ -1203,12 +1175,12 @@
    "title": "Somali pirates hijack UAE ship from Yemen",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-11-28T11:35:32Z",
-   "last_reported": "2026-11-29T10:28:29Z",
-   "outlets": 4,
-   "countries": 3,
+   "last_reported": "2026-11-29T17:08:00Z",
+   "outlets": 5,
+   "countries": 4,
    "risk_score": 0.8,
    "risk_band": "low",
-   "confidence_pct": 75,
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -1240,20 +1212,6 @@
    "status": "fading"
   },
   {
-   "id": 340476,
-   "url": "https://athenaglauxintelligence.news/el/event/340476.html",
-   "title": "Sea Tribunal rejects Argentina’s request to halt Malvinas oil drilling",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-11-28T11:10:12Z",
-   "last_reported": "2026-11-29T13:53:50Z",
-   "outlets": 8,
-   "countries": 5,
-   "risk_score": 1.4,
-   "risk_band": "low",
-   "confidence_pct": 82,
-   "status": "fading"
-  },
-  {
    "id": 339435,
    "url": "https://athenaglauxintelligence.news/el/event/339435.html",
    "title": "Pauline Hanson praises One Nation results at Victoria election",
@@ -1274,11 +1232,11 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-28T11:00:00Z",
    "last_reported": "2026-11-29T21:14:48Z",
-   "outlets": 15,
-   "countries": 9,
+   "outlets": 16,
+   "countries": 10,
    "risk_score": 6.5,
    "risk_band": "high",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "peaking"
   },
   {
@@ -1301,12 +1259,12 @@
    "title": "Ukraine planning to destroy Putin’s prized bridge entirely",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-11-28T10:47:41Z",
-   "last_reported": "2026-11-28T21:01:37Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-11-29T21:31:00Z",
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 68,
+   "confidence_pct": 76,
    "status": "fading"
   },
   {
@@ -1526,11 +1484,11 @@
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-11-28T08:24:38Z",
    "last_reported": "2026-11-29T12:13:44Z",
-   "outlets": 5,
+   "outlets": 6,
    "countries": 2,
    "risk_score": 0.8,
    "risk_band": "low",
-   "confidence_pct": 76,
+   "confidence_pct": 78,
    "status": "fading"
   },
   {
@@ -1828,6 +1786,20 @@
    "status": "fading"
   },
   {
+   "id": 344985,
+   "url": "https://athenaglauxintelligence.news/el/event/344985.html",
+   "title": "Death toll from Myanmar weekend airstrikes rises to 50",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-11-28T01:00:00Z",
+   "last_reported": "2026-11-29T22:50:00Z",
+   "outlets": 20,
+   "countries": 15,
+   "risk_score": 6.5,
+   "risk_band": "high",
+   "confidence_pct": 90,
+   "status": "fading"
+  },
+  {
    "id": 336656,
    "url": "https://athenaglauxintelligence.news/el/event/336656.html",
    "title": "Two American Airlines planes clip wings while taxiing at Washington airport",
@@ -1876,11 +1848,11 @@
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-11-27T23:35:11Z",
    "last_reported": "2026-11-29T22:49:34Z",
-   "outlets": 33,
+   "outlets": 34,
    "countries": 22,
    "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 91,
+   "confidence_pct": 92,
    "status": "fading"
   },
   {
@@ -2740,13 +2712,13 @@
   {
    "id": 336265,
    "url": "https://athenaglauxintelligence.news/el/event/336265.html",
-   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "title": "Airstrikes on wedding venue, other sites kill at least 30 in Myanmar",
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-27T10:45:39Z",
    "last_reported": "2026-11-29T11:15:09Z",
-   "outlets": 23,
+   "outlets": 24,
    "countries": 16,
-   "risk_score": 6.3,
+   "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 89,
    "status": "fading"
@@ -4462,13 +4434,13 @@
   {
    "id": 326112,
    "url": "https://athenaglauxintelligence.news/el/event/326112.html",
-   "title": "From 543 to over 800 Lok Sabha seats: How delimitation could redraw India's political map by 2029",
+   "title": "AAP issues 3-line whip to Lok Sabha MPs ahead of key parliamentary business",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-11-26T16:03:28Z",
-   "last_reported": "2026-11-29T11:48:41Z",
+   "last_reported": "2026-11-29T13:30:50Z",
    "outlets": 8,
    "countries": 1,
-   "risk_score": 0.6,
+   "risk_score": 0.5,
    "risk_band": "low",
    "confidence_pct": 70,
    "status": "fading"
@@ -4871,10 +4843,10 @@
    "title": "Spain's Hernández de Cos to succeed Lagarde as ECB chief",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-11-26T13:32:37Z",
-   "last_reported": "2026-11-27T13:29:55Z",
+   "last_reported": "2026-11-29T12:11:05Z",
    "outlets": 27,
    "countries": 17,
-   "risk_score": 1.8,
+   "risk_score": 1.9,
    "risk_band": "low",
    "confidence_pct": 91,
    "status": "fading"
@@ -7296,7 +7268,7 @@
    "last_reported": "2026-11-29T17:56:34Z",
    "outlets": 30,
    "countries": 17,
-   "risk_score": 6.1,
+   "risk_score": 6.0,
    "risk_band": "high",
    "confidence_pct": 92,
    "status": "fading"
@@ -8469,8 +8441,8 @@
    "title": "Voting begins in Spain's general election",
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-25T07:37:04Z",
-   "last_reported": "2026-11-29T19:27:15Z",
-   "outlets": 30,
+   "last_reported": "2026-11-29T23:29:57Z",
+   "outlets": 31,
    "countries": 19,
    "risk_score": 4.2,
    "risk_band": "elevated",
@@ -11838,6 +11810,20 @@
    "status": "fading"
   },
   {
+   "id": 298718,
+   "url": "https://athenaglauxintelligence.news/el/event/298718.html",
+   "title": "Israel’s Eisenkot and left-wing party agree coalition deal",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-11-23T18:59:07Z",
+   "last_reported": "2026-11-27T06:46:42Z",
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 90,
+   "status": "fading"
+  },
+  {
    "id": 309888,
    "url": "https://athenaglauxintelligence.news/el/event/309888.html",
    "title": "Melania Trump helps reunite 9 children with families amid Ukraine war",
@@ -14257,34 +14243,6 @@
    "risk_score": 4.6,
    "risk_band": "elevated",
    "confidence_pct": 76,
-   "status": "fading"
-  },
-  {
-   "id": 292953,
-   "url": "https://athenaglauxintelligence.news/el/event/292953.html",
-   "title": "Parts of the UK brace for ‘early arrival of winter’ with snow and frost forecast",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-11-23T00:01:17Z",
-   "last_reported": "2026-11-23T17:19:00Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.9,
-   "risk_band": "low",
-   "confidence_pct": 62,
-   "status": "fading"
-  },
-  {
-   "id": 299844,
-   "url": "https://athenaglauxintelligence.news/el/event/299844.html",
-   "title": "Brent crude oil price falls below $89",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-11-23T00:00:00Z",
-   "last_reported": "2026-11-24T10:43:41Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 80,
    "status": "fading"
   }
  ]
