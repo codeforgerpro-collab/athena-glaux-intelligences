@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-11-30T21:16:50Z",
+ "generated": "2026-11-30T22:06:07Z",
  "window_days": 7,
  "language": "el",
- "count": 972,
+ "count": 973,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -27,22 +27,22 @@
    "title": "World at AI ‘tipping point’, UK PM warns",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-11-30T15:19:45Z",
-   "last_reported": "2026-11-30T18:24:56Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 4.0,
+   "last_reported": "2026-11-30T19:36:29Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 4.1,
    "risk_band": "elevated",
-   "confidence_pct": 70,
+   "confidence_pct": 76,
    "status": "emerging"
   },
   {
    "id": 354302,
    "url": "https://athenaglauxintelligence.news/el/event/354302.html",
-   "title": "Cyberattack targeting UK pensions, benefits system 'enabled using AI,' says premier",
+   "title": "Burnham warns AI could cause ‘significant harm’ without new rules",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-11-30T15:19:29Z",
    "last_reported": "2026-11-30T17:04:58Z",
-   "outlets": 3,
+   "outlets": 4,
    "countries": 2,
    "risk_score": 4.0,
    "risk_band": "elevated",
@@ -400,6 +400,20 @@
    "status": "peaking"
   },
   {
+   "id": 351636,
+   "url": "https://athenaglauxintelligence.news/el/event/351636.html",
+   "title": "Sánchez out: Vote upends Spanish politics",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-11-30T05:36:07Z",
+   "last_reported": "2026-11-30T21:10:59Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 61,
+   "status": "fading"
+  },
+  {
    "id": 350396,
    "url": "https://athenaglauxintelligence.news/el/event/350396.html",
    "title": "Trump sees Zelensky's ceasefire stance as 'progress'",
@@ -433,12 +447,12 @@
    "title": "Art Basel Miami 2026 Cheat Sheet",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-11-30T04:51:57Z",
-   "last_reported": "2026-11-30T14:09:35Z",
-   "outlets": 4,
+   "last_reported": "2026-11-30T19:57:32Z",
+   "outlets": 5,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 65,
+   "confidence_pct": 68,
    "status": "fading"
   },
   {
@@ -532,11 +546,11 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-30T02:24:56Z",
    "last_reported": "2026-11-30T11:08:41Z",
-   "outlets": 4,
+   "outlets": 5,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 75,
+   "confidence_pct": 78,
    "status": "fading"
   },
   {
@@ -576,9 +590,9 @@
    "last_reported": "2026-11-30T21:10:59Z",
    "outlets": 4,
    "countries": 3,
-   "risk_score": 2.2,
-   "risk_band": "moderate",
-   "confidence_pct": 61,
+   "risk_score": 2.0,
+   "risk_band": "low",
+   "confidence_pct": 60,
    "status": "fading"
   },
   {
@@ -652,6 +666,20 @@
    "status": "fading"
   },
   {
+   "id": 349378,
+   "url": "https://athenaglauxintelligence.news/el/event/349378.html",
+   "title": "Man injured as PSNI deploy plane to reports of bomb explosion",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-11-30T00:03:00Z",
+   "last_reported": "2026-11-30T15:30:54Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.6,
+   "risk_band": "elevated",
+   "confidence_pct": 61,
+   "status": "fading"
+  },
+  {
    "id": 349089,
    "url": "https://athenaglauxintelligence.news/el/event/349089.html",
    "title": "Astrobase raises $75 million to build Indian reusable rockets, FFSC tech",
@@ -685,13 +713,13 @@
    "title": "Board of Peace threatens to quit Gaza mandate over Israeli delays",
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-29T23:12:23Z",
-   "last_reported": "2026-11-30T17:37:50Z",
-   "outlets": 6,
-   "countries": 5,
+   "last_reported": "2026-11-30T21:49:45Z",
+   "outlets": 7,
+   "countries": 6,
    "risk_score": 2.2,
    "risk_band": "moderate",
-   "confidence_pct": 82,
-   "status": "fading"
+   "confidence_pct": 83,
+   "status": "peaking"
   },
   {
    "id": 350961,
@@ -730,7 +758,7 @@
    "last_reported": "2026-11-30T16:30:46Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 1.4,
+   "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 62,
    "status": "fading"
@@ -1372,11 +1400,11 @@
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-11-29T12:49:00Z",
    "last_reported": "2026-11-30T12:38:50Z",
-   "outlets": 6,
+   "outlets": 7,
    "countries": 3,
    "risk_score": 4.3,
    "risk_band": "elevated",
-   "confidence_pct": 81,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -1402,7 +1430,7 @@
    "last_reported": "2026-11-30T12:54:26Z",
    "outlets": 10,
    "countries": 6,
-   "risk_score": 4.2,
+   "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 85,
    "status": "fading"
@@ -1511,12 +1539,12 @@
    "title": "PM Modi meets women MPs over lunch at Parliament canteen amid debate over reservation, delimitation bills",
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-29T09:51:50Z",
-   "last_reported": "2026-11-30T12:19:14Z",
+   "last_reported": "2026-11-30T14:00:14Z",
    "outlets": 5,
    "countries": 1,
    "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 63,
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -1526,12 +1554,12 @@
    "section": "Επιχειρήσεις",
    "first_reported": "2026-11-29T09:49:40Z",
    "last_reported": "2026-11-30T14:03:49Z",
-   "outlets": 7,
+   "outlets": 8,
    "countries": 2,
-   "risk_score": 1.3,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 74,
-   "status": "peaking"
+   "confidence_pct": 75,
+   "status": "fading"
   },
   {
    "id": 347243,
@@ -1584,10 +1612,10 @@
    "last_reported": "2026-11-30T18:51:48Z",
    "outlets": 7,
    "countries": 1,
-   "risk_score": 4.7,
+   "risk_score": 5.0,
    "risk_band": "elevated",
    "confidence_pct": 70,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 345465,
@@ -1620,16 +1648,16 @@
   {
    "id": 345108,
    "url": "https://athenaglauxintelligence.news/el/event/345108.html",
-   "title": "‘Why become partners in sin’: Rohit Pawar’s open letter to Supriya Sule on Delimitation Bill",
+   "title": "NCP-SP's Supriya Sule meets Gandhis, MP Kale stays back for separate talks on eve of delimitation vote",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-11-29T08:47:25Z",
-   "last_reported": "2026-11-30T09:22:42Z",
+   "last_reported": "2026-11-30T12:46:32Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 0.7,
+   "risk_score": 0.5,
    "risk_band": "low",
-   "confidence_pct": 65,
-   "status": "peaking"
+   "confidence_pct": 64,
+   "status": "fading"
   },
   {
    "id": 345467,
@@ -1708,9 +1736,9 @@
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-11-29T06:45:19Z",
    "last_reported": "2026-11-30T21:11:00Z",
-   "outlets": 15,
-   "countries": 9,
-   "risk_score": 5.7,
+   "outlets": 17,
+   "countries": 10,
+   "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "fading"
@@ -2016,8 +2044,8 @@
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-11-29T02:43:25Z",
    "last_reported": "2026-11-30T21:10:59Z",
-   "outlets": 15,
-   "countries": 11,
+   "outlets": 16,
+   "countries": 12,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 91,
@@ -2138,15 +2166,15 @@
   {
    "id": 343335,
    "url": "https://athenaglauxintelligence.news/el/event/343335.html",
-   "title": "Israel Police chief Danny Levy to attend Interpol assembly despite Ben-Gvir’s objections",
+   "title": "94th session of Interpol General Assembly opens in Hong Kong",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-11-29T00:38:45Z",
    "last_reported": "2026-11-30T21:10:59Z",
-   "outlets": 7,
-   "countries": 5,
+   "outlets": 8,
+   "countries": 6,
    "risk_score": 0.7,
    "risk_band": "low",
-   "confidence_pct": 82,
+   "confidence_pct": 83,
    "status": "fading"
   },
   {
@@ -2507,7 +2535,7 @@
    "first_reported": "2026-11-28T17:14:12Z",
    "last_reported": "2026-11-30T19:09:55Z",
    "outlets": 24,
-   "countries": 19,
+   "countries": 18,
    "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 91,
@@ -6874,11 +6902,11 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-26T13:02:36Z",
    "last_reported": "2026-11-30T15:17:00Z",
-   "outlets": 7,
-   "countries": 3,
-   "risk_score": 3.9,
+   "outlets": 8,
+   "countries": 4,
+   "risk_score": 3.8,
    "risk_band": "moderate",
-   "confidence_pct": 79,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -13599,20 +13627,6 @@
    "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 83,
-   "status": "fading"
-  },
-  {
-   "id": 308219,
-   "url": "https://athenaglauxintelligence.news/el/event/308219.html",
-   "title": "Iraq weighs supplying Egypt with 10 mn barrels of crude as the two agree to lift visas",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-11-23T22:00:00Z",
-   "last_reported": "2026-11-25T07:14:59Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 67,
    "status": "fading"
   }
  ]
