@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-11-30T22:06:07Z",
+ "generated": "2026-11-30T22:48:06Z",
  "window_days": 7,
  "language": "en",
- "count": 973,
+ "count": 976,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -66,16 +66,16 @@
   {
    "id": 353772,
    "url": "https://athenaglauxintelligence.news/event/353772.html",
-   "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+   "title": "Anthropic to delay next AI model pretraining",
    "section": "Technology & Cyber",
    "first_reported": "2026-11-30T14:24:40Z",
-   "last_reported": "2026-11-30T15:10:04Z",
-   "outlets": 3,
+   "last_reported": "2026-11-30T17:58:38Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 68,
-   "status": "spreading"
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 74,
+   "status": "emerging"
   },
   {
    "id": 354111,
@@ -90,6 +90,20 @@
    "risk_band": "low",
    "confidence_pct": 79,
    "status": "peaking"
+  },
+  {
+   "id": 353826,
+   "url": "https://athenaglauxintelligence.news/event/353826.html",
+   "title": "Yang Ming set to join 24,000 teu club with order for six",
+   "section": "Business",
+   "first_reported": "2026-11-30T13:34:30Z",
+   "last_reported": "2026-11-30T21:01:46Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 64,
+   "status": "emerging"
   },
   {
    "id": 354296,
@@ -134,6 +148,20 @@
    "status": "emerging"
   },
   {
+   "id": 354236,
+   "url": "https://athenaglauxintelligence.news/event/354236.html",
+   "title": "CEA sees upside to FY27 growth outlook, says India can comfortably clock 7% expansion",
+   "section": "Economy & Markets",
+   "first_reported": "2026-11-30T10:39:35Z",
+   "last_reported": "2026-11-30T18:44:35Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 55,
+   "status": "emerging"
+  },
+  {
    "id": 352342,
    "url": "https://athenaglauxintelligence.news/event/352342.html",
    "title": "India's factory output grows 13.2% in October 2026 as manufacturing rises 14.3% YoY",
@@ -146,20 +174,6 @@
    "risk_band": "none detected",
    "confidence_pct": 54,
    "status": "fading"
-  },
-  {
-   "id": 353234,
-   "url": "https://athenaglauxintelligence.news/event/353234.html",
-   "title": "Spain after Sanchez: What Feijoo and Abascal are planning for illegal immigration, housing and social rights",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-30T09:53:21Z",
-   "last_reported": "2026-11-30T15:51:00Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 1.2,
-   "risk_band": "low",
-   "confidence_pct": 76,
-   "status": "emerging"
   },
   {
    "id": 353980,
@@ -260,6 +274,20 @@
    "status": "fading"
   },
   {
+   "id": 351967,
+   "url": "https://athenaglauxintelligence.news/event/351967.html",
+   "title": "Amazon's AWS adds tools to Quick productivity software to rival Google, Microsoft",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-11-30T08:05:19Z",
+   "last_reported": "2026-11-30T20:13:36Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 76,
+   "status": "fading"
+  },
+  {
    "id": 354316,
    "url": "https://athenaglauxintelligence.news/event/354316.html",
    "title": "German chancellor says Berlin told Ukraine not to expand war into Baltic or Mediterranean",
@@ -280,12 +308,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-11-30T07:52:33Z",
    "last_reported": "2026-11-30T15:50:44Z",
-   "outlets": 9,
+   "outlets": 10,
    "countries": 6,
-   "risk_score": 6.7,
+   "risk_score": 6.3,
    "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "emerging"
+   "confidence_pct": 89,
+   "status": "fading"
   },
   {
    "id": 351675,
@@ -398,6 +426,20 @@
    "risk_band": "moderate",
    "confidence_pct": 85,
    "status": "peaking"
+  },
+  {
+   "id": 353234,
+   "url": "https://athenaglauxintelligence.news/event/353234.html",
+   "title": "Spain after Sanchez: What Feijoo and Abascal are planning for illegal immigration, housing and social rights",
+   "section": "Geopolitics",
+   "first_reported": "2026-11-30T06:00:18Z",
+   "last_reported": "2026-11-30T15:51:00Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 80,
+   "status": "fading"
   },
   {
    "id": 351636,
@@ -630,7 +672,7 @@
    "section": "Trade & Industry",
    "first_reported": "2026-11-30T01:01:22Z",
    "last_reported": "2026-11-30T16:21:17Z",
-   "outlets": 16,
+   "outlets": 17,
    "countries": 13,
    "risk_score": 2.1,
    "risk_band": "moderate",
@@ -750,6 +792,20 @@
    "status": "fading"
   },
   {
+   "id": 349020,
+   "url": "https://athenaglauxintelligence.news/event/349020.html",
+   "title": "Swiss voters approve referendum loosening rules on arms exports",
+   "section": "Geopolitics",
+   "first_reported": "2026-11-29T22:58:47Z",
+   "last_reported": "2026-11-30T11:12:58Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 74,
+   "status": "fading"
+  },
+  {
    "id": 348820,
    "url": "https://athenaglauxintelligence.news/event/348820.html",
    "title": "Chancellor to write to households suggesting they consider fixing energy bills",
@@ -758,7 +814,7 @@
    "last_reported": "2026-11-30T16:30:46Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 1.5,
+   "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 62,
    "status": "fading"
@@ -775,6 +831,20 @@
    "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 66,
+   "status": "fading"
+  },
+  {
+   "id": 348989,
+   "url": "https://athenaglauxintelligence.news/event/348989.html",
+   "title": "APM Terminals plans 40% stake in Guangzhou’s Nansha terminal",
+   "section": "Trade & Industry",
+   "first_reported": "2026-11-29T22:36:00Z",
+   "last_reported": "2026-11-30T12:00:20Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 68,
    "status": "fading"
   },
   {
@@ -851,14 +921,14 @@
    "id": 349986,
    "url": "https://athenaglauxintelligence.news/event/349986.html",
    "title": "Kremlin says Estonia's border closure with Russia will cause suffering to people on both sides",
-   "section": "Trade & Industry",
+   "section": "Geopolitics",
    "first_reported": "2026-11-29T20:20:21Z",
-   "last_reported": "2026-11-30T15:16:00Z",
-   "outlets": 9,
-   "countries": 9,
-   "risk_score": 2.1,
+   "last_reported": "2026-11-30T18:47:17Z",
+   "outlets": 10,
+   "countries": 10,
+   "risk_score": 3.8,
    "risk_band": "moderate",
-   "confidence_pct": 85,
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -1525,12 +1595,12 @@
    "title": "Uzbekistan’s industrial production grows 8% to $102bn in 10M26",
    "section": "Economy & Markets",
    "first_reported": "2026-11-29T10:00:00Z",
-   "last_reported": "2026-11-30T10:41:16Z",
+   "last_reported": "2026-11-30T17:03:01Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 55,
+   "confidence_pct": 56,
    "status": "fading"
   },
   {
@@ -2631,8 +2701,8 @@
    "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
    "section": "Technology & Cyber",
    "first_reported": "2026-11-28T15:28:38Z",
-   "last_reported": "2026-11-30T08:22:53Z",
-   "outlets": 17,
+   "last_reported": "2026-11-30T15:12:44Z",
+   "outlets": 18,
    "countries": 15,
    "risk_score": 5.8,
    "risk_band": "elevated",
@@ -2662,7 +2732,7 @@
    "last_reported": "2026-11-30T03:22:36Z",
    "outlets": 18,
    "countries": 9,
-   "risk_score": 5.2,
+   "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "fading"
@@ -4037,6 +4107,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
+   "id": 336072,
+   "url": "https://athenaglauxintelligence.news/event/336072.html",
+   "title": "Perm nuclear-powered submarine to join Russian Navy soon — Putin",
+   "section": "Geopolitics",
+   "first_reported": "2026-11-27T15:56:24Z",
+   "last_reported": "2026-11-28T09:47:46Z",
+   "outlets": 9,
+   "countries": 7,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 90,
    "status": "fading"
   },
   {
@@ -9296,7 +9380,7 @@
    "section": "Geopolitics",
    "first_reported": "2026-11-25T15:04:31Z",
    "last_reported": "2026-11-30T20:30:12Z",
-   "outlets": 37,
+   "outlets": 38,
    "countries": 20,
    "risk_score": 6.1,
    "risk_band": "high",
@@ -10088,20 +10172,6 @@
    "status": "fading"
   },
   {
-   "id": 315612,
-   "url": "https://athenaglauxintelligence.news/event/315612.html",
-   "title": "Cards overtake cash at eurozone points of sale – ECB report",
-   "section": "Economy & Markets",
-   "first_reported": "2026-11-25T10:00:00Z",
-   "last_reported": "2026-11-28T22:46:15Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 77,
-   "status": "fading"
-  },
-  {
    "id": 312159,
    "url": "https://athenaglauxintelligence.news/event/312159.html",
    "title": "Man, 90s, dies in Donegal house fire",
@@ -10112,6 +10182,20 @@
    "countries": 3,
    "risk_score": 4.1,
    "risk_band": "elevated",
+   "confidence_pct": 77,
+   "status": "fading"
+  },
+  {
+   "id": 315612,
+   "url": "https://athenaglauxintelligence.news/event/315612.html",
+   "title": "Cards overtake cash at eurozone points of sale – ECB report",
+   "section": "Economy & Markets",
+   "first_reported": "2026-11-25T10:00:00Z",
+   "last_reported": "2026-11-28T22:46:15Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
    "confidence_pct": 77,
    "status": "fading"
   },
@@ -13585,48 +13669,6 @@
    "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 81,
-   "status": "fading"
-  },
-  {
-   "id": 300944,
-   "url": "https://athenaglauxintelligence.news/event/300944.html",
-   "title": "North Korea seeks closure of Swiss office in Pyongyang over sanctions",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-23T22:44:00Z",
-   "last_reported": "2026-11-27T07:23:27Z",
-   "outlets": 24,
-   "countries": 19,
-   "risk_score": 6.4,
-   "risk_band": "high",
-   "confidence_pct": 92,
-   "status": "fading"
-  },
-  {
-   "id": 300013,
-   "url": "https://athenaglauxintelligence.news/event/300013.html",
-   "title": "Indonesia Factory Fire Kills 26 as Rescuers Search for Missing Workers",
-   "section": "Trade & Industry",
-   "first_reported": "2026-11-23T22:19:49Z",
-   "last_reported": "2026-11-24T13:12:41Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 82,
-   "status": "fading"
-  },
-  {
-   "id": 302548,
-   "url": "https://athenaglauxintelligence.news/event/302548.html",
-   "title": "OpenAI, Cisco Unveil Open Source Tool to Shield Unpatched Linux Systems",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-11-23T22:18:00Z",
-   "last_reported": "2026-11-24T13:34:23Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 2.4,
-   "risk_band": "moderate",
-   "confidence_pct": 83,
    "status": "fading"
   }
  ]
