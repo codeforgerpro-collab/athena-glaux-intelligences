@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-01T15:52:54Z",
+ "generated": "2026-12-01T16:39:55Z",
  "window_days": 7,
  "language": "fr",
- "count": 975,
+ "count": 978,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 360587,
+   "url": "https://athenaglauxintelligence.news/fr/event/360587.html",
+   "title": "Lloyds boss says US investors ‘don’t believe’ UK bank tax hike will be temporary",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-01T11:09:09Z",
+   "last_reported": "2026-12-01T11:30:19Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 47,
+   "status": "fading"
+  },
   {
    "id": 360686,
    "url": "https://athenaglauxintelligence.news/fr/event/360686.html",
@@ -111,13 +125,13 @@
    "title": "Israel committed war crimes of murder in Lebanon, UN investigation says",
    "section": "Géopolitique",
    "first_reported": "2026-12-01T04:43:33Z",
-   "last_reported": "2026-12-01T15:17:00Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 6.0,
-   "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "fading"
+   "last_reported": "2026-12-01T16:22:56Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 7.0,
+   "risk_band": "high",
+   "confidence_pct": 86,
+   "status": "peaking"
   },
   {
    "id": 357855,
@@ -140,11 +154,11 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-12-01T00:32:03Z",
    "last_reported": "2026-12-01T12:09:18Z",
-   "outlets": 10,
+   "outlets": 12,
    "countries": 9,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 87,
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -363,13 +377,13 @@
    "title": "New congressional report accuses CIA of John F. Kennedy assassination coverup",
    "section": "Géopolitique",
    "first_reported": "2026-11-30T16:42:00Z",
-   "last_reported": "2026-11-30T22:38:45Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 5.2,
+   "last_reported": "2026-12-01T06:00:50Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 76,
-   "status": "emerging"
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 356417,
@@ -420,11 +434,11 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-11-30T15:39:35Z",
    "last_reported": "2026-12-01T11:17:44Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 1.4,
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 77,
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -458,15 +472,15 @@
   {
    "id": 354302,
    "url": "https://athenaglauxintelligence.news/fr/event/354302.html",
-   "title": "Burnham warns AI could cause ‘significant harm’ without new rules",
+   "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
    "section": "Technologie et cyber",
    "first_reported": "2026-11-30T15:19:29Z",
-   "last_reported": "2026-12-01T04:00:00Z",
+   "last_reported": "2026-12-01T10:10:00Z",
    "outlets": 6,
    "countries": 4,
    "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 79,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -747,6 +761,20 @@
    "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
+   "id": 353646,
+   "url": "https://athenaglauxintelligence.news/fr/event/353646.html",
+   "title": "Ghana: Prez Orders Probe Into Cyber-Attacks On Banks · Task Force to Submit Preliminary Report in 7 Days",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-11-30T13:12:54Z",
+   "last_reported": "2026-12-01T10:58:55Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 66,
    "status": "fading"
   },
   {
@@ -1506,6 +1534,20 @@
    "status": "fading"
   },
   {
+   "id": 352406,
+   "url": "https://athenaglauxintelligence.news/fr/event/352406.html",
+   "title": "Delimitation Debate: Rahul Gandhi, Kiren Rijiju's Candid Midnight Conversation Outside Parliament",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-11-30T07:28:26Z",
+   "last_reported": "2026-12-01T08:16:51Z",
+   "outlets": 7,
+   "countries": 1,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 68,
+   "status": "fading"
+  },
+  {
    "id": 351971,
    "url": "https://athenaglauxintelligence.news/fr/event/351971.html",
    "title": "UK pledges $6.5m for Palestinian refugees amid Gaza flooding",
@@ -1595,12 +1637,12 @@
    "title": "'Remain vigilant': Cyber Security Authority issues update on digital banking disruptions",
    "section": "Technologie et cyber",
    "first_reported": "2026-11-30T06:57:35Z",
-   "last_reported": "2026-12-01T05:27:00Z",
-   "outlets": 3,
+   "last_reported": "2026-12-01T15:21:50Z",
+   "outlets": 4,
    "countries": 1,
    "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 54,
+   "confidence_pct": 59,
    "status": "fading"
   },
   {
@@ -1764,8 +1806,8 @@
    "section": "Économie et marchés",
    "first_reported": "2026-11-30T04:57:49Z",
    "last_reported": "2026-12-01T11:50:15Z",
-   "outlets": 14,
-   "countries": 7,
+   "outlets": 15,
+   "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 83,
@@ -2441,6 +2483,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
+   "id": 348643,
+   "url": "https://athenaglauxintelligence.news/fr/event/348643.html",
+   "title": "12 Killed, Nine Injured in Plateau Road Crash",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-11-29T18:30:36Z",
+   "last_reported": "2026-12-01T05:20:54Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 4.7,
+   "risk_band": "elevated",
+   "confidence_pct": 60,
    "status": "fading"
   },
   {
@@ -3340,6 +3396,20 @@
    "status": "fading"
   },
   {
+   "id": 346503,
+   "url": "https://athenaglauxintelligence.news/fr/event/346503.html",
+   "title": "Senegal's president says he is open to dissolving parliament amid budget standoff",
+   "section": "Économie et marchés",
+   "first_reported": "2026-11-29T08:44:02Z",
+   "last_reported": "2026-12-01T09:59:38Z",
+   "outlets": 8,
+   "countries": 5,
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 84,
+   "status": "fading"
+  },
+  {
    "id": 346451,
    "url": "https://athenaglauxintelligence.news/fr/event/346451.html",
    "title": "Kazakhstan Concludes Aral Sea Fund Chairmanship, Advances Regional Water Initiatives",
@@ -3762,15 +3832,15 @@
   {
    "id": 344713,
    "url": "https://athenaglauxintelligence.news/fr/event/344713.html",
-   "title": "Bennett, Eisenkot make progress in lengthy coalition talks, but fail to reach deal",
+   "title": "Lieberman says unity gov't with Netanyahu 'impossible'; Eisenkot urges Bennett to reach deal",
    "section": "Géopolitique",
    "first_reported": "2026-11-29T02:17:03Z",
-   "last_reported": "2026-11-30T15:06:26Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 74,
+   "last_reported": "2026-12-01T10:57:30Z",
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 3.1,
+   "risk_band": "moderate",
+   "confidence_pct": 83,
    "status": "fading"
   },
   {
@@ -3967,6 +4037,20 @@
    "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 62,
+   "status": "fading"
+  },
+  {
+   "id": 343121,
+   "url": "https://athenaglauxintelligence.news/fr/event/343121.html",
+   "title": "Atlantic hurricane season ends with just 1 hurricane",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-11-28T20:56:13Z",
+   "last_reported": "2026-12-01T02:27:27Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 4.9,
+   "risk_band": "elevated",
+   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -4213,7 +4297,7 @@
    "title": "Magnitude 6.8 earthquake strikes southern Mexico's Chiapas state",
    "section": "Énergie et environnement",
    "first_reported": "2026-11-28T17:14:12Z",
-   "last_reported": "2026-12-01T06:09:31Z",
+   "last_reported": "2026-12-01T08:34:00Z",
    "outlets": 32,
    "countries": 21,
    "risk_score": 5.7,
@@ -4241,7 +4325,7 @@
    "title": "Christodoulides Heads to New York and Boston to Court AI Investors",
    "section": "Technologie et cyber",
    "first_reported": "2026-11-28T16:55:24Z",
-   "last_reported": "2026-11-30T18:32:24Z",
+   "last_reported": "2026-12-01T13:09:48Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
@@ -6590,16 +6674,16 @@
   {
    "id": 354185,
    "url": "https://athenaglauxintelligence.news/fr/event/354185.html",
-   "title": "North Korea's Kim heads to China for first state visit",
+   "title": "North Korea’s Kim Jong Un meets Xi Jinping during his first state visit to China",
    "section": "Géopolitique",
    "first_reported": "2026-11-27T09:44:40Z",
-   "last_reported": "2026-12-01T13:53:27Z",
-   "outlets": 59,
-   "countries": 33,
-   "risk_score": 1.9,
-   "risk_band": "low",
+   "last_reported": "2026-12-01T16:22:56Z",
+   "outlets": 60,
+   "countries": 34,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 333558,
@@ -13355,7 +13439,7 @@
    "title": "Minister for Health reportedly never wanted Anne O'Connor as HSE CEO",
    "section": "Entreprises",
    "first_reported": "2026-11-24T19:49:00Z",
-   "last_reported": "2026-11-30T01:50:59Z",
+   "last_reported": "2026-12-01T15:22:45Z",
    "outlets": 5,
    "countries": 1,
    "risk_score": 0.8,
@@ -13613,48 +13697,6 @@
    "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 76,
-   "status": "fading"
-  },
-  {
-   "id": 306945,
-   "url": "https://athenaglauxintelligence.news/fr/event/306945.html",
-   "title": "Colombia rescues all hostages held at Cartagena supermarket",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-24T16:25:25Z",
-   "last_reported": "2026-11-25T21:52:46Z",
-   "outlets": 24,
-   "countries": 14,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 91,
-   "status": "fading"
-  },
-  {
-   "id": 308645,
-   "url": "https://athenaglauxintelligence.news/fr/event/308645.html",
-   "title": "Nasdaq futures slide over 2% as AI losses deepen, inflation data in focus",
-   "section": "Économie et marchés",
-   "first_reported": "2026-11-24T16:16:56Z",
-   "last_reported": "2026-11-26T07:09:22Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 3.2,
-   "risk_band": "moderate",
-   "confidence_pct": 68,
-   "status": "fading"
-  },
-  {
-   "id": 309272,
-   "url": "https://athenaglauxintelligence.news/fr/event/309272.html",
-   "title": "Swedish MPs re-elect Ulf Kristersson as prime minister",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-24T16:02:43Z",
-   "last_reported": "2026-11-30T23:03:55Z",
-   "outlets": 13,
-   "countries": 11,
-   "risk_score": 1.4,
-   "risk_band": "low",
-   "confidence_pct": 92,
    "status": "fading"
   }
  ]
