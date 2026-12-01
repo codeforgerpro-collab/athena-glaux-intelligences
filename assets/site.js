@@ -43,7 +43,8 @@ if(c&&/^https?:$/.test(location.protocol)&&!/^(localhost|127\.|\[::1\])/.test(lo
 try{var cm=(location.search.match(/[?&](?:utm_(?:source|medium|campaign|content|term)|ref|source)=[^&#]*/g)||[]).map(function(x){return x.slice(1)}).join("&");   /* UTM-43: only the campaign tags of a shared link are counted - never any other part of the address */
 var q="?p="+encodeURIComponent(location.pathname)+"&t="+encodeURIComponent(document.title)+"&r="+encodeURIComponent(document.referrer||"")
 +(cm?"&q="+encodeURIComponent("?"+cm):"")+"&s="+encodeURIComponent(screen.width+","+screen.height+","+(window.devicePixelRatio||1))+"&rnd="+Math.random().toString(36).slice(2);
-var im=new Image();im.src=c.getAttribute("content")+q;}catch(e){}}
+var send=function(){var im=new Image();im.src=c.getAttribute("content")+q;};   /* NF-2: on the 404 page, count only a real miss - a forwarded slip is counted at its destination */
+if(window.ATHENA_NF==="pending")document.addEventListener("athena-nf-miss",send,{once:true});else send();}catch(e){}}
 var TKI={1:"M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z",2:"M4 19h16M6 15l4-4 3 3 5-6M15 8h3v3",
 3:"M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 1.8 1.2 2.7 2.5 3-.3-3 0-5.5 0-8z",4:"M3 16l2 4h14l2-4zM6 16v-5h12v5M9 11V7h6v4M12 7V4",
 5:"M7 7h10v10H7zM10 10h4v4h-4zM4 10h3M4 14h3M17 10h3M17 14h3M10 4v3M14 4v3M10 17v3M14 17v3",6:"M4 8h16v11H4zM9 8V5h6v3M4 13h16",
