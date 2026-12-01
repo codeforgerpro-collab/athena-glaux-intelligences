@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-01T12:09:13Z",
+ "generated": "2026-12-01T12:28:28Z",
  "window_days": 7,
  "language": "el",
- "count": 1000,
+ "count": 998,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -27,7 +27,7 @@
    "title": "Canada detects suspected AI-assisted cyberattack and warns some services could go offline",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-01T01:59:33Z",
-   "last_reported": "2026-12-01T10:07:03Z",
+   "last_reported": "2026-12-01T10:29:55Z",
    "outlets": 11,
    "countries": 7,
    "risk_score": 5.3,
@@ -42,12 +42,12 @@
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-01T01:19:25Z",
    "last_reported": "2026-12-01T12:09:18Z",
-   "outlets": 5,
-   "countries": 5,
+   "outlets": 7,
+   "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
-   "status": "peaking"
+   "confidence_pct": 84,
+   "status": "spreading"
   },
   {
    "id": 358571,
@@ -75,20 +75,6 @@
    "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 67,
-   "status": "peaking"
-  },
-  {
-   "id": 359456,
-   "url": "https://athenaglauxintelligence.news/el/event/359456.html",
-   "title": "Estonia closes land border with Russia; Zelenskyy says Kyiv and other Ukrainian cities braced for attack – Europe live",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-11-30T21:51:32Z",
-   "last_reported": "2026-12-01T10:07:03Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 4.0,
-   "risk_band": "moderate",
-   "confidence_pct": 69,
    "status": "peaking"
   },
   {
@@ -132,20 +118,6 @@
    "risk_band": "low",
    "confidence_pct": 73,
    "status": "fading"
-  },
-  {
-   "id": 356086,
-   "url": "https://athenaglauxintelligence.news/el/event/356086.html",
-   "title": "China issues regulation on prevention, control of cross-border gambling",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-11-30T21:10:59Z",
-   "last_reported": "2026-12-01T05:42:27Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 49,
-   "status": "peaking"
   },
   {
    "id": 356551,
@@ -279,12 +251,12 @@
    "title": "Perplexity AI Sued Over Alleged Tracking Of Users' Web Browsing On Comet",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-11-30T16:37:29Z",
-   "last_reported": "2026-12-01T01:13:46Z",
-   "outlets": 3,
+   "last_reported": "2026-12-01T06:07:25Z",
+   "outlets": 4,
    "countries": 2,
    "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 60,
+   "confidence_pct": 66,
    "status": "fading"
   },
   {
@@ -494,7 +466,7 @@
    "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 84,
+   "confidence_pct": 85,
    "status": "fading"
   },
   {
@@ -1134,11 +1106,11 @@
    "section": "Επιχειρήσεις",
    "first_reported": "2026-11-30T08:38:55Z",
    "last_reported": "2026-11-30T22:57:14Z",
-   "outlets": 3,
+   "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 66,
+   "confidence_pct": 71,
    "status": "fading"
   },
   {
@@ -1842,6 +1814,20 @@
    "status": "fading"
   },
   {
+   "id": 349398,
+   "url": "https://athenaglauxintelligence.news/el/event/349398.html",
+   "title": "Jetstar boss eyes non-stop flights to Europe, California",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-11-30T01:00:13Z",
+   "last_reported": "2026-11-30T22:03:20Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 68,
+   "status": "fading"
+  },
+  {
    "id": 349187,
    "url": "https://athenaglauxintelligence.news/el/event/349187.html",
    "title": "Japan October factory output falls 1.6% month-on-month",
@@ -1862,9 +1848,9 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-30T00:18:53Z",
    "last_reported": "2026-12-01T07:38:47Z",
-   "outlets": 24,
-   "countries": 17,
-   "risk_score": 0.9,
+   "outlets": 25,
+   "countries": 18,
+   "risk_score": 1.0,
    "risk_band": "low",
    "confidence_pct": 93,
    "status": "fading"
@@ -2016,11 +2002,11 @@
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-11-29T22:36:00Z",
    "last_reported": "2026-12-01T03:26:14Z",
-   "outlets": 5,
-   "countries": 4,
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 78,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -2883,11 +2869,11 @@
    "title": "Crete Struggles to Accommodate 3,300 Illegal Migrants",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-11-29T11:30:46Z",
-   "last_reported": "2026-11-30T15:12:36Z",
+   "last_reported": "2026-12-01T05:32:58Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
+   "risk_score": 1.4,
+   "risk_band": "low",
    "confidence_pct": 61,
    "status": "fading"
   },
@@ -3682,11 +3668,11 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-29T01:20:30Z",
    "last_reported": "2026-12-01T11:48:01Z",
-   "outlets": 6,
-   "countries": 2,
-   "risk_score": 2.8,
+   "outlets": 7,
+   "countries": 3,
+   "risk_score": 3.0,
    "risk_band": "moderate",
-   "confidence_pct": 69,
+   "confidence_pct": 75,
    "status": "peaking"
   },
   {
@@ -6453,7 +6439,7 @@
    "title": "North Korea's Kim heads to China for first state visit",
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-27T09:44:40Z",
-   "last_reported": "2026-12-01T10:07:03Z",
+   "last_reported": "2026-12-01T12:09:17Z",
    "outlets": 50,
    "countries": 30,
    "risk_score": 2.2,
@@ -11003,13 +10989,13 @@
    "title": "Attacks kill at least six in Ukraine and Russia as Moscow says it downed over 1,000 drones",
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-25T15:04:31Z",
-   "last_reported": "2026-12-01T09:45:02Z",
-   "outlets": 40,
-   "countries": 21,
-   "risk_score": 6.1,
+   "last_reported": "2026-12-01T09:52:29Z",
+   "outlets": 41,
+   "countries": 22,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 316053,
@@ -13991,20 +13977,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 77,
-   "status": "fading"
-  },
-  {
-   "id": 304079,
-   "url": "https://athenaglauxintelligence.news/el/event/304079.html",
-   "title": "Spotify back online after brief outage, Downdetector shows",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-11-24T12:11:21Z",
-   "last_reported": "2026-11-24T16:25:20Z",
-   "outlets": 6,
-   "countries": 3,
-   "risk_score": 3.3,
-   "risk_band": "moderate",
-   "confidence_pct": 78,
    "status": "fading"
   }
  ]
