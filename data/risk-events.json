@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-02T20:59:35Z",
+ "generated": "2026-12-02T21:16:07Z",
  "window_days": 7,
  "language": "en",
- "count": 980,
+ "count": 978,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -1666,11 +1666,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-01T08:39:00Z",
    "last_reported": "2026-12-02T14:32:24Z",
-   "outlets": 9,
-   "countries": 4,
+   "outlets": 10,
+   "countries": 5,
    "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 88,
+   "confidence_pct": 90,
    "status": "fading"
   },
   {
@@ -3158,6 +3158,20 @@
    "status": "fading"
   },
   {
+   "id": 356962,
+   "url": "https://athenaglauxintelligence.news/event/356962.html",
+   "title": "Netanyahu tried to sell an Iran attack as early as this week to rival Eisenkot, sources say",
+   "section": "Geopolitics",
+   "first_reported": "2026-11-30T14:30:51Z",
+   "last_reported": "2026-12-01T13:10:19Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 79,
+   "status": "fading"
+  },
+  {
    "id": 356716,
    "url": "https://athenaglauxintelligence.news/event/356716.html",
    "title": "There’s never a good time to leave, Lagarde tells MEPs",
@@ -3268,6 +3282,20 @@
    "risk_band": "low",
    "confidence_pct": 67,
    "status": "fading"
+  },
+  {
+   "id": 369546,
+   "url": "https://athenaglauxintelligence.news/event/369546.html",
+   "title": "Greece Plans to Begin Transferring Rejected Asylum Seekers to Rwanda in April",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-11-30T14:00:13Z",
+   "last_reported": "2026-12-02T20:39:27Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 71,
+   "status": "peaking"
   },
   {
    "id": 356075,
@@ -13669,62 +13697,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 73,
-   "status": "fading"
-  },
-  {
-   "id": 318578,
-   "url": "https://athenaglauxintelligence.news/event/318578.html",
-   "title": "New York court upholds Mayor Mamdani’s rent freeze",
-   "section": "Economy & Markets",
-   "first_reported": "2026-11-25T21:07:31Z",
-   "last_reported": "2026-11-26T16:37:52Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 83,
-   "status": "fading"
-  },
-  {
-   "id": 319214,
-   "url": "https://athenaglauxintelligence.news/event/319214.html",
-   "title": "Islamic State attack kills two Syrian security personnel in Hasaka, state media says",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-11-25T21:06:34Z",
-   "last_reported": "2026-11-26T06:30:21Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 5.4,
-   "risk_band": "elevated",
-   "confidence_pct": 80,
-   "status": "fading"
-  },
-  {
-   "id": 320112,
-   "url": "https://athenaglauxintelligence.news/event/320112.html",
-   "title": "Ukraine, Russia could hold largest prisoner exchange of war before winter holidays, Kushner says",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-25T21:03:01Z",
-   "last_reported": "2026-11-27T00:48:12Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 80,
-   "status": "fading"
-  },
-  {
-   "id": 321243,
-   "url": "https://athenaglauxintelligence.news/event/321243.html",
-   "title": "76 Freed After Colombia Supermarket Siege",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-25T21:02:37Z",
-   "last_reported": "2026-11-26T16:26:53Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 5.0,
-   "risk_band": "elevated",
-   "confidence_pct": 80,
    "status": "fading"
   }
  ]
