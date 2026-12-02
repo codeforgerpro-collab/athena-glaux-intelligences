@@ -7,6 +7,10 @@
     var p=location.pathname, q=location.search||"", h=location.hash||"", c=[];
     function add(x){ if(x && x!==p && c.indexOf(x)<0) c.push(x); }
     var s=p.replace(/\/{2,}/g,"/");
+    /* NF-3 (2 Dec 2026): mail programs sometimes glue their tracking onto a link ("/&source=gmail&ust=...&sa=E", arriving as
+       /%26source%3Dgmail...): drop everything from the first '&' or '?' that ended up inside the path, then try the clean address */
+    var t=s.split(/%26|&|%3F/i)[0];
+    if(t!==s){ s=t||"/"; add(s); }
     add(s);
     add(s.replace(/(\.html?)\/+$/i,"$1"));
     add(s.replace(/\.htm$/i,".html"));
