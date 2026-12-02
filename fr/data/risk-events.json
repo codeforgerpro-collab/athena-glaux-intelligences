@@ -1,25 +1,53 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-02T05:47:42Z",
+ "generated": "2026-12-02T06:31:27Z",
  "window_days": 7,
  "language": "fr",
- "count": 999,
+ "count": 1002,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 364695,
+   "url": "https://athenaglauxintelligence.news/fr/event/364695.html",
+   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-02T00:00:00Z",
+   "last_reported": "2026-12-02T05:21:37Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 67,
+   "status": "emerging"
+  },
   {
    "id": 364179,
    "url": "https://athenaglauxintelligence.news/fr/event/364179.html",
    "title": "John Wayne Airport to be renamed over star’s racist comments",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-01T21:55:26Z",
-   "last_reported": "2026-12-01T22:53:02Z",
-   "outlets": 4,
-   "countries": 3,
+   "last_reported": "2026-12-02T02:12:06Z",
+   "outlets": 5,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 73,
-   "status": "fading"
+   "confidence_pct": 77,
+   "status": "emerging"
+  },
+  {
+   "id": 364736,
+   "url": "https://athenaglauxintelligence.news/fr/event/364736.html",
+   "title": "Extreme heatwave hits Sydney as government rolls out new emergency shelters",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-01T21:05:30Z",
+   "last_reported": "2026-12-02T05:31:37Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 4.2,
+   "risk_band": "elevated",
+   "confidence_pct": 62,
+   "status": "emerging"
   },
   {
    "id": 363181,
@@ -27,12 +55,12 @@
    "title": "Emergency services scrambled to RAF base after 'suspicious package' reports",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-01T19:01:32Z",
-   "last_reported": "2026-12-01T23:50:04Z",
-   "outlets": 9,
-   "countries": 5,
-   "risk_score": 3.4,
+   "last_reported": "2026-12-02T02:27:27Z",
+   "outlets": 11,
+   "countries": 6,
+   "risk_score": 3.1,
    "risk_band": "moderate",
-   "confidence_pct": 83,
+   "confidence_pct": 85,
    "status": "emerging"
   },
   {
@@ -83,12 +111,12 @@
    "title": "Western allies to weigh more ship boardings to disrupt Russia's shadow fleet",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-01T15:53:42Z",
-   "last_reported": "2026-12-01T22:11:02Z",
-   "outlets": 6,
+   "last_reported": "2026-12-01T22:23:10Z",
+   "outlets": 7,
    "countries": 4,
-   "risk_score": 1.2,
+   "risk_score": 0.9,
    "risk_band": "low",
-   "confidence_pct": 79,
+   "confidence_pct": 81,
    "status": "fading"
   },
   {
@@ -132,6 +160,20 @@
    "risk_band": "moderate",
    "confidence_pct": 88,
    "status": "emerging"
+  },
+  {
+   "id": 361937,
+   "url": "https://athenaglauxintelligence.news/fr/event/361937.html",
+   "title": "Bank of England deputy says another rate hike ‘in play’ but not guaranteed",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-01T15:18:53Z",
+   "last_reported": "2026-12-01T15:18:53Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 2.9,
+   "risk_band": "moderate",
+   "confidence_pct": 51,
+   "status": "fading"
   },
   {
    "id": 361862,
@@ -232,34 +274,6 @@
    "status": "fading"
   },
   {
-   "id": 361549,
-   "url": "https://athenaglauxintelligence.news/fr/event/361549.html",
-   "title": "EU aims to expand Schengen borderless zone saying 'Cyprus is ready'",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-01T13:41:37Z",
-   "last_reported": "2026-12-01T20:21:50Z",
-   "outlets": 8,
-   "countries": 12,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 85,
-   "status": "fading"
-  },
-  {
-   "id": 362395,
-   "url": "https://athenaglauxintelligence.news/fr/event/362395.html",
-   "title": "India’s lower house passes landmark legislation to expand Parliament",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-01T13:35:54Z",
-   "last_reported": "2026-12-02T04:58:48Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 85,
-   "status": "spreading"
-  },
-  {
    "id": 361306,
    "url": "https://athenaglauxintelligence.news/fr/event/361306.html",
    "title": "Amazon to shut India Kindle store, move e-book sales to US site",
@@ -328,6 +342,20 @@
    "risk_band": "low",
    "confidence_pct": 53,
    "status": "emerging"
+  },
+  {
+   "id": 361664,
+   "url": "https://athenaglauxintelligence.news/fr/event/361664.html",
+   "title": "IACAT: 36 Filipinos illegally recruited in foreign military",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-01T12:42:20Z",
+   "last_reported": "2026-12-02T03:16:09Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 59,
+   "status": "fading"
   },
   {
    "id": 361706,
@@ -470,6 +498,20 @@
    "status": "fading"
   },
   {
+   "id": 361549,
+   "url": "https://athenaglauxintelligence.news/fr/event/361549.html",
+   "title": "EU aims to expand Schengen borderless zone saying 'Cyprus is ready'",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-01T10:58:05Z",
+   "last_reported": "2026-12-01T21:06:00Z",
+   "outlets": 10,
+   "countries": 14,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 89,
+   "status": "fading"
+  },
+  {
    "id": 359963,
    "url": "https://athenaglauxintelligence.news/fr/event/359963.html",
    "title": "US judge bars lawyers from using AI in her courtroom",
@@ -504,7 +546,7 @@
    "section": "Commerce et industrie",
    "first_reported": "2026-12-01T10:20:00Z",
    "last_reported": "2026-12-01T21:18:02Z",
-   "outlets": 23,
+   "outlets": 24,
    "countries": 16,
    "risk_score": 1.8,
    "risk_band": "low",
@@ -554,6 +596,20 @@
    "status": "fading"
   },
   {
+   "id": 364312,
+   "url": "https://athenaglauxintelligence.news/fr/event/364312.html",
+   "title": "PSA Singapore and MOL commence operations at joint venture Ro-Ro terminal",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-01T09:53:28Z",
+   "last_reported": "2026-12-01T23:32:06Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 68,
+   "status": "fading"
+  },
+  {
    "id": 361240,
    "url": "https://athenaglauxintelligence.news/fr/event/361240.html",
    "title": "IDF completes Yellow Line barrier in southern Gaza",
@@ -579,6 +635,20 @@
    "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 61,
+   "status": "fading"
+  },
+  {
+   "id": 360927,
+   "url": "https://athenaglauxintelligence.news/fr/event/360927.html",
+   "title": "Organised crime costing the Australian economy close to $100b a year",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-01T09:00:00Z",
+   "last_reported": "2026-12-02T05:32:11Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 52,
    "status": "fading"
   },
   {
@@ -752,15 +822,15 @@
   {
    "id": 360283,
    "url": "https://athenaglauxintelligence.news/fr/event/360283.html",
-   "title": "Mirziyoyev Invites Compatriots Abroad to Invest in New Tashkent",
+   "title": "Mirziyoyev inspects construction of 55,000-seat football stadium in New Tashkent",
    "section": "Entreprises",
    "first_reported": "2026-12-01T06:41:00Z",
-   "last_reported": "2026-12-01T13:09:12Z",
+   "last_reported": "2026-12-02T04:00:32Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 54,
+   "confidence_pct": 53,
    "status": "fading"
   },
   {
@@ -881,7 +951,7 @@
    "title": "Israel might have committed war crimes in Lebanon — UN",
    "section": "Géopolitique",
    "first_reported": "2026-12-01T04:43:33Z",
-   "last_reported": "2026-12-02T03:34:40Z",
+   "last_reported": "2026-12-02T06:07:59Z",
    "outlets": 32,
    "countries": 20,
    "risk_score": 7.2,
@@ -1144,15 +1214,15 @@
   {
    "id": 357573,
    "url": "https://athenaglauxintelligence.news/fr/event/357573.html",
-   "title": "Govt gets 2/3rd backing on motion to consider Constitution amendment bill in Lok Sabha",
+   "title": "Delimitation Bill LIVE Updates: Rajya Sabha To Debate Delimitation Bill For 16 Hours",
    "section": "Accidents et urgences",
    "first_reported": "2026-11-30T22:28:35Z",
-   "last_reported": "2026-12-01T19:02:52Z",
+   "last_reported": "2026-12-02T04:07:02Z",
    "outlets": 11,
    "countries": 2,
    "risk_score": 0.7,
    "risk_band": "low",
-   "confidence_pct": 76,
+   "confidence_pct": 77,
    "status": "fading"
   },
   {
@@ -1167,6 +1237,20 @@
    "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 77,
+   "status": "fading"
+  },
+  {
+   "id": 357045,
+   "url": "https://athenaglauxintelligence.news/fr/event/357045.html",
+   "title": "Dear Jess, please don’t become one of the boys",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-30T22:00:00Z",
+   "last_reported": "2026-12-02T03:35:01Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 53,
    "status": "fading"
   },
   {
@@ -1553,9 +1637,9 @@
    "title": "Los Angeles faces life-threatening flooding",
    "section": "Énergie et environnement",
    "first_reported": "2026-11-30T15:18:39Z",
-   "last_reported": "2026-12-02T00:00:00Z",
-   "outlets": 13,
-   "countries": 10,
+   "last_reported": "2026-12-02T02:27:56Z",
+   "outlets": 14,
+   "countries": 11,
    "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 92,
@@ -1937,6 +2021,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
+   "id": 356422,
+   "url": "https://athenaglauxintelligence.news/fr/event/356422.html",
+   "title": "US immigration judge rules pro-Palestinian scholar at Georgetown can be deported",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-11-30T12:15:56Z",
+   "last_reported": "2026-12-01T17:25:01Z",
+   "outlets": 9,
+   "countries": 8,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 91,
    "status": "fading"
   },
   {
@@ -2976,6 +3074,20 @@
    "status": "fading"
   },
   {
+   "id": 350854,
+   "url": "https://athenaglauxintelligence.news/fr/event/350854.html",
+   "title": "India’s lower house passes legislation to expand Parliament",
+   "section": "Géopolitique",
+   "first_reported": "2026-11-30T05:07:24Z",
+   "last_reported": "2026-12-02T04:58:48Z",
+   "outlets": 15,
+   "countries": 10,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 89,
+   "status": "peaking"
+  },
+  {
    "id": 358796,
    "url": "https://athenaglauxintelligence.news/fr/event/358796.html",
    "title": "Police raid suspected drug spots in Akwa Ibom",
@@ -3441,15 +3553,15 @@
    "id": 365456,
    "url": "https://athenaglauxintelligence.news/fr/event/365456.html",
    "title": "(2nd LD) N. Korean leader leaves for China by private train: KCNA",
-   "section": "Géopolitique",
+   "section": "Commerce et industrie",
    "first_reported": "2026-11-29T23:04:44Z",
    "last_reported": "2026-12-02T04:58:48Z",
-   "outlets": 10,
-   "countries": 7,
-   "risk_score": 2.1,
+   "outlets": 11,
+   "countries": 8,
+   "risk_score": 2.4,
    "risk_band": "moderate",
-   "confidence_pct": 84,
-   "status": "fading"
+   "confidence_pct": 85,
+   "status": "peaking"
   },
   {
    "id": 349906,
@@ -6243,10 +6355,10 @@
    "title": "First EPA soil update after Iowa Army detonation shows no elevated lead levels",
    "section": "Énergie et environnement",
    "first_reported": "2026-11-28T09:57:12Z",
-   "last_reported": "2026-12-01T03:30:45Z",
-   "outlets": 12,
+   "last_reported": "2026-12-01T17:20:49Z",
+   "outlets": 13,
    "countries": 9,
-   "risk_score": 4.5,
+   "risk_score": 4.4,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "fading"
@@ -6492,15 +6604,15 @@
   {
    "id": 338694,
    "url": "https://athenaglauxintelligence.news/fr/event/338694.html",
-   "title": "2027: We’ll give Nigerians petrol for N200/litre without subsidy — SDP’s Adebayo",
+   "title": "Court sacks Adebayo as 2027 SDP presidential candidate",
    "section": "Géopolitique",
    "first_reported": "2026-11-28T05:41:25Z",
-   "last_reported": "2026-12-01T14:18:51Z",
+   "last_reported": "2026-12-02T04:59:01Z",
    "outlets": 7,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 69,
+   "confidence_pct": 68,
    "status": "fading"
   },
   {
@@ -8172,16 +8284,16 @@
   {
    "id": 350732,
    "url": "https://athenaglauxintelligence.news/fr/event/350732.html",
-   "title": "Sensex today | Stock Market Live: Sensex, Nifty trade higher on global cues, FII buying; GDP data in focus",
+   "title": "Sensex today | Stock Market Live: Sensex down 400 pts, Nifty slips to 25,950 as profit-booking and F&O volatility weigh on markets",
    "section": "Économie et marchés",
    "first_reported": "2026-11-27T08:11:03Z",
-   "last_reported": "2026-12-01T11:09:17Z",
+   "last_reported": "2026-12-02T04:49:33Z",
    "outlets": 8,
    "countries": 3,
-   "risk_score": 1.1,
+   "risk_score": 1.2,
    "risk_band": "low",
    "confidence_pct": 81,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 331342,
@@ -13921,76 +14033,6 @@
    "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
-   "id": 331360,
-   "url": "https://athenaglauxintelligence.news/fr/event/331360.html",
-   "title": "UAL leader Mansour Abbas set to declare Hamas a terror group amid Eisenkot talks",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-25T06:27:08Z",
-   "last_reported": "2026-11-28T18:58:20Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 72,
-   "status": "fading"
-  },
-  {
-   "id": 310908,
-   "url": "https://athenaglauxintelligence.news/fr/event/310908.html",
-   "title": "Saurav Das passport issue: MEA explains why CJP co-convenor was stopped from flying to London; details here",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-11-25T06:26:21Z",
-   "last_reported": "2026-11-26T18:31:45Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 0.9,
-   "risk_band": "low",
-   "confidence_pct": 58,
-   "status": "fading"
-  },
-  {
-   "id": 310808,
-   "url": "https://athenaglauxintelligence.news/fr/event/310808.html",
-   "title": "Pakistan says nuclear weapons decisions must remain under human control",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-25T06:09:19Z",
-   "last_reported": "2026-11-25T12:04:06Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 67,
-   "status": "fading"
-  },
-  {
-   "id": 311205,
-   "url": "https://athenaglauxintelligence.news/fr/event/311205.html",
-   "title": "Amazon to sell cars online in UK from next year",
-   "section": "Entreprises",
-   "first_reported": "2026-11-25T06:00:16Z",
-   "last_reported": "2026-11-25T14:37:26Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 1.2,
-   "risk_band": "low",
-   "confidence_pct": 70,
-   "status": "emerging"
-  },
-  {
-   "id": 334318,
-   "url": "https://athenaglauxintelligence.news/fr/event/334318.html",
-   "title": "For China, genocide ruling against Myanmar is a diplomatic dilemma",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-11-25T05:59:52Z",
-   "last_reported": "2026-11-27T06:33:28Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 2.9,
-   "risk_band": "moderate",
-   "confidence_pct": 79,
    "status": "fading"
   }
  ]
