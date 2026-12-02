@@ -1,24 +1,24 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-02T01:22:38Z",
+ "generated": "2026-12-02T02:07:34Z",
  "window_days": 7,
  "language": "en",
- "count": 994,
+ "count": 993,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
   {
    "id": 363181,
    "url": "https://athenaglauxintelligence.news/event/363181.html",
-   "title": "Suspicious package reported at UK airbase used by US forces",
+   "title": "Emergency services scrambled to RAF base after 'suspicious package' reports",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-01T19:01:32Z",
-   "last_reported": "2026-12-01T22:28:19Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 2.5,
+   "last_reported": "2026-12-01T22:28:43Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 2.3,
    "risk_band": "moderate",
-   "confidence_pct": 74,
+   "confidence_pct": 81,
    "status": "fading"
   },
   {
@@ -55,12 +55,12 @@
    "title": "NATO's new Arctic force drills with Finnish troops for first time",
    "section": "Geopolitics",
    "first_reported": "2026-12-01T15:57:59Z",
-   "last_reported": "2026-12-01T20:51:21Z",
-   "outlets": 3,
+   "last_reported": "2026-12-01T22:02:13Z",
+   "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 56,
+   "confidence_pct": 67,
    "status": "emerging"
   },
   {
@@ -76,6 +76,20 @@
    "risk_band": "low",
    "confidence_pct": 77,
    "status": "peaking"
+  },
+  {
+   "id": 363960,
+   "url": "https://athenaglauxintelligence.news/event/363960.html",
+   "title": "VKontakte Returns to App Store Disguised as Dog-Walking App",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-01T15:51:55Z",
+   "last_reported": "2026-12-01T16:47:07Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 62,
+   "status": "fading"
   },
   {
    "id": 363311,
@@ -204,6 +218,20 @@
    "status": "emerging"
   },
   {
+   "id": 360740,
+   "url": "https://athenaglauxintelligence.news/event/360740.html",
+   "title": "(LEAD) Woman stabbed to death in Daejeon; suspect arrested",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-01T12:39:28Z",
+   "last_reported": "2026-12-02T01:02:03Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 56,
+   "status": "fading"
+  },
+  {
    "id": 360442,
    "url": "https://athenaglauxintelligence.news/event/360442.html",
    "title": "Russia expels Denmark's military attache in retaliatory move",
@@ -216,6 +244,20 @@
    "risk_band": "elevated",
    "confidence_pct": 79,
    "status": "emerging"
+  },
+  {
+   "id": 360492,
+   "url": "https://athenaglauxintelligence.news/event/360492.html",
+   "title": "Buganda Kingdom Calls for Collective Action to End HIV/AIDS by 2030",
+   "section": "Health & Science",
+   "first_reported": "2026-12-01T12:18:08Z",
+   "last_reported": "2026-12-01T17:22:01Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 361719,
@@ -252,12 +294,12 @@
    "section": "Economy & Markets",
    "first_reported": "2026-12-01T11:01:43Z",
    "last_reported": "2026-12-01T18:38:00Z",
-   "outlets": 5,
+   "outlets": 6,
    "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 80,
-   "status": "emerging"
+   "confidence_pct": 83,
+   "status": "fading"
   },
   {
    "id": 359963,
@@ -350,11 +392,11 @@
    "section": "Economy & Markets",
    "first_reported": "2026-12-01T08:40:39Z",
    "last_reported": "2026-12-01T11:25:40Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 64,
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 2.0,
+   "risk_band": "low",
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -391,12 +433,12 @@
    "title": "Shrapnel Hits UK Ambassador’s Residence in Kyiv as Russian Strikes Kill 5",
    "section": "Geopolitics",
    "first_reported": "2026-12-01T08:10:41Z",
-   "last_reported": "2026-12-01T18:47:13Z",
-   "outlets": 14,
-   "countries": 11,
-   "risk_score": 4.6,
+   "last_reported": "2026-12-01T21:28:28Z",
+   "outlets": 16,
+   "countries": 12,
+   "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 91,
+   "confidence_pct": 92,
    "status": "fading"
   },
   {
@@ -526,20 +568,6 @@
    "status": "emerging"
   },
   {
-   "id": 361589,
-   "url": "https://athenaglauxintelligence.news/event/361589.html",
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-01T05:35:10Z",
-   "last_reported": "2026-12-01T19:53:51Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 5.2,
-   "risk_band": "elevated",
-   "confidence_pct": 67,
-   "status": "fading"
-  },
-  {
    "id": 359320,
    "url": "https://athenaglauxintelligence.news/event/359320.html",
    "title": "Anthropic finds cryptography flaws in encryption standards, says no immediate threat",
@@ -587,12 +615,12 @@
    "title": "Seoul, Tokyo formally sign 3-year extension of $10 bil. currency swap deal",
    "section": "Economy & Markets",
    "first_reported": "2026-12-01T05:00:00Z",
-   "last_reported": "2026-12-01T10:07:03Z",
-   "outlets": 3,
-   "countries": 2,
+   "last_reported": "2026-12-01T11:59:00Z",
+   "outlets": 4,
+   "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 63,
+   "confidence_pct": 72,
    "status": "fading"
   },
   {
@@ -601,10 +629,10 @@
    "title": "UAE strongly condemns attacks by Israeli settlers on two churches in occupied West Bank",
    "section": "Economy & Markets",
    "first_reported": "2026-12-01T04:52:42Z",
-   "last_reported": "2026-12-01T21:03:27Z",
-   "outlets": 28,
-   "countries": 17,
-   "risk_score": 3.2,
+   "last_reported": "2026-12-01T23:18:58Z",
+   "outlets": 30,
+   "countries": 18,
+   "risk_score": 3.3,
    "risk_band": "moderate",
    "confidence_pct": 89,
    "status": "fading"
@@ -616,7 +644,7 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-01T04:43:33Z",
    "last_reported": "2026-12-01T19:22:41Z",
-   "outlets": 28,
+   "outlets": 29,
    "countries": 19,
    "risk_score": 7.2,
    "risk_band": "high",
@@ -630,11 +658,11 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-01T04:26:49Z",
    "last_reported": "2026-12-01T17:19:09Z",
-   "outlets": 5,
+   "outlets": 6,
    "countries": 1,
-   "risk_score": 5.1,
+   "risk_score": 4.7,
    "risk_band": "elevated",
-   "confidence_pct": 61,
+   "confidence_pct": 64,
    "status": "fading"
   },
   {
@@ -643,13 +671,27 @@
    "title": "China to prolong visa-free travel for 49 countries until 2028",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-01T04:00:31Z",
-   "last_reported": "2026-12-01T21:07:30Z",
-   "outlets": 12,
-   "countries": 8,
+   "last_reported": "2026-12-01T21:42:54Z",
+   "outlets": 13,
+   "countries": 9,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 88,
-   "status": "peaking"
+   "confidence_pct": 89,
+   "status": "fading"
+  },
+  {
+   "id": 361589,
+   "url": "https://athenaglauxintelligence.news/event/361589.html",
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-01T03:58:36Z",
+   "last_reported": "2026-12-01T19:53:51Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 5.3,
+   "risk_band": "elevated",
+   "confidence_pct": 75,
+   "status": "fading"
   },
   {
    "id": 361928,
@@ -744,9 +786,9 @@
    "last_reported": "2026-12-01T18:05:00Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 3.4,
-   "risk_band": "moderate",
-   "confidence_pct": 66,
+   "risk_score": 2.0,
+   "risk_band": "low",
+   "confidence_pct": 67,
    "status": "fading"
   },
   {
@@ -826,11 +868,25 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-11-30T22:28:35Z",
    "last_reported": "2026-12-01T19:02:52Z",
-   "outlets": 10,
+   "outlets": 11,
    "countries": 2,
    "risk_score": 0.7,
    "risk_band": "low",
    "confidence_pct": 76,
+   "status": "fading"
+  },
+  {
+   "id": 357728,
+   "url": "https://athenaglauxintelligence.news/event/357728.html",
+   "title": "Six missing and 15 injured after ship carrying gas cylinders explodes in Colombia",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-11-30T22:01:03Z",
+   "last_reported": "2026-12-01T13:12:11Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 4.9,
+   "risk_band": "elevated",
+   "confidence_pct": 77,
    "status": "fading"
   },
   {
@@ -909,12 +965,12 @@
    "title": "2026 CAF Awards: Lagos to host another Senegal, Morocco rivalry",
    "section": "Geopolitics",
    "first_reported": "2026-11-30T20:02:06Z",
-   "last_reported": "2026-12-01T11:03:29Z",
-   "outlets": 3,
-   "countries": 2,
+   "last_reported": "2026-12-01T16:30:00Z",
+   "outlets": 4,
+   "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 60,
+   "confidence_pct": 68,
    "status": "fading"
   },
   {
@@ -1035,13 +1091,13 @@
    "title": "Tinubu approves tax reliefs to ease living costs, support businesses",
    "section": "Economy & Markets",
    "first_reported": "2026-11-30T17:56:16Z",
-   "last_reported": "2026-12-01T06:25:36Z",
-   "outlets": 3,
+   "last_reported": "2026-12-01T23:42:56Z",
+   "outlets": 4,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 61,
-   "status": "peaking"
+   "confidence_pct": 67,
+   "status": "fading"
   },
   {
    "id": 356879,
@@ -1126,20 +1182,6 @@
    "risk_band": "low",
    "confidence_pct": 85,
    "status": "fading"
-  },
-  {
-   "id": 357080,
-   "url": "https://athenaglauxintelligence.news/event/357080.html",
-   "title": "Investing guru Warren Buffett dead at 96",
-   "section": "Business",
-   "first_reported": "2026-11-30T16:19:31Z",
-   "last_reported": "2026-12-02T01:02:03Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 4.8,
-   "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "spreading"
   },
   {
    "id": 358325,
@@ -1355,14 +1397,14 @@
    "id": 361200,
    "url": "https://athenaglauxintelligence.news/event/361200.html",
    "title": "Hezbollah supporters block Beirut roads as Lebanese cabinet discusses explosives smuggling case",
-   "section": "Geopolitics",
+   "section": "Accidents & emergencies",
    "first_reported": "2026-11-30T14:17:20Z",
-   "last_reported": "2026-12-01T20:18:19Z",
-   "outlets": 13,
-   "countries": 11,
-   "risk_score": 3.8,
-   "risk_band": "moderate",
-   "confidence_pct": 88,
+   "last_reported": "2026-12-01T19:46:31Z",
+   "outlets": 9,
+   "countries": 8,
+   "risk_score": 4.5,
+   "risk_band": "elevated",
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -1904,11 +1946,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-11-30T10:40:31Z",
    "last_reported": "2026-12-01T17:12:36Z",
-   "outlets": 7,
+   "outlets": 8,
    "countries": 5,
    "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 83,
+   "confidence_pct": 84,
    "status": "fading"
   },
   {
@@ -2161,6 +2203,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 75,
+   "status": "fading"
+  },
+  {
+   "id": 352661,
+   "url": "https://athenaglauxintelligence.news/event/352661.html",
+   "title": "USNS Wally Schirra Is First US Navy Vessel To Undergo Repairs In India Under New Crew Entry-Exit Rules",
+   "section": "Geopolitics",
+   "first_reported": "2026-11-30T08:27:19Z",
+   "last_reported": "2026-12-01T13:06:12Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -6000,20 +6056,6 @@
    "status": "fading"
   },
   {
-   "id": 338800,
-   "url": "https://athenaglauxintelligence.news/event/338800.html",
-   "title": "US judge pauses execution of Nidal Hasan, who killed 13 people in 2009 Fort Hood attack",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-11-28T07:57:16Z",
-   "last_reported": "2026-12-01T10:16:51Z",
-   "outlets": 30,
-   "countries": 18,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 92,
-   "status": "fading"
-  },
-  {
    "id": 340558,
    "url": "https://athenaglauxintelligence.news/event/340558.html",
    "title": "Mayawati seeks separate quota for SC, ST women ahead of Parliament session",
@@ -6632,10 +6674,10 @@
   {
    "id": 357903,
    "url": "https://athenaglauxintelligence.news/event/357903.html",
-   "title": "India’s Hobson choice | Accept bad trade deal or face punitive US tariffs",
+   "title": "India's Trade Gambit: Tariffs, Deals and a Westward Pivot | Point Blank",
    "section": "Trade & Industry",
    "first_reported": "2026-11-27T19:23:58Z",
-   "last_reported": "2026-12-01T13:54:24Z",
+   "last_reported": "2026-12-02T00:22:52Z",
    "outlets": 35,
    "countries": 19,
    "risk_score": 2.8,
@@ -7495,20 +7537,6 @@
    "risk_score": 3.8,
    "risk_band": "moderate",
    "confidence_pct": 56,
-   "status": "fading"
-  },
-  {
-   "id": 351439,
-   "url": "https://athenaglauxintelligence.news/event/351439.html",
-   "title": "Sudanese Analyst Says PM Abiy’s Dialogue Initiative Wins Broad Public and Political Support in Sudan",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-27T10:55:59Z",
-   "last_reported": "2026-12-01T15:12:38Z",
-   "outlets": 12,
-   "countries": 8,
-   "risk_score": 6.0,
-   "risk_band": "high",
-   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -10166,7 +10194,7 @@
    "last_reported": "2026-12-01T22:45:55Z",
    "outlets": 18,
    "countries": 4,
-   "risk_score": 1.2,
+   "risk_score": 1.3,
    "risk_band": "low",
    "confidence_pct": 82,
    "status": "fading"
@@ -11009,6 +11037,20 @@
    "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 90,
+   "status": "fading"
+  },
+  {
+   "id": 351439,
+   "url": "https://athenaglauxintelligence.news/event/351439.html",
+   "title": "Sudanese Analyst Says PM Abiy’s Dialogue Initiative Wins Broad Public and Political Support in Sudan",
+   "section": "Geopolitics",
+   "first_reported": "2026-11-26T06:30:02Z",
+   "last_reported": "2026-12-01T15:12:38Z",
+   "outlets": 13,
+   "countries": 8,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -13865,62 +13907,6 @@
    "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 73,
-   "status": "fading"
-  },
-  {
-   "id": 311352,
-   "url": "https://athenaglauxintelligence.news/event/311352.html",
-   "title": "S-Oil completes W9tr Shaheen petrochemical project",
-   "section": "Business",
-   "first_reported": "2026-11-25T01:45:23Z",
-   "last_reported": "2026-11-26T09:44:45Z",
-   "outlets": 8,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 81,
-   "status": "fading"
-  },
-  {
-   "id": 309362,
-   "url": "https://athenaglauxintelligence.news/event/309362.html",
-   "title": "Southern Motorway crash between Takanini and Papakura leaves one person critical",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-11-25T01:43:16Z",
-   "last_reported": "2026-11-25T01:59:20Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 2.2,
-   "risk_band": "moderate",
-   "confidence_pct": 53,
-   "status": "fading"
-  },
-  {
-   "id": 311615,
-   "url": "https://athenaglauxintelligence.news/event/311615.html",
-   "title": "Christchurch head curator hoping for ‘balanced contest’ in India vs New Zealand 2nd Test",
-   "section": "Business",
-   "first_reported": "2026-11-25T01:32:34Z",
-   "last_reported": "2026-11-26T09:40:29Z",
-   "outlets": 6,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 76,
-   "status": "fading"
-  },
-  {
-   "id": 311487,
-   "url": "https://athenaglauxintelligence.news/event/311487.html",
-   "title": "Afghan Fresh Fruit Exports Fall 88% as Trade Through Central Asia Grows",
-   "section": "Trade & Industry",
-   "first_reported": "2026-11-25T01:22:52Z",
-   "last_reported": "2026-11-26T09:29:04Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 2.0,
-   "risk_band": "moderate",
-   "confidence_pct": 72,
    "status": "fading"
   }
  ]
