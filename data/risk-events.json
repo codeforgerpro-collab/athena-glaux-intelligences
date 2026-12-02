@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-02T13:42:37Z",
+ "generated": "2026-12-02T13:58:29Z",
  "window_days": 7,
  "language": "en",
- "count": 979,
+ "count": 978,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -181,7 +181,7 @@
    "title": "Permitting Bill Clears Congress Amid Deep Divisions",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-01T22:59:01Z",
-   "last_reported": "2026-12-01T23:43:12Z",
+   "last_reported": "2026-12-02T00:15:27Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 0.0,
@@ -252,11 +252,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-01T20:34:25Z",
    "last_reported": "2026-12-02T11:40:16Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 4.7,
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 69,
+   "confidence_pct": 81,
    "status": "spreading"
   },
   {
@@ -3566,16 +3566,16 @@
   {
    "id": 351798,
    "url": "https://athenaglauxintelligence.news/event/351798.html",
-   "title": "UAE President orders release of 3,943 inmates ahead of 55th Eid Al Etihad",
+   "title": "Sheikh Mohamed celebrates Eid Al Etihad with people who share UAE's birthday",
    "section": "Economy & Markets",
    "first_reported": "2026-11-30T06:46:15Z",
-   "last_reported": "2026-12-01T16:18:44Z",
+   "last_reported": "2026-12-02T12:25:10Z",
    "outlets": 4,
    "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 59,
-   "status": "fading"
+   "risk_score": 1.5,
+   "risk_band": "low",
+   "confidence_pct": 58,
+   "status": "spreading"
   },
   {
    "id": 350896,
@@ -13697,20 +13697,6 @@
    "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 88,
-   "status": "fading"
-  },
-  {
-   "id": 314407,
-   "url": "https://athenaglauxintelligence.news/event/314407.html",
-   "title": "Qatar LNG exports hit highest level since U.S.-Iran war began, Bloomberg reports",
-   "section": "Energy & Environment",
-   "first_reported": "2026-11-25T13:49:00Z",
-   "last_reported": "2026-11-27T12:43:49Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 0.8,
-   "risk_band": "low",
-   "confidence_pct": 84,
    "status": "fading"
   }
  ]
