@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-02T18:34:14Z",
+ "generated": "2026-12-02T19:23:12Z",
  "window_days": 7,
  "language": "en",
- "count": 980,
+ "count": 982,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 368667,
+   "url": "https://athenaglauxintelligence.news/event/368667.html",
+   "title": "Zakharova: Russia Will Not Pay Any Reparations to Ukraine",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-02T12:17:00Z",
+   "last_reported": "2026-12-02T16:21:43Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 70,
+   "status": "emerging"
+  },
   {
    "id": 368135,
    "url": "https://athenaglauxintelligence.news/event/368135.html",
@@ -28,12 +42,12 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-02T11:42:38Z",
    "last_reported": "2026-12-02T13:44:40Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 5.5,
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 5.1,
    "risk_band": "elevated",
-   "confidence_pct": 76,
-   "status": "spreading"
+   "confidence_pct": 81,
+   "status": "fading"
   },
   {
    "id": 368657,
@@ -50,20 +64,6 @@
    "status": "fading"
   },
   {
-   "id": 368674,
-   "url": "https://athenaglauxintelligence.news/event/368674.html",
-   "title": "Tehran Summons Bosnia’s Ambassador After Expulsion of Iranian Diplomats",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-02T10:19:14Z",
-   "last_reported": "2026-12-02T10:49:10Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
    "id": 368666,
    "url": "https://athenaglauxintelligence.news/event/368666.html",
    "title": "Warren Buffett's 7 Biggest Investing Warnings Every Investor Must Know",
@@ -72,10 +72,10 @@
    "last_reported": "2026-12-02T14:23:15Z",
    "outlets": 4,
    "countries": 2,
-   "risk_score": 2.2,
+   "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 70,
-   "status": "fading"
+   "status": "emerging"
   },
   {
    "id": 368497,
@@ -83,13 +83,13 @@
    "title": "If the war does not end soon, NATO has the weapons and funds to support Ukraine – Rutte",
    "section": "Geopolitics",
    "first_reported": "2026-12-02T09:58:00Z",
-   "last_reported": "2026-12-02T14:40:14Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
-   "confidence_pct": 65,
-   "status": "fading"
+   "last_reported": "2026-12-02T17:35:00Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 6.3,
+   "risk_band": "high",
+   "confidence_pct": 74,
+   "status": "emerging"
   },
   {
    "id": 367879,
@@ -103,6 +103,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 67,
+   "status": "fading"
+  },
+  {
+   "id": 368674,
+   "url": "https://athenaglauxintelligence.news/event/368674.html",
+   "title": "Tehran Summons Bosnia’s Ambassador After Expulsion of Iranian Diplomats",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-02T09:41:00Z",
+   "last_reported": "2026-12-02T10:49:10Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 76,
    "status": "fading"
   },
   {
@@ -140,26 +154,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-02T08:07:25Z",
    "last_reported": "2026-12-02T14:32:17Z",
-   "outlets": 14,
+   "outlets": 15,
    "countries": 10,
    "risk_score": 6.2,
    "risk_band": "high",
-   "confidence_pct": 93,
+   "confidence_pct": 94,
    "status": "fading"
-  },
-  {
-   "id": 366786,
-   "url": "https://athenaglauxintelligence.news/event/366786.html",
-   "title": "16 terrorists killed in security operations in Pakistan's Balochistan",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-02T07:30:26Z",
-   "last_reported": "2026-12-02T10:31:06Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 5.1,
-   "risk_band": "elevated",
-   "confidence_pct": 63,
-   "status": "peaking"
   },
   {
    "id": 366895,
@@ -174,6 +174,20 @@
    "risk_band": "none detected",
    "confidence_pct": 65,
    "status": "emerging"
+  },
+  {
+   "id": 366786,
+   "url": "https://athenaglauxintelligence.news/event/366786.html",
+   "title": "16 terrorists killed in security operations in Pakistan's Balochistan",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-02T07:01:56Z",
+   "last_reported": "2026-12-02T10:31:06Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 4.7,
+   "risk_band": "elevated",
+   "confidence_pct": 69,
+   "status": "fading"
   },
   {
    "id": 368352,
@@ -196,12 +210,12 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-02T06:52:43Z",
    "last_reported": "2026-12-02T14:27:18Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 5.3,
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 77,
-   "status": "peaking"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 367415,
@@ -392,8 +406,8 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-01T23:00:02Z",
    "last_reported": "2026-12-02T10:01:11Z",
-   "outlets": 4,
-   "countries": 3,
+   "outlets": 5,
+   "countries": 4,
    "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 76,
@@ -512,6 +526,20 @@
    "status": "fading"
   },
   {
+   "id": 367161,
+   "url": "https://athenaglauxintelligence.news/event/367161.html",
+   "title": "Rubio says he has checked Starlink in Ukraine and confirms system is working",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-01T20:58:02Z",
+   "last_reported": "2026-12-02T13:16:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 66,
+   "status": "fading"
+  },
+  {
    "id": 367488,
    "url": "https://athenaglauxintelligence.news/event/367488.html",
    "title": "Lebanon: Hezbollah supporters take to streets over arms court referral",
@@ -574,12 +602,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-01T19:32:57Z",
    "last_reported": "2026-12-02T18:31:16Z",
-   "outlets": 15,
-   "countries": 12,
+   "outlets": 16,
+   "countries": 13,
    "risk_score": 7.0,
    "risk_band": "high",
    "confidence_pct": 93,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 365024,
@@ -657,12 +685,12 @@
    "title": "Powerful storm hits Southern California, spawning widespread flash floods",
    "section": "Energy & Environment",
    "first_reported": "2026-12-01T18:14:49Z",
-   "last_reported": "2026-12-02T08:04:03Z",
-   "outlets": 7,
-   "countries": 6,
+   "last_reported": "2026-12-02T11:35:28Z",
+   "outlets": 8,
+   "countries": 7,
    "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -686,12 +714,12 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-01T18:07:21Z",
    "last_reported": "2026-12-02T15:16:40Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 3.9,
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 3.5,
    "risk_band": "moderate",
-   "confidence_pct": 85,
-   "status": "peaking"
+   "confidence_pct": 87,
+   "status": "fading"
   },
   {
    "id": 366495,
@@ -714,12 +742,12 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-01T17:47:59Z",
    "last_reported": "2026-12-02T18:25:00Z",
-   "outlets": 16,
-   "countries": 13,
-   "risk_score": 2.8,
+   "outlets": 17,
+   "countries": 14,
+   "risk_score": 3.0,
    "risk_band": "moderate",
    "confidence_pct": 92,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 365099,
@@ -747,6 +775,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 59,
+   "status": "fading"
+  },
+  {
+   "id": 364542,
+   "url": "https://athenaglauxintelligence.news/event/364542.html",
+   "title": "Russian drones attack Kyiv during day, debris hits apartment block: several injured",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-01T16:29:00Z",
+   "last_reported": "2026-12-02T14:55:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 65,
    "status": "fading"
   },
   {
@@ -882,11 +924,11 @@
    "section": "Economy & Markets",
    "first_reported": "2026-12-01T15:18:53Z",
    "last_reported": "2026-12-02T18:31:15Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 2.9,
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 3.2,
    "risk_band": "moderate",
-   "confidence_pct": 51,
+   "confidence_pct": 64,
    "status": "fading"
   },
   {
@@ -1170,20 +1212,6 @@
    "status": "fading"
   },
   {
-   "id": 361719,
-   "url": "https://athenaglauxintelligence.news/event/361719.html",
-   "title": "Iran to implement plans to counter US blockade 'soon'",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-01T12:02:53Z",
-   "last_reported": "2026-12-02T04:45:02Z",
-   "outlets": 8,
-   "countries": 7,
-   "risk_score": 6.1,
-   "risk_band": "high",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
    "id": 360324,
    "url": "https://athenaglauxintelligence.news/event/360324.html",
    "title": "Jan De Nul's Record-Breaking Cable Layer Sets Sail for First Assignment",
@@ -1195,6 +1223,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 65,
+   "status": "fading"
+  },
+  {
+   "id": 361719,
+   "url": "https://athenaglauxintelligence.news/event/361719.html",
+   "title": "Iran to implement plans to counter US blockade 'soon'",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-01T12:02:53Z",
+   "last_reported": "2026-12-02T04:45:02Z",
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -1427,12 +1469,12 @@
    "title": "Yemeni army reports 576 strikes on Houthi targets, accuses militia of attacking civilians",
    "section": "Geopolitics",
    "first_reported": "2026-12-01T10:16:58Z",
-   "last_reported": "2026-12-02T13:47:45Z",
-   "outlets": 9,
-   "countries": 8,
-   "risk_score": 6.1,
+   "last_reported": "2026-12-02T14:08:40Z",
+   "outlets": 10,
+   "countries": 9,
+   "risk_score": 6.2,
    "risk_band": "high",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "fading"
   },
   {
@@ -1553,7 +1595,7 @@
    "title": "Trump Says Turkey Will Get F-35s After Agreeing to Drop Russian S-400s",
    "section": "Geopolitics",
    "first_reported": "2026-12-01T08:39:00Z",
-   "last_reported": "2026-12-02T10:12:00Z",
+   "last_reported": "2026-12-02T14:32:24Z",
    "outlets": 9,
    "countries": 4,
    "risk_score": 1.2,
@@ -1679,12 +1721,12 @@
    "title": "Azerbaijani President Ilham Aliyev speaks in Washington about lifting of Section 907",
    "section": "Geopolitics",
    "first_reported": "2026-12-01T07:39:20Z",
-   "last_reported": "2026-12-02T08:34:00Z",
+   "last_reported": "2026-12-02T18:39:00Z",
    "outlets": 5,
    "countries": 3,
-   "risk_score": 1.8,
+   "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 76,
+   "confidence_pct": 75,
    "status": "fading"
   },
   {
@@ -2038,6 +2080,20 @@
    "status": "fading"
   },
   {
+   "id": 358534,
+   "url": "https://athenaglauxintelligence.news/event/358534.html",
+   "title": "Kremlin aide says Ukraine selected only 117 prisoners of war out of 1,175 on exchange list",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-01T03:39:00Z",
+   "last_reported": "2026-12-02T13:59:59Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.6,
+   "risk_band": "elevated",
+   "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
    "id": 359961,
    "url": "https://athenaglauxintelligence.news/event/359961.html",
    "title": "Pope Leo condemns 'racist' West Bank church attacks by Israeli settlers",
@@ -2113,12 +2169,12 @@
    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-01T01:38:52Z",
-   "last_reported": "2026-12-02T11:50:57Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 4.0,
-   "risk_band": "elevated",
-   "confidence_pct": 64,
+   "last_reported": "2026-12-02T14:42:58Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -2295,12 +2351,12 @@
    "title": "Uzbekistan's textile exports rise 29% to US$2.7 billion",
    "section": "Trade & Industry",
    "first_reported": "2026-11-30T22:12:00Z",
-   "last_reported": "2026-12-02T04:59:25Z",
+   "last_reported": "2026-12-02T06:14:00Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 72,
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -4256,12 +4312,12 @@
    "section": "Culture & People",
    "first_reported": "2026-11-30T07:00:00Z",
    "last_reported": "2026-12-02T18:31:16Z",
-   "outlets": 89,
-   "countries": 35,
+   "outlets": 85,
+   "countries": 34,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 93,
-   "status": "spreading"
+   "confidence_pct": 92,
+   "status": "peaking"
   },
   {
    "id": 351951,
@@ -5068,9 +5124,9 @@
    "section": "Geopolitics",
    "first_reported": "2026-11-29T22:00:00Z",
    "last_reported": "2026-12-02T15:06:12Z",
-   "outlets": 26,
-   "countries": 19,
-   "risk_score": 1.6,
+   "outlets": 28,
+   "countries": 21,
+   "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 89,
    "status": "fading"
@@ -8498,7 +8554,7 @@
    "section": "Trade & Industry",
    "first_reported": "2026-11-27T19:23:58Z",
    "last_reported": "2026-12-02T16:32:27Z",
-   "outlets": 39,
+   "outlets": 38,
    "countries": 19,
    "risk_score": 3.0,
    "risk_band": "moderate",
@@ -9273,6 +9329,20 @@
    "risk_score": 2.6,
    "risk_band": "moderate",
    "confidence_pct": 84,
+   "status": "fading"
+  },
+  {
+   "id": 335576,
+   "url": "https://athenaglauxintelligence.news/event/335576.html",
+   "title": "Can the AI Mineral Rush Advance a Just Green Transition?",
+   "section": "Energy & Environment",
+   "first_reported": "2026-11-27T11:45:29Z",
+   "last_reported": "2026-12-02T18:31:16Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
    "status": "fading"
   },
   {
@@ -13683,48 +13753,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 81,
-   "status": "fading"
-  },
-  {
-   "id": 360827,
-   "url": "https://athenaglauxintelligence.news/event/360827.html",
-   "title": "From sea to space: China's latest rocket launch",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-11-25T19:20:56Z",
-   "last_reported": "2026-12-01T21:07:29Z",
-   "outlets": 9,
-   "countries": 6,
-   "risk_score": 0.8,
-   "risk_band": "low",
-   "confidence_pct": 82,
-   "status": "fading"
-  },
-  {
-   "id": 318415,
-   "url": "https://athenaglauxintelligence.news/event/318415.html",
-   "title": "For Trump, doubling down on tariffs is about power, not popularity",
-   "section": "Trade & Industry",
-   "first_reported": "2026-11-25T18:57:39Z",
-   "last_reported": "2026-11-26T07:46:58Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 3.3,
-   "risk_band": "moderate",
-   "confidence_pct": 78,
-   "status": "fading"
-  },
-  {
-   "id": 319984,
-   "url": "https://athenaglauxintelligence.news/event/319984.html",
-   "title": "31 killed in fire after vehicle overturns in Egypt - UPDATED",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-11-25T18:46:48Z",
-   "last_reported": "2026-11-26T13:40:52Z",
-   "outlets": 36,
-   "countries": 20,
-   "risk_score": 6.3,
-   "risk_band": "high",
-   "confidence_pct": 90,
    "status": "fading"
   }
  ]
