@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-02T13:58:29Z",
+ "generated": "2026-12-02T14:29:37Z",
  "window_days": 7,
  "language": "en",
- "count": 978,
+ "count": 979,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -36,6 +36,20 @@
    "status": "peaking"
   },
   {
+   "id": 366895,
+   "url": "https://athenaglauxintelligence.news/event/366895.html",
+   "title": "India passes bill to expand Parliament and reserve a third of seats for women",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-02T07:29:44Z",
+   "last_reported": "2026-12-02T10:27:59Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
+   "status": "emerging"
+  },
+  {
    "id": 365799,
    "url": "https://athenaglauxintelligence.news/event/365799.html",
    "title": "Out On Morning Walk, Haryana Congress Leader Shot Dead While Having Tea",
@@ -48,20 +62,6 @@
    "risk_band": "elevated",
    "confidence_pct": 63,
    "status": "emerging"
-  },
-  {
-   "id": 365039,
-   "url": "https://athenaglauxintelligence.news/event/365039.html",
-   "title": "Parents sue Google to bar Gemini AI tools from classrooms",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-02T01:41:15Z",
-   "last_reported": "2026-12-02T08:30:10Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 61,
-   "status": "peaking"
   },
   {
    "id": 366518,
@@ -182,11 +182,25 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-01T22:59:01Z",
    "last_reported": "2026-12-02T00:15:27Z",
-   "outlets": 3,
+   "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 54,
+   "confidence_pct": 58,
+   "status": "fading"
+  },
+  {
+   "id": 364398,
+   "url": "https://athenaglauxintelligence.news/event/364398.html",
+   "title": "Amazon to spend up to $100M on Lila’s AI-run labs to find new materials",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-01T22:38:54Z",
+   "last_reported": "2026-12-02T09:47:28Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
    "status": "fading"
   },
   {
@@ -414,6 +428,20 @@
    "status": "fading"
   },
   {
+   "id": 365839,
+   "url": "https://athenaglauxintelligence.news/event/365839.html",
+   "title": "Trinamool MP Called \"Traitor\" For Cross-Voting In Lok Sabha, He Replies",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-01T15:52:02Z",
+   "last_reported": "2026-12-02T08:48:31Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 58,
+   "status": "peaking"
+  },
+  {
    "id": 363960,
    "url": "https://athenaglauxintelligence.news/event/363960.html",
    "title": "VKontakte Returns to App Store Disguised as Dog-Walking App",
@@ -470,6 +498,20 @@
    "status": "fading"
   },
   {
+   "id": 364451,
+   "url": "https://athenaglauxintelligence.news/event/364451.html",
+   "title": "Rupee falls 38 paise to 92.80 against US dollar as crude oil prices rise",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-01T15:34:21Z",
+   "last_reported": "2026-12-02T10:56:59Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.7,
+   "risk_band": "low",
+   "confidence_pct": 59,
+   "status": "fading"
+  },
+  {
    "id": 361861,
    "url": "https://athenaglauxintelligence.news/event/361861.html",
    "title": "UN chief terms Trump attack on Iran ‘miscalculation’",
@@ -498,6 +540,20 @@
    "status": "fading"
   },
   {
+   "id": 362376,
+   "url": "https://athenaglauxintelligence.news/event/362376.html",
+   "title": "'Not good for democracy': Cong slams govt for 'breaking parties' over delimitation Bill",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-01T15:18:43Z",
+   "last_reported": "2026-12-02T10:43:12Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 1.4,
+   "risk_band": "low",
+   "confidence_pct": 58,
+   "status": "fading"
+  },
+  {
    "id": 361862,
    "url": "https://athenaglauxintelligence.news/event/361862.html",
    "title": "Bandits kill more than 40 in Niger villages, hundreds missing",
@@ -523,6 +579,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 68,
+   "status": "fading"
+  },
+  {
+   "id": 364311,
+   "url": "https://athenaglauxintelligence.news/event/364311.html",
+   "title": "‘A condom will not take you to hell,’ Nalumango tells Christians",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-01T14:48:09Z",
+   "last_reported": "2026-12-02T06:32:17Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 54,
    "status": "fading"
   },
   {
@@ -750,6 +820,20 @@
    "status": "fading"
   },
   {
+   "id": 363585,
+   "url": "https://athenaglauxintelligence.news/event/363585.html",
+   "title": "More countries back UN General Assembly demand that Israel withdraw from occupied Syrian Golan",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-01T12:02:40Z",
+   "last_reported": "2026-12-01T23:01:39Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 65,
+   "status": "fading"
+  },
+  {
    "id": 363530,
    "url": "https://athenaglauxintelligence.news/event/363530.html",
    "title": "November ISM Report: Manufacturing PMI Registers 55.4%, Marks 11th Month of Expansion",
@@ -853,13 +937,13 @@
    "title": "EU aims to expand Schengen borderless zone saying 'Cyprus is ready'",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-01T10:58:05Z",
-   "last_reported": "2026-12-01T21:06:00Z",
-   "outlets": 10,
-   "countries": 14,
+   "last_reported": "2026-12-02T11:29:36Z",
+   "outlets": 11,
+   "countries": 15,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 89,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 363606,
@@ -1352,6 +1436,20 @@
    "status": "fading"
   },
   {
+   "id": 358695,
+   "url": "https://athenaglauxintelligence.news/event/358695.html",
+   "title": "AI boom fires up factories in Europe and Asia, but not South Africa",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-01T05:02:54Z",
+   "last_reported": "2026-12-02T06:15:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 65,
+   "status": "fading"
+  },
+  {
    "id": 359464,
    "url": "https://athenaglauxintelligence.news/event/359464.html",
    "title": "Seoul, Tokyo formally sign 3-year extension of $10 bil. currency swap deal",
@@ -1470,10 +1568,10 @@
    "section": "Economy & Markets",
    "first_reported": "2026-12-01T03:37:13Z",
    "last_reported": "2026-12-01T19:24:28Z",
-   "outlets": 9,
-   "countries": 8,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
+   "outlets": 10,
+   "countries": 9,
+   "risk_score": 1.4,
+   "risk_band": "low",
    "confidence_pct": 88,
    "status": "fading"
   },
@@ -1489,6 +1587,20 @@
    "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 55,
+   "status": "fading"
+  },
+  {
+   "id": 358542,
+   "url": "https://athenaglauxintelligence.news/event/358542.html",
+   "title": "BJP MP and ex-Calcutta HC judge Abhijit Gangopadhyay passes away at 64",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-01T02:19:59Z",
+   "last_reported": "2026-12-01T17:03:56Z",
+   "outlets": 5,
+   "countries": 1,
+   "risk_score": 3.6,
+   "risk_band": "moderate",
+   "confidence_pct": 63,
    "status": "fading"
   },
   {
@@ -1688,6 +1800,20 @@
    "status": "fading"
   },
   {
+   "id": 365669,
+   "url": "https://athenaglauxintelligence.news/event/365669.html",
+   "title": "Special Parliament session on delimitation: Rajya Sabha adjourns till 2 p.m.; 16 hours allocated for discussion on bills",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-11-30T22:09:07Z",
+   "last_reported": "2026-12-02T09:08:13Z",
+   "outlets": 12,
+   "countries": 3,
+   "risk_score": 0.7,
+   "risk_band": "low",
+   "confidence_pct": 80,
+   "status": "fading"
+  },
+  {
    "id": 357728,
    "url": "https://athenaglauxintelligence.news/event/357728.html",
    "title": "Six missing and 15 injured after ship carrying gas cylinders explodes in Colombia",
@@ -1884,6 +2010,20 @@
    "status": "fading"
   },
   {
+   "id": 358029,
+   "url": "https://athenaglauxintelligence.news/event/358029.html",
+   "title": "BoP's mission in Gaza seems destined to fail Israel approves ISF entry to Gaza - analysis",
+   "section": "Geopolitics",
+   "first_reported": "2026-11-30T18:56:33Z",
+   "last_reported": "2026-12-02T06:46:29Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 78,
+   "status": "fading"
+  },
+  {
    "id": 357695,
    "url": "https://athenaglauxintelligence.news/event/357695.html",
    "title": "US SPR sinks to lowest level since Aug. 1982",
@@ -1909,6 +2049,20 @@
    "risk_score": 4.5,
    "risk_band": "elevated",
    "confidence_pct": 78,
+   "status": "fading"
+  },
+  {
+   "id": 357632,
+   "url": "https://athenaglauxintelligence.news/event/357632.html",
+   "title": "Neha Bora announces protest march against delimitation from Delhi’s Ramlila Maidan to Parliament today",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-11-30T18:39:45Z",
+   "last_reported": "2026-12-02T03:31:49Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 53,
    "status": "fading"
   },
   {
@@ -2072,8 +2226,8 @@
    "section": "Culture & People",
    "first_reported": "2026-11-30T16:19:31Z",
    "last_reported": "2026-12-02T13:05:36Z",
-   "outlets": 87,
-   "countries": 38,
+   "outlets": 91,
+   "countries": 39,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 88,
@@ -5753,12 +5907,12 @@
    "title": "37-year-old heir to billionaire clan behind Thailand’s Central Group dies",
    "section": "Accidents & emergencies",
    "first_reported": "2026-11-29T05:24:05Z",
-   "last_reported": "2026-11-30T04:57:58Z",
-   "outlets": 3,
+   "last_reported": "2026-12-02T04:11:40Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 66,
+   "risk_score": 4.1,
+   "risk_band": "elevated",
+   "confidence_pct": 71,
    "status": "fading"
   },
   {
@@ -6201,7 +6355,7 @@
    "title": "Kushner Joins Witkoff for Closed-Door Senate Briefing on Ukraine",
    "section": "Geopolitics",
    "first_reported": "2026-11-28T19:10:53Z",
-   "last_reported": "2026-12-01T05:19:13Z",
+   "last_reported": "2026-12-02T08:15:00Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 2.3,
@@ -9236,16 +9390,16 @@
   {
    "id": 359623,
    "url": "https://athenaglauxintelligence.news/event/359623.html",
-   "title": "Highlights: Day 46 of Sara Duterte impeachment trial | Dec. 1, 2026",
+   "title": "LOOK: Witness shows samples of Cale88’s banana chips at VP impeach trial",
    "section": "Geopolitics",
    "first_reported": "2026-11-27T04:51:04Z",
-   "last_reported": "2026-12-02T06:00:16Z",
+   "last_reported": "2026-12-02T14:20:54Z",
    "outlets": 12,
    "countries": 7,
-   "risk_score": 2.6,
+   "risk_score": 3.3,
    "risk_band": "moderate",
-   "confidence_pct": 83,
-   "status": "fading"
+   "confidence_pct": 82,
+   "status": "spreading"
   },
   {
    "id": 339799,
@@ -12008,15 +12162,15 @@
   {
    "id": 368231,
    "url": "https://athenaglauxintelligence.news/event/368231.html",
-   "title": "(2nd LD) Seoul stocks rise for 4th day on extended tech rally",
+   "title": "School authorities in Seoul issue guidelines on responding to trespassers",
    "section": "Economy & Markets",
    "first_reported": "2026-11-26T07:39:13Z",
    "last_reported": "2026-12-02T08:59:26Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 0.8,
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 79,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -13557,146 +13711,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 51,
-   "status": "fading"
-  },
-  {
-   "id": 318265,
-   "url": "https://athenaglauxintelligence.news/event/318265.html",
-   "title": "1Password customer data, source code taken in GitHub breach",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-11-25T14:20:28Z",
-   "last_reported": "2026-11-27T18:55:44Z",
-   "outlets": 13,
-   "countries": 5,
-   "risk_score": 5.1,
-   "risk_band": "elevated",
-   "confidence_pct": 90,
-   "status": "fading"
-  },
-  {
-   "id": 327747,
-   "url": "https://athenaglauxintelligence.news/event/327747.html",
-   "title": "Black Friday Kicks Off in Greece With Discounts of Up to 70%",
-   "section": "Energy & Environment",
-   "first_reported": "2026-11-25T14:15:20Z",
-   "last_reported": "2026-11-27T08:30:48Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 68,
-   "status": "fading"
-  },
-  {
-   "id": 314783,
-   "url": "https://athenaglauxintelligence.news/event/314783.html",
-   "title": "Thanksgiving has a bumpy history",
-   "section": "Trade & Industry",
-   "first_reported": "2026-11-25T14:14:34Z",
-   "last_reported": "2026-11-26T20:59:52Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 5.0,
-   "risk_band": "elevated",
-   "confidence_pct": 79,
-   "status": "peaking"
-  },
-  {
-   "id": 319479,
-   "url": "https://athenaglauxintelligence.news/event/319479.html",
-   "title": "India's main opposition party sues Meta, alleging censorship",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-11-25T14:12:55Z",
-   "last_reported": "2026-11-26T18:07:28Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 1.9,
-   "risk_band": "low",
-   "confidence_pct": 70,
-   "status": "fading"
-  },
-  {
-   "id": 314835,
-   "url": "https://athenaglauxintelligence.news/event/314835.html",
-   "title": "Amazon and Meta in talks to end the Muse blockade, Fortune reports",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-11-25T14:10:18Z",
-   "last_reported": "2026-11-25T21:00:00Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 5.0,
-   "risk_band": "elevated",
-   "confidence_pct": 66,
-   "status": "emerging"
-  },
-  {
-   "id": 315939,
-   "url": "https://athenaglauxintelligence.news/event/315939.html",
-   "title": "Assam to get two more advanced data centres as govt signs MoU with Bharti Airtel",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-11-25T14:09:14Z",
-   "last_reported": "2026-11-26T10:52:42Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 67,
-   "status": "fading"
-  },
-  {
-   "id": 315491,
-   "url": "https://athenaglauxintelligence.news/event/315491.html",
-   "title": "Ukraine, Hungary planning first meeting of Commission on National Minorities for early 2027",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-25T14:07:00Z",
-   "last_reported": "2026-11-26T20:34:00Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 62,
-   "status": "fading"
-  },
-  {
-   "id": 314627,
-   "url": "https://athenaglauxintelligence.news/event/314627.html",
-   "title": "Nigeria: President Tinubu Felicitates ADC Presidential Candidate Atiku Abubakar At 80",
-   "section": "Business",
-   "first_reported": "2026-11-25T14:05:13Z",
-   "last_reported": "2026-11-27T01:34:33Z",
-   "outlets": 6,
-   "countries": 1,
-   "risk_score": 3.0,
-   "risk_band": "moderate",
-   "confidence_pct": 70,
-   "status": "fading"
-  },
-  {
-   "id": 315684,
-   "url": "https://athenaglauxintelligence.news/event/315684.html",
-   "title": "Ukraine war latest: Poland plans no-fly zone near Ukraine border, asks NATO to intercept Russian missiles over Ukraine",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-25T14:04:00Z",
-   "last_reported": "2026-11-27T08:15:17Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 3.7,
-   "risk_band": "moderate",
-   "confidence_pct": 88,
-   "status": "fading"
-  },
-  {
-   "id": 316565,
-   "url": "https://athenaglauxintelligence.news/event/316565.html",
-   "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-11-25T14:00:00Z",
-   "last_reported": "2026-11-28T12:25:00Z",
-   "outlets": 16,
-   "countries": 11,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 88,
    "status": "fading"
   }
  ]
