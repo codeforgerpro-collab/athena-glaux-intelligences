@@ -1,7 +1,7 @@
 {
  "name": "ATHENA Glaux Intelligence - open data",
  "language": "en",
- "updated_utc": "2026-12-03T15:18:08Z",
+ "updated_utc": "2026-12-03T17:07:44Z",
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "how_it_is_made": "https://athenaglauxintelligence.news/how.html",
  "files": [
@@ -21,6 +21,23 @@
    "url": "https://athenaglauxintelligence.news/data/README.txt",
    "type": "text/plain",
    "content": "column meanings and terms"
+  },
+  {
+   "url": "https://athenaglauxintelligence.news/data/history/index.json",
+   "type": "application/json",
+   "content": "HIST-1: daily risk history - method, days, files"
+  },
+  {
+   "url": "https://athenaglauxintelligence.news/data/history/country-daily.csv",
+   "type": "text/csv",
+   "window_days": "all",
+   "content": "one row per country per UTC day: stories, elevated, outlets, risk_max, risk_top3"
+  },
+  {
+   "url": "https://athenaglauxintelligence.news/data/history/sector-daily.csv",
+   "type": "text/csv",
+   "window_days": "all",
+   "content": "one row per section per UTC day"
   }
  ],
  "feeds": {
