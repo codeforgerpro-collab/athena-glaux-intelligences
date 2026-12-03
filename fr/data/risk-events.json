@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-03T07:25:58Z",
+ "generated": "2026-12-03T07:49:27Z",
  "window_days": 7,
  "language": "fr",
- "count": 998,
+ "count": 1000,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -28,12 +28,26 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-03T00:30:01Z",
    "last_reported": "2026-12-03T04:43:00Z",
-   "outlets": 5,
+   "outlets": 6,
    "countries": 4,
-   "risk_score": 4.5,
+   "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 81,
-   "status": "fading"
+   "confidence_pct": 84,
+   "status": "emerging"
+  },
+  {
+   "id": 373843,
+   "url": "https://athenaglauxintelligence.news/fr/event/373843.html",
+   "title": "Gold holds steady, focus shifts to US payrolls report",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-02T23:15:57Z",
+   "last_reported": "2026-12-03T03:50:39Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 77,
+   "status": "emerging"
   },
   {
    "id": 373138,
@@ -64,6 +78,20 @@
    "status": "fading"
   },
   {
+   "id": 373308,
+   "url": "https://athenaglauxintelligence.news/fr/event/373308.html",
+   "title": "Yemen enters dangerous downward spiral: UN envoy",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-02T18:06:15Z",
+   "last_reported": "2026-12-03T02:59:54Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.8,
+   "risk_band": "elevated",
+   "confidence_pct": 76,
+   "status": "fading"
+  },
+  {
    "id": 370140,
    "url": "https://athenaglauxintelligence.news/fr/event/370140.html",
    "title": "Twitch CEO Dan Clancy to Exit, Saying He Wants to Focus on ‘Issues I Care Deeply About’",
@@ -89,6 +117,20 @@
    "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 74,
+   "status": "fading"
+  },
+  {
+   "id": 371975,
+   "url": "https://athenaglauxintelligence.news/fr/event/371975.html",
+   "title": "Nato says US protects 'free world' from Iran",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-02T17:03:59Z",
+   "last_reported": "2026-12-02T20:17:01Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 81,
    "status": "fading"
   },
   {
@@ -140,11 +182,11 @@
    "section": "Économie et marchés",
    "first_reported": "2026-12-02T14:32:55Z",
    "last_reported": "2026-12-03T06:43:54Z",
-   "outlets": 6,
-   "countries": 4,
+   "outlets": 7,
+   "countries": 5,
    "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 83,
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -248,15 +290,15 @@
   {
    "id": 371226,
    "url": "https://athenaglauxintelligence.news/fr/event/371226.html",
-   "title": "17 Killed, German Embassy Damaged In Russian Strikes On Ukraine",
+   "title": "German embassy damaged as Russia pounds Ukraine, killing at least 21",
    "section": "Géopolitique",
    "first_reported": "2026-12-02T13:07:54Z",
    "last_reported": "2026-12-03T04:14:57Z",
-   "outlets": 8,
-   "countries": 7,
+   "outlets": 9,
+   "countries": 8,
    "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "fading"
   },
   {
@@ -422,7 +464,7 @@
    "last_reported": "2026-12-02T21:02:35Z",
    "outlets": 7,
    "countries": 3,
-   "risk_score": 3.2,
+   "risk_score": 3.1,
    "risk_band": "moderate",
    "confidence_pct": 79,
    "status": "fading"
@@ -526,6 +568,20 @@
    "status": "fading"
   },
   {
+   "id": 366596,
+   "url": "https://athenaglauxintelligence.news/fr/event/366596.html",
+   "title": "South Korea launches package to bolster locally made EVs and autonomous vehicles",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-02T08:30:11Z",
+   "last_reported": "2026-12-03T05:48:34Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 61,
+   "status": "fading"
+  },
+  {
    "id": 368671,
    "url": "https://athenaglauxintelligence.news/fr/event/368671.html",
    "title": "UK sanctions Rassvet satellite network, Russia's answer to Starlink",
@@ -579,20 +635,6 @@
    "risk_score": 6.3,
    "risk_band": "high",
    "confidence_pct": 71,
-   "status": "fading"
-  },
-  {
-   "id": 369248,
-   "url": "https://athenaglauxintelligence.news/fr/event/369248.html",
-   "title": "Lebanese military pushes Hezbollah supporters out of downtown Beirut — media",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-02T08:04:46Z",
-   "last_reported": "2026-12-02T23:45:01Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 2.9,
-   "risk_band": "moderate",
-   "confidence_pct": 68,
    "status": "fading"
   },
   {
@@ -932,6 +974,20 @@
    "status": "fading"
   },
   {
+   "id": 365039,
+   "url": "https://athenaglauxintelligence.news/fr/event/365039.html",
+   "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-02T01:41:15Z",
+   "last_reported": "2026-12-03T03:08:22Z",
+   "outlets": 10,
+   "countries": 5,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 83,
+   "status": "fading"
+  },
+  {
    "id": 366786,
    "url": "https://athenaglauxintelligence.news/fr/event/366786.html",
    "title": "Six ANF personnel martyred, 16 terrorists killed in Balochistan IBOs: ISPR",
@@ -999,6 +1055,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 44,
+   "status": "fading"
+  },
+  {
+   "id": 366525,
+   "url": "https://athenaglauxintelligence.news/fr/event/366525.html",
+   "title": "Israel pushes for private security firms to monitor pilot zones in southern Lebanon",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-02T00:04:06Z",
+   "last_reported": "2026-12-02T23:33:48Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 63,
    "status": "fading"
   },
   {
@@ -2820,6 +2890,20 @@
    "risk_band": "none detected",
    "confidence_pct": 68,
    "status": "emerging"
+  },
+  {
+   "id": 374389,
+   "url": "https://athenaglauxintelligence.news/fr/event/374389.html",
+   "title": "RBI set for another rate hike as inflation bites",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-01T05:53:34Z",
+   "last_reported": "2026-12-03T04:55:41Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 3.1,
+   "risk_band": "moderate",
+   "confidence_pct": 60,
+   "status": "fading"
   },
   {
    "id": 359320,
@@ -13921,62 +14005,6 @@
    "risk_score": 2.0,
    "risk_band": "moderate",
    "confidence_pct": 71,
-   "status": "fading"
-  },
-  {
-   "id": 323099,
-   "url": "https://athenaglauxintelligence.news/fr/event/323099.html",
-   "title": "Swedish minister slams Trump's trade policy over fresh tariff threat",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-11-26T07:47:13Z",
-   "last_reported": "2026-11-26T21:49:22Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 3.4,
-   "risk_band": "moderate",
-   "confidence_pct": 76,
-   "status": "fading"
-  },
-  {
-   "id": 363307,
-   "url": "https://athenaglauxintelligence.news/fr/event/363307.html",
-   "title": "Xi was frustrated that Indian stock market outperformed China’s, called it ‘failure of narrative’: Report",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-11-26T07:46:12Z",
-   "last_reported": "2026-12-02T10:03:31Z",
-   "outlets": 6,
-   "countries": 6,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 80,
-   "status": "fading"
-  },
-  {
-   "id": 368231,
-   "url": "https://athenaglauxintelligence.news/fr/event/368231.html",
-   "title": "BEL shares rise 1.6% as defence stocks extend rally",
-   "section": "Économie et marchés",
-   "first_reported": "2026-11-26T07:39:13Z",
-   "last_reported": "2026-12-03T07:12:49Z",
-   "outlets": 9,
-   "countries": 6,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 86,
-   "status": "peaking"
-  },
-  {
-   "id": 322763,
-   "url": "https://athenaglauxintelligence.news/fr/event/322763.html",
-   "title": "EU leaders struggle to agree on long-term budget, $49bn Ukraine loan",
-   "section": "Économie et marchés",
-   "first_reported": "2026-11-26T07:31:00Z",
-   "last_reported": "2026-11-27T18:46:56Z",
-   "outlets": 7,
-   "countries": 7,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 82,
    "status": "fading"
   }
  ]
