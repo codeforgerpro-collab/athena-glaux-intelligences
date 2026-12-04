@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-04T05:23:35Z",
+ "generated": "2026-12-04T05:54:14Z",
  "window_days": 7,
  "language": "el",
- "count": 971,
+ "count": 970,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -14,11 +14,11 @@
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-03T20:12:15Z",
    "last_reported": "2026-12-04T01:51:56Z",
-   "outlets": 4,
-   "countries": 3,
+   "outlets": 5,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 71,
+   "confidence_pct": 77,
    "status": "emerging"
   },
   {
@@ -123,14 +123,14 @@
    "id": 377062,
    "url": "https://athenaglauxintelligence.news/el/event/377062.html",
    "title": "Mexico's Sheinbaum optimistic on US tariff relief on autos, metals ahead of G20",
-   "section": "Εμπόριο & Βιομηχανία",
+   "section": "Γεωπολιτική",
    "first_reported": "2026-12-03T15:10:42Z",
-   "last_reported": "2026-12-03T18:33:18Z",
-   "outlets": 3,
+   "last_reported": "2026-12-04T01:11:28Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 3.4,
-   "risk_band": "moderate",
-   "confidence_pct": 65,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 70,
    "status": "fading"
   },
   {
@@ -140,11 +140,11 @@
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-03T14:33:58Z",
    "last_reported": "2026-12-04T01:41:18Z",
-   "outlets": 5,
+   "outlets": 6,
    "countries": 4,
-   "risk_score": 2.0,
+   "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 76,
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -196,11 +196,11 @@
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-03T12:21:10Z",
    "last_reported": "2026-12-03T15:35:08Z",
-   "outlets": 8,
-   "countries": 7,
+   "outlets": 9,
+   "countries": 8,
    "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 87,
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -308,11 +308,25 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-03T11:18:22Z",
    "last_reported": "2026-12-03T19:39:28Z",
-   "outlets": 9,
+   "outlets": 10,
    "countries": 8,
    "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
+   "status": "fading"
+  },
+  {
+   "id": 376560,
+   "url": "https://athenaglauxintelligence.news/el/event/376560.html",
+   "title": "EU says Meta failing to protect Facebook, Instagram users from scam ads",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-03T11:00:08Z",
+   "last_reported": "2026-12-03T19:11:33Z",
+   "outlets": 12,
+   "countries": 8,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -2253,7 +2267,7 @@
    "title": "AI is making cyberattacks on banks worse, warns Swiss regulator",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-02T11:35:25Z",
-   "last_reported": "2026-12-03T12:47:11Z",
+   "last_reported": "2026-12-03T15:16:14Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 5.1,
@@ -8581,13 +8595,13 @@
    "title": "Trump 'committed' to Gaza peace plan after Board of Peace talks",
    "section": "Γεωπολιτική",
    "first_reported": "2026-11-29T23:12:23Z",
-   "last_reported": "2026-12-01T11:04:04Z",
-   "outlets": 13,
-   "countries": 8,
-   "risk_score": 2.5,
+   "last_reported": "2026-12-01T21:07:30Z",
+   "outlets": 15,
+   "countries": 9,
+   "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 89,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 350961,
@@ -13571,34 +13585,6 @@
    "risk_score": 7.0,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "fading"
-  },
-  {
-   "id": 331210,
-   "url": "https://athenaglauxintelligence.news/el/event/331210.html",
-   "title": "Jio partners with WhatsApp for international travel eSIMs: Will Indian travellers benefit? What we know so far",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-11-27T05:31:09Z",
-   "last_reported": "2026-11-29T14:30:22Z",
-   "outlets": 6,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 79,
-   "status": "fading"
-  },
-  {
-   "id": 330911,
-   "url": "https://athenaglauxintelligence.news/el/event/330911.html",
-   "title": "TCN announces 10-hour planned power outage in parts of Abuja",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-11-27T05:30:08Z",
-   "last_reported": "2026-11-28T09:38:53Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 54,
    "status": "fading"
   }
  ]
