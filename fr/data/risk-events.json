@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-04T04:50:23Z",
+ "generated": "2026-12-04T05:23:35Z",
  "window_days": 7,
  "language": "fr",
- "count": 972,
+ "count": 971,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -50,20 +50,6 @@
    "status": "emerging"
   },
   {
-   "id": 378255,
-   "url": "https://athenaglauxintelligence.news/fr/event/378255.html",
-   "title": "Extreme weather will cost Europe's economy €112bn in 2026",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-03T18:04:27Z",
-   "last_reported": "2026-12-03T20:26:04Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
    "id": 378862,
    "url": "https://athenaglauxintelligence.news/fr/event/378862.html",
    "title": "Jared Kushner sues publisher over book claiming he controlled ‘slush fund’",
@@ -92,18 +78,32 @@
    "status": "fading"
   },
   {
+   "id": 378255,
+   "url": "https://athenaglauxintelligence.news/fr/event/378255.html",
+   "title": "Extreme weather will cost Europe's economy €112bn in 2026",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-03T16:38:55Z",
+   "last_reported": "2026-12-03T20:26:04Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 71,
+   "status": "fading"
+  },
+  {
    "id": 379104,
    "url": "https://athenaglauxintelligence.news/fr/event/379104.html",
    "title": "CEO of human rights museum resigns after controversy over Palestinian Nakba exhibit",
    "section": "Entreprises",
    "first_reported": "2026-12-03T16:34:02Z",
-   "last_reported": "2026-12-03T21:47:38Z",
-   "outlets": 4,
+   "last_reported": "2026-12-03T22:20:58Z",
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 1.5,
+   "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 67,
-   "status": "emerging"
+   "confidence_pct": 71,
+   "status": "fading"
   },
   {
    "id": 378452,
@@ -251,12 +251,12 @@
    "title": "Scottish Government’s ‘hugely significant’ approval for new floating wind farm",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-03T12:02:18Z",
-   "last_reported": "2026-12-03T13:40:10Z",
-   "outlets": 3,
-   "countries": 1,
+   "last_reported": "2026-12-03T13:52:55Z",
+   "outlets": 4,
+   "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 53,
+   "confidence_pct": 66,
    "status": "fading"
   },
   {
@@ -308,11 +308,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-03T11:18:22Z",
    "last_reported": "2026-12-03T19:39:28Z",
-   "outlets": 8,
-   "countries": 7,
+   "outlets": 9,
+   "countries": 8,
    "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 88,
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -551,6 +551,20 @@
    "risk_score": 3.6,
    "risk_band": "moderate",
    "confidence_pct": 82,
+   "status": "fading"
+  },
+  {
+   "id": 376895,
+   "url": "https://athenaglauxintelligence.news/fr/event/376895.html",
+   "title": "CEO was warned he needed to be in a ‘better space’ with CFMEU",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-03T07:46:43Z",
+   "last_reported": "2026-12-04T03:55:06Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 52,
    "status": "fading"
   },
   {
@@ -804,6 +818,20 @@
    "risk_band": "none detected",
    "confidence_pct": 57,
    "status": "emerging"
+  },
+  {
+   "id": 379972,
+   "url": "https://athenaglauxintelligence.news/fr/event/379972.html",
+   "title": "WEF: AI to Create 19m New Jobs, Eliminate 18m Others Globally by 2032",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-03T05:18:33Z",
+   "last_reported": "2026-12-03T17:26:35Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 375517,
@@ -1349,6 +1377,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 71,
+   "status": "fading"
+  },
+  {
+   "id": 371899,
+   "url": "https://athenaglauxintelligence.news/fr/event/371899.html",
+   "title": "Journalist Mona Chalabi appointed first public artist in New York mayor's office",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-02T19:08:45Z",
+   "last_reported": "2026-12-03T21:41:52Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 70,
    "status": "fading"
   },
   {
@@ -5149,14 +5191,14 @@
    "id": 360348,
    "url": "https://athenaglauxintelligence.news/fr/event/360348.html",
    "title": "EIG’s MidOcean buys 13 percent stake in Santos",
-   "section": "Énergie et environnement",
+   "section": "Entreprises",
    "first_reported": "2026-12-01T06:04:07Z",
-   "last_reported": "2026-12-03T06:45:26Z",
-   "outlets": 5,
-   "countries": 4,
+   "last_reported": "2026-12-03T12:28:59Z",
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 77,
+   "confidence_pct": 81,
    "status": "fading"
   },
   {
@@ -6571,20 +6613,6 @@
    "risk_score": 1.2,
    "risk_band": "low",
    "confidence_pct": 71,
-   "status": "fading"
-  },
-  {
-   "id": 361200,
-   "url": "https://athenaglauxintelligence.news/fr/event/361200.html",
-   "title": "Hezbollah supporters block Beirut roads as Lebanese cabinet discusses explosives smuggling case",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-11-30T14:17:20Z",
-   "last_reported": "2026-12-03T14:00:12Z",
-   "outlets": 19,
-   "countries": 15,
-   "risk_score": 5.1,
-   "risk_band": "elevated",
-   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -9598,20 +9626,6 @@
    "status": "fading"
   },
   {
-   "id": 357561,
-   "url": "https://athenaglauxintelligence.news/fr/event/357561.html",
-   "title": "Airlines and hotels face stern challenges in 2027",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-11-29T12:00:00Z",
-   "last_reported": "2026-12-01T05:20:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 63,
-   "status": "fading"
-  },
-  {
    "id": 354606,
    "url": "https://athenaglauxintelligence.news/fr/event/354606.html",
    "title": "Gold Subdued as Investors Await US Jobs Data",
@@ -9623,6 +9637,20 @@
    "risk_score": 1.0,
    "risk_band": "low",
    "confidence_pct": 79,
+   "status": "fading"
+  },
+  {
+   "id": 357561,
+   "url": "https://athenaglauxintelligence.news/fr/event/357561.html",
+   "title": "Airlines and hotels face stern challenges in 2027",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-11-29T12:00:00Z",
+   "last_reported": "2026-12-01T05:20:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 63,
    "status": "fading"
   },
   {
@@ -13571,48 +13599,6 @@
    "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 54,
-   "status": "fading"
-  },
-  {
-   "id": 332182,
-   "url": "https://athenaglauxintelligence.news/fr/event/332182.html",
-   "title": "Kalshi’s next big bet: ‘microinsurance’ for small businesses",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-11-27T05:00:13Z",
-   "last_reported": "2026-11-27T21:57:33Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 61,
-   "status": "fading"
-  },
-  {
-   "id": 330426,
-   "url": "https://athenaglauxintelligence.news/fr/event/330426.html",
-   "title": "India-U.S. trade deal is close to culmination: Goyal",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-11-27T04:56:39Z",
-   "last_reported": "2026-11-28T08:30:00Z",
-   "outlets": 8,
-   "countries": 3,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 83,
-   "status": "fading"
-  },
-  {
-   "id": 359623,
-   "url": "https://athenaglauxintelligence.news/fr/event/359623.html",
-   "title": "Sara Duterte testifies in her impeachment trial",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-27T04:51:04Z",
-   "last_reported": "2026-12-04T01:50:01Z",
-   "outlets": 12,
-   "countries": 7,
-   "risk_score": 3.1,
-   "risk_band": "moderate",
-   "confidence_pct": 83,
    "status": "fading"
   }
  ]
