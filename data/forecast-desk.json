@@ -1,22 +1,30 @@
 {
  "name": "ATHENA Forecast Desk - public record",
- "generated": "2026-12-04T07:29:15Z",
+ "generated": "2026-12-04T08:02:17Z",
  "page": "https://athenaglauxintelligence.news/forecast-desk.html",
  "scorecard": "https://athenaglauxintelligence.news/forecast-scorecard.html",
  "desk": "https://forecast.athenaglauxintelligence.news/",
- "events": 9,
- "events_closed": 1,
- "questions": 57,
- "questions_resolved": 8,
- "scored": 8,
+ "events": 10,
+ "events_closed": 2,
+ "questions": 61,
+ "questions_resolved": 9,
+ "scored": 9,
  "right_side": 6,
  "brier": {
-  "desk_day_one": 0.1303,
-  "desk_latest": 0.1078,
-  "base_rate": 0.1843,
+  "desk_day_one": 0.1532,
+  "desk_latest": 0.1495,
+  "base_rate": 0.2012,
   "coin_flip": 0.25
  },
  "latest_resolved": [
+  {
+   "question": "Will the Suez Canal be rated Elevated or worse on the Maritime desk by 20 December 2026?",
+   "event": "Eastern Mediterranean shipping: Suez, Port Said, Piraeus, Turkish Straits - 21 days",
+   "resolved": "2026-12-04T07:29:16Z",
+   "sealed_p_yes": 0.42,
+   "outcome": "yes",
+   "brier": 0.336
+  },
   {
    "question": "Will Piraeus be back to Normal or better on the Maritime desk by 20 December 2026?",
    "event": "Eastern Mediterranean shipping: Suez, Port Said, Piraeus, Turkish Straits - 21 days",
@@ -72,14 +80,6 @@
    "sealed_p_yes": 0.916,
    "outcome": "yes",
    "brier": 0.007
-  },
-  {
-   "question": "Will Iran attack, or claim an attack on, a US military facility in the Gulf states again by 30 November?",
-   "event": "Iran's strikes on US forces in Bahrain and the mined Strait of Hormuz",
-   "resolved": "2026-11-29T21:11:00Z",
-   "sealed_p_yes": 0.644,
-   "outcome": "yes",
-   "brier": 0.126
   }
  ],
  "note": "Sealed day-one calls, scored after each question resolves. Few resolved questions are an early sign, not proof."
