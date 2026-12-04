@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-04T20:01:26Z",
+ "generated": "2026-12-04T20:25:21Z",
  "window_days": 7,
  "language": "fr",
- "count": 1119,
+ "count": 1126,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 390505,
+   "url": "https://athenaglauxintelligence.news/fr/event/390505.html",
+   "title": "At least 23 African migrants die after boat sinks off Tunisia",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-04T19:36:16Z",
+   "last_reported": "2026-12-04T19:58:07Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.5,
+   "risk_band": "moderate",
+   "confidence_pct": 55,
+   "status": "spreading"
+  },
   {
    "id": 390357,
    "url": "https://athenaglauxintelligence.news/fr/event/390357.html",
@@ -36,6 +50,20 @@
    "status": "spreading"
   },
   {
+   "id": 389809,
+   "url": "https://athenaglauxintelligence.news/fr/event/389809.html",
+   "title": "NNPC signs deals with Chinese firms for Warri, Port Harcourt refineries",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-04T17:39:44Z",
+   "last_reported": "2026-12-04T19:22:55Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 58,
+   "status": "spreading"
+  },
+  {
    "id": 389480,
    "url": "https://athenaglauxintelligence.news/fr/event/389480.html",
    "title": "China fires satellite-based weapon at missile in unprecedented space test: Report",
@@ -47,6 +75,20 @@
    "risk_score": 2.0,
    "risk_band": "moderate",
    "confidence_pct": 65,
+   "status": "spreading"
+  },
+  {
+   "id": 389473,
+   "url": "https://athenaglauxintelligence.news/fr/event/389473.html",
+   "title": "Araghchi: ECO leaders explicitly backed Iran’s plan to end war, reopen Strait of Hormuz",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-04T17:04:58Z",
+   "last_reported": "2026-12-04T18:38:34Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 4.0,
+   "risk_band": "moderate",
+   "confidence_pct": 64,
    "status": "spreading"
   },
   {
@@ -78,17 +120,31 @@
    "status": "spreading"
   },
   {
+   "id": 389443,
+   "url": "https://athenaglauxintelligence.news/fr/event/389443.html",
+   "title": "Bitcoin Slides Closer to $50,000 as Tech Doubts Deepen",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-04T16:09:45Z",
+   "last_reported": "2026-12-04T17:07:02Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.3,
+   "risk_band": "low",
+   "confidence_pct": 68,
+   "status": "fading"
+  },
+  {
    "id": 388969,
    "url": "https://athenaglauxintelligence.news/fr/event/388969.html",
    "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T15:59:16Z",
    "last_reported": "2026-12-04T19:53:49Z",
-   "outlets": 13,
-   "countries": 7,
-   "risk_score": 3.5,
-   "risk_band": "moderate",
-   "confidence_pct": 91,
+   "outlets": 14,
+   "countries": 8,
+   "risk_score": 4.7,
+   "risk_band": "elevated",
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -204,6 +260,20 @@
    "status": "fading"
   },
   {
+   "id": 387674,
+   "url": "https://athenaglauxintelligence.news/fr/event/387674.html",
+   "title": "ESPN Shuffles Top Exec Ranks, Giving New Titles And Roles To Rosalyn Durant And Burke Magnus",
+   "section": "Entreprises",
+   "first_reported": "2026-12-04T13:50:00Z",
+   "last_reported": "2026-12-04T19:59:30Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 54,
+   "status": "peaking"
+  },
+  {
    "id": 387551,
    "url": "https://athenaglauxintelligence.news/fr/event/387551.html",
    "title": "US economy unexpectedly loses 6,000 jobs in November as unemployment falls to 4%",
@@ -251,12 +321,12 @@
    "title": "8 people, including 4 sheriff’s deputies, injured in Texas shooting",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-04T13:23:21Z",
-   "last_reported": "2026-12-04T18:35:21Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 5.4,
+   "last_reported": "2026-12-04T20:06:00Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 72,
+   "confidence_pct": 78,
    "status": "spreading"
   },
   {
@@ -363,12 +433,12 @@
    "title": "Israeli helicopter fires at armed men approaching southern Syria buffer zone, IDF says",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T12:05:07Z",
-   "last_reported": "2026-12-04T18:57:58Z",
-   "outlets": 13,
+   "last_reported": "2026-12-04T19:48:43Z",
+   "outlets": 14,
    "countries": 9,
-   "risk_score": 6.7,
+   "risk_score": 6.2,
    "risk_band": "high",
-   "confidence_pct": 82,
+   "confidence_pct": 83,
    "status": "peaking"
   },
   {
@@ -377,12 +447,12 @@
    "title": "Kyiv will not be broken by Russia's winter assault, mayor says",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T11:58:38Z",
-   "last_reported": "2026-12-04T19:49:06Z",
+   "last_reported": "2026-12-04T19:59:41Z",
    "outlets": 4,
    "countries": 3,
-   "risk_score": 6.0,
-   "risk_band": "high",
-   "confidence_pct": 70,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 71,
    "status": "spreading"
   },
   {
@@ -412,6 +482,20 @@
    "risk_band": "elevated",
    "confidence_pct": 69,
    "status": "spreading"
+  },
+  {
+   "id": 386600,
+   "url": "https://athenaglauxintelligence.news/fr/event/386600.html",
+   "title": "Kremlin: European Role in Ukraine Talks Now “Problematic”",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-04T11:44:00Z",
+   "last_reported": "2026-12-04T20:03:55Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 4.5,
+   "risk_band": "elevated",
+   "confidence_pct": 65,
+   "status": "emerging"
   },
   {
    "id": 387294,
@@ -524,6 +608,20 @@
    "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "fading"
+  },
+  {
+   "id": 385747,
+   "url": "https://athenaglauxintelligence.news/fr/event/385747.html",
+   "title": "Israel accused of giving Palestinian prisoners dog shampoo amid scabies outbreak",
+   "section": "Santé et science",
+   "first_reported": "2026-12-04T11:04:44Z",
+   "last_reported": "2026-12-04T19:25:42Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 67,
+   "status": "emerging"
   },
   {
    "id": 385878,
@@ -839,12 +937,12 @@
    "title": "Woolworths Says 14 Million Australian Customers’ Data Exposed in Cyber Breach",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-04T07:53:00Z",
-   "last_reported": "2026-12-04T13:57:31Z",
-   "outlets": 7,
-   "countries": 6,
+   "last_reported": "2026-12-04T19:44:43Z",
+   "outlets": 8,
+   "countries": 7,
    "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 86,
+   "confidence_pct": 88,
    "status": "fading"
   },
   {
@@ -1060,7 +1158,7 @@
   {
    "id": 381662,
    "url": "https://athenaglauxintelligence.news/fr/event/381662.html",
-   "title": "Wall Street stocks fall after new AI fears spook investors",
+   "title": "Wall Street set to open lower after new AI fears spook investors",
    "section": "Économie et marchés",
    "first_reported": "2026-12-04T05:35:18Z",
    "last_reported": "2026-12-04T10:47:17Z",
@@ -1092,9 +1190,9 @@
    "section": "Accidents et urgences",
    "first_reported": "2026-12-04T05:27:07Z",
    "last_reported": "2026-12-04T18:50:41Z",
-   "outlets": 68,
-   "countries": 30,
-   "risk_score": 7.0,
+   "outlets": 69,
+   "countries": 31,
+   "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "peaking"
@@ -1120,8 +1218,8 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-04T05:04:25Z",
    "last_reported": "2026-12-04T20:18:57Z",
-   "outlets": 36,
-   "countries": 19,
+   "outlets": 37,
+   "countries": 20,
    "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 85,
@@ -1148,12 +1246,12 @@
    "section": "Énergie et environnement",
    "first_reported": "2026-12-04T05:00:32Z",
    "last_reported": "2026-12-04T19:16:40Z",
-   "outlets": 3,
+   "outlets": 4,
    "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 63,
-   "status": "emerging"
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 68,
+   "status": "fading"
   },
   {
    "id": 383793,
@@ -1721,13 +1819,13 @@
    "title": "Christine Lagarde Lands a New Job Running the Davos Forum",
    "section": "Économie et marchés",
    "first_reported": "2026-12-03T20:24:00Z",
-   "last_reported": "2026-12-04T18:17:50Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-12-04T20:01:15Z",
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 70,
-   "status": "peaking"
+   "confidence_pct": 77,
+   "status": "spreading"
   },
   {
    "id": 379874,
@@ -1862,12 +1960,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-03T18:27:17Z",
    "last_reported": "2026-12-04T19:58:53Z",
-   "outlets": 5,
-   "countries": 5,
+   "outlets": 6,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 83,
-   "status": "peaking"
+   "confidence_pct": 85,
+   "status": "fading"
   },
   {
    "id": 379243,
@@ -2153,14 +2251,14 @@
    "id": 378218,
    "url": "https://athenaglauxintelligence.news/fr/event/378218.html",
    "title": "Gaza: Suspected meningitis cases quadruple",
-   "section": "Géopolitique",
+   "section": "Santé et science",
    "first_reported": "2026-12-03T16:34:23Z",
-   "last_reported": "2026-12-04T16:01:44Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 4.9,
+   "last_reported": "2026-12-04T19:24:42Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 4.7,
    "risk_band": "elevated",
-   "confidence_pct": 68,
+   "confidence_pct": 76,
    "status": "fading"
   },
   {
@@ -2362,15 +2460,15 @@
   {
    "id": 380454,
    "url": "https://athenaglauxintelligence.news/fr/event/380454.html",
-   "title": "Obi mourns Warren Buffett, recalls encounter with billionaire investor",
+   "title": "Warren Buffett has been buried in a small ceremony, his son tells AP",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-03T15:05:39Z",
    "last_reported": "2026-12-04T19:55:47Z",
-   "outlets": 7,
-   "countries": 5,
+   "outlets": 8,
+   "countries": 6,
    "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 76,
+   "confidence_pct": 79,
    "status": "spreading"
   },
   {
@@ -2469,6 +2567,20 @@
    "risk_score": 2.0,
    "risk_band": "low",
    "confidence_pct": 63,
+   "status": "fading"
+  },
+  {
+   "id": 379888,
+   "url": "https://athenaglauxintelligence.news/fr/event/379888.html",
+   "title": "Bitcoin tumbles nearly 14% as encryption alert dents sentiment",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-03T13:43:31Z",
+   "last_reported": "2026-12-04T20:05:00Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 3.4,
+   "risk_band": "moderate",
+   "confidence_pct": 76,
    "status": "fading"
   },
   {
@@ -3510,15 +3622,15 @@
   {
    "id": 376027,
    "url": "https://athenaglauxintelligence.news/fr/event/376027.html",
-   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-03T06:44:42Z",
    "last_reported": "2026-12-04T19:18:19Z",
-   "outlets": 3,
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 3.3,
-   "risk_band": "moderate",
-   "confidence_pct": 68,
+   "risk_score": 4.3,
+   "risk_band": "elevated",
+   "confidence_pct": 74,
    "status": "fading"
   },
   {
@@ -4084,16 +4196,16 @@
   {
    "id": 376839,
    "url": "https://athenaglauxintelligence.news/fr/event/376839.html",
-   "title": "Syrian officials, Turkish ambassador receive bodies of 4 officers killed in Saudi training accident",
-   "section": "Accidents et urgences",
+   "title": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
+   "section": "Géopolitique",
    "first_reported": "2026-12-03T00:01:44Z",
-   "last_reported": "2026-12-04T14:28:09Z",
-   "outlets": 20,
-   "countries": 13,
-   "risk_score": 6.2,
-   "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "spreading"
+   "last_reported": "2026-12-04T20:00:36Z",
+   "outlets": 23,
+   "countries": 14,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 87,
+   "status": "fading"
   },
   {
    "id": 376968,
@@ -4617,14 +4729,14 @@
    "id": 390426,
    "url": "https://athenaglauxintelligence.news/fr/event/390426.html",
    "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
-   "section": "Commerce et industrie",
+   "section": "Géopolitique",
    "first_reported": "2026-12-02T17:11:08Z",
-   "last_reported": "2026-12-04T20:00:50Z",
-   "outlets": 9,
-   "countries": 6,
-   "risk_score": 4.0,
+   "last_reported": "2026-12-04T20:09:02Z",
+   "outlets": 11,
+   "countries": 8,
+   "risk_score": 4.4,
    "risk_band": "elevated",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -4703,13 +4815,13 @@
    "title": "John Wayne Airport Name Will Remain On Federal Aviation Charts, Transportation Secretary Sean Duffy Says",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-02T17:00:53Z",
-   "last_reported": "2026-12-04T18:34:13Z",
-   "outlets": 4,
+   "last_reported": "2026-12-04T20:00:56Z",
+   "outlets": 5,
    "countries": 2,
-   "risk_score": 2.3,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 68,
-   "status": "fading"
+   "confidence_pct": 73,
+   "status": "peaking"
   },
   {
    "id": 370193,
@@ -8063,12 +8175,12 @@
    "title": "Outgoing ECB head Christine Lagarde named World Economic Forum chief",
    "section": "Économie et marchés",
    "first_reported": "2026-12-01T11:01:43Z",
-   "last_reported": "2026-12-04T19:22:23Z",
-   "outlets": 10,
-   "countries": 8,
+   "last_reported": "2026-12-04T20:03:00Z",
+   "outlets": 11,
+   "countries": 9,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "spreading"
   },
   {
@@ -9806,6 +9918,20 @@
    "risk_band": "none detected",
    "confidence_pct": 63,
    "status": "fading"
+  },
+  {
+   "id": 384322,
+   "url": "https://athenaglauxintelligence.news/fr/event/384322.html",
+   "title": "Embattled Nvidia boss whose firm has key role in UK’s AI plans ‘lied to public’",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-11-30T17:00:54Z",
+   "last_reported": "2026-12-04T12:30:46Z",
+   "outlets": 8,
+   "countries": 4,
+   "risk_score": 3.7,
+   "risk_band": "moderate",
+   "confidence_pct": 81,
+   "status": "spreading"
   },
   {
    "id": 355862,
@@ -15643,34 +15769,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 52,
-   "status": "fading"
-  },
-  {
-   "id": 336034,
-   "url": "https://athenaglauxintelligence.news/fr/event/336034.html",
-   "title": "Meloni is furious that Zelensky didn’t warn her before Ukraine’s strike on Russian ships in Libya",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-27T20:17:03Z",
-   "last_reported": "2026-11-29T07:36:55Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 4.3,
-   "risk_band": "elevated",
-   "confidence_pct": 91,
-   "status": "fading"
-  },
-  {
-   "id": 336482,
-   "url": "https://athenaglauxintelligence.news/fr/event/336482.html",
-   "title": "Low turnout mars INEC mock accreditation in Kogi, Anambra, Jigawa",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-27T20:12:51Z",
-   "last_reported": "2026-11-29T11:53:01Z",
-   "outlets": 5,
-   "countries": 1,
-   "risk_score": 0.6,
-   "risk_band": "low",
-   "confidence_pct": 68,
    "status": "fading"
   }
  ]
