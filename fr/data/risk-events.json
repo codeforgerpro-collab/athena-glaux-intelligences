@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-04T22:13:18Z",
+ "generated": "2026-12-04T22:43:44Z",
  "window_days": 7,
  "language": "fr",
- "count": 1158,
+ "count": 1157,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -55,12 +55,12 @@
    "title": "2027: Obasanjo has one vote, can’t sway Nigerians for Obi — Wike",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T18:23:05Z",
-   "last_reported": "2026-12-04T21:44:50Z",
+   "last_reported": "2026-12-04T22:20:53Z",
    "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 64,
+   "confidence_pct": 65,
    "status": "spreading"
   },
   {
@@ -332,16 +332,16 @@
   {
    "id": 388110,
    "url": "https://athenaglauxintelligence.news/fr/event/388110.html",
-   "title": "Iran, Iraq presidents declare to counter foreign interference",
-   "section": "Technologie et cyber",
+   "title": "Iraq rejects use of its territory, airspace for attacks on other countries: President",
+   "section": "Géopolitique",
    "first_reported": "2026-12-04T14:34:42Z",
-   "last_reported": "2026-12-04T21:10:57Z",
-   "outlets": 3,
+   "last_reported": "2026-12-04T22:35:16Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "emerging"
+   "risk_score": 3.1,
+   "risk_band": "moderate",
+   "confidence_pct": 71,
+   "status": "peaking"
   },
   {
    "id": 388020,
@@ -391,12 +391,12 @@
    "title": "TSMC to accelerate US factory expansion at $265bn Arizona site",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-04T14:02:43Z",
-   "last_reported": "2026-12-04T22:07:35Z",
-   "outlets": 4,
+   "last_reported": "2026-12-04T22:16:06Z",
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 69,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 68,
    "status": "peaking"
   },
   {
@@ -504,12 +504,12 @@
    "section": "Accidents et urgences",
    "first_reported": "2026-12-04T13:21:48Z",
    "last_reported": "2026-12-04T18:47:22Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 5.5,
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "fading"
+   "confidence_pct": 87,
+   "status": "emerging"
   },
   {
    "id": 387770,
@@ -587,13 +587,13 @@
    "title": "Tech giants agree on 10 principles for responsible AI development after meeting with King Charles",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-04T12:36:37Z",
-   "last_reported": "2026-12-04T17:27:36Z",
-   "outlets": 13,
-   "countries": 9,
-   "risk_score": 2.2,
-   "risk_band": "moderate",
+   "last_reported": "2026-12-04T22:26:51Z",
+   "outlets": 14,
+   "countries": 10,
+   "risk_score": 1.9,
+   "risk_band": "low",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 386743,
@@ -640,15 +640,15 @@
   {
    "id": 386451,
    "url": "https://athenaglauxintelligence.news/fr/event/386451.html",
-   "title": "Kyiv will not be broken by Russia's winter assault, mayor says",
+   "title": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T11:58:38Z",
-   "last_reported": "2026-12-04T19:59:41Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 5.7,
+   "last_reported": "2026-12-04T22:17:00Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 71,
+   "confidence_pct": 76,
    "status": "spreading"
   },
   {
@@ -658,12 +658,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-04T11:50:04Z",
    "last_reported": "2026-12-04T18:00:00Z",
-   "outlets": 4,
-   "countries": 4,
+   "outlets": 5,
+   "countries": 5,
    "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 73,
-   "status": "peaking"
+   "confidence_pct": 77,
+   "status": "emerging"
   },
   {
    "id": 386335,
@@ -1553,9 +1553,9 @@
    "title": "5 Killed In Incident At Russia's Nuclear Research Center In Sarov",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-04T05:27:07Z",
-   "last_reported": "2026-12-04T22:05:58Z",
-   "outlets": 71,
-   "countries": 33,
+   "last_reported": "2026-12-04T22:17:28Z",
+   "outlets": 72,
+   "countries": 34,
    "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 90,
@@ -1783,6 +1783,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 58,
+   "status": "fading"
+  },
+  {
+   "id": 381994,
+   "url": "https://athenaglauxintelligence.news/fr/event/381994.html",
+   "title": "Dumbphones offer Gen Z solution to ‘AI fatigue’",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-04T03:01:00Z",
+   "last_reported": "2026-12-04T16:35:38Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 76,
    "status": "fading"
   },
   {
@@ -2628,16 +2642,16 @@
   {
    "id": 379104,
    "url": "https://athenaglauxintelligence.news/fr/event/379104.html",
-   "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
-   "section": "Entreprises",
+   "title": "Head of Canadian human rights museum resigns after pressure from pro-Israel groups",
+   "section": "Géopolitique",
    "first_reported": "2026-12-03T16:34:02Z",
-   "last_reported": "2026-12-04T21:02:07Z",
+   "last_reported": "2026-12-04T22:13:22Z",
    "outlets": 11,
    "countries": 7,
-   "risk_score": 2.5,
+   "risk_score": 2.7,
    "risk_band": "moderate",
    "confidence_pct": 85,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 380537,
@@ -3197,6 +3211,20 @@
    "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 64,
+   "status": "fading"
+  },
+  {
+   "id": 378504,
+   "url": "https://athenaglauxintelligence.news/fr/event/378504.html",
+   "title": "Switzerland: Pressure on Foreign Minister Cassis over Nagorno Karabakh peace mandate at OSCE summit",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-03T12:10:00Z",
+   "last_reported": "2026-12-04T20:58:46Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.6,
+   "risk_band": "moderate",
+   "confidence_pct": 65,
    "status": "fading"
   },
   {
@@ -15903,13 +15931,13 @@
    "title": "ECO summit: PM Shehbaz invites US, Iran to Islamabad for de-escalation talks",
    "section": "Géopolitique",
    "first_reported": "2026-11-28T05:14:10Z",
-   "last_reported": "2026-12-04T18:58:31Z",
-   "outlets": 19,
-   "countries": 10,
-   "risk_score": 3.2,
+   "last_reported": "2026-12-04T21:37:24Z",
+   "outlets": 20,
+   "countries": 11,
+   "risk_score": 3.1,
    "risk_band": "moderate",
    "confidence_pct": 89,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 340314,
@@ -16175,48 +16203,6 @@
    "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "fading"
-  },
-  {
-   "id": 341870,
-   "url": "https://athenaglauxintelligence.news/fr/event/341870.html",
-   "title": "Iran says it shot down 'enemy reconnaissance drone' over Strait of Hormuz",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-27T22:42:01Z",
-   "last_reported": "2026-11-28T23:03:47Z",
-   "outlets": 8,
-   "countries": 5,
-   "risk_score": 4.1,
-   "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "fading"
-  },
-  {
-   "id": 336713,
-   "url": "https://athenaglauxintelligence.news/fr/event/336713.html",
-   "title": "AI data centers in space: Millions of satellites and so many unknowns",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-11-27T22:16:56Z",
-   "last_reported": "2026-11-28T12:09:00Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 76,
-   "status": "fading"
-  },
-  {
-   "id": 335786,
-   "url": "https://athenaglauxintelligence.news/fr/event/335786.html",
-   "title": "RAF ‘sorry’ after military jets flown low above Lockerbie",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-27T22:13:39Z",
-   "last_reported": "2026-11-28T16:20:31Z",
-   "outlets": 5,
-   "countries": 1,
-   "risk_score": 1.2,
-   "risk_band": "low",
-   "confidence_pct": 64,
    "status": "fading"
   }
  ]
