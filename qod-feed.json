@@ -1,0 +1,208 @@
+{
+ "generated": "2026-12-04T19:01Z",
+ "source": "https://athenaglauxintelligence.news/questions-of-the-day.html",
+ "note": "Public view: questions, allowed answers, settlement source and date. No forecasts - those are on Omphalos.",
+ "summary": {
+  "running": 5,
+  "resolved": 0,
+  "scored": 0,
+  "hits": 0,
+  "ratio": null,
+  "min_resolved": 5,
+  "chance": null,
+  "range": null,
+  "early": false,
+  "next_days": 5
+ },
+ "questions": [
+  {
+   "id": "QD-2026-001",
+   "area": {
+    "en": "Central banks, oil and prices",
+    "el": "Κεντρικές τράπεζες, πετρέλαιο και τιμές",
+    "fr": "Banques centrales, pétrole et prix"
+   },
+   "question": {
+    "en": "At the FOMC meeting scheduled to conclude on 9 December 2026, will the Federal Open Market Committee raise, hold or cut the target range for the federal funds rate, as stated in the FOMC statement released that day? (Raise = the range's upper bound is above its pre-meeting level; Cut = below it; Hold = unchanged.)",
+    "el": "Στη συνεδρίαση της FOMC που ολοκληρώνεται στις 9 Δεκεμβρίου 2026, θα αυξήσει, θα διατηρήσει ή θα μειώσει η Επιτροπή Ανοικτής Αγοράς της Fed το εύρος-στόχο του επιτοκίου ομοσπονδιακών κεφαλαίων, όπως αναφέρεται στην ανακοίνωση της FOMC της ίδιας ημέρας; (Αύξηση = το άνω όριο του εύρους είναι υψηλότερο από πριν· Μείωση = χαμηλότερο· Διατήρηση = αμετάβλητο.)",
+    "fr": "À la réunion du FOMC qui doit se conclure le 9 décembre 2026, le Comité fédéral de l'open market relèvera-t-il, maintiendra-t-il ou abaissera-t-il la fourchette cible du taux des fonds fédéraux, selon le communiqué du FOMC publié ce jour-là ? (Hausse = borne supérieure au-dessus de son niveau d'avant la réunion ; Baisse = en dessous ; Maintien = inchangée.)"
+   },
+   "answers": [
+    "Raise",
+    "Hold",
+    "Cut",
+    "Other"
+   ],
+   "type": "multi",
+   "stakes": "medium",
+   "set_on": "2026-12-04",
+   "status": "open",
+   "grade": "after_repair",
+   "sealed_at": "2026-12-04T17:41Z",
+   "fingerprint": "f92dc8881d212f1056a993eec088a9134cc903e7014c3a1d1749ecc308d692fb",
+   "revisions": 0,
+   "revised_at": null,
+   "anchored": false,
+   "anchor_height": null,
+   "anchor_time": null,
+   "proof": "QD-2026-001.f92dc8881d21.txt.ots",
+   "source": {
+    "en": "FOMC statement, Federal Reserve Board press release of 9 December 2026",
+    "el": "Ανακοίνωση της FOMC, δελτίο τύπου της Federal Reserve, 9 Δεκεμβρίου 2026",
+    "fr": "Communiqué du FOMC, Réserve fédérale, 9 décembre 2026"
+   },
+   "date": "2026-12-09",
+   "days": 5
+  },
+  {
+   "id": "QD-2026-002",
+   "area": {
+    "en": "Central banks, oil and prices",
+    "el": "Κεντρικές τράπεζες, πετρέλαιο και τιμές",
+    "fr": "Banques centrales, pétrole et prix"
+   },
+   "question": {
+    "en": "At its monetary policy meeting concluding on 17 December 2026, will the ECB Governing Council raise, hold, or cut the deposit facility rate, as stated in the ECB's monetary policy decisions press release issued that day?",
+    "el": "Στη συνεδρίαση νομισματικής πολιτικής που ολοκληρώνεται στις 17 Δεκεμβρίου 2026, θα αυξήσει, θα διατηρήσει ή θα μειώσει το Διοικητικό Συμβούλιο της ΕΚΤ το επιτόκιο της διευκόλυνσης αποδοχής καταθέσεων, όπως αναφέρεται στο δελτίο τύπου των αποφάσεων νομισματικής πολιτικής της ίδιας ημέρας;",
+    "fr": "Lors de sa réunion de politique monétaire qui se conclut le 17 décembre 2026, le Conseil des gouverneurs de la BCE relèvera-t-il, maintiendra-t-il ou abaissera-t-il le taux de la facilité de dépôt, selon le communiqué des décisions de politique monétaire publié ce jour-là ?"
+   },
+   "answers": [
+    "Raise",
+    "Hold",
+    "Cut",
+    "Other"
+   ],
+   "type": "multi",
+   "stakes": "medium",
+   "set_on": "2026-12-04",
+   "status": "open",
+   "grade": "after_repair",
+   "sealed_at": "2026-12-04T17:41Z",
+   "fingerprint": "c70539d3feedbe68dfff569cb492fde2596cf7caff08e616b49a6d0fed1fdfbd",
+   "revisions": 0,
+   "revised_at": null,
+   "anchored": false,
+   "anchor_height": null,
+   "anchor_time": null,
+   "proof": "QD-2026-002.c70539d3feed.txt.ots",
+   "source": {
+    "en": "ECB press release 'Monetary policy decisions', 17 December 2026",
+    "el": "Δελτίο τύπου της ΕΚΤ «Αποφάσεις νομισματικής πολιτικής», 17 Δεκεμβρίου 2026",
+    "fr": "Communiqué de la BCE « Décisions de politique monétaire », 17 décembre 2026"
+   },
+   "date": "2026-12-17",
+   "days": 13
+  },
+  {
+   "id": "QD-2026-003",
+   "area": {
+    "en": "The Red Sea, Yemen and Saudi Arabia",
+    "el": "Ερυθρά Θάλασσα, Υεμένη και Σαουδική Αραβία",
+    "fr": "La mer Rouge, le Yémen et l'Arabie saoudite"
+   },
+   "question": {
+    "en": "Will UKMTO report a commercial vessel struck in the Red Sea or Bab el-Mandeb between 4 and 31 December 2026?",
+    "el": "Θα αναφέρει το UKMTO εμπορικό πλοίο που επλήγη στην Ερυθρά Θάλασσα ή στο Μπαμπ ελ-Μαντέμπ μεταξύ 4 και 31 Δεκεμβρίου 2026;",
+    "fr": "L'UKMTO signalera-t-il un navire de commerce touché en mer Rouge ou dans le détroit de Bab el-Mandeb entre le 4 et le 31 décembre 2026 ?"
+   },
+   "answers": [
+    "Yes",
+    "No"
+   ],
+   "type": "binary",
+   "stakes": "medium",
+   "set_on": "2026-12-04",
+   "status": "open",
+   "grade": "as_asked",
+   "sealed_at": "2026-12-04T17:41Z",
+   "fingerprint": "97e03ae1775a7d3f5b619740c6f4e368969f818f7487ea8b7026781a33a88347",
+   "revisions": 0,
+   "revised_at": null,
+   "anchored": false,
+   "anchor_height": null,
+   "anchor_time": null,
+   "proof": "QD-2026-003.97e03ae1775a.txt.ots",
+   "source": {
+    "en": "UKMTO advisories and incident warnings",
+    "el": "Ανακοινώσεις και προειδοποιήσεις συμβάντων του UKMTO",
+    "fr": "Avis et alertes d'incident de l'UKMTO"
+   },
+   "date": "2026-12-31",
+   "days": 27
+  },
+  {
+   "id": "QD-2026-004",
+   "area": {
+    "en": "Russia and Ukraine",
+    "el": "Ρωσία και Ουκρανία",
+    "fr": "La Russie et l'Ukraine"
+   },
+   "question": {
+    "en": "Will the defence ministry, armed forces command, or government of any NATO member state publicly state that a missile or drone it attributes to Russia entered that state's national airspace, where the entry occurred between 1 and 31 December 2026 (inclusive) and the statement was published by 31 December 2026, 23:59 UTC? (Balloons and crewed aircraft do not count.)",
+    "el": "Θα δηλώσει δημόσια το υπουργείο Άμυνας, η διοίκηση των ενόπλων δυνάμεων ή η κυβέρνηση οποιουδήποτε κράτους-μέλους του ΝΑΤΟ ότι πύραυλος ή drone που αποδίδει στη Ρωσία εισήλθε στον εθνικό εναέριο χώρο του, εφόσον η είσοδος έγινε από 1 έως 31 Δεκεμβρίου 2026 και η δήλωση δημοσιεύθηκε έως τις 31 Δεκεμβρίου 2026, 23:59 UTC; (Δεν μετρούν αερόστατα και επανδρωμένα αεροσκάφη.)",
+    "fr": "Le ministère de la Défense, le commandement des forces armées ou le gouvernement d'un État membre de l'OTAN déclarera-t-il publiquement qu'un missile ou un drone qu'il attribue à la Russie est entré dans son espace aérien national, l'entrée ayant eu lieu entre le 1er et le 31 décembre 2026 inclus et la déclaration étant publiée au plus tard le 31 décembre 2026 à 23 h 59 UTC ? (Les ballons et les aéronefs avec équipage ne comptent pas.)"
+   },
+   "answers": [
+    "Yes",
+    "No"
+   ],
+   "type": "binary",
+   "stakes": "medium",
+   "set_on": "2026-12-04",
+   "status": "open",
+   "grade": "after_repair",
+   "sealed_at": "2026-12-04T17:41Z",
+   "fingerprint": "8b5a2131a58ee2dec44e2141360dca935c686e009d8f937062242477cfb34dfb",
+   "revisions": 0,
+   "revised_at": null,
+   "anchored": false,
+   "anchor_height": null,
+   "anchor_time": null,
+   "proof": "QD-2026-004.8b5a2131a58e.txt.ots",
+   "source": {
+    "en": "Official statements of NATO member defence ministries, armed forces commands or governments",
+    "el": "Επίσημες δηλώσεις υπουργείων Άμυνας, διοικήσεων ενόπλων δυνάμεων ή κυβερνήσεων κρατών-μελών του ΝΑΤΟ",
+    "fr": "Déclarations officielles des ministères de la Défense, commandements ou gouvernements des États membres de l'OTAN"
+   },
+   "date": "2026-12-31",
+   "days": 27
+  },
+  {
+   "id": "QD-2026-005",
+   "area": {
+    "en": "Central banks, oil and prices",
+    "el": "Κεντρικές τράπεζες, πετρέλαιο και τιμές",
+    "fr": "Banques centrales, pétrole et prix"
+   },
+   "question": {
+    "en": "Will the euro-area annual HICP inflation rate (all items, headline) for December 2026, as first published in Eurostat's flash estimate, be strictly greater than 2.5%? If no flash estimate for December 2026 is published by 31 January 2027, the question resolves on the first Eurostat publication of the December 2026 annual rate.",
+    "el": "Θα είναι ο ετήσιος πληθωρισμός ΕνΔΤΚ της ευρωζώνης (σύνολο, γενικός δείκτης) για τον Δεκέμβριο 2026, όπως θα δημοσιευθεί πρώτα στην προκαταρκτική εκτίμηση της Eurostat, αυστηρά μεγαλύτερος από 2,5%; Αν δεν δημοσιευθεί προκαταρκτική εκτίμηση έως τις 31 Ιανουαρίου 2027, η ερώτηση κρίνεται με την πρώτη δημοσίευση της Eurostat για τον ετήσιο ρυθμό του Δεκεμβρίου 2026.",
+    "fr": "Le taux d'inflation annuel IPCH de la zone euro (ensemble, indice global) pour décembre 2026, tel que publié en premier dans l'estimation rapide d'Eurostat, sera-t-il strictement supérieur à 2,5 % ? Si aucune estimation rapide n'est publiée d'ici le 31 janvier 2027, la question est tranchée par la première publication d'Eurostat du taux annuel de décembre 2026."
+   },
+   "answers": [
+    "Yes",
+    "No"
+   ],
+   "type": "binary",
+   "stakes": "medium",
+   "set_on": "2026-12-04",
+   "status": "open",
+   "grade": "after_repair",
+   "sealed_at": "2026-12-04T17:41Z",
+   "fingerprint": "264a31d3aaaff6e28cec57d4019fa7ab31df626804b84b8e5b1cebdb68f1ce70",
+   "revisions": 0,
+   "revised_at": null,
+   "anchored": false,
+   "anchor_height": null,
+   "anchor_time": null,
+   "proof": "QD-2026-005.264a31d3aaaf.txt.ots",
+   "source": {
+    "en": "Eurostat, euro-area flash estimate of HICP inflation for December 2026 (due 6 January 2027)",
+    "el": "Eurostat, προκαταρκτική εκτίμηση πληθωρισμού ΕνΔΤΚ της ευρωζώνης για τον Δεκέμβριο 2026 (6 Ιανουαρίου 2027)",
+    "fr": "Eurostat, estimation rapide de l'inflation IPCH de la zone euro pour décembre 2026 (6 janvier 2027)"
+   },
+   "date": "2027-01-06",
+   "days": 33
+  }
+ ]
+}
