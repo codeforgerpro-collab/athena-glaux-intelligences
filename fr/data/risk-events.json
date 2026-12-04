@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-04T02:13:56Z",
+ "generated": "2026-12-04T02:52:05Z",
  "window_days": 7,
  "language": "fr",
- "count": 969,
+ "count": 974,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -218,18 +218,32 @@
    "status": "fading"
   },
   {
+   "id": 376421,
+   "url": "https://athenaglauxintelligence.news/fr/event/376421.html",
+   "title": "Saudi Arabia to issue world’s first purple gold coin, commemorative 300-riyal banknote",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-03T11:38:46Z",
+   "last_reported": "2026-12-03T15:45:03Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 64,
+   "status": "fading"
+  },
+  {
    "id": 377068,
    "url": "https://athenaglauxintelligence.news/fr/event/377068.html",
    "title": "Le Pen vows to revoke France’s recognition of Palestine if elected",
    "section": "Géopolitique",
    "first_reported": "2026-12-03T11:18:22Z",
    "last_reported": "2026-12-03T19:39:28Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 2.7,
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 86,
-   "status": "emerging"
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 376601,
@@ -321,13 +335,13 @@
    "title": "Israeli opposition party at odds over plan to oust Benjamin Netanyahu",
    "section": "Géopolitique",
    "first_reported": "2026-12-03T09:54:56Z",
-   "last_reported": "2026-12-03T13:16:44Z",
-   "outlets": 4,
+   "last_reported": "2026-12-03T21:02:45Z",
+   "outlets": 5,
    "countries": 4,
-   "risk_score": 1.9,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 76,
-   "status": "emerging"
+   "confidence_pct": 78,
+   "status": "fading"
   },
   {
    "id": 379149,
@@ -341,6 +355,20 @@
    "risk_score": 1.0,
    "risk_band": "low",
    "confidence_pct": 72,
+   "status": "fading"
+  },
+  {
+   "id": 379138,
+   "url": "https://athenaglauxintelligence.news/fr/event/379138.html",
+   "title": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-03T09:45:40Z",
+   "last_reported": "2026-12-04T01:52:34Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -377,12 +405,12 @@
    "title": "New plan centres persons with disabilities at heart of aid response",
    "section": "Économie et marchés",
    "first_reported": "2026-12-03T08:49:49Z",
-   "last_reported": "2026-12-03T12:44:00Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.1,
+   "last_reported": "2026-12-03T13:43:46Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 62,
+   "confidence_pct": 71,
    "status": "fading"
   },
   {
@@ -750,6 +778,20 @@
    "status": "fading"
   },
   {
+   "id": 374091,
+   "url": "https://athenaglauxintelligence.news/fr/event/374091.html",
+   "title": "Shipwreck provides unexpected windfall for crisis-hit Cubans",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-03T04:00:00Z",
+   "last_reported": "2026-12-04T00:00:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.3,
+   "risk_band": "moderate",
+   "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
    "id": 374636,
    "url": "https://athenaglauxintelligence.news/fr/event/374636.html",
    "title": "US to cut Pakistan's UBL off from dollar system over $775 million Iran-linked transactions; shares crash 10%",
@@ -822,12 +864,12 @@
   {
    "id": 373334,
    "url": "https://athenaglauxintelligence.news/fr/event/373334.html",
-   "title": "Nepal declares nearly 4,000 missing in August floods dead, clearing way for death certificates",
+   "title": "Nepal declares nearly 4,000 missing flood victims dead as survivors face bitter Himalayan winter",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-03T02:03:57Z",
-   "last_reported": "2026-12-03T21:27:44Z",
-   "outlets": 23,
-   "countries": 19,
+   "last_reported": "2026-12-04T00:00:00Z",
+   "outlets": 24,
+   "countries": 20,
    "risk_score": 6.4,
    "risk_band": "high",
    "confidence_pct": 93,
@@ -896,12 +938,12 @@
    "section": "Accidents et urgences",
    "first_reported": "2026-12-03T00:01:44Z",
    "last_reported": "2026-12-03T21:15:32Z",
-   "outlets": 10,
-   "countries": 6,
-   "risk_score": 6.0,
+   "outlets": 11,
+   "countries": 7,
+   "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 376968,
@@ -980,11 +1022,11 @@
    "section": "Économie et marchés",
    "first_reported": "2026-12-02T22:48:25Z",
    "last_reported": "2026-12-03T19:07:34Z",
-   "outlets": 3,
+   "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 54,
+   "confidence_pct": 60,
    "status": "fading"
   },
   {
@@ -1315,8 +1357,8 @@
    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
    "section": "Géopolitique",
    "first_reported": "2026-12-02T17:09:20Z",
-   "last_reported": "2026-12-03T15:39:33Z",
-   "outlets": 13,
+   "last_reported": "2026-12-04T00:59:57Z",
+   "outlets": 14,
    "countries": 5,
    "risk_score": 1.6,
    "risk_band": "low",
@@ -1567,12 +1609,12 @@
    "title": "World's largest wildlife crossing opens in California",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-02T14:29:31Z",
-   "last_reported": "2026-12-03T10:40:02Z",
-   "outlets": 3,
-   "countries": 2,
+   "last_reported": "2026-12-04T00:00:00Z",
+   "outlets": 4,
+   "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 63,
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -1828,6 +1870,20 @@
    "status": "fading"
   },
   {
+   "id": 367975,
+   "url": "https://athenaglauxintelligence.news/fr/event/367975.html",
+   "title": "Amazon to buy 120 Blue Origin rocket launches for upgraded internet satellites",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-02T12:51:35Z",
+   "last_reported": "2026-12-03T20:55:47Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 73,
+   "status": "fading"
+  },
+  {
    "id": 369160,
    "url": "https://athenaglauxintelligence.news/fr/event/369160.html",
    "title": "Customer complaints at offices of RBI Ombudsman rise 24% to 3.68 lakh during FY26",
@@ -2057,12 +2113,12 @@
    "title": "Open second bank account in case of cyber shutdown, Britons told",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-02T10:56:34Z",
-   "last_reported": "2026-12-02T23:23:00Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 5.3,
+   "last_reported": "2026-12-03T19:54:44Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 79,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -3057,6 +3113,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 73,
+   "status": "fading"
+  },
+  {
+   "id": 379590,
+   "url": "https://athenaglauxintelligence.news/fr/event/379590.html",
+   "title": "Electric cars hit record 38% of German auto sales",
+   "section": "Entreprises",
+   "first_reported": "2026-12-01T21:50:25Z",
+   "last_reported": "2026-12-03T15:37:52Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 75,
    "status": "fading"
   },
   {
@@ -5431,12 +5501,12 @@
    "title": "US appeals court clears the way for Nidal Hasan’s execution",
    "section": "Accidents et urgences",
    "first_reported": "2026-11-30T22:53:34Z",
-   "last_reported": "2026-12-03T05:42:00Z",
-   "outlets": 8,
+   "last_reported": "2026-12-03T10:36:58Z",
+   "outlets": 9,
    "countries": 7,
    "risk_score": 5.4,
    "risk_band": "elevated",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "fading"
   },
   {
@@ -5773,6 +5843,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
+   "id": 372308,
+   "url": "https://athenaglauxintelligence.news/fr/event/372308.html",
+   "title": "From ‘aam aadmi’ to gangster, industrialists, turncoats: AAP’s changing face in Punjab",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-11-30T18:43:52Z",
+   "last_reported": "2026-12-03T16:20:00Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 3.4,
+   "risk_band": "moderate",
+   "confidence_pct": 64,
    "status": "fading"
   },
   {
@@ -7825,12 +7909,12 @@
    "title": "Scottish Budget live: Jenny Gilruth sets out tax and spending plans",
    "section": "Économie et marchés",
    "first_reported": "2026-11-30T05:00:00Z",
-   "last_reported": "2026-12-03T16:00:54Z",
+   "last_reported": "2026-12-03T16:33:17Z",
    "outlets": 4,
    "countries": 1,
    "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 54,
+   "confidence_pct": 55,
    "status": "fading"
   },
   {
@@ -10510,10 +10594,10 @@
   {
    "id": 354946,
    "url": "https://athenaglauxintelligence.news/fr/event/354946.html",
-   "title": "6.8-magnitude earthquake strikes southern Mexico",
+   "title": "Magnitude 5.5 earthquake strikes central Türkiye",
    "section": "Énergie et environnement",
    "first_reported": "2026-11-28T17:14:12Z",
-   "last_reported": "2026-12-03T19:39:28Z",
+   "last_reported": "2026-12-03T22:25:00Z",
    "outlets": 43,
    "countries": 24,
    "risk_score": 5.8,
@@ -10892,7 +10976,7 @@
    "section": "Géopolitique",
    "first_reported": "2026-11-28T12:00:00Z",
    "last_reported": "2026-12-03T17:16:01Z",
-   "outlets": 20,
+   "outlets": 21,
    "countries": 14,
    "risk_score": 4.4,
    "risk_band": "elevated",
@@ -13558,20 +13642,6 @@
    "risk_band": "moderate",
    "confidence_pct": 54,
    "status": "fading"
-  },
-  {
-   "id": 330187,
-   "url": "https://athenaglauxintelligence.news/fr/event/330187.html",
-   "title": "Trump unilaterally changes joint statement with NATO chief, adding warning for Ukraine not to escalate war, Politico reports",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-27T02:40:44Z",
-   "last_reported": "2026-11-27T10:18:49Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 7.1,
-   "risk_band": "high",
-   "confidence_pct": 76,
-   "status": "emerging"
   }
  ]
 }
