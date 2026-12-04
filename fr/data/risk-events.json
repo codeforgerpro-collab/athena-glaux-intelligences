@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-04T22:43:44Z",
+ "generated": "2026-12-04T23:06:47Z",
  "window_days": 7,
  "language": "fr",
- "count": 1157,
+ "count": 1159,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -391,13 +391,13 @@
    "title": "TSMC to accelerate US factory expansion at $265bn Arizona site",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-04T14:02:43Z",
-   "last_reported": "2026-12-04T22:16:06Z",
-   "outlets": 5,
+   "last_reported": "2026-12-04T22:57:28Z",
+   "outlets": 6,
    "countries": 3,
    "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 68,
-   "status": "peaking"
+   "confidence_pct": 72,
+   "status": "spreading"
   },
   {
    "id": 389128,
@@ -559,13 +559,13 @@
    "title": "Lebanese army chief meets Hezbollah lawmaker as protests enter 4th day",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T12:49:00Z",
-   "last_reported": "2026-12-04T21:26:26Z",
-   "outlets": 3,
+   "last_reported": "2026-12-04T22:00:29Z",
+   "outlets": 4,
    "countries": 2,
-   "risk_score": 4.3,
+   "risk_score": 4.4,
    "risk_band": "elevated",
-   "confidence_pct": 68,
-   "status": "peaking"
+   "confidence_pct": 73,
+   "status": "spreading"
   },
   {
    "id": 387115,
@@ -643,13 +643,13 @@
    "title": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T11:58:38Z",
-   "last_reported": "2026-12-04T22:17:00Z",
+   "last_reported": "2026-12-04T22:57:00Z",
    "outlets": 5,
    "countries": 4,
-   "risk_score": 5.8,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 76,
-   "status": "spreading"
+   "confidence_pct": 77,
+   "status": "fading"
   },
   {
    "id": 386412,
@@ -2094,6 +2094,20 @@
    "status": "fading"
   },
   {
+   "id": 380752,
+   "url": "https://athenaglauxintelligence.news/fr/event/380752.html",
+   "title": "Meta’s Muse Charm is so popular, it’s reportedly reviving the company’s smartphone and smartwatch plans",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-03T21:49:36Z",
+   "last_reported": "2026-12-04T22:51:33Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 63,
+   "status": "fading"
+  },
+  {
    "id": 379793,
    "url": "https://athenaglauxintelligence.news/fr/event/379793.html",
    "title": "Elon Musk says 'we’ll see' about the Cybertruck’s future as Tesla shareholders push to save it",
@@ -2262,6 +2276,20 @@
    "status": "fading"
   },
   {
+   "id": 378832,
+   "url": "https://athenaglauxintelligence.news/fr/event/378832.html",
+   "title": "TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-03T18:53:00Z",
+   "last_reported": "2026-12-04T22:43:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
+   "status": "peaking"
+  },
+  {
    "id": 381018,
    "url": "https://athenaglauxintelligence.news/fr/event/381018.html",
    "title": "PSNI officer target of explosive device sent to Derry home",
@@ -2334,16 +2362,16 @@
   {
    "id": 379286,
    "url": "https://athenaglauxintelligence.news/fr/event/379286.html",
-   "title": "Vučić’s party to boycott Serbia’s presidential election",
+   "title": "Serbia’s former ruling party to skip presidential vote",
    "section": "Géopolitique",
    "first_reported": "2026-12-03T18:27:17Z",
-   "last_reported": "2026-12-04T19:58:53Z",
+   "last_reported": "2026-12-04T22:56:31Z",
    "outlets": 6,
    "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 85,
-   "status": "fading"
+   "confidence_pct": 83,
+   "status": "peaking"
   },
   {
    "id": 379243,
@@ -3309,6 +3337,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 65,
+   "status": "fading"
+  },
+  {
+   "id": 376481,
+   "url": "https://athenaglauxintelligence.news/fr/event/376481.html",
+   "title": "OpenAI, Microsoft, Apple tell firms nextgen security upgrade cannot wait",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-03T11:37:32Z",
+   "last_reported": "2026-12-04T22:52:51Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 64,
    "status": "fading"
   },
   {
@@ -5039,13 +5081,13 @@
    "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
    "section": "Économie et marchés",
    "first_reported": "2026-12-02T19:54:42Z",
-   "last_reported": "2026-12-04T12:29:43Z",
+   "last_reported": "2026-12-04T22:46:06Z",
    "outlets": 4,
    "countries": 2,
-   "risk_score": 2.6,
+   "risk_score": 2.2,
    "risk_band": "moderate",
    "confidence_pct": 72,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 371391,
@@ -16189,20 +16231,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
-   "id": 336579,
-   "url": "https://athenaglauxintelligence.news/fr/event/336579.html",
-   "title": "UN chief condemns Israeli killing of two Doctors Without Borders staff",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-27T22:48:15Z",
-   "last_reported": "2026-11-29T12:00:00Z",
-   "outlets": 46,
-   "countries": 27,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
-   "confidence_pct": 91,
    "status": "fading"
   }
  ]
