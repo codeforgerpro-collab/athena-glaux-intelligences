@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-04T04:11:04Z",
+ "generated": "2026-12-04T04:50:23Z",
  "window_days": 7,
  "language": "fr",
- "count": 973,
+ "count": 972,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -20,6 +20,20 @@
    "risk_band": "none detected",
    "confidence_pct": 71,
    "status": "emerging"
+  },
+  {
+   "id": 379286,
+   "url": "https://athenaglauxintelligence.news/fr/event/379286.html",
+   "title": "Serbia’s SNS to boycott Dec. 27 presidential election after Vucic’s call",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-03T18:27:17Z",
+   "last_reported": "2026-12-03T21:30:36Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 70,
+   "status": "fading"
   },
   {
    "id": 379243,
@@ -134,18 +148,18 @@
    "status": "fading"
   },
   {
-   "id": 378199,
-   "url": "https://athenaglauxintelligence.news/fr/event/378199.html",
-   "title": "Trump peacekeepers could be deployed to Gaza in next 60 days",
+   "id": 378159,
+   "url": "https://athenaglauxintelligence.news/fr/event/378159.html",
+   "title": "Uhuru joins Mahama, Obasanjo at high-level African leaders’ meeting in Ghana",
    "section": "Géopolitique",
-   "first_reported": "2026-12-03T14:25:53Z",
-   "last_reported": "2026-12-03T17:38:09Z",
+   "first_reported": "2026-12-03T12:58:52Z",
+   "last_reported": "2026-12-03T17:07:10Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 73,
-   "status": "emerging"
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 61,
+   "status": "fading"
   },
   {
    "id": 377392,
@@ -158,6 +172,20 @@
    "countries": 2,
    "risk_score": 2.0,
    "risk_band": "low",
+   "confidence_pct": 66,
+   "status": "fading"
+  },
+  {
+   "id": 376093,
+   "url": "https://athenaglauxintelligence.news/fr/event/376093.html",
+   "title": "Bulgaria Pledges to Take In 10 Asylum Seekers Under EU Solidarity Scheme in 2027",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-03T12:23:25Z",
+   "last_reported": "2026-12-03T17:04:47Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
    "confidence_pct": 66,
    "status": "fading"
   },
@@ -181,12 +209,12 @@
    "title": "NIS files for new license from OFAC",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-03T12:19:34Z",
-   "last_reported": "2026-12-03T16:01:48Z",
+   "last_reported": "2026-12-03T20:47:33Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 65,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 64,
    "status": "fading"
   },
   {
@@ -257,6 +285,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 64,
+   "status": "fading"
+  },
+  {
+   "id": 376898,
+   "url": "https://athenaglauxintelligence.news/fr/event/376898.html",
+   "title": "Gaza's embattled population struck by rains, winds",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-03T11:26:12Z",
+   "last_reported": "2026-12-03T17:06:00Z",
+   "outlets": 3,
+   "countries": 4,
+   "risk_score": 4.8,
+   "risk_band": "elevated",
+   "confidence_pct": 74,
    "status": "fading"
   },
   {
@@ -363,12 +405,12 @@
    "title": "Israeli opposition party at odds over plan to oust Benjamin Netanyahu",
    "section": "Géopolitique",
    "first_reported": "2026-12-03T09:54:56Z",
-   "last_reported": "2026-12-03T21:02:45Z",
-   "outlets": 5,
-   "countries": 4,
+   "last_reported": "2026-12-04T01:00:00Z",
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 78,
+   "confidence_pct": 83,
    "status": "fading"
   },
   {
@@ -442,31 +484,45 @@
    "status": "fading"
   },
   {
+   "id": 379314,
+   "url": "https://athenaglauxintelligence.news/fr/event/379314.html",
+   "title": "Russian Strikes Hit 2 Shopping Centers in Kyiv in a Day",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-03T08:39:00Z",
+   "last_reported": "2026-12-03T20:56:47Z",
+   "outlets": 6,
+   "countries": 2,
+   "risk_score": 4.8,
+   "risk_band": "elevated",
+   "confidence_pct": 83,
+   "status": "fading"
+  },
+  {
    "id": 376584,
    "url": "https://athenaglauxintelligence.news/fr/event/376584.html",
    "title": "From Hormuz to Huang, the most mispronounced words of a difficult year",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-03T08:30:00Z",
-   "last_reported": "2026-12-03T14:55:14Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-12-04T02:44:21Z",
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "emerging"
+   "confidence_pct": 74,
+   "status": "fading"
   },
   {
    "id": 375663,
    "url": "https://athenaglauxintelligence.news/fr/event/375663.html",
-   "title": "Armenia to take over Türkiye, Iran border security from Russia",
+   "title": "ARMENIA SETS DEADLINE FOR RUSSIAN BORDER GUARDS TO LEAVE",
    "section": "Géopolitique",
    "first_reported": "2026-12-03T08:30:00Z",
    "last_reported": "2026-12-03T15:37:25Z",
-   "outlets": 5,
+   "outlets": 6,
    "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 77,
+   "confidence_pct": 81,
    "status": "fading"
   },
   {
@@ -602,11 +658,11 @@
    "section": "Entreprises",
    "first_reported": "2026-12-03T06:27:07Z",
    "last_reported": "2026-12-04T03:02:09Z",
-   "outlets": 3,
+   "outlets": 4,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 61,
+   "confidence_pct": 66,
    "status": "fading"
   },
   {
@@ -1072,6 +1128,20 @@
    "status": "fading"
   },
   {
+   "id": 376307,
+   "url": "https://athenaglauxintelligence.news/fr/event/376307.html",
+   "title": "Chevron to Step Up Overseas Oil and Gas Spending in 2027",
+   "section": "Entreprises",
+   "first_reported": "2026-12-02T23:05:45Z",
+   "last_reported": "2026-12-03T16:29:50Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 60,
+   "status": "fading"
+  },
+  {
    "id": 373988,
    "url": "https://athenaglauxintelligence.news/fr/event/373988.html",
    "title": "Six things to watch for in today's Scottish Budget",
@@ -1162,11 +1232,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-02T21:05:53Z",
    "last_reported": "2026-12-03T18:44:27Z",
-   "outlets": 9,
+   "outlets": 10,
    "countries": 7,
    "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 85,
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -1324,6 +1394,20 @@
    "status": "fading"
   },
   {
+   "id": 373349,
+   "url": "https://athenaglauxintelligence.news/fr/event/373349.html",
+   "title": "Iraq’s Khor Mor gas field to restart operations after drone attack",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-02T18:08:39Z",
+   "last_reported": "2026-12-03T08:05:43Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 64,
+   "status": "fading"
+  },
+  {
    "id": 373308,
    "url": "https://athenaglauxintelligence.news/fr/event/373308.html",
    "title": "Yemen enters dangerous downward spiral: UN envoy",
@@ -1372,11 +1456,11 @@
    "section": "Énergie et environnement",
    "first_reported": "2026-12-02T17:40:04Z",
    "last_reported": "2026-12-03T20:46:30Z",
-   "outlets": 4,
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 1.5,
-   "risk_band": "low",
-   "confidence_pct": 71,
+   "risk_score": 2.7,
+   "risk_band": "moderate",
+   "confidence_pct": 76,
    "status": "fading"
   },
   {
@@ -1481,14 +1565,14 @@
    "id": 372698,
    "url": "https://athenaglauxintelligence.news/fr/event/372698.html",
    "title": "Bangladesh’s ex-PM Hasina defers planned homecoming",
-   "section": "Géopolitique",
+   "section": "Commerce et industrie",
    "first_reported": "2026-12-02T16:46:02Z",
-   "last_reported": "2026-12-03T18:32:38Z",
-   "outlets": 8,
+   "last_reported": "2026-12-04T03:57:20Z",
+   "outlets": 9,
    "countries": 5,
-   "risk_score": 2.3,
+   "risk_score": 2.8,
    "risk_band": "moderate",
-   "confidence_pct": 82,
+   "confidence_pct": 83,
    "status": "fading"
   },
   {
@@ -1777,9 +1861,9 @@
    "title": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
    "section": "Culture et personnalités",
    "first_reported": "2026-12-02T14:10:00Z",
-   "last_reported": "2026-12-03T18:33:18Z",
-   "outlets": 11,
-   "countries": 7,
+   "last_reported": "2026-12-03T22:07:59Z",
+   "outlets": 13,
+   "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 88,
@@ -1946,9 +2030,9 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-02T13:07:54Z",
    "last_reported": "2026-12-03T19:11:12Z",
-   "outlets": 28,
+   "outlets": 29,
    "countries": 20,
-   "risk_score": 6.7,
+   "risk_score": 6.6,
    "risk_band": "high",
    "confidence_pct": 93,
    "status": "fading"
@@ -2315,6 +2399,20 @@
    "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 66,
+   "status": "fading"
+  },
+  {
+   "id": 368074,
+   "url": "https://athenaglauxintelligence.news/fr/event/368074.html",
+   "title": "39 ships await passage through Istanbul's Bosphorus amid severe weather",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-02T09:32:00Z",
+   "last_reported": "2026-12-02T17:02:07Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 60,
    "status": "fading"
   },
   {
@@ -3146,7 +3244,7 @@
   {
    "id": 364700,
    "url": "https://athenaglauxintelligence.news/fr/event/364700.html",
-   "title": "Russian Attack on Kyiv Shopping Center Kills 4",
+   "title": "Russian Attack on Kyiv Shopping Center Kills 5, Injures Dozens",
    "section": "Géopolitique",
    "first_reported": "2026-12-01T23:33:39Z",
    "last_reported": "2026-12-03T16:59:00Z",
@@ -5109,13 +5207,13 @@
    "title": "RBI set for another rate hike as inflation bites",
    "section": "Économie et marchés",
    "first_reported": "2026-12-01T05:53:34Z",
-   "last_reported": "2026-12-03T04:55:41Z",
-   "outlets": 3,
+   "last_reported": "2026-12-04T03:09:18Z",
+   "outlets": 4,
    "countries": 1,
-   "risk_score": 3.1,
+   "risk_score": 3.3,
    "risk_band": "moderate",
-   "confidence_pct": 60,
-   "status": "fading"
+   "confidence_pct": 64,
+   "status": "peaking"
   },
   {
    "id": 359320,
@@ -6417,20 +6515,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 81,
-   "status": "fading"
-  },
-  {
-   "id": 354109,
-   "url": "https://athenaglauxintelligence.news/fr/event/354109.html",
-   "title": "Two Albanian men ‘sorry’ for burglary at Prince William and wife Kate’s country home",
-   "section": "Culture et personnalités",
-   "first_reported": "2026-11-30T14:37:30Z",
-   "last_reported": "2026-12-01T05:33:29Z",
-   "outlets": 9,
-   "countries": 8,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -9119,20 +9203,6 @@
    "risk_score": 3.3,
    "risk_band": "moderate",
    "confidence_pct": 83,
-   "status": "fading"
-  },
-  {
-   "id": 347182,
-   "url": "https://athenaglauxintelligence.news/fr/event/347182.html",
-   "title": "Israeli prosecutor formally seeks first death penalty against Palestinian",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-11-29T15:33:50Z",
-   "last_reported": "2026-12-03T10:50:16Z",
-   "outlets": 15,
-   "countries": 12,
-   "risk_score": 4.1,
-   "risk_band": "elevated",
-   "confidence_pct": 90,
    "status": "fading"
   },
   {
@@ -13243,7 +13313,7 @@
    "title": "Sensex today | Stock Market Live: Sensex, Nifty struggle for direction ahead of Friday’s RBI policy decision",
    "section": "Économie et marchés",
    "first_reported": "2026-11-27T08:11:03Z",
-   "last_reported": "2026-12-03T10:25:08Z",
+   "last_reported": "2026-12-04T03:47:59Z",
    "outlets": 8,
    "countries": 3,
    "risk_score": 2.6,
@@ -13543,90 +13613,6 @@
    "risk_score": 3.1,
    "risk_band": "moderate",
    "confidence_pct": 83,
-   "status": "fading"
-  },
-  {
-   "id": 339799,
-   "url": "https://athenaglauxintelligence.news/fr/event/339799.html",
-   "title": "Two days before delimitation vote, MVA splits open: NCP (SP) wants apology from Congress",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-27T04:48:59Z",
-   "last_reported": "2026-12-01T09:17:10Z",
-   "outlets": 6,
-   "countries": 1,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 331306,
-   "url": "https://athenaglauxintelligence.news/fr/event/331306.html",
-   "title": "Thousands of foreigners killed fighting for Russia in Ukraine, most from Central Asia",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-27T04:46:27Z",
-   "last_reported": "2026-11-27T14:23:39Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 4.8,
-   "risk_band": "elevated",
-   "confidence_pct": 77,
-   "status": "fading"
-  },
-  {
-   "id": 330395,
-   "url": "https://athenaglauxintelligence.news/fr/event/330395.html",
-   "title": "HSBC: Why The Market Correction Creates Opportunities For 2027",
-   "section": "Économie et marchés",
-   "first_reported": "2026-11-27T04:30:44Z",
-   "last_reported": "2026-11-28T07:10:29Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.9,
-   "risk_band": "low",
-   "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
-   "id": 330089,
-   "url": "https://athenaglauxintelligence.news/fr/event/330089.html",
-   "title": "Lyon's international future in doubt after being dropped for New Zealand series",
-   "section": "Entreprises",
-   "first_reported": "2026-11-27T04:30:00Z",
-   "last_reported": "2026-11-29T05:48:16Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 2.4,
-   "risk_band": "moderate",
-   "confidence_pct": 81,
-   "status": "fading"
-  },
-  {
-   "id": 331348,
-   "url": "https://athenaglauxintelligence.news/fr/event/331348.html",
-   "title": "UN regrets Costa Rica’s decision to deny entry to special rapporteur Francesca Albanese",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-27T04:28:49Z",
-   "last_reported": "2026-12-01T19:22:42Z",
-   "outlets": 32,
-   "countries": 20,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
-   "id": 332335,
-   "url": "https://athenaglauxintelligence.news/fr/event/332335.html",
-   "title": "Who is Raul John Aju, the Kerala teen whose selfie with Putin is going viral and runs an AI startup at 16",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-11-27T04:17:01Z",
-   "last_reported": "2026-11-28T15:11:06Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 70,
    "status": "fading"
   }
  ]
