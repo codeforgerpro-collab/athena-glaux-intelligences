@@ -1,12 +1,54 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-04T17:39:19Z",
+ "generated": "2026-12-04T18:09:26Z",
  "window_days": 7,
  "language": "fr",
- "count": 1099,
+ "count": 1104,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 389289,
+   "url": "https://athenaglauxintelligence.news/fr/event/389289.html",
+   "title": "Araghchi Insists Syria’s Debts to Iran Stand Until ‘Repaid in Full’",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-04T16:40:48Z",
+   "last_reported": "2026-12-04T17:49:33Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
+   "status": "spreading"
+  },
+  {
+   "id": 388969,
+   "url": "https://athenaglauxintelligence.news/fr/event/388969.html",
+   "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-04T15:59:16Z",
+   "last_reported": "2026-12-04T18:04:15Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 3.4,
+   "risk_band": "moderate",
+   "confidence_pct": 86,
+   "status": "spreading"
+  },
+  {
+   "id": 388681,
+   "url": "https://athenaglauxintelligence.news/fr/event/388681.html",
+   "title": "This luxury brand could be making a sudden US exit",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-04T15:31:25Z",
+   "last_reported": "2026-12-04T18:00:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 53,
+   "status": "spreading"
+  },
   {
    "id": 388619,
    "url": "https://athenaglauxintelligence.news/fr/event/388619.html",
@@ -69,8 +111,8 @@
    "title": "US economy unexpectedly loses 6,000 jobs in November as unemployment falls to 4%",
    "section": "Économie et marchés",
    "first_reported": "2026-12-04T13:37:50Z",
-   "last_reported": "2026-12-04T16:57:01Z",
-   "outlets": 13,
+   "last_reported": "2026-12-04T17:21:32Z",
+   "outlets": 14,
    "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
@@ -125,13 +167,13 @@
    "title": "Family of US journalist killed in Syria turns heat on firms investing in the country",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-04T12:58:55Z",
-   "last_reported": "2026-12-04T17:35:55Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 4.6,
+   "last_reported": "2026-12-04T17:56:28Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 82,
-   "status": "peaking"
+   "confidence_pct": 85,
+   "status": "spreading"
   },
   {
    "id": 387115,
@@ -195,9 +237,9 @@
    "title": "Israeli helicopter fires at armed men approaching southern Syria buffer zone, IDF says",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T12:05:07Z",
-   "last_reported": "2026-12-04T17:28:55Z",
-   "outlets": 12,
-   "countries": 8,
+   "last_reported": "2026-12-04T17:37:57Z",
+   "outlets": 13,
+   "countries": 9,
    "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 84,
@@ -293,12 +335,12 @@
    "title": "Iranian president says Iran is ready for dialogue with US",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T11:12:41Z",
-   "last_reported": "2026-12-04T16:26:50Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 2.3,
-   "risk_band": "moderate",
-   "confidence_pct": 85,
+   "last_reported": "2026-12-04T17:47:02Z",
+   "outlets": 9,
+   "countries": 7,
+   "risk_score": 4.7,
+   "risk_band": "elevated",
+   "confidence_pct": 83,
    "status": "spreading"
   },
   {
@@ -363,13 +405,13 @@
    "title": "World food prices extend monthly fall in November",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-04T10:12:52Z",
-   "last_reported": "2026-12-04T17:10:00Z",
-   "outlets": 6,
-   "countries": 5,
+   "last_reported": "2026-12-04T17:48:36Z",
+   "outlets": 7,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 85,
-   "status": "fading"
+   "confidence_pct": 87,
+   "status": "peaking"
   },
   {
    "id": 386508,
@@ -397,6 +439,20 @@
    "risk_score": 6.3,
    "risk_band": "high",
    "confidence_pct": 66,
+   "status": "peaking"
+  },
+  {
+   "id": 385148,
+   "url": "https://athenaglauxintelligence.news/fr/event/385148.html",
+   "title": "Gaza Winter Emergency Committee Declares Displacement Sites Disaster Zones",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-04T09:57:45Z",
+   "last_reported": "2026-12-04T17:52:47Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 4.0,
+   "risk_band": "elevated",
+   "confidence_pct": 62,
    "status": "peaking"
   },
   {
@@ -503,13 +559,13 @@
    "title": "Iran Threatens To Keep Strait of Hormuz Closed Until Seven Conditions Are Met",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-04T09:13:00Z",
-   "last_reported": "2026-12-04T12:50:23Z",
-   "outlets": 4,
+   "last_reported": "2026-12-04T17:41:28Z",
+   "outlets": 5,
    "countries": 3,
    "risk_score": 4.1,
    "risk_band": "elevated",
-   "confidence_pct": 70,
-   "status": "peaking"
+   "confidence_pct": 74,
+   "status": "emerging"
   },
   {
    "id": 384004,
@@ -559,13 +615,13 @@
    "title": "Albania signs contract to build new warship",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T08:45:20Z",
-   "last_reported": "2026-12-04T16:55:18Z",
-   "outlets": 4,
+   "last_reported": "2026-12-04T17:49:37Z",
+   "outlets": 5,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 75,
-   "status": "emerging"
+   "confidence_pct": 78,
+   "status": "peaking"
   },
   {
    "id": 383669,
@@ -727,13 +783,13 @@
    "title": "Dangote Refinery to join MSCI global standard index two weeks after listing",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-04T06:30:03Z",
-   "last_reported": "2026-12-04T15:58:57Z",
+   "last_reported": "2026-12-04T17:52:48Z",
    "outlets": 5,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 71,
-   "status": "fading"
+   "confidence_pct": 72,
+   "status": "peaking"
   },
   {
    "id": 382446,
@@ -741,12 +797,12 @@
    "title": "Trump defends Huang: 'Toughest questions that I've seen in a long time'",
    "section": "Entreprises",
    "first_reported": "2026-12-04T06:16:35Z",
-   "last_reported": "2026-12-04T16:57:02Z",
+   "last_reported": "2026-12-04T17:48:17Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 1.0,
+   "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 65,
+   "confidence_pct": 64,
    "status": "peaking"
   },
   {
@@ -853,13 +909,13 @@
    "title": "5 dead after explosion at Russian nuclear research centre",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-04T05:27:07Z",
-   "last_reported": "2026-12-04T16:45:11Z",
-   "outlets": 65,
+   "last_reported": "2026-12-04T17:59:35Z",
+   "outlets": 66,
    "countries": 30,
-   "risk_score": 7.0,
+   "risk_score": 6.3,
    "risk_band": "high",
-   "confidence_pct": 89,
-   "status": "peaking"
+   "confidence_pct": 90,
+   "status": "fading"
   },
   {
    "id": 382431,
@@ -881,13 +937,13 @@
    "title": "Ex-Trump adviser John Bolton due for sentencing in classified data case after Iran hack warning",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T05:04:25Z",
-   "last_reported": "2026-12-04T17:22:55Z",
+   "last_reported": "2026-12-04T17:40:16Z",
    "outlets": 10,
    "countries": 8,
-   "risk_score": 1.5,
-   "risk_band": "low",
+   "risk_score": 2.5,
+   "risk_band": "moderate",
    "confidence_pct": 81,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 381974,
@@ -1259,13 +1315,13 @@
    "title": "UK top diplomat slams ‘desperate’ Russia tactics over Burnham-Macron call ‘nonsense’",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T00:21:01Z",
-   "last_reported": "2026-12-04T15:10:59Z",
-   "outlets": 9,
+   "last_reported": "2026-12-04T17:30:48Z",
+   "outlets": 10,
    "countries": 8,
-   "risk_score": 1.6,
+   "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 90,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 381667,
@@ -1380,6 +1436,20 @@
    "status": "peaking"
   },
   {
+   "id": 381926,
+   "url": "https://athenaglauxintelligence.news/fr/event/381926.html",
+   "title": "Germany set to approve 1 billion euros in arms exports to Israel this year",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-03T21:23:00Z",
+   "last_reported": "2026-12-04T17:37:54Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 4.8,
+   "risk_band": "elevated",
+   "confidence_pct": 76,
+   "status": "spreading"
+  },
+  {
    "id": 381591,
    "url": "https://athenaglauxintelligence.news/fr/event/381591.html",
    "title": "US$89,000 humanoid AI robot hits the streets of New York",
@@ -1464,6 +1534,20 @@
    "status": "peaking"
   },
   {
+   "id": 381289,
+   "url": "https://athenaglauxintelligence.news/fr/event/381289.html",
+   "title": "Rajnath Singh to chair ambassadors’ roundtable ahead of Aero India",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-03T19:51:28Z",
+   "last_reported": "2026-12-04T17:22:08Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 61,
+   "status": "fading"
+  },
+  {
    "id": 378787,
    "url": "https://athenaglauxintelligence.news/fr/event/378787.html",
    "title": "AirTrunk plans about US$20bil for Japan data centre buildout",
@@ -1476,6 +1560,34 @@
    "risk_band": "none detected",
    "confidence_pct": 70,
    "status": "fading"
+  },
+  {
+   "id": 379088,
+   "url": "https://athenaglauxintelligence.news/fr/event/379088.html",
+   "title": "China seeks to regulate relationships between humans and robots",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-03T18:53:03Z",
+   "last_reported": "2026-12-04T18:00:00Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 77,
+   "status": "fading"
+  },
+  {
+   "id": 381018,
+   "url": "https://athenaglauxintelligence.news/fr/event/381018.html",
+   "title": "PSNI officer target of explosive device sent to Derry home",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-03T18:52:00Z",
+   "last_reported": "2026-12-04T17:43:22Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 4.5,
+   "risk_band": "elevated",
+   "confidence_pct": 57,
+   "status": "spreading"
   },
   {
    "id": 379543,
@@ -1698,7 +1810,7 @@
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 68,
+   "confidence_pct": 66,
    "status": "peaking"
   },
   {
@@ -1791,12 +1903,12 @@
    "title": "Extreme weather will cost Europe's economy €112bn in 2026",
    "section": "Économie et marchés",
    "first_reported": "2026-12-03T16:38:55Z",
-   "last_reported": "2026-12-03T23:49:00Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 2.5,
+   "last_reported": "2026-12-04T17:38:00Z",
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 2.4,
    "risk_band": "moderate",
-   "confidence_pct": 77,
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -2113,12 +2225,12 @@
    "title": "US weekly jobless claims drop to 57.5-year low",
    "section": "Économie et marchés",
    "first_reported": "2026-12-03T13:31:25Z",
-   "last_reported": "2026-12-03T23:07:02Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 84,
+   "last_reported": "2026-12-04T17:03:12Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 2.3,
+   "risk_band": "moderate",
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -2393,12 +2505,12 @@
    "title": "In battered tent, Gaza father struggles to shelter family from winter rains",
    "section": "Géopolitique",
    "first_reported": "2026-12-03T11:26:12Z",
-   "last_reported": "2026-12-04T07:20:57Z",
-   "outlets": 4,
+   "last_reported": "2026-12-04T16:05:29Z",
+   "outlets": 5,
    "countries": 4,
-   "risk_score": 4.5,
+   "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 79,
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -2617,7 +2729,7 @@
    "title": "Estonia threatens to close Baltic Sea to Russia if it attacks NATO",
    "section": "Géopolitique",
    "first_reported": "2026-12-03T10:00:00Z",
-   "last_reported": "2026-12-04T17:29:29Z",
+   "last_reported": "2026-12-04T18:00:03Z",
    "outlets": 9,
    "countries": 6,
    "risk_score": 6.9,
@@ -2684,16 +2796,16 @@
   {
    "id": 377102,
    "url": "https://athenaglauxintelligence.news/fr/event/377102.html",
-   "title": "Hungary reopens investigation into lighting contracts linked to Viktor Orbán’s son-in-law",
+   "title": "Hungary’s prime minister says spying on critics was rife during Orbán’s tenure",
    "section": "Géopolitique",
    "first_reported": "2026-12-03T09:33:41Z",
-   "last_reported": "2026-12-04T16:34:00Z",
+   "last_reported": "2026-12-04T17:54:00Z",
    "outlets": 4,
    "countries": 4,
    "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 73,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 377411,
@@ -2824,16 +2936,16 @@
   {
    "id": 377157,
    "url": "https://athenaglauxintelligence.news/fr/event/377157.html",
-   "title": "Venezuela opposition leader Urrutia returns after 27 months in exile",
+   "title": "Opposition leader Edmundo González returns safely to Venezuela after two years in exile",
    "section": "Géopolitique",
    "first_reported": "2026-12-03T08:31:44Z",
-   "last_reported": "2026-12-04T16:47:43Z",
+   "last_reported": "2026-12-04T17:52:57Z",
    "outlets": 21,
    "countries": 13,
    "risk_score": 1.2,
    "risk_band": "low",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 375098,
@@ -5454,6 +5566,20 @@
    "status": "fading"
   },
   {
+   "id": 389831,
+   "url": "https://athenaglauxintelligence.news/fr/event/389831.html",
+   "title": "Christine Lagarde elected as next World Economic Forum chair",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-02T08:40:00Z",
+   "last_reported": "2026-12-04T18:05:04Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 82,
+   "status": "spreading"
+  },
+  {
    "id": 372902,
    "url": "https://athenaglauxintelligence.news/fr/event/372902.html",
    "title": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers",
@@ -5746,20 +5872,6 @@
    "risk_band": "none detected",
    "confidence_pct": 68,
    "status": "fading"
-  },
-  {
-   "id": 389335,
-   "url": "https://athenaglauxintelligence.news/fr/event/389335.html",
-   "title": "Tanker catches fire off UAE’s Fujairah, crew members reportedly injured, UKMTO says",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-02T05:58:00Z",
-   "last_reported": "2026-12-04T16:03:00Z",
-   "outlets": 18,
-   "countries": 18,
-   "risk_score": 4.4,
-   "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "spreading"
   },
   {
    "id": 367582,
@@ -7540,6 +7652,20 @@
    "status": "fading"
   },
   {
+   "id": 389335,
+   "url": "https://athenaglauxintelligence.news/fr/event/389335.html",
+   "title": "Tanker catches fire off UAE’s Fujairah, crew members reportedly injured, UKMTO says",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-01T11:28:00Z",
+   "last_reported": "2026-12-04T16:03:00Z",
+   "outlets": 19,
+   "countries": 19,
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 86,
+   "status": "peaking"
+  },
+  {
    "id": 363912,
    "url": "https://athenaglauxintelligence.news/fr/event/363912.html",
    "title": "Diesel, heating oil prices to fall from Wednesday",
@@ -7629,12 +7755,12 @@
    "title": "Lagarde might be named as WEF chair on Friday",
    "section": "Économie et marchés",
    "first_reported": "2026-12-01T11:01:43Z",
-   "last_reported": "2026-12-02T04:18:41Z",
-   "outlets": 7,
-   "countries": 6,
+   "last_reported": "2026-12-04T17:55:55Z",
+   "outlets": 8,
+   "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 86,
+   "confidence_pct": 88,
    "status": "fading"
   },
   {
@@ -8175,7 +8301,7 @@
    "title": "New Constitution, Sports Triumphs Top Kazakhstan’s 2026 as Tokayev Named Person of Year",
    "section": "Entreprises",
    "first_reported": "2026-12-01T06:52:01Z",
-   "last_reported": "2026-12-04T14:09:45Z",
+   "last_reported": "2026-12-04T18:00:09Z",
    "outlets": 12,
    "countries": 11,
    "risk_score": 2.7,
@@ -15335,62 +15461,6 @@
    "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 335713,
-   "url": "https://athenaglauxintelligence.news/fr/event/335713.html",
-   "title": "Makkah Alliance Nations Condemn Houthi Attacks, Vow Cooperation",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-27T18:00:18Z",
-   "last_reported": "2026-11-29T03:11:25Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 72,
-   "status": "fading"
-  },
-  {
-   "id": 336274,
-   "url": "https://athenaglauxintelligence.news/fr/event/336274.html",
-   "title": "Pedro Sanchez concedes defeat in Spanish election",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-27T18:00:00Z",
-   "last_reported": "2026-11-30T11:05:27Z",
-   "outlets": 12,
-   "countries": 9,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 93,
-   "status": "fading"
-  },
-  {
-   "id": 345902,
-   "url": "https://athenaglauxintelligence.news/fr/event/345902.html",
-   "title": "'It could prejudice pending proceedings': TMC urges Speaker to bar 20 MPs claiming merger with NCPI from voting in Parliament",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-27T17:44:57Z",
-   "last_reported": "2026-11-29T19:40:18Z",
-   "outlets": 5,
-   "countries": 1,
-   "risk_score": 0.9,
-   "risk_band": "low",
-   "confidence_pct": 63,
-   "status": "fading"
-  },
-  {
-   "id": 336011,
-   "url": "https://athenaglauxintelligence.news/fr/event/336011.html",
-   "title": "INEC’s Mock Accreditation Begins In Lagos",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-27T17:44:18Z",
-   "last_reported": "2026-11-28T19:46:57Z",
-   "outlets": 8,
-   "countries": 1,
-   "risk_score": 0.7,
-   "risk_band": "low",
-   "confidence_pct": 74,
    "status": "fading"
   }
  ]
