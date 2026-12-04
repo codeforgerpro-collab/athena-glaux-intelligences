@@ -1,12 +1,40 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-04T23:06:47Z",
+ "generated": "2026-12-04T23:37:22Z",
  "window_days": 7,
  "language": "fr",
- "count": 1159,
+ "count": 1161,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 391955,
+   "url": "https://athenaglauxintelligence.news/fr/event/391955.html",
+   "title": "US F-16 fighter jet goes down near Iran during mission, pilot rescued by drone boat - report",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-04T23:15:34Z",
+   "last_reported": "2026-12-04T23:33:22Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 80,
+   "status": "spreading"
+  },
+  {
+   "id": 390880,
+   "url": "https://athenaglauxintelligence.news/fr/event/390880.html",
+   "title": "Uruguay calls for Mercosur flexibility as Brazil warns against unilateral trade deals",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-04T20:16:00Z",
+   "last_reported": "2026-12-04T23:22:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 70,
+   "status": "peaking"
+  },
   {
    "id": 390677,
    "url": "https://athenaglauxintelligence.news/fr/event/390677.html",
@@ -20,6 +48,20 @@
    "risk_band": "none detected",
    "confidence_pct": 58,
    "status": "spreading"
+  },
+  {
+   "id": 390577,
+   "url": "https://athenaglauxintelligence.news/fr/event/390577.html",
+   "title": "OpenAI finances under pressure ahead of planned IPO",
+   "section": "Entreprises",
+   "first_reported": "2026-12-04T19:56:09Z",
+   "last_reported": "2026-12-04T23:19:52Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
+   "status": "emerging"
   },
   {
    "id": 390505,
@@ -62,6 +104,20 @@
    "risk_band": "none detected",
    "confidence_pct": 65,
    "status": "spreading"
+  },
+  {
+   "id": 390075,
+   "url": "https://athenaglauxintelligence.news/fr/event/390075.html",
+   "title": "Ukraine Allies Weigh Sanctions on Oil Shipments to Russia",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-04T18:18:59Z",
+   "last_reported": "2026-12-04T23:08:01Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.4,
+   "risk_band": "moderate",
+   "confidence_pct": 58,
+   "status": "emerging"
   },
   {
    "id": 389747,
@@ -209,13 +265,13 @@
    "title": "Cuba denounces ‘violation’ as plane drops leaflets over Havana",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T15:59:16Z",
-   "last_reported": "2026-12-04T22:04:36Z",
-   "outlets": 18,
-   "countries": 11,
-   "risk_score": 4.4,
-   "risk_band": "elevated",
+   "last_reported": "2026-12-04T23:07:43Z",
+   "outlets": 19,
+   "countries": 12,
+   "risk_score": 3.2,
+   "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 388827,
@@ -391,12 +447,12 @@
    "title": "TSMC to accelerate US factory expansion at $265bn Arizona site",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-04T14:02:43Z",
-   "last_reported": "2026-12-04T22:57:28Z",
-   "outlets": 6,
-   "countries": 3,
+   "last_reported": "2026-12-04T23:23:31Z",
+   "outlets": 7,
+   "countries": 4,
    "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 72,
+   "confidence_pct": 76,
    "status": "spreading"
   },
   {
@@ -654,15 +710,15 @@
   {
    "id": 386412,
    "url": "https://athenaglauxintelligence.news/fr/event/386412.html",
-   "title": "Russia says hard to imagine negotiating with Europe as 'transcript' dispute escalates",
+   "title": "Russia questions Europe’s role in Ukraine peace talks over disputed phone call",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T11:50:04Z",
-   "last_reported": "2026-12-04T18:00:00Z",
-   "outlets": 5,
+   "last_reported": "2026-12-04T22:24:32Z",
+   "outlets": 6,
    "countries": 5,
-   "risk_score": 5.0,
+   "risk_score": 5.1,
    "risk_band": "elevated",
-   "confidence_pct": 77,
+   "confidence_pct": 81,
    "status": "emerging"
   },
   {
@@ -850,16 +906,16 @@
   {
    "id": 385878,
    "url": "https://athenaglauxintelligence.news/fr/event/385878.html",
-   "title": "‘Unrest rooted in internal situation’: India rejects Bangladesh's interference claims",
+   "title": "India: Bangladesh unrest its internal developments",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T10:55:00Z",
-   "last_reported": "2026-12-04T15:55:41Z",
+   "last_reported": "2026-12-04T23:04:56Z",
    "outlets": 5,
    "countries": 2,
-   "risk_score": 3.6,
+   "risk_score": 3.2,
    "risk_band": "moderate",
    "confidence_pct": 74,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 385622,
@@ -1019,15 +1075,15 @@
    "id": 383608,
    "url": "https://athenaglauxintelligence.news/fr/event/383608.html",
    "title": "France detains pro-Palestinian Swedish academic Andreas Malm",
-   "section": "Accidents et urgences",
+   "section": "Géopolitique",
    "first_reported": "2026-12-04T09:36:22Z",
-   "last_reported": "2026-12-04T17:53:33Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 75,
-   "status": "spreading"
+   "last_reported": "2026-12-04T23:30:24Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 79,
+   "status": "peaking"
   },
   {
    "id": 386852,
@@ -1245,12 +1301,12 @@
    "title": "Woolworths Says 14 Million Australian Customers’ Data Exposed in Cyber Breach",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-04T07:53:00Z",
-   "last_reported": "2026-12-04T19:44:43Z",
-   "outlets": 8,
+   "last_reported": "2026-12-04T23:23:10Z",
+   "outlets": 9,
    "countries": 7,
    "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 88,
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -1662,16 +1718,16 @@
   {
    "id": 383667,
    "url": "https://athenaglauxintelligence.news/fr/event/383667.html",
-   "title": "RBI has raised key lending rate (repo) by 50 bps",
+   "title": "RBI hikes repo rate by 50 bps to 6% in fight against inflation",
    "section": "Économie et marchés",
    "first_reported": "2026-12-04T04:35:05Z",
-   "last_reported": "2026-12-04T16:36:16Z",
-   "outlets": 5,
+   "last_reported": "2026-12-04T23:04:44Z",
+   "outlets": 6,
    "countries": 2,
-   "risk_score": 3.6,
+   "risk_score": 3.2,
    "risk_band": "moderate",
-   "confidence_pct": 73,
-   "status": "peaking"
+   "confidence_pct": 75,
+   "status": "fading"
   },
   {
    "id": 383670,
@@ -1721,13 +1777,13 @@
    "title": "OSCE Ministerial Council meeting maintains space for political dialogue",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T03:50:07Z",
-   "last_reported": "2026-12-04T18:11:08Z",
+   "last_reported": "2026-12-04T23:04:33Z",
    "outlets": 5,
    "countries": 5,
-   "risk_score": 2.6,
+   "risk_score": 3.4,
    "risk_band": "moderate",
-   "confidence_pct": 82,
-   "status": "peaking"
+   "confidence_pct": 81,
+   "status": "fading"
   },
   {
    "id": 381526,
@@ -1747,15 +1803,15 @@
    "id": 383272,
    "url": "https://athenaglauxintelligence.news/fr/event/383272.html",
    "title": "Construction on North Korean nuclear submarine’s hull in ‘final stage’: Seoul",
-   "section": "Commerce et industrie",
+   "section": "Géopolitique",
    "first_reported": "2026-12-04T03:19:01Z",
-   "last_reported": "2026-12-04T20:29:12Z",
-   "outlets": 6,
-   "countries": 5,
+   "last_reported": "2026-12-04T23:10:37Z",
+   "outlets": 7,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 79,
-   "status": "fading"
+   "confidence_pct": 82,
+   "status": "peaking"
   },
   {
    "id": 383754,
@@ -1957,15 +2013,15 @@
    "id": 382406,
    "url": "https://athenaglauxintelligence.news/fr/event/382406.html",
    "title": "Argentina Targets Four More Firms Over Falklands Oil Development",
-   "section": "Géopolitique",
+   "section": "Énergie et environnement",
    "first_reported": "2026-12-04T01:00:00Z",
-   "last_reported": "2026-12-04T07:45:00Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 2.5,
-   "risk_band": "moderate",
-   "confidence_pct": 72,
-   "status": "emerging"
+   "last_reported": "2026-12-04T23:29:00Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 1.4,
+   "risk_band": "low",
+   "confidence_pct": 78,
+   "status": "fading"
   },
   {
    "id": 383456,
@@ -2082,16 +2138,16 @@
   {
    "id": 381371,
    "url": "https://athenaglauxintelligence.news/fr/event/381371.html",
-   "title": "Former NASA contractor pleads guilty to stealing a $40,000 lunar rover wheel listed for $2,000 on Facebook",
+   "title": "Former NASA contractor pleads guilty to stealing lunar rover wheel",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-03T21:55:57Z",
-   "last_reported": "2026-12-04T21:42:36Z",
-   "outlets": 15,
-   "countries": 7,
+   "last_reported": "2026-12-04T23:25:11Z",
+   "outlets": 16,
+   "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 92,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 380752,
@@ -2463,13 +2519,13 @@
    "title": "Jensen Huang Reportedly Held Security Clearance Granting Access To U.S. Nuclear Secrets Until Recently",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-03T17:56:11Z",
-   "last_reported": "2026-12-04T17:08:53Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 1.2,
+   "last_reported": "2026-12-04T23:08:42Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 72,
-   "status": "peaking"
+   "confidence_pct": 77,
+   "status": "fading"
   },
   {
    "id": 379256,
@@ -2740,16 +2796,16 @@
   {
    "id": 380309,
    "url": "https://athenaglauxintelligence.news/fr/event/380309.html",
-   "title": "UK and France accuse Russia of stooping to 'new low' over 'fake' transcript",
+   "title": "Britain, France accuse Russia of ‘new low’ over ‘fake’ transcript",
    "section": "Géopolitique",
    "first_reported": "2026-12-03T15:51:37Z",
-   "last_reported": "2026-12-04T20:58:38Z",
-   "outlets": 13,
-   "countries": 10,
-   "risk_score": 7.0,
+   "last_reported": "2026-12-04T23:11:12Z",
+   "outlets": 15,
+   "countries": 12,
+   "risk_score": 7.2,
    "risk_band": "high",
-   "confidence_pct": 92,
-   "status": "spreading"
+   "confidence_pct": 93,
+   "status": "peaking"
   },
   {
    "id": 379261,
@@ -2881,15 +2937,15 @@
    "id": 380454,
    "url": "https://athenaglauxintelligence.news/fr/event/380454.html",
    "title": "Warren Buffett has been buried in a small ceremony, his son tells AP",
-   "section": "Commerce et industrie",
+   "section": "Entreprises",
    "first_reported": "2026-12-03T15:05:39Z",
-   "last_reported": "2026-12-04T19:55:47Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 79,
-   "status": "spreading"
+   "last_reported": "2026-12-04T23:07:51Z",
+   "outlets": 9,
+   "countries": 7,
+   "risk_score": 3.2,
+   "risk_band": "moderate",
+   "confidence_pct": 81,
+   "status": "fading"
   },
   {
    "id": 378791,
@@ -5151,13 +5207,13 @@
    "title": "Russia summons UK, French ambassadors over Macron-Burnham transcript branded fake",
    "section": "Géopolitique",
    "first_reported": "2026-12-02T18:59:19Z",
-   "last_reported": "2026-12-04T16:53:07Z",
+   "last_reported": "2026-12-04T23:05:12Z",
    "outlets": 19,
    "countries": 12,
-   "risk_score": 7.3,
+   "risk_score": 6.3,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 371406,
@@ -5389,7 +5445,7 @@
    "title": "John Wayne Airport Name Will Remain On Federal Aviation Charts, Transportation Secretary Sean Duffy Says",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-02T17:00:53Z",
-   "last_reported": "2026-12-04T20:00:56Z",
+   "last_reported": "2026-12-04T23:33:13Z",
    "outlets": 5,
    "countries": 2,
    "risk_score": 2.1,
@@ -6565,12 +6621,12 @@
    "title": "Christine Lagarde elected as next World Economic Forum chair",
    "section": "Économie et marchés",
    "first_reported": "2026-12-02T08:40:00Z",
-   "last_reported": "2026-12-04T22:04:36Z",
-   "outlets": 11,
-   "countries": 11,
+   "last_reported": "2026-12-04T22:51:29Z",
+   "outlets": 12,
+   "countries": 12,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "peaking"
   },
   {
@@ -8665,13 +8721,13 @@
    "title": "Fire breaks out in tanker off UAE: UKMTO",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-01T11:28:00Z",
-   "last_reported": "2026-12-04T20:44:37Z",
+   "last_reported": "2026-12-04T22:53:44Z",
    "outlets": 25,
-   "countries": 21,
-   "risk_score": 5.7,
+   "countries": 20,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "spreading"
+   "confidence_pct": 85,
+   "status": "peaking"
   },
   {
    "id": 363912,
@@ -12697,13 +12753,13 @@
    "title": "Ron Perlman Says Orange County Officials Should “Grow A Pair” In Response To John Wayne Airport Name Change",
    "section": "Commerce et industrie",
    "first_reported": "2026-11-30T01:04:32Z",
-   "last_reported": "2026-12-04T16:59:25Z",
-   "outlets": 8,
+   "last_reported": "2026-12-04T23:06:21Z",
+   "outlets": 9,
    "countries": 4,
-   "risk_score": 3.0,
+   "risk_score": 2.7,
    "risk_band": "moderate",
    "confidence_pct": 82,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 350228,
@@ -16203,34 +16259,6 @@
    "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 60,
-   "status": "fading"
-  },
-  {
-   "id": 337352,
-   "url": "https://athenaglauxintelligence.news/fr/event/337352.html",
-   "title": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
-   "section": "Énergie et environnement",
-   "first_reported": "2026-11-27T23:35:11Z",
-   "last_reported": "2026-11-30T14:19:44Z",
-   "outlets": 36,
-   "countries": 22,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 91,
-   "status": "fading"
-  },
-  {
-   "id": 337662,
-   "url": "https://athenaglauxintelligence.news/fr/event/337662.html",
-   "title": "Clayton says he has Labuschagne’s support after making Australia squad for New Zealand Tests",
-   "section": "Économie et marchés",
-   "first_reported": "2026-11-27T23:34:38Z",
-   "last_reported": "2026-11-29T05:58:44Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
    "status": "fading"
   }
  ]
