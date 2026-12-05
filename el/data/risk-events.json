@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-05T08:58:23Z",
+ "generated": "2026-12-05T09:29:00Z",
  "window_days": 7,
  "language": "el",
- "count": 1192,
+ "count": 1196,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 397466,
+   "url": "https://athenaglauxintelligence.news/el/event/397466.html",
+   "title": "UK MI6 spy chief warns of AI peril",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-05T08:47:53Z",
+   "last_reported": "2026-12-05T09:17:04Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 7.3,
+   "risk_band": "high",
+   "confidence_pct": 75,
+   "status": "spreading"
+  },
   {
    "id": 395893,
    "url": "https://athenaglauxintelligence.news/el/event/395893.html",
@@ -69,13 +83,13 @@
    "title": "Australia's McDonald says sandpaper fallout not a factor in decision on Bancroft recall",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-05T02:31:38Z",
-   "last_reported": "2026-12-05T06:16:05Z",
-   "outlets": 6,
+   "last_reported": "2026-12-05T07:06:20Z",
+   "outlets": 7,
    "countries": 4,
-   "risk_score": 5.2,
+   "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 71,
-   "status": "spreading"
+   "confidence_pct": 74,
+   "status": "peaking"
   },
   {
    "id": 393422,
@@ -190,18 +204,18 @@
    "status": "peaking"
   },
   {
-   "id": 391955,
-   "url": "https://athenaglauxintelligence.news/el/event/391955.html",
-   "title": "US F-16 jet crashes near Strait of Hormuz, pilot rescued by drone boat",
+   "id": 391740,
+   "url": "https://athenaglauxintelligence.news/el/event/391740.html",
+   "title": "Albanese to dine with Trump at Mar-a-Lago in G20 schedule shake-up",
    "section": "Γεωπολιτική",
-   "first_reported": "2026-12-04T22:59:08Z",
-   "last_reported": "2026-12-05T08:54:00Z",
-   "outlets": 83,
-   "countries": 38,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 88,
-   "status": "spreading"
+   "first_reported": "2026-12-04T22:54:21Z",
+   "last_reported": "2026-12-05T04:23:36Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 47,
+   "status": "emerging"
   },
   {
    "id": 390877,
@@ -279,12 +293,12 @@
    "title": "At least 23 African migrants die after boat sinks off Tunisia",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-04T19:36:16Z",
-   "last_reported": "2026-12-05T02:56:01Z",
-   "outlets": 8,
-   "countries": 8,
-   "risk_score": 5.7,
+   "last_reported": "2026-12-05T09:00:18Z",
+   "outlets": 11,
+   "countries": 10,
+   "risk_score": 6.0,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 91,
    "status": "peaking"
   },
   {
@@ -293,9 +307,9 @@
    "title": "Militants seize 30 hostages including Australians in Pakistan mine attack",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T19:23:48Z",
-   "last_reported": "2026-12-05T08:45:53Z",
-   "outlets": 39,
-   "countries": 21,
+   "last_reported": "2026-12-05T08:55:02Z",
+   "outlets": 41,
+   "countries": 23,
    "risk_score": 7.5,
    "risk_band": "high",
    "confidence_pct": 86,
@@ -307,13 +321,13 @@
    "title": "Court Sacks Ashiru as Kaduna ADC Governorship Candidate",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T19:15:19Z",
-   "last_reported": "2026-12-05T07:35:13Z",
+   "last_reported": "2026-12-05T09:09:01Z",
    "outlets": 7,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 68,
-   "status": "peaking"
+   "confidence_pct": 67,
+   "status": "spreading"
   },
   {
    "id": 390107,
@@ -458,15 +472,15 @@
   {
    "id": 389264,
    "url": "https://athenaglauxintelligence.news/el/event/389264.html",
-   "title": "Iran's Revolutionary Guards navy says it captured US unmanned vessel",
-   "section": "Εμπόριο & Βιομηχανία",
+   "title": "IRGC Navy captures US unmanned vessel in an intelligence op.",
+   "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T16:47:46Z",
-   "last_reported": "2026-12-05T08:54:40Z",
-   "outlets": 4,
+   "last_reported": "2026-12-05T09:17:27Z",
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 2.1,
+   "risk_score": 3.1,
    "risk_band": "moderate",
-   "confidence_pct": 70,
+   "confidence_pct": 76,
    "status": "spreading"
   },
   {
@@ -786,9 +800,9 @@
    "last_reported": "2026-12-05T08:50:20Z",
    "outlets": 7,
    "countries": 3,
-   "risk_score": 2.4,
+   "risk_score": 3.2,
    "risk_band": "moderate",
-   "confidence_pct": 74,
+   "confidence_pct": 75,
    "status": "fading"
   },
   {
@@ -797,13 +811,13 @@
    "title": "Rights group raises suspicions Israel exporting metals taken from Gaza rubble to Europe",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-04T13:51:10Z",
-   "last_reported": "2026-12-05T01:21:19Z",
-   "outlets": 3,
+   "last_reported": "2026-12-05T06:49:05Z",
+   "outlets": 4,
    "countries": 2,
-   "risk_score": 2.7,
-   "risk_band": "moderate",
-   "confidence_pct": 65,
-   "status": "emerging"
+   "risk_score": 1.3,
+   "risk_band": "low",
+   "confidence_pct": 74,
+   "status": "fading"
   },
   {
    "id": 387674,
@@ -1021,12 +1035,12 @@
    "title": "Lebanese army chief meets Hezbollah lawmaker as protests enter 4th day",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T12:49:00Z",
-   "last_reported": "2026-12-05T05:39:53Z",
-   "outlets": 5,
+   "last_reported": "2026-12-05T09:12:33Z",
+   "outlets": 6,
    "countries": 3,
    "risk_score": 4.2,
    "risk_band": "elevated",
-   "confidence_pct": 79,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -1133,13 +1147,13 @@
    "title": "Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T11:58:38Z",
-   "last_reported": "2026-12-05T08:48:48Z",
-   "outlets": 10,
-   "countries": 7,
-   "risk_score": 6.1,
+   "last_reported": "2026-12-05T09:10:00Z",
+   "outlets": 11,
+   "countries": 8,
+   "risk_score": 6.2,
    "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "peaking"
+   "confidence_pct": 89,
+   "status": "spreading"
   },
   {
    "id": 386412,
@@ -1238,20 +1252,6 @@
    "risk_band": "elevated",
    "confidence_pct": 72,
    "status": "peaking"
-  },
-  {
-   "id": 386101,
-   "url": "https://athenaglauxintelligence.news/el/event/386101.html",
-   "title": "South African Golfer, Kenyan Chef Jailed 40 Years for Smuggling Cannabis into Nigeria",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-04T11:29:22Z",
-   "last_reported": "2026-12-05T07:00:10Z",
-   "outlets": 10,
-   "countries": 2,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 76,
-   "status": "fading"
   },
   {
    "id": 386179,
@@ -1391,6 +1391,20 @@
    "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 55,
+   "status": "fading"
+  },
+  {
+   "id": 385530,
+   "url": "https://athenaglauxintelligence.news/el/event/385530.html",
+   "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-04T10:43:29Z",
+   "last_reported": "2026-12-05T03:54:16Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 3.2,
+   "risk_band": "moderate",
+   "confidence_pct": 67,
    "status": "fading"
   },
   {
@@ -1564,16 +1578,16 @@
   {
    "id": 384366,
    "url": "https://athenaglauxintelligence.news/el/event/384366.html",
-   "title": "US officials investigating how fighter jet crashed in Strait of Hormuz",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "title": "US F-16 fighter jet crashes near Strait of Hormuz",
+   "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T09:51:36Z",
-   "last_reported": "2026-12-05T07:34:09Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 2.0,
-   "risk_band": "low",
-   "confidence_pct": 61,
-   "status": "peaking"
+   "last_reported": "2026-12-05T09:23:40Z",
+   "outlets": 88,
+   "countries": 39,
+   "risk_score": 4.1,
+   "risk_band": "elevated",
+   "confidence_pct": 88,
+   "status": "spreading"
   },
   {
    "id": 385068,
@@ -1629,6 +1643,20 @@
    "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 89,
+   "status": "peaking"
+  },
+  {
+   "id": 383846,
+   "url": "https://athenaglauxintelligence.news/el/event/383846.html",
+   "title": "Russia attacks Ukraine with drones and missiles, all 25 cruise missiles shot down",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-04T09:27:52Z",
+   "last_reported": "2026-12-05T09:01:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 60,
    "status": "peaking"
   },
   {
@@ -1847,13 +1875,13 @@
    "title": "2027: ADC tells Obasanjo to stop dictating Atiku’s political future",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T08:04:44Z",
-   "last_reported": "2026-12-04T18:11:23Z",
+   "last_reported": "2026-12-05T08:38:13Z",
    "outlets": 6,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 68,
-   "status": "spreading"
+   "confidence_pct": 67,
+   "status": "peaking"
   },
   {
    "id": 384050,
@@ -2570,20 +2598,6 @@
    "status": "fading"
   },
   {
-   "id": 382245,
-   "url": "https://athenaglauxintelligence.news/el/event/382245.html",
-   "title": "SPM paper leak probe continues as remand extended for three suspects",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-04T02:04:00Z",
-   "last_reported": "2026-12-05T07:32:00Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 1.9,
-   "risk_band": "low",
-   "confidence_pct": 63,
-   "status": "fading"
-  },
-  {
    "id": 382089,
    "url": "https://athenaglauxintelligence.news/el/event/382089.html",
    "title": "Hong Kong seminar spotlights Constitution's role in national development plan",
@@ -2836,6 +2850,20 @@
    "status": "peaking"
   },
   {
+   "id": 382524,
+   "url": "https://athenaglauxintelligence.news/el/event/382524.html",
+   "title": "Moscow demands journalist’s release from ICE custody. DHS says he shouldn’t have been admitted to U.S.",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-03T21:52:01Z",
+   "last_reported": "2026-12-05T08:54:09Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 76,
+   "status": "fading"
+  },
+  {
    "id": 380752,
    "url": "https://athenaglauxintelligence.news/el/event/380752.html",
    "title": "Meta’s Muse Charm is so popular, it’s reportedly reviving the company’s smartphone and smartwatch plans",
@@ -3015,6 +3043,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
+   "id": 381849,
+   "url": "https://athenaglauxintelligence.news/el/event/381849.html",
+   "title": "Elon Musk says Tesla Cybercabs have seen ‘unspeakable things’ inside",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-03T19:02:41Z",
+   "last_reported": "2026-12-05T04:00:47Z",
+   "outlets": 6,
+   "countries": 2,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 74,
    "status": "fading"
   },
   {
@@ -5764,16 +5806,16 @@
   {
    "id": 374399,
    "url": "https://athenaglauxintelligence.news/el/event/374399.html",
-   "title": "US Supreme Court refuses to halt execution of Fort Hood gunman",
+   "title": "US Supreme Court will not stop Fort Hood attacker’s execution",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-02T22:55:23Z",
-   "last_reported": "2026-12-05T06:46:00Z",
-   "outlets": 14,
-   "countries": 9,
-   "risk_score": 4.8,
+   "last_reported": "2026-12-05T09:28:28Z",
+   "outlets": 16,
+   "countries": 10,
+   "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 373988,
@@ -8735,7 +8777,7 @@
    "title": "President Ilham Aliyev: As author of peace agreement, Azerbaijan has made significant contribution to negotiation process",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-01T17:00:00Z",
-   "last_reported": "2026-12-05T08:27:00Z",
+   "last_reported": "2026-12-05T09:17:11Z",
    "outlets": 14,
    "countries": 9,
    "risk_score": 3.0,
@@ -9603,13 +9645,13 @@
    "title": "UKMTO says tanker hit by unknown projectile off UAE coast, crew injured",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-01T11:28:00Z",
-   "last_reported": "2026-12-05T07:55:22Z",
-   "outlets": 34,
+   "last_reported": "2026-12-05T09:18:15Z",
+   "outlets": 35,
    "countries": 25,
-   "risk_score": 6.3,
+   "risk_score": 6.9,
    "risk_band": "high",
    "confidence_pct": 85,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 363912,
@@ -11149,6 +11191,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 68,
+   "status": "fading"
+  },
+  {
+   "id": 387775,
+   "url": "https://athenaglauxintelligence.news/el/event/387775.html",
+   "title": "Oil Prices Continue to Decline Globally",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-11-30T20:01:54Z",
+   "last_reported": "2026-12-05T05:06:00Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 74,
    "status": "fading"
   },
   {
