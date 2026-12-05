@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-05T19:58:46Z",
+ "generated": "2026-12-05T20:29:25Z",
  "window_days": 7,
  "language": "en",
- "count": 1207,
+ "count": 1209,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -19,6 +19,20 @@
    "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 57,
+   "status": "spreading"
+  },
+  {
+   "id": 404319,
+   "url": "https://athenaglauxintelligence.news/event/404319.html",
+   "title": "8 killed in deadly attack at Canadian-owned mine in Pakistan",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-05T17:47:04Z",
+   "last_reported": "2026-12-05T20:27:26Z",
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 6.0,
+   "risk_band": "elevated",
+   "confidence_pct": 78,
    "status": "spreading"
   },
   {
@@ -139,13 +153,13 @@
    "title": "Syria's Sharaa says Israel walked away from deals 'at the last moment'",
    "section": "Geopolitics",
    "first_reported": "2026-12-05T14:00:55Z",
-   "last_reported": "2026-12-05T16:18:58Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 2.4,
+   "last_reported": "2026-12-05T20:21:20Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 72,
-   "status": "spreading"
+   "confidence_pct": 77,
+   "status": "fading"
   },
   {
    "id": 402728,
@@ -153,13 +167,13 @@
    "title": "Man United’s season hits new low as protest delays kickoff",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-05T13:26:36Z",
-   "last_reported": "2026-12-05T19:10:08Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 68,
-   "status": "fading"
+   "last_reported": "2026-12-05T20:05:55Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 4.3,
+   "risk_band": "elevated",
+   "confidence_pct": 74,
+   "status": "peaking"
   },
   {
    "id": 400807,
@@ -192,16 +206,16 @@
   {
    "id": 400466,
    "url": "https://athenaglauxintelligence.news/event/400466.html",
-   "title": "Man United vs Coventry delayed after protesters block team bus from leaving Carrington",
+   "title": "Manchester United beat Coventry 3-1 after fan protests delay Premier League kick-off",
    "section": "Sport",
    "first_reported": "2026-12-05T12:45:00Z",
    "last_reported": "2026-12-05T20:02:09Z",
-   "outlets": 32,
+   "outlets": 33,
    "countries": 18,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 85,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 400413,
@@ -210,11 +224,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-05T12:41:23Z",
    "last_reported": "2026-12-05T20:43:10Z",
-   "outlets": 19,
-   "countries": 13,
-   "risk_score": 6.7,
+   "outlets": 26,
+   "countries": 15,
+   "risk_score": 6.8,
    "risk_band": "high",
-   "confidence_pct": 88,
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -349,12 +363,12 @@
    "title": "Luigi Mangione asks US judge for no more than 25-year sentence for health insurance CEO killing",
    "section": "Business",
    "first_reported": "2026-12-05T10:50:55Z",
-   "last_reported": "2026-12-05T19:27:13Z",
-   "outlets": 13,
-   "countries": 8,
-   "risk_score": 6.8,
+   "last_reported": "2026-12-05T19:35:28Z",
+   "outlets": 14,
+   "countries": 9,
+   "risk_score": 6.5,
    "risk_band": "high",
-   "confidence_pct": 85,
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -489,12 +503,12 @@
    "title": "PM condemns terrorist attack at Reko Diq",
    "section": "Geopolitics",
    "first_reported": "2026-12-05T08:01:05Z",
-   "last_reported": "2026-12-05T19:17:39Z",
-   "outlets": 6,
-   "countries": 3,
-   "risk_score": 6.5,
+   "last_reported": "2026-12-05T20:16:00Z",
+   "outlets": 7,
+   "countries": 4,
+   "risk_score": 6.6,
    "risk_band": "high",
-   "confidence_pct": 77,
+   "confidence_pct": 81,
    "status": "spreading"
   },
   {
@@ -503,10 +517,10 @@
    "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-05T08:00:00Z",
-   "last_reported": "2026-12-05T19:49:32Z",
-   "outlets": 10,
+   "last_reported": "2026-12-05T20:22:40Z",
+   "outlets": 11,
    "countries": 5,
-   "risk_score": 1.5,
+   "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 90,
    "status": "spreading"
@@ -993,13 +1007,13 @@
    "title": "Militants kill 5 at Pakistan gold mine, foreign hostages held, 950 rescued",
    "section": "Geopolitics",
    "first_reported": "2026-12-04T19:23:48Z",
-   "last_reported": "2026-12-05T19:30:26Z",
-   "outlets": 68,
+   "last_reported": "2026-12-05T19:59:44Z",
+   "outlets": 69,
    "countries": 29,
    "risk_score": 8.4,
    "risk_band": "critical",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 390304,
@@ -1133,12 +1147,12 @@
    "title": "China Reportedly Fires Satellite Weapon at Missile in Unprecedented Space Test",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-04T17:07:02Z",
-   "last_reported": "2026-12-05T14:06:03Z",
-   "outlets": 9,
+   "last_reported": "2026-12-05T20:24:32Z",
+   "outlets": 10,
    "countries": 6,
    "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 83,
+   "confidence_pct": 84,
    "status": "fading"
   },
   {
@@ -2094,6 +2108,20 @@
    "status": "fading"
   },
   {
+   "id": 386071,
+   "url": "https://athenaglauxintelligence.news/event/386071.html",
+   "title": "Sowore Reveals Grand Plot By APC, Former IGP Egbetokun, AGF Fagbemi, Others To Jail Investigative Journalists Soyombo, Ojukwu",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-04T11:29:16Z",
+   "last_reported": "2026-12-05T20:14:26Z",
+   "outlets": 5,
+   "countries": 1,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 61,
+   "status": "fading"
+  },
+  {
    "id": 386179,
    "url": "https://athenaglauxintelligence.news/event/386179.html",
    "title": "Attacks on Saudi Arabia are an attack on all of humanity: Mauritian ambassador",
@@ -2348,15 +2376,15 @@
   {
    "id": 385239,
    "url": "https://athenaglauxintelligence.news/event/385239.html",
-   "title": "Over 30 feared killed, 1,000 houses burnt in Plateau attacks",
+   "title": "Plateau attack: Photos show victims as 30 killed, over 1,000 houses burnt",
    "section": "Geopolitics",
    "first_reported": "2026-12-04T10:12:47Z",
-   "last_reported": "2026-12-05T18:49:17Z",
+   "last_reported": "2026-12-05T20:59:25Z",
    "outlets": 18,
    "countries": 9,
-   "risk_score": 6.7,
+   "risk_score": 6.6,
    "risk_band": "high",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -2491,12 +2519,12 @@
    "title": "More Than 80 Lebanese Soldiers, Security Personnel Injured in Hezbollah Supporters' Protests",
    "section": "Geopolitics",
    "first_reported": "2026-12-04T09:30:24Z",
-   "last_reported": "2026-12-05T19:46:00Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 5.9,
+   "last_reported": "2026-12-05T19:56:04Z",
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 6.0,
    "risk_band": "elevated",
-   "confidence_pct": 84,
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -4661,13 +4689,13 @@
    "title": "Zahid arrives in Doha for four-day working visit",
    "section": "Geopolitics",
    "first_reported": "2026-12-03T14:31:40Z",
-   "last_reported": "2026-12-05T01:28:00Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.8,
+   "last_reported": "2026-12-05T19:34:10Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 59,
-   "status": "spreading"
+   "confidence_pct": 71,
+   "status": "fading"
   },
   {
    "id": 383756,
@@ -7293,12 +7321,12 @@
    "title": "John Wayne Airport Name Will Remain On Federal Aviation Charts, Transportation Secretary Sean Duffy Says",
    "section": "Trade & Industry",
    "first_reported": "2026-12-02T17:00:53Z",
-   "last_reported": "2026-12-04T23:33:13Z",
+   "last_reported": "2026-12-05T19:57:39Z",
    "outlets": 5,
    "countries": 2,
-   "risk_score": 1.9,
+   "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 73,
+   "confidence_pct": 74,
    "status": "fading"
   },
   {
@@ -13744,16 +13772,16 @@
   {
    "id": 338800,
    "url": "https://athenaglauxintelligence.news/event/338800.html",
-   "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+   "title": "US military executes Fort Hood shooter Nidal Hasan in 1st military execution in 65 years",
    "section": "Accidents & emergencies",
    "first_reported": "2026-11-30T08:55:15Z",
-   "last_reported": "2026-12-05T19:54:52Z",
-   "outlets": 53,
-   "countries": 25,
+   "last_reported": "2026-12-05T20:17:44Z",
+   "outlets": 56,
+   "countries": 28,
    "risk_score": 7.7,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 352247,
