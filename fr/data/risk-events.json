@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-05T21:54:44Z",
+ "generated": "2026-12-05T22:25:36Z",
  "window_days": 7,
  "language": "fr",
- "count": 1209,
+ "count": 1207,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -41,12 +41,12 @@
    "title": "8 killed in deadly attack at Canadian-owned mine in Pakistan",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-05T17:47:04Z",
-   "last_reported": "2026-12-05T22:14:26Z",
-   "outlets": 11,
-   "countries": 7,
-   "risk_score": 6.5,
+   "last_reported": "2026-12-05T22:14:39Z",
+   "outlets": 13,
+   "countries": 9,
+   "risk_score": 6.7,
    "risk_band": "high",
-   "confidence_pct": 84,
+   "confidence_pct": 85,
    "status": "spreading"
   },
   {
@@ -139,12 +139,12 @@
    "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
    "section": "Géopolitique",
    "first_reported": "2026-12-05T14:37:28Z",
-   "last_reported": "2026-12-05T19:30:26Z",
-   "outlets": 10,
-   "countries": 7,
-   "risk_score": 5.2,
+   "last_reported": "2026-12-05T21:45:00Z",
+   "outlets": 11,
+   "countries": 8,
+   "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "peaking"
   },
   {
@@ -237,13 +237,13 @@
    "title": "Study underway to restore Syria’s railway network, connect to broader region, president says",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-05T13:14:08Z",
-   "last_reported": "2026-12-05T14:01:02Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-12-05T22:09:00Z",
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 70,
-   "status": "spreading"
+   "confidence_pct": 76,
+   "status": "emerging"
   },
   {
    "id": 400887,
@@ -279,9 +279,9 @@
    "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
    "section": "Géopolitique",
    "first_reported": "2026-12-05T12:41:23Z",
-   "last_reported": "2026-12-05T21:42:05Z",
-   "outlets": 31,
-   "countries": 17,
+   "last_reported": "2026-12-05T22:16:51Z",
+   "outlets": 33,
+   "countries": 18,
    "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 86,
@@ -588,11 +588,11 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-12-05T08:00:00Z",
    "last_reported": "2026-12-05T21:31:28Z",
-   "outlets": 13,
-   "countries": 6,
+   "outlets": 14,
+   "countries": 7,
    "risk_score": 3.6,
    "risk_band": "moderate",
-   "confidence_pct": 92,
+   "confidence_pct": 93,
    "status": "spreading"
   },
   {
@@ -783,13 +783,13 @@
    "title": "Trump names U.N. ambassador Mike Waltz as White House press secretary",
    "section": "Géopolitique",
    "first_reported": "2026-12-05T03:34:35Z",
-   "last_reported": "2026-12-05T19:51:40Z",
+   "last_reported": "2026-12-05T22:01:00Z",
    "outlets": 67,
    "countries": 33,
    "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 393585,
@@ -1094,10 +1094,10 @@
    "last_reported": "2026-12-05T21:27:32Z",
    "outlets": 69,
    "countries": 29,
-   "risk_score": 8.4,
-   "risk_band": "critical",
+   "risk_score": 7.6,
+   "risk_band": "high",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 390304,
@@ -1819,12 +1819,12 @@
    "title": "3 BGB men killed in KNF ambush",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-04T13:35:00Z",
-   "last_reported": "2026-12-05T14:20:00Z",
+   "last_reported": "2026-12-05T22:17:46Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 4.5,
    "risk_band": "elevated",
-   "confidence_pct": 53,
+   "confidence_pct": 52,
    "status": "fading"
   },
   {
@@ -2211,7 +2211,7 @@
    "title": "Britannia Hotels pleads guilty after woman, 21, killed by falling wardrobe in room",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-04T11:23:24Z",
-   "last_reported": "2026-12-05T09:53:42Z",
+   "last_reported": "2026-12-05T22:08:34Z",
    "outlets": 9,
    "countries": 3,
    "risk_score": 5.3,
@@ -10662,20 +10662,6 @@
    "status": "dormant"
   },
   {
-   "id": 360324,
-   "url": "https://athenaglauxintelligence.news/fr/event/360324.html",
-   "title": "Jan De Nul's Record-Breaking Cable Layer Sets Sail for First Assignment",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-01T12:02:53Z",
-   "last_reported": "2026-12-02T22:03:05Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 69,
-   "status": "dormant"
-  },
-  {
    "id": 361719,
    "url": "https://athenaglauxintelligence.news/fr/event/361719.html",
    "title": "Iran to implement plans to counter US blockade 'soon'",
@@ -10687,6 +10673,20 @@
    "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 87,
+   "status": "dormant"
+  },
+  {
+   "id": 360324,
+   "url": "https://athenaglauxintelligence.news/fr/event/360324.html",
+   "title": "Jan De Nul's Record-Breaking Cable Layer Sets Sail for First Assignment",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-01T12:02:53Z",
+   "last_reported": "2026-12-02T22:03:05Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 69,
    "status": "dormant"
   },
   {
@@ -13859,10 +13859,10 @@
    "title": "US military executes Fort Hood shooter Nidal Hasan in 1st military execution in 65 years",
    "section": "Accidents et urgences",
    "first_reported": "2026-11-30T08:55:15Z",
-   "last_reported": "2026-12-05T21:39:00Z",
-   "outlets": 57,
-   "countries": 29,
-   "risk_score": 7.8,
+   "last_reported": "2026-12-05T22:17:24Z",
+   "outlets": 58,
+   "countries": 30,
+   "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "spreading"
@@ -16903,34 +16903,6 @@
    "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 91,
-   "status": "dormant"
-  },
-  {
-   "id": 343212,
-   "url": "https://athenaglauxintelligence.news/fr/event/343212.html",
-   "title": "Taiwan's party chairs are the big local election winners",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-28T22:24:42Z",
-   "last_reported": "2026-11-30T06:30:00Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 62,
-   "status": "dormant"
-  },
-  {
-   "id": 344032,
-   "url": "https://athenaglauxintelligence.news/fr/event/344032.html",
-   "title": "Israeli settlers step up attacks on Palestinian mosques in West Bank",
-   "section": "Économie et marchés",
-   "first_reported": "2026-11-28T22:01:23Z",
-   "last_reported": "2026-11-30T08:04:25Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 2.2,
-   "risk_band": "moderate",
-   "confidence_pct": 70,
    "status": "dormant"
   }
  ]
