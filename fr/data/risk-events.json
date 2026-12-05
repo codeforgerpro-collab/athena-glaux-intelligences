@@ -1,12 +1,40 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-05T04:29:10Z",
+ "generated": "2026-12-05T04:51:54Z",
  "window_days": 7,
  "language": "fr",
- "count": 1171,
+ "count": 1175,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 394186,
+   "url": "https://athenaglauxintelligence.news/fr/event/394186.html",
+   "title": "Trump appoints UN ambassador Michael Waltz as White House press secretary",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-05T03:34:35Z",
+   "last_reported": "2026-12-05T04:48:30Z",
+   "outlets": 13,
+   "countries": 9,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 89,
+   "status": "spreading"
+  },
+  {
+   "id": 393585,
+   "url": "https://athenaglauxintelligence.news/fr/event/393585.html",
+   "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-05T02:34:00Z",
+   "last_reported": "2026-12-05T03:34:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
+   "status": "spreading"
+  },
   {
    "id": 393422,
    "url": "https://athenaglauxintelligence.news/fr/event/393422.html",
@@ -27,12 +55,12 @@
    "title": "Highway fire in eastern China kills 26 trapped in tunnel",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-05T02:00:41Z",
-   "last_reported": "2026-12-05T03:56:37Z",
-   "outlets": 9,
-   "countries": 7,
-   "risk_score": 6.6,
+   "last_reported": "2026-12-05T04:31:13Z",
+   "outlets": 10,
+   "countries": 8,
+   "risk_score": 6.5,
    "risk_band": "high",
-   "confidence_pct": 81,
+   "confidence_pct": 82,
    "status": "spreading"
   },
   {
@@ -41,12 +69,12 @@
    "title": "Trump renames California forest after John Wayne days after removal of actor’s name from airport",
    "section": "Géopolitique",
    "first_reported": "2026-12-05T01:42:31Z",
-   "last_reported": "2026-12-05T04:22:47Z",
-   "outlets": 7,
-   "countries": 5,
+   "last_reported": "2026-12-05T04:24:16Z",
+   "outlets": 9,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
+   "confidence_pct": 84,
    "status": "spreading"
   },
   {
@@ -69,13 +97,13 @@
    "title": "US F-16 jet crashes near Strait of Hormuz, pilot rescued by drone boat",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T22:59:08Z",
-   "last_reported": "2026-12-05T04:13:03Z",
-   "outlets": 50,
-   "countries": 24,
-   "risk_score": 3.9,
+   "last_reported": "2026-12-05T04:16:28Z",
+   "outlets": 51,
+   "countries": 25,
+   "risk_score": 3.6,
    "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 390877,
@@ -167,9 +195,9 @@
    "title": "Militants take hostages in Pakistan mining camp attack",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T19:23:48Z",
-   "last_reported": "2026-12-05T04:07:53Z",
-   "outlets": 16,
-   "countries": 12,
+   "last_reported": "2026-12-05T04:37:47Z",
+   "outlets": 18,
+   "countries": 13,
    "risk_score": 7.2,
    "risk_band": "high",
    "confidence_pct": 89,
@@ -566,20 +594,6 @@
    "risk_band": "moderate",
    "confidence_pct": 67,
    "status": "fading"
-  },
-  {
-   "id": 387795,
-   "url": "https://athenaglauxintelligence.news/fr/event/387795.html",
-   "title": "Trump breaks ground on TSMC's Arizona expansion",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-04T14:02:43Z",
-   "last_reported": "2026-12-05T03:36:42Z",
-   "outlets": 8,
-   "countries": 5,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 78,
-   "status": "peaking"
   },
   {
    "id": 389128,
@@ -1884,6 +1898,20 @@
    "status": "peaking"
   },
   {
+   "id": 382326,
+   "url": "https://athenaglauxintelligence.news/fr/event/382326.html",
+   "title": "RBI allows banks to issue general-purpose bonds locally",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-04T05:10:36Z",
+   "last_reported": "2026-12-05T03:14:24Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 0.5,
+   "risk_band": "low",
+   "confidence_pct": 61,
+   "status": "fading"
+  },
+  {
    "id": 382431,
    "url": "https://athenaglauxintelligence.news/fr/event/382431.html",
    "title": "Bitcoin hits two-year low over AI encryption fears",
@@ -2189,6 +2217,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 59,
+   "status": "fading"
+  },
+  {
+   "id": 382089,
+   "url": "https://athenaglauxintelligence.news/fr/event/382089.html",
+   "title": "Hong Kong seminar spotlights Constitution's role in national development plan",
+   "section": "Entreprises",
+   "first_reported": "2026-12-04T01:58:38Z",
+   "last_reported": "2026-12-05T04:33:24Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 53,
    "status": "fading"
   },
   {
@@ -2614,16 +2656,16 @@
   {
    "id": 378832,
    "url": "https://athenaglauxintelligence.news/fr/event/378832.html",
-   "title": "TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment",
+   "title": "TSMC chief announces US$100bil US investment",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-03T18:53:00Z",
-   "last_reported": "2026-12-05T02:21:00Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 73,
-   "status": "fading"
+   "last_reported": "2026-12-05T04:49:30Z",
+   "outlets": 12,
+   "countries": 8,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 85,
+   "status": "spreading"
   },
   {
    "id": 381018,
@@ -5244,6 +5286,20 @@
    "status": "fading"
   },
   {
+   "id": 374399,
+   "url": "https://athenaglauxintelligence.news/fr/event/374399.html",
+   "title": "US Supreme Court refuses to halt execution of Fort Hood gunman",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-02T22:55:23Z",
+   "last_reported": "2026-12-04T23:04:25Z",
+   "outlets": 8,
+   "countries": 5,
+   "risk_score": 4.3,
+   "risk_band": "elevated",
+   "confidence_pct": 88,
+   "status": "peaking"
+  },
+  {
    "id": 373988,
    "url": "https://athenaglauxintelligence.news/fr/event/373988.html",
    "title": "Six things to watch for in today's Scottish Budget",
@@ -5445,7 +5501,7 @@
    "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
    "section": "Économie et marchés",
    "first_reported": "2026-12-02T19:54:42Z",
-   "last_reported": "2026-12-04T22:46:06Z",
+   "last_reported": "2026-12-05T04:31:00Z",
    "outlets": 4,
    "countries": 2,
    "risk_score": 2.2,
@@ -6137,20 +6193,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 68,
-   "status": "fading"
-  },
-  {
-   "id": 369448,
-   "url": "https://athenaglauxintelligence.news/fr/event/369448.html",
-   "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-02T14:00:35Z",
-   "last_reported": "2026-12-04T05:36:00Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.9,
-   "risk_band": "low",
-   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -7167,10 +7209,10 @@
    "title": "Malawi: Malawi Fuel Crisis Eases As Zimbabwe Pledges Daily Supply",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-02T06:48:15Z",
-   "last_reported": "2026-12-03T15:42:18Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 4.0,
+   "last_reported": "2026-12-05T04:32:19Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 75,
    "status": "fading"
@@ -8954,20 +8996,6 @@
    "status": "fading"
   },
   {
-   "id": 361719,
-   "url": "https://athenaglauxintelligence.news/fr/event/361719.html",
-   "title": "Iran to implement plans to counter US blockade 'soon'",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-01T12:02:53Z",
-   "last_reported": "2026-12-02T04:45:02Z",
-   "outlets": 8,
-   "countries": 7,
-   "risk_score": 6.1,
-   "risk_band": "high",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
    "id": 360324,
    "url": "https://athenaglauxintelligence.news/fr/event/360324.html",
    "title": "Jan De Nul's Record-Breaking Cable Layer Sets Sail for First Assignment",
@@ -8979,6 +9007,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 69,
+   "status": "fading"
+  },
+  {
+   "id": 361719,
+   "url": "https://athenaglauxintelligence.news/fr/event/361719.html",
+   "title": "Iran to implement plans to counter US blockade 'soon'",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-01T12:02:53Z",
+   "last_reported": "2026-12-02T04:45:02Z",
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -9057,10 +9099,10 @@
    "title": "Several wounded after oil tanker catches fire off UAE’s Fujairah",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-01T11:28:00Z",
-   "last_reported": "2026-12-05T04:00:00Z",
-   "outlets": 29,
-   "countries": 22,
-   "risk_score": 6.6,
+   "last_reported": "2026-12-05T04:42:38Z",
+   "outlets": 30,
+   "countries": 23,
+   "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 85,
    "status": "spreading"
@@ -9701,13 +9743,13 @@
    "title": "New Constitution, Sports Triumphs Top Kazakhstan’s 2026 as Tokayev Named Person of Year",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-01T06:52:01Z",
-   "last_reported": "2026-12-05T03:48:10Z",
+   "last_reported": "2026-12-05T04:41:27Z",
    "outlets": 13,
    "countries": 11,
-   "risk_score": 2.1,
+   "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 85,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 359470,
@@ -10351,6 +10393,20 @@
    "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 67,
+   "status": "peaking"
+  },
+  {
+   "id": 374158,
+   "url": "https://athenaglauxintelligence.news/fr/event/374158.html",
+   "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-11-30T22:53:34Z",
+   "last_reported": "2026-12-05T03:28:47Z",
+   "outlets": 12,
+   "countries": 9,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 92,
    "status": "peaking"
   },
   {
@@ -12102,6 +12158,20 @@
    "risk_band": "none detected",
    "confidence_pct": 73,
    "status": "fading"
+  },
+  {
+   "id": 338800,
+   "url": "https://athenaglauxintelligence.news/fr/event/338800.html",
+   "title": "US Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-11-30T08:55:15Z",
+   "last_reported": "2026-12-05T01:52:47Z",
+   "outlets": 42,
+   "countries": 22,
+   "risk_score": 6.5,
+   "risk_band": "high",
+   "confidence_pct": 91,
+   "status": "peaking"
   },
   {
    "id": 352247,
@@ -15438,10 +15508,10 @@
   {
    "id": 354946,
    "url": "https://athenaglauxintelligence.news/fr/event/354946.html",
-   "title": "Magnitude 5.5 earthquake strikes central Türkiye",
+   "title": "Magnitude 6.4 earthquake strikes Fiji region",
    "section": "Énergie et environnement",
    "first_reported": "2026-11-28T17:14:12Z",
-   "last_reported": "2026-12-04T13:37:24Z",
+   "last_reported": "2026-12-05T04:33:25Z",
    "outlets": 44,
    "countries": 25,
    "risk_score": 5.8,
@@ -16365,7 +16435,7 @@
    "title": "ECO summit: PM Shehbaz invites US, Iran to Islamabad for de-escalation talks",
    "section": "Géopolitique",
    "first_reported": "2026-11-28T05:14:10Z",
-   "last_reported": "2026-12-04T21:37:24Z",
+   "last_reported": "2026-12-05T04:26:37Z",
    "outlets": 20,
    "countries": 11,
    "risk_score": 3.1,
@@ -16385,20 +16455,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 89,
-   "status": "fading"
-  },
-  {
-   "id": 337909,
-   "url": "https://athenaglauxintelligence.news/fr/event/337909.html",
-   "title": "United Fidelity Bank Just Collapsed. Its Biggest Problem Wasn’t a Run on Deposits",
-   "section": "Économie et marchés",
-   "first_reported": "2026-11-28T04:51:06Z",
-   "last_reported": "2026-12-01T14:06:11Z",
-   "outlets": 15,
-   "countries": 7,
-   "risk_score": 0.7,
-   "risk_band": "low",
-   "confidence_pct": 88,
    "status": "fading"
   }
  ]
