@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-05T19:37Z",
+ "generated": "2026-12-05T20:03Z",
  "source": "https://athenaglauxintelligence.news/questions-of-the-day.html",
  "note": "Public view: questions, allowed answers, settlement source and date. No forecasts - those are on Omphalos.",
  "summary": {
-  "running": 7,
+  "running": 9,
   "resolved": 0,
   "scored": 0,
   "hits": 0,
@@ -44,7 +44,7 @@
   },
   {
    "cat": "maritime",
-   "open": 3,
+   "open": 5,
    "next": 26,
    "resolved": 0,
    "scored": 0,
@@ -62,7 +62,7 @@
   },
   {
    "cat": "__all__",
-   "open": 7,
+   "open": 9,
    "next": 4,
    "resolved": 0,
    "scored": 0,
@@ -341,6 +341,78 @@
     "en": "IMF PortWatch, Daily Chokepoint Transit Calls (Suez Canal), seven days ending 27 December 2026, read on 6 January 2027",
     "el": "IMF PortWatch, Daily Chokepoint Transit Calls (Suez Canal), επτά ημέρες έως τις 27 Δεκεμβρίου 2026, ανάγνωση στις 6 Ιανουαρίου 2027",
     "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Suez Canal), sept jours se terminant le 27 décembre 2026, lu le 6 janvier 2027"
+   },
+   "date": "2027-01-06",
+   "days": 32
+  },
+  {
+   "id": "QD-2026-008",
+   "area": {
+    "en": "Shipping and maritime chokepoints",
+    "el": "Ναυτιλία και θαλάσσια περάσματα",
+    "fr": "Transport maritime et détroits"
+   },
+   "question": {
+    "en": "Over the seven days ending 27 December 2026, will the average daily number of ships transiting the Bab el-Mandeb Strait, as published by IMF PortWatch (Daily Chokepoint Transit Calls), be more than 5% higher, within 5%, or more than 5% lower than the average of the seven days ending 29 November 2026 (25.4 ships a day)? (Up = more than 5% higher; Steady = within 5%; Down = more than 5% lower.)",
+    "el": "Τις επτά ημέρες έως τις 27 Δεκεμβρίου 2026, ο μέσος ημερήσιος αριθμός πλοίων που διέρχονται από τα Στενά Μπαμπ ελ-Μαντέμπ, όπως δημοσιεύεται από το IMF PortWatch (Daily Chokepoint Transit Calls), θα είναι πάνω από 5% υψηλότερος, εντός 5% ή πάνω από 5% χαμηλότερος από τον μέσο όρο των επτά ημερών έως τις 29 Νοεμβρίου 2026 (25,4 πλοία την ημέρα); (Άνοδος = πάνω από 5% υψηλότερος· Σταθερότητα = εντός 5%· Πτώση = πάνω από 5% χαμηλότερος.)",
+    "fr": "Sur les sept jours se terminant le 27 décembre 2026, le nombre moyen de navires transitant chaque jour par le détroit de Bab el-Mandeb, tel que publié par IMF PortWatch (Daily Chokepoint Transit Calls), sera-t-il supérieur de plus de 5 %, à moins de 5 % près, ou inférieur de plus de 10 % à la moyenne des sept jours se terminant le 29 novembre 2026 (25,4 navires par jour) ? (Hausse = plus de 5 % au-dessus ; Stable = à moins de 5 % près ; Baisse = plus de 5 % en dessous.)"
+   },
+   "answers": [
+    "Up",
+    "Steady",
+    "Down",
+    "Other"
+   ],
+   "type": "multi",
+   "stakes": "medium",
+   "set_on": "2026-12-05",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "maritime",
+   "sealed_at": "2026-12-05T20:02Z",
+   "fingerprint": "4bbbb0235b5bd7d696ac52353847a7dbb5dbe2e28df5193b7460c05017b6b833",
+   "revisions": 0,
+   "revised_at": null,
+   "source": {
+    "en": "IMF PortWatch, Daily Chokepoint Transit Calls (Bab el-Mandeb Strait), seven days ending 27 December 2026, read on 6 January 2027",
+    "el": "IMF PortWatch, Daily Chokepoint Transit Calls (Bab el-Mandeb Strait), επτά ημέρες έως τις 27 Δεκεμβρίου 2026, ανάγνωση στις 6 Ιανουαρίου 2027",
+    "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Bab el-Mandeb Strait), sept jours se terminant le 27 décembre 2026, lu le 6 janvier 2027"
+   },
+   "date": "2027-01-06",
+   "days": 32
+  },
+  {
+   "id": "QD-2026-009",
+   "area": {
+    "en": "Shipping and maritime chokepoints",
+    "el": "Ναυτιλία και θαλάσσια περάσματα",
+    "fr": "Transport maritime et détroits"
+   },
+   "question": {
+    "en": "Over the seven days ending 27 December 2026, will the average daily number of ships transiting the Panama Canal, as published by IMF PortWatch (Daily Chokepoint Transit Calls), be more than 5% higher, within 5%, or more than 5% lower than the average of the seven days ending 29 November 2026 (27.0 ships a day)? (Up = more than 5% higher; Steady = within 5%; Down = more than 5% lower.)",
+    "el": "Τις επτά ημέρες έως τις 27 Δεκεμβρίου 2026, ο μέσος ημερήσιος αριθμός πλοίων που διέρχονται από τη Διώρυγα του Παναμά, όπως δημοσιεύεται από το IMF PortWatch (Daily Chokepoint Transit Calls), θα είναι πάνω από 5% υψηλότερος, εντός 5% ή πάνω από 5% χαμηλότερος από τον μέσο όρο των επτά ημερών έως τις 29 Νοεμβρίου 2026 (27,0 πλοία την ημέρα); (Άνοδος = πάνω από 5% υψηλότερος· Σταθερότητα = εντός 5%· Πτώση = πάνω από 5% χαμηλότερος.)",
+    "fr": "Sur les sept jours se terminant le 27 décembre 2026, le nombre moyen de navires transitant chaque jour par le canal de Panama, tel que publié par IMF PortWatch (Daily Chokepoint Transit Calls), sera-t-il supérieur de plus de 5 %, à moins de 5 % près, ou inférieur de plus de 10 % à la moyenne des sept jours se terminant le 29 novembre 2026 (27,0 navires par jour) ? (Hausse = plus de 5 % au-dessus ; Stable = à moins de 5 % près ; Baisse = plus de 5 % en dessous.)"
+   },
+   "answers": [
+    "Up",
+    "Steady",
+    "Down",
+    "Other"
+   ],
+   "type": "multi",
+   "stakes": "medium",
+   "set_on": "2026-12-05",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "maritime",
+   "sealed_at": "2026-12-05T20:02Z",
+   "fingerprint": "db880119cd32dd1a924cfd3239aa2735b63721cc57a3e0f48a130e240e0f8617",
+   "revisions": 0,
+   "revised_at": null,
+   "source": {
+    "en": "IMF PortWatch, Daily Chokepoint Transit Calls (Panama Canal), seven days ending 27 December 2026, read on 6 January 2027",
+    "el": "IMF PortWatch, Daily Chokepoint Transit Calls (Panama Canal), επτά ημέρες έως τις 27 Δεκεμβρίου 2026, ανάγνωση στις 6 Ιανουαρίου 2027",
+    "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Panama Canal), sept jours se terminant le 27 décembre 2026, lu le 6 janvier 2027"
    },
    "date": "2027-01-06",
    "days": 32
