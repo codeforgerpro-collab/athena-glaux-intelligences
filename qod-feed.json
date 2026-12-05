@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-05T10:05Z",
+ "generated": "2026-12-05T10:34Z",
  "source": "https://athenaglauxintelligence.news/questions-of-the-day.html",
  "note": "Public view: questions, allowed answers, settlement source and date. No forecasts - those are on Omphalos.",
  "summary": {
-  "running": 5,
+  "running": 7,
   "resolved": 0,
   "scored": 0,
   "hits": 0,
@@ -14,6 +14,62 @@
   "early": false,
   "next_days": 4
  },
+ "categories": [
+  {
+   "cat": "geopolitics",
+   "open": 1,
+   "next": 26,
+   "resolved": 0,
+   "scored": 0,
+   "hits": 0,
+   "ratio": null
+  },
+  {
+   "cat": "economy",
+   "open": 3,
+   "next": 4,
+   "resolved": 0,
+   "scored": 0,
+   "hits": 0,
+   "ratio": null
+  },
+  {
+   "cat": "politics",
+   "open": 0,
+   "next": null,
+   "resolved": 0,
+   "scored": 0,
+   "hits": 0,
+   "ratio": null
+  },
+  {
+   "cat": "maritime",
+   "open": 3,
+   "next": 26,
+   "resolved": 0,
+   "scored": 0,
+   "hits": 0,
+   "ratio": null
+  },
+  {
+   "cat": "elections",
+   "open": 0,
+   "next": null,
+   "resolved": 0,
+   "scored": 0,
+   "hits": 0,
+   "ratio": null
+  },
+  {
+   "cat": "__all__",
+   "open": 7,
+   "next": 4,
+   "resolved": 0,
+   "scored": 0,
+   "hits": 0,
+   "ratio": null
+  }
+ ],
  "questions": [
   {
    "id": "QD-2026-001",
@@ -38,6 +94,7 @@
    "set_on": "2026-12-04",
    "status": "open",
    "grade": "after_repair",
+   "category": "economy",
    "sealed_at": "2026-12-04T17:41Z",
    "fingerprint": "f92dc8881d212f1056a993eec088a9134cc903e7014c3a1d1749ecc308d692fb",
    "revisions": 0,
@@ -77,6 +134,7 @@
    "set_on": "2026-12-04",
    "status": "open",
    "grade": "after_repair",
+   "category": "economy",
    "sealed_at": "2026-12-04T17:41Z",
    "fingerprint": "c70539d3feedbe68dfff569cb492fde2596cf7caff08e616b49a6d0fed1fdfbd",
    "revisions": 0,
@@ -114,6 +172,7 @@
    "set_on": "2026-12-04",
    "status": "open",
    "grade": "as_asked",
+   "category": "maritime",
    "sealed_at": "2026-12-04T17:41Z",
    "fingerprint": "97e03ae1775a7d3f5b619740c6f4e368969f818f7487ea8b7026781a33a88347",
    "revisions": 0,
@@ -151,6 +210,7 @@
    "set_on": "2026-12-04",
    "status": "open",
    "grade": "after_repair",
+   "category": "geopolitics",
    "sealed_at": "2026-12-04T17:41Z",
    "fingerprint": "8b5a2131a58ee2dec44e2141360dca935c686e009d8f937062242477cfb34dfb",
    "revisions": 0,
@@ -188,6 +248,7 @@
    "set_on": "2026-12-04",
    "status": "open",
    "grade": "after_repair",
+   "category": "economy",
    "sealed_at": "2026-12-04T17:41Z",
    "fingerprint": "264a31d3aaaff6e28cec57d4019fa7ab31df626804b84b8e5b1cebdb68f1ce70",
    "revisions": 0,
@@ -200,6 +261,78 @@
     "en": "Eurostat, euro-area flash estimate of HICP inflation for December 2026 (due 6 January 2027)",
     "el": "Eurostat, προκαταρκτική εκτίμηση πληθωρισμού ΕνΔΤΚ της ευρωζώνης για τον Δεκέμβριο 2026 (6 Ιανουαρίου 2027)",
     "fr": "Eurostat, estimation rapide de l'inflation IPCH de la zone euro pour décembre 2026 (6 janvier 2027)"
+   },
+   "date": "2027-01-06",
+   "days": 32
+  },
+  {
+   "id": "QD-2026-006",
+   "area": {
+    "en": "Shipping and maritime chokepoints",
+    "el": "Ναυτιλία και θαλάσσια περάσματα",
+    "fr": "Transport maritime et détroits"
+   },
+   "question": {
+    "en": "Over the seven days ending 27 December 2026, will the average daily number of ships transiting the Bosporus, as published by IMF PortWatch (Daily Chokepoint Transit Calls), be more than 5% higher, within 5%, or more than 5% lower than the average of the seven days ending 29 November 2026 (43.4 ships a day)? (Up = more than 5% higher; Steady = within 5%; Down = more than 5% lower.)",
+    "el": "Τις επτά ημέρες έως τις 27 Δεκεμβρίου 2026, ο μέσος ημερήσιος αριθμός πλοίων που διέρχονται από τον Βόσπορο, όπως δημοσιεύεται από το IMF PortWatch (Daily Chokepoint Transit Calls), θα είναι πάνω από 5% υψηλότερος, εντός 5% ή πάνω από 5% χαμηλότερος από τον μέσο όρο των επτά ημερών έως τις 29 Νοεμβρίου 2026 (43,4 πλοία την ημέρα); (Άνοδος = πάνω από 5% υψηλότερος· Σταθερότητα = εντός 5%· Πτώση = πάνω από 5% χαμηλότερος.)",
+    "fr": "Sur les sept jours se terminant le 27 décembre 2026, le nombre moyen de navires transitant chaque jour par le Bosphore, tel que publié par IMF PortWatch (Daily Chokepoint Transit Calls), sera-t-il supérieur de plus de 5 %, à moins de 5 % près, ou inférieur de plus de 10 % à la moyenne des sept jours se terminant le 29 novembre 2026 (43,4 navires par jour) ? (Hausse = plus de 5 % au-dessus ; Stable = à moins de 5 % près ; Baisse = plus de 5 % en dessous.)"
+   },
+   "answers": [
+    "Up",
+    "Steady",
+    "Down",
+    "Other"
+   ],
+   "type": "multi",
+   "stakes": "medium",
+   "set_on": "2026-12-05",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "maritime",
+   "sealed_at": "2026-12-05T10:34Z",
+   "fingerprint": "29718feb5e25134cc16291016a208e337db028fdb489352f29c190b63eff8187",
+   "revisions": 0,
+   "revised_at": null,
+   "source": {
+    "en": "IMF PortWatch, Daily Chokepoint Transit Calls (Bosporus Strait), seven days ending 27 December 2026, read on 6 January 2027",
+    "el": "IMF PortWatch, Daily Chokepoint Transit Calls (Bosporus Strait), επτά ημέρες έως τις 27 Δεκεμβρίου 2026, ανάγνωση στις 6 Ιανουαρίου 2027",
+    "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Bosporus Strait), sept jours se terminant le 27 décembre 2026, lu le 6 janvier 2027"
+   },
+   "date": "2027-01-06",
+   "days": 32
+  },
+  {
+   "id": "QD-2026-007",
+   "area": {
+    "en": "Shipping and maritime chokepoints",
+    "el": "Ναυτιλία και θαλάσσια περάσματα",
+    "fr": "Transport maritime et détroits"
+   },
+   "question": {
+    "en": "Over the seven days ending 27 December 2026, will the average daily number of ships transiting the Suez Canal, as published by IMF PortWatch (Daily Chokepoint Transit Calls), be more than 5% higher, within 5%, or more than 5% lower than the average of the seven days ending 29 November 2026 (42.1 ships a day)? (Up = more than 5% higher; Steady = within 5%; Down = more than 5% lower.)",
+    "el": "Τις επτά ημέρες έως τις 27 Δεκεμβρίου 2026, ο μέσος ημερήσιος αριθμός πλοίων που διέρχονται από τη Διώρυγα του Σουέζ, όπως δημοσιεύεται από το IMF PortWatch (Daily Chokepoint Transit Calls), θα είναι πάνω από 5% υψηλότερος, εντός 5% ή πάνω από 5% χαμηλότερος από τον μέσο όρο των επτά ημερών έως τις 29 Νοεμβρίου 2026 (42,1 πλοία την ημέρα); (Άνοδος = πάνω από 5% υψηλότερος· Σταθερότητα = εντός 5%· Πτώση = πάνω από 5% χαμηλότερος.)",
+    "fr": "Sur les sept jours se terminant le 27 décembre 2026, le nombre moyen de navires transitant chaque jour par le canal de Suez, tel que publié par IMF PortWatch (Daily Chokepoint Transit Calls), sera-t-il supérieur de plus de 5 %, à moins de 5 % près, ou inférieur de plus de 10 % à la moyenne des sept jours se terminant le 29 novembre 2026 (42,1 navires par jour) ? (Hausse = plus de 5 % au-dessus ; Stable = à moins de 5 % près ; Baisse = plus de 5 % en dessous.)"
+   },
+   "answers": [
+    "Up",
+    "Steady",
+    "Down",
+    "Other"
+   ],
+   "type": "multi",
+   "stakes": "medium",
+   "set_on": "2026-12-05",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "maritime",
+   "sealed_at": "2026-12-05T10:34Z",
+   "fingerprint": "32de2da6a211fedf3f99b3c71ad2ad32a4b0c89ed584083062337765ef0518ee",
+   "revisions": 0,
+   "revised_at": null,
+   "source": {
+    "en": "IMF PortWatch, Daily Chokepoint Transit Calls (Suez Canal), seven days ending 27 December 2026, read on 6 January 2027",
+    "el": "IMF PortWatch, Daily Chokepoint Transit Calls (Suez Canal), επτά ημέρες έως τις 27 Δεκεμβρίου 2026, ανάγνωση στις 6 Ιανουαρίου 2027",
+    "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Suez Canal), sept jours se terminant le 27 décembre 2026, lu le 6 janvier 2027"
    },
    "date": "2027-01-06",
    "days": 32

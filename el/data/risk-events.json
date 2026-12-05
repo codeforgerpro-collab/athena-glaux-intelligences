@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-05T09:52:44Z",
+ "generated": "2026-12-05T10:23:00Z",
  "window_days": 7,
  "language": "el",
- "count": 1195,
+ "count": 1193,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -19,6 +19,20 @@
    "risk_score": 7.6,
    "risk_band": "high",
    "confidence_pct": 88,
+   "status": "spreading"
+  },
+  {
+   "id": 397237,
+   "url": "https://athenaglauxintelligence.news/el/event/397237.html",
+   "title": "Russia Launches Missile Attack on Kaniv, Traffic Halted Across Dam",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-05T08:30:00Z",
+   "last_reported": "2026-12-05T10:04:13Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 70,
    "status": "spreading"
   },
   {
@@ -84,7 +98,7 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-05T03:34:35Z",
    "last_reported": "2026-12-05T09:49:54Z",
-   "outlets": 56,
+   "outlets": 57,
    "countries": 27,
    "risk_score": 2.2,
    "risk_band": "moderate",
@@ -103,7 +117,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 75,
-   "status": "spreading"
+   "status": "emerging"
   },
   {
    "id": 393498,
@@ -148,6 +162,20 @@
    "status": "spreading"
   },
   {
+   "id": 396415,
+   "url": "https://athenaglauxintelligence.news/el/event/396415.html",
+   "title": "Blaze in China expressway tunnel kills 26 trapped motorists",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-05T02:01:11Z",
+   "last_reported": "2026-12-05T07:11:48Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.3,
+   "risk_band": "elevated",
+   "confidence_pct": 60,
+   "status": "fading"
+  },
+  {
    "id": 393057,
    "url": "https://athenaglauxintelligence.news/el/event/393057.html",
    "title": "Trump renames California forest after John Wayne days after removal of actor’s name from airport",
@@ -160,20 +188,6 @@
    "risk_band": "none detected",
    "confidence_pct": 86,
    "status": "spreading"
-  },
-  {
-   "id": 393359,
-   "url": "https://athenaglauxintelligence.news/el/event/393359.html",
-   "title": "Highway fire in eastern China kills 26 trapped in tunnel",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-05T01:41:12Z",
-   "last_reported": "2026-12-05T09:27:15Z",
-   "outlets": 30,
-   "countries": 23,
-   "risk_score": 7.3,
-   "risk_band": "high",
-   "confidence_pct": 84,
-   "status": "peaking"
   },
   {
    "id": 393483,
@@ -216,6 +230,20 @@
    "risk_band": "moderate",
    "confidence_pct": 56,
    "status": "peaking"
+  },
+  {
+   "id": 397139,
+   "url": "https://athenaglauxintelligence.news/el/event/397139.html",
+   "title": "PM lauds security forces for rescuing over 950 people in Reko Diq operation",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-04T23:29:26Z",
+   "last_reported": "2026-12-05T08:58:51Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 60,
+   "status": "spreading"
   },
   {
    "id": 391740,
@@ -307,13 +335,13 @@
    "title": "5 killed, 950 rescued in Pakistan mine attack; about two dozen still hostage",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T19:23:48Z",
-   "last_reported": "2026-12-05T09:48:37Z",
-   "outlets": 44,
+   "last_reported": "2026-12-05T09:55:26Z",
+   "outlets": 45,
    "countries": 24,
    "risk_score": 7.8,
    "risk_band": "high",
-   "confidence_pct": 85,
-   "status": "spreading"
+   "confidence_pct": 86,
+   "status": "peaking"
   },
   {
    "id": 390387,
@@ -332,7 +360,7 @@
   {
    "id": 390107,
    "url": "https://athenaglauxintelligence.news/el/event/390107.html",
-   "title": "Pope Leo XIV approves removal of two Eastern Catholic patriarchs after bishops vote them out under new Vatican law",
+   "title": "Pope Leo XIV approves ouster of 2 Eastern rite patriarchs under new Vatican law",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-04T18:22:43Z",
    "last_reported": "2026-12-05T06:35:57Z",
@@ -419,7 +447,7 @@
    "title": "Putin Set To Skip Trump-Hosted G20 Summit In US, Lavrov To Lead Delegation",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T17:14:00Z",
-   "last_reported": "2026-12-05T07:34:00Z",
+   "last_reported": "2026-12-05T09:59:00Z",
    "outlets": 10,
    "countries": 7,
    "risk_score": 0.0,
@@ -448,12 +476,12 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T17:04:58Z",
    "last_reported": "2026-12-05T09:50:42Z",
-   "outlets": 3,
+   "outlets": 4,
    "countries": 2,
-   "risk_score": 4.0,
+   "risk_score": 3.7,
    "risk_band": "moderate",
-   "confidence_pct": 64,
-   "status": "spreading"
+   "confidence_pct": 69,
+   "status": "fading"
   },
   {
    "id": 389624,
@@ -523,6 +551,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 71,
+   "status": "peaking"
+  },
+  {
+   "id": 389018,
+   "url": "https://athenaglauxintelligence.news/el/event/389018.html",
+   "title": "21 states release N9.3bn for child nutrition, 15 lag behind — CS-SUNN",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-04T16:06:02Z",
+   "last_reported": "2026-12-05T09:56:46Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 55,
    "status": "peaking"
   },
   {
@@ -601,7 +643,7 @@
    "title": "Man denies murdering Ann Widdecombe and preparing terrorist acts",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T15:18:21Z",
-   "last_reported": "2026-12-04T19:55:51Z",
+   "last_reported": "2026-12-05T10:22:50Z",
    "outlets": 12,
    "countries": 5,
    "risk_score": 3.6,
@@ -864,16 +906,16 @@
   {
    "id": 387883,
    "url": "https://athenaglauxintelligence.news/el/event/387883.html",
-   "title": "Nigeria’s Obasanjo urges president Tinubu not to seek re-election",
+   "title": "2027: Tinubu’s second term will secure Nigeria’s future – Senator Eteng",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T13:35:19Z",
-   "last_reported": "2026-12-05T07:54:24Z",
-   "outlets": 3,
+   "last_reported": "2026-12-05T09:56:04Z",
+   "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 68,
-   "status": "fading"
+   "confidence_pct": 73,
+   "status": "peaking"
   },
   {
    "id": 387627,
@@ -971,20 +1013,6 @@
    "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 60,
-   "status": "emerging"
-  },
-  {
-   "id": 387770,
-   "url": "https://athenaglauxintelligence.news/el/event/387770.html",
-   "title": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-04T13:10:00Z",
-   "last_reported": "2026-12-04T23:38:03Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 2.3,
-   "risk_band": "moderate",
-   "confidence_pct": 76,
    "status": "emerging"
   },
   {
@@ -1298,16 +1326,16 @@
   {
    "id": 386097,
    "url": "https://athenaglauxintelligence.news/el/event/386097.html",
-   "title": "Britannia Hotels pleads guilty after wardrobe crushes 21-year-old woman to death",
+   "title": "Britannia Hotels pleads guilty after woman, 21, killed by falling wardrobe in room",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-04T11:23:24Z",
-   "last_reported": "2026-12-04T21:39:42Z",
-   "outlets": 8,
+   "last_reported": "2026-12-05T09:53:42Z",
+   "outlets": 9,
    "countries": 3,
-   "risk_score": 5.7,
+   "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 78,
-   "status": "peaking"
+   "confidence_pct": 79,
+   "status": "fading"
   },
   {
    "id": 386052,
@@ -1590,20 +1618,6 @@
    "status": "spreading"
   },
   {
-   "id": 384366,
-   "url": "https://athenaglauxintelligence.news/el/event/384366.html",
-   "title": "US F-16 fighter jet crashes near Strait of Hormuz",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-04T09:51:36Z",
-   "last_reported": "2026-12-05T09:40:30Z",
-   "outlets": 89,
-   "countries": 39,
-   "risk_score": 4.3,
-   "risk_band": "elevated",
-   "confidence_pct": 88,
-   "status": "spreading"
-  },
-  {
    "id": 385068,
    "url": "https://athenaglauxintelligence.news/el/event/385068.html",
    "title": "India sets out documents for foreign investors to claim tax treaty benefits",
@@ -1693,13 +1707,13 @@
    "title": "Türkiye calls for inclusive Gulf security architecture",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T09:25:02Z",
-   "last_reported": "2026-12-04T16:01:29Z",
-   "outlets": 5,
+   "last_reported": "2026-12-05T09:14:18Z",
+   "outlets": 6,
    "countries": 3,
    "risk_score": 4.7,
    "risk_band": "elevated",
-   "confidence_pct": 78,
-   "status": "spreading"
+   "confidence_pct": 81,
+   "status": "fading"
   },
   {
    "id": 383329,
@@ -2687,7 +2701,7 @@
    "title": "UAE weather alert: Rain hits Dubai, Abu Dhabi and Sharjah as showers and cooler days ahead",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-04T01:36:30Z",
-   "last_reported": "2026-12-05T06:22:15Z",
+   "last_reported": "2026-12-05T10:13:52Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 0.9,
@@ -3292,7 +3306,7 @@
    "last_reported": "2026-12-05T01:18:36Z",
    "outlets": 8,
    "countries": 6,
-   "risk_score": 1.5,
+   "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 81,
    "status": "fading"
@@ -4040,6 +4054,20 @@
    "status": "fading"
   },
   {
+   "id": 379026,
+   "url": "https://athenaglauxintelligence.news/el/event/379026.html",
+   "title": "Uncrustables are selling faster than Smucker can make them",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-03T12:27:22Z",
+   "last_reported": "2026-12-05T10:02:20Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 4.2,
+   "risk_band": "elevated",
+   "confidence_pct": 59,
+   "status": "fading"
+  },
+  {
    "id": 376093,
    "url": "https://athenaglauxintelligence.news/el/event/376093.html",
    "title": "EU targets 30,000 asylum seeker relocations under 2027 'solidarity pool'",
@@ -4437,13 +4465,13 @@
    "title": "Witkoff and Kushner hold talks with the national security advisers of Britain, Germany, and France on ending the war in Ukraine",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-03T10:02:17Z",
-   "last_reported": "2026-12-04T08:55:00Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 6.5,
+   "last_reported": "2026-12-05T09:44:00Z",
+   "outlets": 9,
+   "countries": 5,
+   "risk_score": 6.2,
    "risk_band": "high",
-   "confidence_pct": 86,
-   "status": "peaking"
+   "confidence_pct": 90,
+   "status": "fading"
   },
   {
    "id": 376306,
@@ -4577,12 +4605,12 @@
    "title": "Man rescued from railway tracks seconds before train passes in Vietnam",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-03T09:33:06Z",
-   "last_reported": "2026-12-04T18:20:56Z",
-   "outlets": 8,
-   "countries": 7,
+   "last_reported": "2026-12-05T09:53:22Z",
+   "outlets": 9,
+   "countries": 8,
    "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 88,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -6670,6 +6698,20 @@
    "risk_band": "moderate",
    "confidence_pct": 93,
    "status": "fading"
+  },
+  {
+   "id": 398518,
+   "url": "https://athenaglauxintelligence.news/el/event/398518.html",
+   "title": "U.S. F-16 fighter jet downed by friendly fire over Strait of Hormuz, not by Iranian army -- Iranian media",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-02T14:20:05Z",
+   "last_reported": "2026-12-05T10:11:00Z",
+   "outlets": 93,
+   "countries": 42,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 88,
+   "status": "spreading"
   },
   {
    "id": 368487,
@@ -9659,12 +9701,12 @@
    "title": "UKMTO says tanker hit by unknown projectile off UAE coast, crew injured",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-01T11:28:00Z",
-   "last_reported": "2026-12-05T09:47:17Z",
-   "outlets": 35,
-   "countries": 26,
-   "risk_score": 7.0,
+   "last_reported": "2026-12-05T10:00:00Z",
+   "outlets": 58,
+   "countries": 34,
+   "risk_score": 7.7,
    "risk_band": "high",
-   "confidence_pct": 86,
+   "confidence_pct": 85,
    "status": "spreading"
   },
   {
@@ -10961,12 +11003,12 @@
    "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-11-30T22:53:34Z",
-   "last_reported": "2026-12-05T03:28:47Z",
-   "outlets": 12,
-   "countries": 9,
+   "last_reported": "2026-12-05T10:17:40Z",
+   "outlets": 13,
+   "countries": 10,
    "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 92,
+   "confidence_pct": 93,
    "status": "fading"
   },
   {
@@ -11462,12 +11504,12 @@
   {
    "id": 364179,
    "url": "https://athenaglauxintelligence.news/el/event/364179.html",
-   "title": "John Wayne's name stripped from California airport over racist remarks",
+   "title": "California officials vote to rename John Wayne Airport over actor's past racist remarks",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-11-30T17:50:41Z",
-   "last_reported": "2026-12-05T02:22:39Z",
-   "outlets": 13,
-   "countries": 10,
+   "last_reported": "2026-12-05T10:00:00Z",
+   "outlets": 14,
+   "countries": 11,
    "risk_score": 1.2,
    "risk_band": "low",
    "confidence_pct": 88,
@@ -12753,8 +12795,8 @@
    "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-11-30T08:55:15Z",
-   "last_reported": "2026-12-05T09:39:38Z",
-   "outlets": 45,
+   "last_reported": "2026-12-05T10:02:52Z",
+   "outlets": 46,
    "countries": 24,
    "risk_score": 6.5,
    "risk_band": "high",
@@ -16099,10 +16141,10 @@
    "title": "Magnitude 6.4 earthquake strikes Fiji region",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-11-28T17:14:12Z",
-   "last_reported": "2026-12-05T04:33:25Z",
-   "outlets": 44,
-   "countries": 25,
-   "risk_score": 5.8,
+   "last_reported": "2026-12-05T10:00:10Z",
+   "outlets": 45,
+   "countries": 26,
+   "risk_score": 5.9,
    "risk_band": "elevated",
    "confidence_pct": 92,
    "status": "fading"
@@ -16665,76 +16707,6 @@
    "risk_score": 0.7,
    "risk_band": "low",
    "confidence_pct": 56,
-   "status": "fading"
-  },
-  {
-   "id": 339087,
-   "url": "https://athenaglauxintelligence.news/el/event/339087.html",
-   "title": "France faces sole fish crisis as Channel stocks collapse",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-11-28T10:20:35Z",
-   "last_reported": "2026-11-29T01:35:38Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 3.2,
-   "risk_band": "moderate",
-   "confidence_pct": 67,
-   "status": "fading"
-  },
-  {
-   "id": 340253,
-   "url": "https://athenaglauxintelligence.news/el/event/340253.html",
-   "title": "Dep. Interior Minister Liakos Resigns Amid Controversy Over Awarded Contracts",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-11-28T10:15:00Z",
-   "last_reported": "2026-11-28T23:37:01Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 0.7,
-   "risk_band": "low",
-   "confidence_pct": 75,
-   "status": "fading"
-  },
-  {
-   "id": 339114,
-   "url": "https://athenaglauxintelligence.news/el/event/339114.html",
-   "title": "Upside risks to inflation likely in coming months on festive, wedding demand: FinMin report",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-11-28T10:06:53Z",
-   "last_reported": "2026-11-28T13:51:07Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 54,
-   "status": "emerging"
-  },
-  {
-   "id": 339786,
-   "url": "https://athenaglauxintelligence.news/el/event/339786.html",
-   "title": "Australia’s conservatives win landslide victory in bellwether state",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-11-28T10:05:15Z",
-   "last_reported": "2026-11-28T17:38:26Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 81,
-   "status": "peaking"
-  },
-  {
-   "id": 340263,
-   "url": "https://athenaglauxintelligence.news/el/event/340263.html",
-   "title": "First EPA soil update after Iowa Army detonation shows no elevated lead levels",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-11-28T09:57:12Z",
-   "last_reported": "2026-12-01T17:20:49Z",
-   "outlets": 13,
-   "countries": 9,
-   "risk_score": 4.4,
-   "risk_band": "elevated",
-   "confidence_pct": 91,
    "status": "fading"
   }
  ]
