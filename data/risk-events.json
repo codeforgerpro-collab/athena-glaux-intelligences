@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-05T21:23:38Z",
+ "generated": "2026-12-05T21:54:44Z",
  "window_days": 7,
  "language": "en",
- "count": 1206,
+ "count": 1209,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -27,12 +27,12 @@
    "title": "2027: Makinde woos Kogi residents, presents manifesto to religious leaders",
    "section": "Geopolitics",
    "first_reported": "2026-12-05T18:09:51Z",
-   "last_reported": "2026-12-05T20:22:54Z",
+   "last_reported": "2026-12-05T20:57:13Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 2.0,
+   "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 57,
+   "confidence_pct": 56,
    "status": "spreading"
   },
   {
@@ -44,9 +44,9 @@
    "last_reported": "2026-12-05T22:14:26Z",
    "outlets": 11,
    "countries": 7,
-   "risk_score": 6.4,
+   "risk_score": 6.5,
    "risk_band": "high",
-   "confidence_pct": 83,
+   "confidence_pct": 84,
    "status": "spreading"
   },
   {
@@ -62,6 +62,34 @@
    "risk_band": "none detected",
    "confidence_pct": 54,
    "status": "peaking"
+  },
+  {
+   "id": 403864,
+   "url": "https://athenaglauxintelligence.news/event/403864.html",
+   "title": "Plateau attacks: Obi demands rescue of missing victims, prosecution of killers",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-05T16:47:59Z",
+   "last_reported": "2026-12-05T19:51:04Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 2.5,
+   "risk_band": "moderate",
+   "confidence_pct": 55,
+   "status": "peaking"
+  },
+  {
+   "id": 402668,
+   "url": "https://athenaglauxintelligence.news/event/402668.html",
+   "title": "Gunmen kill APGA ward coordinator in Ebonyi community",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-05T15:24:46Z",
+   "last_reported": "2026-12-05T21:22:49Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 4.9,
+   "risk_band": "elevated",
+   "confidence_pct": 58,
+   "status": "emerging"
   },
   {
    "id": 402782,
@@ -237,9 +265,9 @@
    "title": "Manchester United beat Coventry 3-1 after fan protests delay Premier League kick-off",
    "section": "Sport",
    "first_reported": "2026-12-05T12:45:00Z",
-   "last_reported": "2026-12-05T20:02:09Z",
-   "outlets": 33,
-   "countries": 18,
+   "last_reported": "2026-12-05T21:28:48Z",
+   "outlets": 34,
+   "countries": 19,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 85,
@@ -251,7 +279,7 @@
    "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
    "section": "Geopolitics",
    "first_reported": "2026-12-05T12:41:23Z",
-   "last_reported": "2026-12-05T21:19:54Z",
+   "last_reported": "2026-12-05T21:42:05Z",
    "outlets": 31,
    "countries": 17,
    "risk_score": 6.8,
@@ -316,20 +344,6 @@
    "status": "emerging"
   },
   {
-   "id": 399494,
-   "url": "https://athenaglauxintelligence.news/event/399494.html",
-   "title": "Qatar says Strait of Hormuz closure has cost it billions of dollars",
-   "section": "Trade & Industry",
-   "first_reported": "2026-12-05T11:33:00Z",
-   "last_reported": "2026-12-05T12:55:53Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 2.8,
-   "risk_band": "moderate",
-   "confidence_pct": 64,
-   "status": "spreading"
-  },
-  {
    "id": 399635,
    "url": "https://athenaglauxintelligence.news/event/399635.html",
    "title": "India rejects Pak's claims over Balochistan attack",
@@ -342,6 +356,20 @@
    "risk_band": "elevated",
    "confidence_pct": 61,
    "status": "peaking"
+  },
+  {
+   "id": 399494,
+   "url": "https://athenaglauxintelligence.news/event/399494.html",
+   "title": "Qatar says Strait of Hormuz closure has cost it billions of dollars",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-05T11:07:49Z",
+   "last_reported": "2026-12-05T20:44:57Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 4.1,
+   "risk_band": "elevated",
+   "confidence_pct": 82,
+   "status": "emerging"
   },
   {
    "id": 399305,
@@ -370,6 +398,20 @@
    "risk_band": "none detected",
    "confidence_pct": 66,
    "status": "spreading"
+  },
+  {
+   "id": 399164,
+   "url": "https://athenaglauxintelligence.news/event/399164.html",
+   "title": "As Crisis Bites, Cuba’s Endangered Sea Turtles Fend for Themselves",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-05T11:05:39Z",
+   "last_reported": "2026-12-05T21:35:35Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 3.5,
+   "risk_band": "moderate",
+   "confidence_pct": 66,
+   "status": "emerging"
   },
   {
    "id": 399407,
@@ -545,8 +587,8 @@
    "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-05T08:00:00Z",
-   "last_reported": "2026-12-05T21:02:53Z",
-   "outlets": 12,
+   "last_reported": "2026-12-05T21:31:28Z",
+   "outlets": 13,
    "countries": 6,
    "risk_score": 3.6,
    "risk_band": "moderate",
@@ -608,6 +650,20 @@
    "risk_band": "moderate",
    "confidence_pct": 57,
    "status": "emerging"
+  },
+  {
+   "id": 396763,
+   "url": "https://athenaglauxintelligence.news/event/396763.html",
+   "title": "Erzurum forum puts Türkiye-Arab economic partnership in focus",
+   "section": "Business",
+   "first_reported": "2026-12-05T07:12:37Z",
+   "last_reported": "2026-12-05T21:28:27Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 60,
+   "status": "fading"
   },
   {
    "id": 402023,
@@ -825,13 +881,13 @@
    "title": "Trump renames national forest after John Wayne in response to airport name change",
    "section": "Geopolitics",
    "first_reported": "2026-12-05T01:42:31Z",
-   "last_reported": "2026-12-05T16:59:38Z",
-   "outlets": 13,
+   "last_reported": "2026-12-05T21:22:44Z",
+   "outlets": 14,
    "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 86,
-   "status": "peaking"
+   "confidence_pct": 85,
+   "status": "fading"
   },
   {
    "id": 393483,
@@ -1035,7 +1091,7 @@
    "title": "Militants kill 5 at Pakistan gold mine, foreign hostages held, 950 rescued",
    "section": "Geopolitics",
    "first_reported": "2026-12-04T19:23:48Z",
-   "last_reported": "2026-12-05T19:59:44Z",
+   "last_reported": "2026-12-05T21:27:32Z",
    "outlets": 69,
    "countries": 29,
    "risk_score": 8.4,
@@ -1424,15 +1480,15 @@
   {
    "id": 388565,
    "url": "https://athenaglauxintelligence.news/event/388565.html",
-   "title": "Sanwo-Olu Presents N4.685trn Appropriation Bill for 2027",
+   "title": "Lagos: Sanwo-Olu presents N4.685trn budget for 2027",
    "section": "Economy & Markets",
    "first_reported": "2026-12-04T15:02:43Z",
-   "last_reported": "2026-12-05T11:54:32Z",
-   "outlets": 10,
+   "last_reported": "2026-12-05T21:51:17Z",
+   "outlets": 11,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 73,
+   "confidence_pct": 74,
    "status": "fading"
   },
   {
@@ -2161,6 +2217,20 @@
    "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 79,
+   "status": "fading"
+  },
+  {
+   "id": 385950,
+   "url": "https://athenaglauxintelligence.news/event/385950.html",
+   "title": "Two people injured in Russian artillery attack in Kherson region",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-04T11:17:40Z",
+   "last_reported": "2026-12-05T20:25:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 68,
    "status": "fading"
   },
   {
@@ -3485,13 +3555,13 @@
    "title": "VP Sara: I did not knowingly, maliciously disobey the Constitution",
    "section": "Geopolitics",
    "first_reported": "2026-12-04T02:51:46Z",
-   "last_reported": "2026-12-04T19:05:27Z",
+   "last_reported": "2026-12-05T21:33:25Z",
    "outlets": 5,
    "countries": 3,
-   "risk_score": 3.6,
+   "risk_score": 2.8,
    "risk_band": "moderate",
-   "confidence_pct": 71,
-   "status": "peaking"
+   "confidence_pct": 72,
+   "status": "fading"
   },
   {
    "id": 380840,
@@ -10090,15 +10160,15 @@
   {
    "id": 361351,
    "url": "https://athenaglauxintelligence.news/event/361351.html",
-   "title": "Guardian Sets December 7 Free Release Date For Gaza Documentary ‘NAZA’",
+   "title": "Gaza documentary 'NAZA' to stream free online, including in Israel, from December 7",
    "section": "Geopolitics",
    "first_reported": "2026-12-01T15:13:08Z",
-   "last_reported": "2026-12-03T16:51:29Z",
-   "outlets": 4,
+   "last_reported": "2026-12-05T22:18:02Z",
+   "outlets": 5,
    "countries": 4,
-   "risk_score": 1.6,
+   "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 72,
+   "confidence_pct": 76,
    "status": "fading"
   },
   {
@@ -10695,13 +10765,13 @@
    "title": "UKMTO reports tanker 'incident' off UAE's Fujairah",
    "section": "Trade & Industry",
    "first_reported": "2026-12-01T11:28:00Z",
-   "last_reported": "2026-12-05T20:51:00Z",
+   "last_reported": "2026-12-05T21:28:28Z",
    "outlets": 63,
    "countries": 36,
-   "risk_score": 7.0,
+   "risk_score": 7.1,
    "risk_band": "high",
-   "confidence_pct": 85,
-   "status": "peaking"
+   "confidence_pct": 86,
+   "status": "spreading"
   },
   {
    "id": 363912,
@@ -13789,7 +13859,7 @@
    "title": "US military executes Fort Hood shooter Nidal Hasan in 1st military execution in 65 years",
    "section": "Accidents & emergencies",
    "first_reported": "2026-11-30T08:55:15Z",
-   "last_reported": "2026-12-05T20:53:41Z",
+   "last_reported": "2026-12-05T21:39:00Z",
    "outlets": 57,
    "countries": 29,
    "risk_score": 7.8,
@@ -16861,34 +16931,6 @@
    "risk_score": 2.2,
    "risk_band": "moderate",
    "confidence_pct": 70,
-   "status": "dormant"
-  },
-  {
-   "id": 343352,
-   "url": "https://athenaglauxintelligence.news/event/343352.html",
-   "title": "Israel: Ra'am chief Mansour Abbas calls Hamas 'terrorist' group",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-28T21:34:51Z",
-   "last_reported": "2026-12-01T14:05:25Z",
-   "outlets": 6,
-   "countries": 3,
-   "risk_score": 1.5,
-   "risk_band": "low",
-   "confidence_pct": 83,
-   "status": "dormant"
-  },
-  {
-   "id": 344310,
-   "url": "https://athenaglauxintelligence.news/event/344310.html",
-   "title": "Conservatives should not repair damage from USAID with taxpayer money — RDIF CEO",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-11-28T21:33:00Z",
-   "last_reported": "2026-11-30T08:55:39Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 4.9,
-   "risk_band": "elevated",
-   "confidence_pct": 62,
    "status": "dormant"
   }
  ]
