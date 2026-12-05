@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-05T20:29:25Z",
+ "generated": "2026-12-05T20:53:17Z",
  "window_days": 7,
  "language": "en",
- "count": 1209,
+ "count": 1206,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -27,12 +27,12 @@
    "title": "8 killed in deadly attack at Canadian-owned mine in Pakistan",
    "section": "Energy & Environment",
    "first_reported": "2026-12-05T17:47:04Z",
-   "last_reported": "2026-12-05T20:27:26Z",
-   "outlets": 6,
-   "countries": 6,
-   "risk_score": 6.0,
-   "risk_band": "elevated",
-   "confidence_pct": 78,
+   "last_reported": "2026-12-05T20:50:21Z",
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 6.3,
+   "risk_band": "high",
+   "confidence_pct": 83,
    "status": "spreading"
   },
   {
@@ -125,12 +125,12 @@
    "title": "Man United-Coventry match delayed as fans block team's departure from training ground",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-05T14:15:39Z",
-   "last_reported": "2026-12-05T19:40:50Z",
-   "outlets": 6,
+   "last_reported": "2026-12-05T20:30:27Z",
+   "outlets": 7,
    "countries": 4,
-   "risk_score": 4.2,
+   "risk_score": 4.0,
    "risk_band": "elevated",
-   "confidence_pct": 75,
+   "confidence_pct": 78,
    "status": "peaking"
   },
   {
@@ -224,11 +224,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-05T12:41:23Z",
    "last_reported": "2026-12-05T20:43:10Z",
-   "outlets": 26,
-   "countries": 15,
+   "outlets": 29,
+   "countries": 16,
    "risk_score": 6.8,
    "risk_band": "high",
-   "confidence_pct": 87,
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -1021,12 +1021,12 @@
    "title": "R4 Group ministers discuss regional, international developments",
    "section": "Geopolitics",
    "first_reported": "2026-12-04T19:00:00Z",
-   "last_reported": "2026-12-05T19:19:35Z",
-   "outlets": 5,
-   "countries": 4,
+   "last_reported": "2026-12-05T20:48:05Z",
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 78,
+   "confidence_pct": 83,
    "status": "spreading"
   },
   {
@@ -2384,7 +2384,7 @@
    "countries": 9,
    "risk_score": 6.6,
    "risk_band": "high",
-   "confidence_pct": 90,
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -10681,13 +10681,13 @@
    "title": "UKMTO reports tanker 'incident' off UAE's Fujairah",
    "section": "Trade & Industry",
    "first_reported": "2026-12-01T11:28:00Z",
-   "last_reported": "2026-12-05T18:04:57Z",
+   "last_reported": "2026-12-05T20:51:00Z",
    "outlets": 63,
    "countries": 36,
-   "risk_score": 6.7,
+   "risk_score": 7.0,
    "risk_band": "high",
    "confidence_pct": 85,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 363912,
@@ -13775,7 +13775,7 @@
    "title": "US military executes Fort Hood shooter Nidal Hasan in 1st military execution in 65 years",
    "section": "Accidents & emergencies",
    "first_reported": "2026-11-30T08:55:15Z",
-   "last_reported": "2026-12-05T20:17:44Z",
+   "last_reported": "2026-12-05T20:35:49Z",
    "outlets": 56,
    "countries": 28,
    "risk_score": 7.7,
@@ -16889,48 +16889,6 @@
    "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 79,
-   "status": "dormant"
-  },
-  {
-   "id": 343343,
-   "url": "https://athenaglauxintelligence.news/event/343343.html",
-   "title": "Tinubu gives green light on eastern rail, gas projects",
-   "section": "Energy & Environment",
-   "first_reported": "2026-11-28T20:45:34Z",
-   "last_reported": "2026-11-29T14:35:50Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 58,
-   "status": "dormant"
-  },
-  {
-   "id": 343257,
-   "url": "https://athenaglauxintelligence.news/event/343257.html",
-   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-11-28T20:45:00Z",
-   "last_reported": "2026-11-30T11:37:19Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 64,
-   "status": "dormant"
-  },
-  {
-   "id": 342897,
-   "url": "https://athenaglauxintelligence.news/event/342897.html",
-   "title": "Clashes break out outside banquet financed by conservative French billionaire",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-28T20:32:23Z",
-   "last_reported": "2026-11-29T07:52:03Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 65,
    "status": "dormant"
   }
  ]
