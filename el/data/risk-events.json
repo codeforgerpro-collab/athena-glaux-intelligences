@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-05T05:52:24Z",
+ "generated": "2026-12-05T06:23:23Z",
  "window_days": 7,
  "language": "el",
- "count": 1177,
+ "count": 1187,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -14,25 +14,25 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-05T03:34:35Z",
    "last_reported": "2026-12-05T06:41:38Z",
-   "outlets": 31,
-   "countries": 17,
+   "outlets": 35,
+   "countries": 18,
    "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 90,
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
    "id": 393585,
    "url": "https://athenaglauxintelligence.news/el/event/393585.html",
-   "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement",
+   "title": "Singapore-KL travellers to get greater flight flexibility under new fare arrangement",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-05T02:34:00Z",
-   "last_reported": "2026-12-05T03:34:00Z",
-   "outlets": 3,
+   "last_reported": "2026-12-05T05:53:54Z",
+   "outlets": 4,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 66,
+   "confidence_pct": 71,
    "status": "spreading"
   },
   {
@@ -83,10 +83,10 @@
    "title": "Highway fire in eastern China kills 26 trapped in tunnel",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-05T01:41:12Z",
-   "last_reported": "2026-12-05T05:52:03Z",
-   "outlets": 15,
-   "countries": 11,
-   "risk_score": 7.0,
+   "last_reported": "2026-12-05T06:07:14Z",
+   "outlets": 17,
+   "countries": 13,
+   "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 84,
    "status": "spreading"
@@ -109,15 +109,15 @@
    "id": 392306,
    "url": "https://athenaglauxintelligence.news/el/event/392306.html",
    "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-   "section": "Γεωπολιτική",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-05T00:02:11Z",
-   "last_reported": "2026-12-05T04:52:53Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-12-05T06:16:19Z",
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 2.0,
-   "risk_band": "low",
-   "confidence_pct": 66,
-   "status": "emerging"
+   "risk_band": "moderate",
+   "confidence_pct": 71,
+   "status": "peaking"
   },
   {
    "id": 391955,
@@ -125,13 +125,13 @@
    "title": "US F-16 jet crashes near Strait of Hormuz, pilot rescued by drone boat",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T22:59:08Z",
-   "last_reported": "2026-12-05T05:27:54Z",
-   "outlets": 56,
-   "countries": 26,
-   "risk_score": 3.4,
+   "last_reported": "2026-12-05T06:03:05Z",
+   "outlets": 61,
+   "countries": 27,
+   "risk_score": 3.8,
    "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 390877,
@@ -139,7 +139,7 @@
    "title": "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T20:46:41Z",
-   "last_reported": "2026-12-04T22:47:05Z",
+   "last_reported": "2026-12-05T06:20:53Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 5.2,
@@ -220,15 +220,15 @@
   {
    "id": 391594,
    "url": "https://athenaglauxintelligence.news/el/event/391594.html",
-   "title": "Militants take hostages in Pakistan mining camp attack",
+   "title": "Militants seize 30 hostages including Australians in Pakistan mine attack",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T19:23:48Z",
-   "last_reported": "2026-12-05T05:23:04Z",
-   "outlets": 22,
-   "countries": 14,
+   "last_reported": "2026-12-05T06:12:11Z",
+   "outlets": 24,
+   "countries": 15,
    "risk_score": 7.4,
    "risk_band": "high",
-   "confidence_pct": 88,
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -243,6 +243,20 @@
    "risk_score": 3.4,
    "risk_band": "moderate",
    "confidence_pct": 58,
+   "status": "emerging"
+  },
+  {
+   "id": 389941,
+   "url": "https://athenaglauxintelligence.news/el/event/389941.html",
+   "title": "NASA Astronaut Gears up to Run a Marathon on the Space Station",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-04T18:07:30Z",
+   "last_reported": "2026-12-05T05:42:05Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
    "status": "emerging"
   },
   {
@@ -680,6 +694,20 @@
    "status": "emerging"
   },
   {
+   "id": 387627,
+   "url": "https://athenaglauxintelligence.news/el/event/387627.html",
+   "title": "3 BGB men killed in KNF ambush",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-04T13:35:00Z",
+   "last_reported": "2026-12-05T05:35:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 5.2,
+   "risk_band": "elevated",
+   "confidence_pct": 52,
+   "status": "fading"
+  },
+  {
    "id": 387453,
    "url": "https://athenaglauxintelligence.news/el/event/387453.html",
    "title": "Hezbollah supporters block Beirut roads as tension rises over weapons case",
@@ -733,6 +761,20 @@
    "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 89,
+   "status": "fading"
+  },
+  {
+   "id": 387412,
+   "url": "https://athenaglauxintelligence.news/el/event/387412.html",
+   "title": "Iranian president advocates single currency for regional countries",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-04T13:18:36Z",
+   "last_reported": "2026-12-05T05:50:20Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 67,
    "status": "fading"
   },
   {
@@ -1315,13 +1357,13 @@
    "title": "Luistro flags timing of Sara Duterte's SALN amendment",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T09:57:26Z",
-   "last_reported": "2026-12-05T04:58:32Z",
+   "last_reported": "2026-12-05T06:21:15Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 2.2,
+   "risk_score": 2.3,
    "risk_band": "moderate",
-   "confidence_pct": 51,
-   "status": "peaking"
+   "confidence_pct": 50,
+   "status": "spreading"
   },
   {
    "id": 385068,
@@ -1464,6 +1506,20 @@
    "status": "peaking"
   },
   {
+   "id": 382882,
+   "url": "https://athenaglauxintelligence.news/el/event/382882.html",
+   "title": "Four Bangladeshi soldiers killed in suspected KNF ambush",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-04T09:12:16Z",
+   "last_reported": "2026-12-05T06:00:57Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.4,
+   "risk_band": "elevated",
+   "confidence_pct": 75,
+   "status": "fading"
+  },
+  {
    "id": 384004,
    "url": "https://athenaglauxintelligence.news/el/event/384004.html",
    "title": "CBDT eases tax checks for pre-2017 investments",
@@ -1531,6 +1587,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 76,
+   "status": "fading"
+  },
+  {
+   "id": 384269,
+   "url": "https://athenaglauxintelligence.news/el/event/384269.html",
+   "title": "Bitcoin plunges to two-year-low as investors rattled by AI warnings",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-04T08:22:13Z",
+   "last_reported": "2026-12-05T05:52:27Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 5.3,
+   "risk_band": "elevated",
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -1889,10 +1959,10 @@
    "title": "India raises rates by 50 basis points to 6%, biggest hike in 4 years",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-04T05:37:25Z",
-   "last_reported": "2026-12-04T21:48:37Z",
+   "last_reported": "2026-12-05T05:44:41Z",
    "outlets": 6,
    "countries": 3,
-   "risk_score": 1.4,
+   "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 80,
    "status": "fading"
@@ -1931,10 +2001,10 @@
    "title": "5 dead in serious incident at Russian nuclear center",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-04T05:27:07Z",
-   "last_reported": "2026-12-05T03:10:05Z",
-   "outlets": 74,
-   "countries": 35,
-   "risk_score": 6.5,
+   "last_reported": "2026-12-05T05:59:48Z",
+   "outlets": 75,
+   "countries": 36,
+   "risk_score": 6.4,
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "peaking"
@@ -2134,6 +2204,20 @@
    "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "peaking"
+  },
+  {
+   "id": 381250,
+   "url": "https://athenaglauxintelligence.news/el/event/381250.html",
+   "title": "‘They have back-stabbed Lalu’: Rohini Acharya says left family home amid RJD cross-voting row",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-04T03:32:21Z",
+   "last_reported": "2026-12-05T06:10:59Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 51,
+   "status": "fading"
   },
   {
    "id": 381526,
@@ -2376,16 +2460,16 @@
   {
    "id": 383741,
    "url": "https://athenaglauxintelligence.news/el/event/383741.html",
-   "title": "PM Shehbaz arrives in Tehran to attend 18th ECO Summit",
+   "title": "Prime Minister of Pakistan Muhammad Shehbaz Sharif seen off by Iranian Interior Minister Eskander Momeni after attending the 18th Summit of ECO.",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T01:03:53Z",
-   "last_reported": "2026-12-04T20:05:19Z",
-   "outlets": 11,
-   "countries": 5,
-   "risk_score": 1.9,
+   "last_reported": "2026-12-05T05:59:30Z",
+   "outlets": 12,
+   "countries": 6,
+   "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 86,
-   "status": "spreading"
+   "confidence_pct": 87,
+   "status": "fading"
   },
   {
    "id": 382406,
@@ -2414,6 +2498,20 @@
    "risk_band": "elevated",
    "confidence_pct": 64,
    "status": "peaking"
+  },
+  {
+   "id": 380207,
+   "url": "https://athenaglauxintelligence.news/el/event/380207.html",
+   "title": "Tinubu’s reforms have stabilised Nigeria’s economy —M.A. Abubakar",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-04T00:45:00Z",
+   "last_reported": "2026-12-05T05:55:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 53,
+   "status": "fading"
   },
   {
    "id": 382522,
@@ -3074,6 +3172,20 @@
    "status": "peaking"
   },
   {
+   "id": 378193,
+   "url": "https://athenaglauxintelligence.news/el/event/378193.html",
+   "title": "Bodies of 3 BGB men, who went missing following gunfight with KNF, recovered in Bandarban",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-03T16:46:04Z",
+   "last_reported": "2026-12-04T15:25:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 5.2,
+   "risk_band": "elevated",
+   "confidence_pct": 51,
+   "status": "spreading"
+  },
+  {
    "id": 385063,
    "url": "https://athenaglauxintelligence.news/el/event/385063.html",
    "title": "Microsoft Offers Exit Package To 60,000 Staff Amid AI Push, But There's A Catch",
@@ -3366,6 +3478,20 @@
    "risk_band": "low",
    "confidence_pct": 88,
    "status": "fading"
+  },
+  {
+   "id": 377896,
+   "url": "https://athenaglauxintelligence.news/el/event/377896.html",
+   "title": "Zahid arrives in Doha for four-day working visit",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-03T14:31:40Z",
+   "last_reported": "2026-12-05T01:28:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 59,
+   "status": "spreading"
   },
   {
    "id": 380919,
@@ -4738,6 +4864,20 @@
    "risk_band": "none detected",
    "confidence_pct": 65,
    "status": "fading"
+  },
+  {
+   "id": 379430,
+   "url": "https://athenaglauxintelligence.news/el/event/379430.html",
+   "title": "Turkish foreign minister pens article titled 'Regional Ownership in an Age of Uncertainty'",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-03T06:00:56Z",
+   "last_reported": "2026-12-04T17:39:29Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.7,
+   "risk_band": "low",
+   "confidence_pct": 61,
+   "status": "spreading"
   },
   {
    "id": 374827,
@@ -6515,6 +6655,20 @@
    "risk_score": 3.7,
    "risk_band": "moderate",
    "confidence_pct": 67,
+   "status": "fading"
+  },
+  {
+   "id": 371222,
+   "url": "https://athenaglauxintelligence.news/el/event/371222.html",
+   "title": "Foreign Minister Khanal to attend Doha Forum in Qatar",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-02T12:41:06Z",
+   "last_reported": "2026-12-04T12:33:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.5,
+   "risk_band": "low",
+   "confidence_pct": 59,
    "status": "fading"
   },
   {
@@ -8637,7 +8791,7 @@
    "title": "Anwar, Wong to review bilateral ties at Malaysia-Singapore retreat",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-01T15:10:15Z",
-   "last_reported": "2026-12-05T05:01:49Z",
+   "last_reported": "2026-12-05T06:13:52Z",
    "outlets": 5,
    "countries": 2,
    "risk_score": 0.8,
@@ -9211,13 +9365,13 @@
    "title": "Several wounded after oil tanker catches fire off UAE’s Fujairah",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-01T11:28:00Z",
-   "last_reported": "2026-12-05T05:00:56Z",
-   "outlets": 31,
+   "last_reported": "2026-12-05T05:56:25Z",
+   "outlets": 32,
    "countries": 23,
-   "risk_score": 6.4,
+   "risk_score": 6.6,
    "risk_band": "high",
    "confidence_pct": 85,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 363912,
@@ -9855,13 +10009,13 @@
    "title": "New Constitution, Sports Triumphs Top Kazakhstan’s 2026 as Tokayev Named Person of Year",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-01T06:52:01Z",
-   "last_reported": "2026-12-05T04:41:27Z",
+   "last_reported": "2026-12-05T06:12:19Z",
    "outlets": 13,
    "countries": 11,
    "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 85,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 359470,
@@ -16470,20 +16624,6 @@
    "risk_band": "low",
    "confidence_pct": 65,
    "status": "emerging"
-  },
-  {
-   "id": 339247,
-   "url": "https://athenaglauxintelligence.news/el/event/339247.html",
-   "title": "Binance gets preliminary approval to establish Asia hub in Bhutan",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-11-28T05:59:00Z",
-   "last_reported": "2026-11-29T01:39:20Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 85,
-   "status": "fading"
   }
  ]
 }
