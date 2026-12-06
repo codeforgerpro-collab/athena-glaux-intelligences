@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-06T11:03:08Z",
+ "generated": "2026-12-06T11:33:36Z",
  "window_days": 7,
  "language": "fr",
- "count": 1233,
+ "count": 1234,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 415532,
+   "url": "https://athenaglauxintelligence.news/fr/event/415532.html",
+   "title": "Spanish Police Seize 98 Ivory Items Advertised for Sale Online",
+   "section": "Entreprises",
+   "first_reported": "2026-12-06T09:36:48Z",
+   "last_reported": "2026-12-06T10:38:26Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 67,
+   "status": "spreading"
+  },
   {
    "id": 415066,
    "url": "https://athenaglauxintelligence.news/fr/event/415066.html",
@@ -19,6 +33,20 @@
    "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 56,
+   "status": "spreading"
+  },
+  {
+   "id": 414723,
+   "url": "https://athenaglauxintelligence.news/fr/event/414723.html",
+   "title": "Detty December: Sanwo-Olu invites visitors to explore Lagos,",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-06T08:39:44Z",
+   "last_reported": "2026-12-06T12:22:20Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 60,
    "status": "spreading"
   },
   {
@@ -69,12 +97,12 @@
    "title": "Six Israelis, including IDF soldier, arrested over suspected ties to Iran",
    "section": "Géopolitique",
    "first_reported": "2026-12-06T06:45:47Z",
-   "last_reported": "2026-12-06T09:00:18Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 3.9,
+   "last_reported": "2026-12-06T11:08:17Z",
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 4.0,
    "risk_band": "moderate",
-   "confidence_pct": 64,
+   "confidence_pct": 74,
    "status": "spreading"
   },
   {
@@ -84,12 +112,26 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-06T06:23:21Z",
    "last_reported": "2026-12-06T10:52:20Z",
-   "outlets": 12,
-   "countries": 9,
+   "outlets": 13,
+   "countries": 10,
    "risk_score": 2.3,
    "risk_band": "moderate",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "spreading"
+  },
+  {
+   "id": 412812,
+   "url": "https://athenaglauxintelligence.news/fr/event/412812.html",
+   "title": "Iran dismisses ‘unfounded allegations’ by MI6 chief, says UK lacks moral standing to lecture others",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-06T06:19:58Z",
+   "last_reported": "2026-12-06T11:01:36Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.1,
+   "risk_band": "moderate",
+   "confidence_pct": 65,
+   "status": "emerging"
   },
   {
    "id": 413031,
@@ -111,13 +153,13 @@
    "title": "Israel says killed Hamas military commander in Gaza",
    "section": "Géopolitique",
    "first_reported": "2026-12-06T05:36:40Z",
-   "last_reported": "2026-12-06T10:55:14Z",
-   "outlets": 46,
-   "countries": 24,
-   "risk_score": 6.8,
+   "last_reported": "2026-12-06T11:31:56Z",
+   "outlets": 49,
+   "countries": 25,
+   "risk_score": 6.9,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 412778,
@@ -265,13 +307,13 @@
    "title": "Drones Strike Redkino Missile Fuel Chemical Plant in Russia’s Tver Region",
    "section": "Géopolitique",
    "first_reported": "2026-12-06T00:41:10Z",
-   "last_reported": "2026-12-06T07:26:00Z",
-   "outlets": 4,
+   "last_reported": "2026-12-06T11:19:32Z",
+   "outlets": 5,
    "countries": 1,
-   "risk_score": 5.2,
+   "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 67,
-   "status": "peaking"
+   "confidence_pct": 68,
+   "status": "emerging"
   },
   {
    "id": 408721,
@@ -300,20 +342,6 @@
    "risk_band": "high",
    "confidence_pct": 91,
    "status": "peaking"
-  },
-  {
-   "id": 408316,
-   "url": "https://athenaglauxintelligence.news/fr/event/408316.html",
-   "title": "Australia PM says more needed to fight antisemitism, a year after Bondi attack",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-05T23:42:08Z",
-   "last_reported": "2026-12-06T10:56:00Z",
-   "outlets": 15,
-   "countries": 10,
-   "risk_score": 6.3,
-   "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "spreading"
   },
   {
    "id": 410679,
@@ -470,31 +498,17 @@
    "status": "peaking"
   },
   {
-   "id": 405545,
-   "url": "https://athenaglauxintelligence.news/fr/event/405545.html",
-   "title": "Nikola Tsolov Finishes as Runner-up in Formula 2",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-05T19:34:41Z",
-   "last_reported": "2026-12-06T10:39:28Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "spreading"
-  },
-  {
    "id": 405048,
    "url": "https://athenaglauxintelligence.news/fr/event/405048.html",
    "title": "Plateau attacks: Mutfwang bans motorcycles after 5pm, fuel sales in jerrycans",
    "section": "Géopolitique",
    "first_reported": "2026-12-05T18:57:16Z",
-   "last_reported": "2026-12-06T08:24:47Z",
-   "outlets": 6,
+   "last_reported": "2026-12-06T12:24:20Z",
+   "outlets": 7,
    "countries": 1,
-   "risk_score": 4.7,
+   "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 63,
+   "confidence_pct": 65,
    "status": "fading"
   },
   {
@@ -946,6 +960,20 @@
    "status": "peaking"
   },
   {
+   "id": 408316,
+   "url": "https://athenaglauxintelligence.news/fr/event/408316.html",
+   "title": "Australia PM says more needed to fight antisemitism, a year after Bondi attack",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-05T12:17:02Z",
+   "last_reported": "2026-12-06T11:23:26Z",
+   "outlets": 18,
+   "countries": 10,
+   "risk_score": 6.4,
+   "risk_band": "high",
+   "confidence_pct": 88,
+   "status": "spreading"
+  },
+  {
    "id": 400047,
    "url": "https://athenaglauxintelligence.news/fr/event/400047.html",
    "title": "World Bank aims to match record $100 billion funding round for poorest nations",
@@ -1105,13 +1133,13 @@
    "title": "Search for missing MH370 resumes, families say",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-05T11:02:00Z",
-   "last_reported": "2026-12-06T09:40:00Z",
+   "last_reported": "2026-12-06T11:18:00Z",
    "outlets": 14,
    "countries": 9,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 91,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 399024,
@@ -1186,16 +1214,16 @@
   {
    "id": 398564,
    "url": "https://athenaglauxintelligence.news/fr/event/398564.html",
-   "title": "3 kids, 1 adult of UAE-based Indian family killed in Saudi crash: Indian media",
+   "title": "Umrah tragedy: Indian expat family from UAE loses four members in Saudi crash",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-05T10:04:01Z",
-   "last_reported": "2026-12-05T11:32:38Z",
+   "last_reported": "2026-12-06T11:00:52Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 5.2,
+   "risk_score": 4.7,
    "risk_band": "elevated",
-   "confidence_pct": 62,
-   "status": "spreading"
+   "confidence_pct": 61,
+   "status": "fading"
   },
   {
    "id": 398043,
@@ -1232,12 +1260,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-05T09:12:41Z",
    "last_reported": "2026-12-06T10:50:14Z",
-   "outlets": 18,
-   "countries": 9,
-   "risk_score": 3.3,
+   "outlets": 19,
+   "countries": 10,
+   "risk_score": 3.6,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 398002,
@@ -1315,12 +1343,12 @@
    "title": "US condemns Reko Diq attack, expresses solidarity with Pakistan",
    "section": "Géopolitique",
    "first_reported": "2026-12-05T08:01:05Z",
-   "last_reported": "2026-12-06T10:56:08Z",
-   "outlets": 8,
-   "countries": 4,
-   "risk_score": 5.4,
+   "last_reported": "2026-12-06T11:17:00Z",
+   "outlets": 9,
+   "countries": 5,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 82,
+   "confidence_pct": 84,
    "status": "spreading"
   },
   {
@@ -1976,10 +2004,10 @@
    "last_reported": "2026-12-06T09:42:00Z",
    "outlets": 83,
    "countries": 36,
-   "risk_score": 7.5,
-   "risk_band": "high",
+   "risk_score": 8.1,
+   "risk_band": "critical",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 390304,
@@ -2652,6 +2680,20 @@
    "risk_band": "elevated",
    "confidence_pct": 79,
    "status": "peaking"
+  },
+  {
+   "id": 387773,
+   "url": "https://athenaglauxintelligence.news/fr/event/387773.html",
+   "title": "First commercially grown Russian bananas go on sale in Moscow",
+   "section": "Entreprises",
+   "first_reported": "2026-12-04T13:56:32Z",
+   "last_reported": "2026-12-06T11:28:29Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 77,
+   "status": "fading"
   },
   {
    "id": 387674,
@@ -3457,13 +3499,13 @@
    "title": "World food prices extend monthly fall in November",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-04T10:12:52Z",
-   "last_reported": "2026-12-04T17:48:36Z",
-   "outlets": 7,
-   "countries": 6,
+   "last_reported": "2026-12-06T11:28:07Z",
+   "outlets": 8,
+   "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 87,
-   "status": "peaking"
+   "confidence_pct": 89,
+   "status": "fading"
   },
   {
    "id": 385239,
@@ -9197,7 +9239,7 @@
    "title": "Foreign Minister Khanal to attend Doha Forum in Qatar",
    "section": "Géopolitique",
    "first_reported": "2026-12-02T12:41:06Z",
-   "last_reported": "2026-12-04T12:33:00Z",
+   "last_reported": "2026-12-06T11:09:49Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 0.5,
@@ -9435,12 +9477,12 @@
    "title": "Israel’s ultra-Orthodox leaders meet on Eisenkot coalition proposal",
    "section": "Géopolitique",
    "first_reported": "2026-12-02T11:06:56Z",
-   "last_reported": "2026-12-06T06:08:43Z",
-   "outlets": 10,
-   "countries": 9,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 88,
+   "last_reported": "2026-12-06T10:53:08Z",
+   "outlets": 11,
+   "countries": 10,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -17239,34 +17281,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 63,
-   "status": "dormant"
-  },
-  {
-   "id": 345995,
-   "url": "https://athenaglauxintelligence.news/fr/event/345995.html",
-   "title": "Crete Struggles to Accommodate 3,300 Illegal Migrants",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-11-29T11:30:46Z",
-   "last_reported": "2026-12-01T05:32:58Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 61,
-   "status": "dormant"
-  },
-  {
-   "id": 346074,
-   "url": "https://athenaglauxintelligence.news/fr/event/346074.html",
-   "title": "Huw Edwards will not pay back £200,000 salary until BBC acknowledges ‘service’",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-11-29T11:15:17Z",
-   "last_reported": "2026-11-30T12:57:30Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 64,
    "status": "dormant"
   }
  ]
