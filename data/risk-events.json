@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-06T00:59:44Z",
+ "generated": "2026-12-06T01:21:03Z",
  "window_days": 7,
  "language": "en",
- "count": 1210,
+ "count": 1211,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -55,13 +55,13 @@
    "title": "8 killed in deadly attack at Canadian-owned mine in Pakistan",
    "section": "Energy & Environment",
    "first_reported": "2026-12-05T17:47:04Z",
-   "last_reported": "2026-12-05T22:59:01Z",
-   "outlets": 15,
+   "last_reported": "2026-12-06T01:13:42Z",
+   "outlets": 16,
    "countries": 10,
-   "risk_score": 6.8,
+   "risk_score": 6.1,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 404076,
@@ -89,6 +89,34 @@
    "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 55,
+   "status": "peaking"
+  },
+  {
+   "id": 403828,
+   "url": "https://athenaglauxintelligence.news/event/403828.html",
+   "title": "Greece tax site temporarily taken offline over cyber-attack",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-05T16:43:39Z",
+   "last_reported": "2026-12-06T01:01:45Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 65,
+   "status": "emerging"
+  },
+  {
+   "id": 403148,
+   "url": "https://athenaglauxintelligence.news/event/403148.html",
+   "title": "Security guard killed, two injured in six-vehicle crash in Ayer Keroh",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-05T16:02:04Z",
+   "last_reported": "2026-12-06T01:03:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 5.3,
+   "risk_band": "elevated",
+   "confidence_pct": 56,
    "status": "peaking"
   },
   {
@@ -307,13 +335,13 @@
    "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
    "section": "Geopolitics",
    "first_reported": "2026-12-05T12:41:23Z",
-   "last_reported": "2026-12-06T00:08:35Z",
-   "outlets": 41,
+   "last_reported": "2026-12-06T00:57:26Z",
+   "outlets": 42,
    "countries": 22,
-   "risk_score": 6.9,
+   "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 87,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 400370,
@@ -1206,8 +1234,8 @@
    "last_reported": "2026-12-05T23:57:02Z",
    "outlets": 70,
    "countries": 30,
-   "risk_score": 8.0,
-   "risk_band": "critical",
+   "risk_score": 7.9,
+   "risk_band": "high",
    "confidence_pct": 86,
    "status": "peaking"
   },
@@ -16931,20 +16959,6 @@
    "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 93,
-   "status": "dormant"
-  },
-  {
-   "id": 344114,
-   "url": "https://athenaglauxintelligence.news/event/344114.html",
-   "title": "OPEC+ delays 2027 oil quota decision amid Iran war",
-   "section": "Energy & Environment",
-   "first_reported": "2026-11-29T01:13:00Z",
-   "last_reported": "2026-12-01T04:53:53Z",
-   "outlets": 18,
-   "countries": 16,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 91,
    "status": "dormant"
   }
  ]
