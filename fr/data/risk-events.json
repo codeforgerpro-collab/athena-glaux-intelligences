@@ -1,6 +1,6 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-06T07:32:36Z",
+ "generated": "2026-12-06T08:03:15Z",
  "window_days": 7,
  "language": "fr",
  "count": 1220,
@@ -13,12 +13,26 @@
    "title": "Netanyahu, Katz: Gaza strike kills Hamas military chief",
    "section": "Géopolitique",
    "first_reported": "2026-12-06T05:36:40Z",
-   "last_reported": "2026-12-06T07:31:07Z",
-   "outlets": 14,
-   "countries": 9,
+   "last_reported": "2026-12-06T08:41:36Z",
+   "outlets": 20,
+   "countries": 10,
    "risk_score": 6.3,
    "risk_band": "high",
    "confidence_pct": 90,
+   "status": "spreading"
+  },
+  {
+   "id": 412778,
+   "url": "https://athenaglauxintelligence.news/fr/event/412778.html",
+   "title": "SpiceJet posts ₹705 crore Q4 loss as full-year loss widens to ₹1,843 crore",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-06T05:27:42Z",
+   "last_reported": "2026-12-06T07:38:31Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 67,
    "status": "spreading"
   },
   {
@@ -106,15 +120,29 @@
    "status": "peaking"
   },
   {
+   "id": 408721,
+   "url": "https://athenaglauxintelligence.news/fr/event/408721.html",
+   "title": "Gaza storms affect more than 220,000 displaced Palestinians, damage 103,000 tents: Media office",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-06T00:16:52Z",
+   "last_reported": "2026-12-06T02:13:26Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 65,
+   "status": "emerging"
+  },
+  {
    "id": 408591,
    "url": "https://athenaglauxintelligence.news/fr/event/408591.html",
    "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
    "section": "Géopolitique",
    "first_reported": "2026-12-06T00:03:26Z",
-   "last_reported": "2026-12-06T06:41:52Z",
-   "outlets": 15,
-   "countries": 11,
-   "risk_score": 7.2,
+   "last_reported": "2026-12-06T08:00:03Z",
+   "outlets": 19,
+   "countries": 13,
+   "risk_score": 7.7,
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "spreading"
@@ -126,11 +154,11 @@
    "section": "Accidents et urgences",
    "first_reported": "2026-12-05T23:08:14Z",
    "last_reported": "2026-12-06T08:01:47Z",
-   "outlets": 3,
+   "outlets": 4,
    "countries": 2,
-   "risk_score": 6.2,
+   "risk_score": 6.3,
    "risk_band": "high",
-   "confidence_pct": 63,
+   "confidence_pct": 68,
    "status": "spreading"
   },
   {
@@ -139,7 +167,7 @@
    "title": "Shark attacks surfer in eastern Australia, remains found",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-05T22:32:21Z",
-   "last_reported": "2026-12-06T06:39:51Z",
+   "last_reported": "2026-12-06T08:01:56Z",
    "outlets": 16,
    "countries": 10,
    "risk_score": 4.5,
@@ -202,6 +230,20 @@
    "risk_band": "elevated",
    "confidence_pct": 60,
    "status": "emerging"
+  },
+  {
+   "id": 405787,
+   "url": "https://athenaglauxintelligence.news/fr/event/405787.html",
+   "title": "Man United end 3-month Premier League winless run with 3-1 victory over Coventry City",
+   "section": "Sport",
+   "first_reported": "2026-12-05T18:31:09Z",
+   "last_reported": "2026-12-06T07:58:30Z",
+   "outlets": 9,
+   "countries": 9,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 88,
+   "status": "peaking"
   },
   {
    "id": 404600,
@@ -291,15 +333,15 @@
    "id": 403864,
    "url": "https://athenaglauxintelligence.news/fr/event/403864.html",
    "title": "Plateau attacks: Obi demands rescue of missing victims, prosecution of killers",
-   "section": "Accidents et urgences",
+   "section": "Géopolitique",
    "first_reported": "2026-12-05T16:47:59Z",
-   "last_reported": "2026-12-05T19:51:04Z",
+   "last_reported": "2026-12-06T06:55:44Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 2.5,
-   "risk_band": "moderate",
+   "risk_score": 4.4,
+   "risk_band": "elevated",
    "confidence_pct": 55,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 403828,
@@ -321,13 +363,13 @@
    "title": "Standard Chartered suffers widespread digital banking outage",
    "section": "Économie et marchés",
    "first_reported": "2026-12-05T16:05:41Z",
-   "last_reported": "2026-12-06T07:19:00Z",
-   "outlets": 6,
-   "countries": 4,
+   "last_reported": "2026-12-06T07:49:20Z",
+   "outlets": 7,
+   "countries": 5,
    "risk_score": 0.8,
    "risk_band": "low",
-   "confidence_pct": 81,
-   "status": "peaking"
+   "confidence_pct": 84,
+   "status": "spreading"
   },
   {
    "id": 403148,
@@ -355,20 +397,6 @@
    "risk_score": 3.9,
    "risk_band": "moderate",
    "confidence_pct": 82,
-   "status": "fading"
-  },
-  {
-   "id": 403004,
-   "url": "https://athenaglauxintelligence.news/fr/event/403004.html",
-   "title": "Bengaluru BJP MLA C K Ramamurthy booked for allegedly sexually harassing, threatening woman doctor",
-   "section": "Santé et science",
-   "first_reported": "2026-12-05T15:50:44Z",
-   "last_reported": "2026-12-06T03:59:17Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 57,
    "status": "fading"
   },
   {
@@ -433,7 +461,7 @@
    "title": "China fires water cannon at Philippine vessel in South China Sea",
    "section": "Géopolitique",
    "first_reported": "2026-12-05T14:56:45Z",
-   "last_reported": "2026-12-06T06:01:38Z",
+   "last_reported": "2026-12-06T07:32:31Z",
    "outlets": 6,
    "countries": 5,
    "risk_score": 0.0,
@@ -472,16 +500,16 @@
   {
    "id": 401750,
    "url": "https://athenaglauxintelligence.news/fr/event/401750.html",
-   "title": "FM Sitharaman expects early resolution of Scotch whisky duty dispute with the UK",
+   "title": "India, UK working to resolve Scotch whisky row: British envoy",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-05T14:26:17Z",
-   "last_reported": "2026-12-06T07:29:37Z",
-   "outlets": 4,
+   "last_reported": "2026-12-06T07:39:15Z",
+   "outlets": 6,
    "countries": 3,
-   "risk_score": 1.6,
+   "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 71,
-   "status": "fading"
+   "confidence_pct": 75,
+   "status": "peaking"
   },
   {
    "id": 401732,
@@ -596,6 +624,20 @@
    "status": "spreading"
   },
   {
+   "id": 413400,
+   "url": "https://athenaglauxintelligence.news/fr/event/413400.html",
+   "title": "'Apologise or resign': Javed Akhtar's blunt message to Gambhir over Gavaskar row",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-05T13:11:21Z",
+   "last_reported": "2026-12-06T07:54:39Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 53,
+   "status": "spreading"
+  },
+  {
    "id": 400466,
    "url": "https://athenaglauxintelligence.news/fr/event/400466.html",
    "title": "Manchester United beat Coventry 3-1 after fan protests delay Premier League kick-off",
@@ -615,10 +657,10 @@
    "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
    "section": "Géopolitique",
    "first_reported": "2026-12-05T12:41:23Z",
-   "last_reported": "2026-12-06T06:50:00Z",
-   "outlets": 55,
+   "last_reported": "2026-12-06T07:39:01Z",
+   "outlets": 56,
    "countries": 28,
-   "risk_score": 6.8,
+   "risk_score": 7.4,
    "risk_band": "high",
    "confidence_pct": 87,
    "status": "peaking"
@@ -664,20 +706,6 @@
    "risk_band": "low",
    "confidence_pct": 71,
    "status": "peaking"
-  },
-  {
-   "id": 399855,
-   "url": "https://athenaglauxintelligence.news/fr/event/399855.html",
-   "title": "Man Utd fans block players at training ground in bid to get game called off",
-   "section": "Sport",
-   "first_reported": "2026-12-05T12:01:27Z",
-   "last_reported": "2026-12-05T22:50:19Z",
-   "outlets": 16,
-   "countries": 8,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 84,
-   "status": "emerging"
   },
   {
    "id": 399730,
@@ -783,13 +811,13 @@
    "title": "Search for missing MH370 resumes, families say",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-05T11:02:00Z",
-   "last_reported": "2026-12-06T07:23:50Z",
-   "outlets": 7,
-   "countries": 4,
+   "last_reported": "2026-12-06T07:52:50Z",
+   "outlets": 10,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 84,
-   "status": "peaking"
+   "confidence_pct": 87,
+   "status": "spreading"
   },
   {
    "id": 399407,
@@ -918,6 +946,20 @@
    "status": "fading"
   },
   {
+   "id": 397828,
+   "url": "https://athenaglauxintelligence.news/fr/event/397828.html",
+   "title": "South Korean minister nominee apologises for Singapore remarks",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-05T09:00:48Z",
+   "last_reported": "2026-12-06T07:47:03Z",
+   "outlets": 7,
+   "countries": 4,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 78,
+   "status": "peaking"
+  },
+  {
    "id": 397830,
    "url": "https://athenaglauxintelligence.news/fr/event/397830.html",
    "title": "Recent Russia attacks on Ukraine could be war crimes, says EU",
@@ -965,8 +1007,8 @@
    "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-05T08:00:00Z",
-   "last_reported": "2026-12-06T06:46:36Z",
-   "outlets": 27,
+   "last_reported": "2026-12-06T07:40:00Z",
+   "outlets": 28,
    "countries": 14,
    "risk_score": 3.4,
    "risk_band": "moderate",
@@ -1189,10 +1231,10 @@
    "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
    "section": "Géopolitique",
    "first_reported": "2026-12-05T05:11:04Z",
-   "last_reported": "2026-12-06T05:58:25Z",
-   "outlets": 41,
+   "last_reported": "2026-12-06T07:49:00Z",
+   "outlets": 42,
    "countries": 27,
-   "risk_score": 7.0,
+   "risk_score": 7.2,
    "risk_band": "high",
    "confidence_pct": 89,
    "status": "spreading"
@@ -1231,13 +1273,13 @@
    "title": "Opposition dismisses Obasanjo’s endorsement of Obi",
    "section": "Géopolitique",
    "first_reported": "2026-12-05T03:49:46Z",
-   "last_reported": "2026-12-06T03:13:00Z",
+   "last_reported": "2026-12-06T06:02:06Z",
    "outlets": 5,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 62,
-   "status": "spreading"
+   "confidence_pct": 63,
+   "status": "fading"
   },
   {
    "id": 394186,
@@ -1259,13 +1301,13 @@
    "title": "GITEX 2026: Dubai announces 16,000 parking spaces and Metro, shuttle plans for two venues",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-05T03:00:00Z",
-   "last_reported": "2026-12-06T07:04:47Z",
+   "last_reported": "2026-12-06T07:54:14Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 54,
-   "status": "peaking"
+   "confidence_pct": 55,
+   "status": "spreading"
   },
   {
    "id": 393585,
@@ -1343,27 +1385,13 @@
    "title": "China tunnel fire kills 26, world's deadliest in years",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-05T02:01:11Z",
-   "last_reported": "2026-12-06T05:02:48Z",
-   "outlets": 29,
+   "last_reported": "2026-12-06T07:53:47Z",
+   "outlets": 30,
    "countries": 20,
-   "risk_score": 6.8,
+   "risk_score": 6.7,
    "risk_band": "high",
-   "confidence_pct": 87,
-   "status": "spreading"
-  },
-  {
-   "id": 393233,
-   "url": "https://athenaglauxintelligence.news/fr/event/393233.html",
-   "title": "DMK MLA Vasantham Karthikeyan arrested in woman officer harassment case",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-05T01:49:38Z",
-   "last_reported": "2026-12-05T12:35:33Z",
-   "outlets": 7,
-   "countries": 1,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 70,
-   "status": "emerging"
+   "confidence_pct": 86,
+   "status": "peaking"
   },
   {
    "id": 393057,
@@ -1598,7 +1626,7 @@
    "last_reported": "2026-12-06T06:44:33Z",
    "outlets": 83,
    "countries": 36,
-   "risk_score": 8.4,
+   "risk_score": 8.2,
    "risk_band": "critical",
    "confidence_pct": 86,
    "status": "spreading"
@@ -1842,20 +1870,6 @@
    "status": "fading"
   },
   {
-   "id": 389151,
-   "url": "https://athenaglauxintelligence.news/fr/event/389151.html",
-   "title": "Karnataka RTI activist murder: CID steps in as BJP MLA seeks anticipatory bail",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-04T16:27:56Z",
-   "last_reported": "2026-12-05T18:34:34Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 2.8,
-   "risk_band": "moderate",
-   "confidence_pct": 55,
-   "status": "fading"
-  },
-  {
    "id": 389075,
    "url": "https://athenaglauxintelligence.news/fr/event/389075.html",
    "title": "New Asia Forum Closes Inaugural Edition with Investor Interest Across a US$194 Billion Project Pipeline",
@@ -1917,13 +1931,13 @@
    "title": "US military investigating if friendly fire downed F-16 near Iran",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T15:39:10Z",
-   "last_reported": "2026-12-06T06:38:29Z",
-   "outlets": 21,
-   "countries": 16,
-   "risk_score": 2.2,
+   "last_reported": "2026-12-06T07:39:43Z",
+   "outlets": 25,
+   "countries": 20,
+   "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 388827,
@@ -2226,7 +2240,7 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-04T14:10:58Z",
    "last_reported": "2026-12-05T23:52:48Z",
-   "outlets": 7,
+   "outlets": 6,
    "countries": 3,
    "risk_score": 2.2,
    "risk_band": "moderate",
@@ -2404,7 +2418,7 @@
   {
    "id": 387453,
    "url": "https://athenaglauxintelligence.news/fr/event/387453.html",
-   "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+   "title": "Iran war live: IRGC says 5 ships on fire; Hezbollah protests in Beirut",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T13:32:11Z",
    "last_reported": "2026-12-06T00:00:00Z",
@@ -2436,9 +2450,9 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-04T13:30:54Z",
    "last_reported": "2026-12-06T06:21:15Z",
-   "outlets": 17,
+   "outlets": 18,
    "countries": 13,
-   "risk_score": 3.1,
+   "risk_score": 3.0,
    "risk_band": "moderate",
    "confidence_pct": 90,
    "status": "spreading"
@@ -3191,12 +3205,12 @@
    "title": "More Than 80 Lebanese Soldiers, Security Personnel Injured in Hezbollah Supporters' Protests",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T09:30:24Z",
-   "last_reported": "2026-12-06T00:38:30Z",
-   "outlets": 7,
-   "countries": 7,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 88,
+   "last_reported": "2026-12-06T07:34:47Z",
+   "outlets": 14,
+   "countries": 12,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -3818,7 +3832,7 @@
   {
    "id": 384414,
    "url": "https://athenaglauxintelligence.news/fr/event/384414.html",
-   "title": "Korean brokerages gear up for 23-hour Wall Street trading",
+   "title": "Korea ready for 23-hour Wall Street trading",
    "section": "Économie et marchés",
    "first_reported": "2026-12-04T05:35:18Z",
    "last_reported": "2026-12-05T04:51:07Z",
@@ -4233,6 +4247,20 @@
    "risk_score": 1.0,
    "risk_band": "low",
    "confidence_pct": 58,
+   "status": "fading"
+  },
+  {
+   "id": 381387,
+   "url": "https://athenaglauxintelligence.news/fr/event/381387.html",
+   "title": "Wildlife carer shocked as authorities raid her home and seize wombat",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-04T01:51:41Z",
+   "last_reported": "2026-12-06T07:20:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 56,
    "status": "fading"
   },
   {
@@ -7153,13 +7181,13 @@
    "title": "Student loan repayment begins two years after NYSC – NELFUND",
    "section": "Économie et marchés",
    "first_reported": "2026-12-03T03:49:00Z",
-   "last_reported": "2026-12-04T19:54:13Z",
+   "last_reported": "2026-12-06T07:36:02Z",
    "outlets": 6,
    "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
+   "risk_score": 0.8,
+   "risk_band": "low",
    "confidence_pct": 67,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 374636,
@@ -8413,7 +8441,7 @@
    "title": "Iran says US F-16 jet downed by 'friendly fire' over Strait of Hormuz",
    "section": "Géopolitique",
    "first_reported": "2026-12-02T14:20:05Z",
-   "last_reported": "2026-12-06T05:25:00Z",
+   "last_reported": "2026-12-06T07:30:30Z",
    "outlets": 100,
    "countries": 44,
    "risk_score": 4.4,
@@ -8931,7 +8959,7 @@
    "title": "China's services trade gains momentum in first 10 months of 2026",
    "section": "Économie et marchés",
    "first_reported": "2026-12-02T11:10:46Z",
-   "last_reported": "2026-12-06T05:04:26Z",
+   "last_reported": "2026-12-06T07:52:22Z",
    "outlets": 6,
    "countries": 4,
    "risk_score": 1.4,
@@ -12753,13 +12781,13 @@
    "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
    "section": "Accidents et urgences",
    "first_reported": "2026-11-30T22:53:34Z",
-   "last_reported": "2026-12-06T05:14:00Z",
-   "outlets": 16,
+   "last_reported": "2026-12-06T06:11:18Z",
+   "outlets": 17,
    "countries": 11,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
+   "risk_score": 6.0,
+   "risk_band": "high",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 357190,
@@ -13257,13 +13285,13 @@
    "title": "Kyiv has no talks with Belarus on grain transit, Ukrainian minister says",
    "section": "Commerce et industrie",
    "first_reported": "2026-11-30T17:52:00Z",
-   "last_reported": "2026-12-03T13:13:10Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 2.2,
+   "last_reported": "2026-12-06T08:00:00Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 3.5,
    "risk_band": "moderate",
-   "confidence_pct": 85,
-   "status": "dormant"
+   "confidence_pct": 87,
+   "status": "fading"
   },
   {
    "id": 364179,
@@ -14514,10 +14542,10 @@
   {
    "id": 356055,
    "url": "https://athenaglauxintelligence.news/fr/event/356055.html",
-   "title": "Chinese navy ships arrive in Zhuhai for 16th Airshow China",
+   "title": "Type 055 destroyer to open at Airshow China named \"Zhuhai\"",
    "section": "Géopolitique",
    "first_reported": "2026-11-30T09:14:34Z",
-   "last_reported": "2026-12-06T06:32:01Z",
+   "last_reported": "2026-12-06T07:53:47Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 0.0,
@@ -14542,16 +14570,16 @@
   {
    "id": 338800,
    "url": "https://athenaglauxintelligence.news/fr/event/338800.html",
-   "title": "Fort Hood shooter: Families recount witnessing US firing squad execution",
+   "title": "The execution of Nidal Hasan: A journalist’s eyewitness account of Fort Hood shooter’s death",
    "section": "Accidents et urgences",
    "first_reported": "2026-11-30T08:55:15Z",
    "last_reported": "2026-12-06T08:11:43Z",
-   "outlets": 59,
+   "outlets": 60,
    "countries": 30,
-   "risk_score": 6.6,
+   "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 352247,
@@ -17057,34 +17085,6 @@
    "risk_score": 6.0,
    "risk_band": "high",
    "confidence_pct": 89,
-   "status": "dormant"
-  },
-  {
-   "id": 352238,
-   "url": "https://athenaglauxintelligence.news/fr/event/352238.html",
-   "title": "Spain Election: Far right set to enter government for the first time since Franco",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-29T08:00:27Z",
-   "last_reported": "2026-11-30T18:45:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "dormant"
-  },
-  {
-   "id": 345965,
-   "url": "https://athenaglauxintelligence.news/fr/event/345965.html",
-   "title": "Israeli president proposes negotiations to end Netanyahu trial",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-29T07:36:03Z",
-   "last_reported": "2026-11-29T19:31:41Z",
-   "outlets": 8,
-   "countries": 5,
-   "risk_score": 0.8,
-   "risk_band": "low",
-   "confidence_pct": 83,
    "status": "dormant"
   }
  ]
