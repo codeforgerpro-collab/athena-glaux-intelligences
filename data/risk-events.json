@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-06T02:21:24Z",
+ "generated": "2026-12-06T02:37:11Z",
  "window_days": 7,
  "language": "en",
- "count": 1206,
+ "count": 1208,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 408591,
+   "url": "https://athenaglauxintelligence.news/event/408591.html",
+   "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-06T00:03:26Z",
+   "last_reported": "2026-12-06T02:27:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 61,
+   "status": "spreading"
+  },
   {
    "id": 406822,
    "url": "https://athenaglauxintelligence.news/event/406822.html",
@@ -120,6 +134,20 @@
    "status": "peaking"
   },
   {
+   "id": 403109,
+   "url": "https://athenaglauxintelligence.news/event/403109.html",
+   "title": "Araghchi Says Talks Have Begun with Gulf Cooperation Council Member States",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-05T15:55:01Z",
+   "last_reported": "2026-12-06T01:27:50Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 4.0,
+   "risk_band": "elevated",
+   "confidence_pct": 78,
+   "status": "emerging"
+  },
+  {
    "id": 402668,
    "url": "https://athenaglauxintelligence.news/event/402668.html",
    "title": "Gunmen kill APGA ward coordinator in Ebonyi community",
@@ -153,13 +181,13 @@
    "title": "Yemen’s Houthis threaten to hit Saudi skyscraper, Aramco HQ",
    "section": "Geopolitics",
    "first_reported": "2026-12-05T15:14:46Z",
-   "last_reported": "2026-12-05T19:51:06Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 4.5,
+   "last_reported": "2026-12-06T02:15:00Z",
+   "outlets": 9,
+   "countries": 7,
+   "risk_score": 4.3,
    "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "emerging"
   },
   {
    "id": 402290,
@@ -456,6 +484,20 @@
    "status": "fading"
   },
   {
+   "id": 399365,
+   "url": "https://athenaglauxintelligence.news/event/399365.html",
+   "title": "Parsi elders, business leaders should help resolve Tata dispute: Nirmala Sitharaman",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-05T11:12:26Z",
+   "last_reported": "2026-12-05T21:01:46Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 60,
+   "status": "emerging"
+  },
+  {
    "id": 399494,
    "url": "https://athenaglauxintelligence.news/event/399494.html",
    "title": "Qatar says Strait of Hormuz closure has cost it billions of dollars",
@@ -671,9 +713,9 @@
    "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-05T08:00:00Z",
-   "last_reported": "2026-12-06T02:00:15Z",
-   "outlets": 18,
-   "countries": 10,
+   "last_reported": "2026-12-06T02:15:33Z",
+   "outlets": 19,
+   "countries": 11,
    "risk_score": 3.5,
    "risk_band": "moderate",
    "confidence_pct": 93,
@@ -1464,20 +1506,6 @@
    "status": "fading"
   },
   {
-   "id": 389086,
-   "url": "https://athenaglauxintelligence.news/event/389086.html",
-   "title": "US judge orders return of woman deported to Ghana, urges Congress to rein in ICE",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-04T16:23:40Z",
-   "last_reported": "2026-12-05T11:05:30Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.9,
-   "risk_band": "low",
-   "confidence_pct": 71,
-   "status": "fading"
-  },
-  {
    "id": 389075,
    "url": "https://athenaglauxintelligence.news/event/389075.html",
    "title": "New Asia Forum Closes Inaugural Edition with Investor Interest Across a US$194 Billion Project Pipeline",
@@ -1539,10 +1567,10 @@
    "title": "US military investigating if friendly fire downed F-16 near Iran",
    "section": "Geopolitics",
    "first_reported": "2026-12-04T15:39:10Z",
-   "last_reported": "2026-12-06T01:12:58Z",
-   "outlets": 15,
-   "countries": 11,
-   "risk_score": 2.1,
+   "last_reported": "2026-12-06T02:22:45Z",
+   "outlets": 16,
+   "countries": 12,
+   "risk_score": 2.2,
    "risk_band": "moderate",
    "confidence_pct": 92,
    "status": "spreading"
@@ -7923,10 +7951,10 @@
    "title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
    "section": "Geopolitics",
    "first_reported": "2026-12-02T14:20:05Z",
-   "last_reported": "2026-12-06T02:04:18Z",
+   "last_reported": "2026-12-06T02:15:08Z",
    "outlets": 100,
    "countries": 44,
-   "risk_score": 4.3,
+   "risk_score": 4.4,
    "risk_band": "elevated",
    "confidence_pct": 88,
    "status": "spreading"
@@ -8455,12 +8483,12 @@
    "title": "Israel’s ultra-Orthodox leaders meet on Eisenkot coalition proposal",
    "section": "Geopolitics",
    "first_reported": "2026-12-02T11:06:56Z",
-   "last_reported": "2026-12-06T01:08:37Z",
-   "outlets": 8,
-   "countries": 7,
+   "last_reported": "2026-12-06T02:28:16Z",
+   "outlets": 9,
+   "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 85,
+   "confidence_pct": 87,
    "status": "peaking"
   },
   {
