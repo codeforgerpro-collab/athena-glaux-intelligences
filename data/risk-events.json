@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-06T17:12:41Z",
+ "generated": "2026-12-06T17:27:08Z",
  "window_days": 7,
  "language": "en",
- "count": 1249,
+ "count": 1247,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -42,11 +42,11 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-06T14:48:19Z",
    "last_reported": "2026-12-06T16:49:53Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.9,
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 76,
+   "confidence_pct": 80,
    "status": "spreading"
   },
   {
@@ -69,7 +69,7 @@
    "title": "Urgent: Dmitry Medvedev re-elected as chairman of Russia's ruling United Russia party",
    "section": "Business",
    "first_reported": "2026-12-06T12:51:16Z",
-   "last_reported": "2026-12-06T15:30:52Z",
+   "last_reported": "2026-12-06T17:09:26Z",
    "outlets": 3,
    "countries": 2,
    "risk_score": 0.0,
@@ -237,12 +237,12 @@
    "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
    "section": "Geopolitics",
    "first_reported": "2026-12-06T10:19:09Z",
-   "last_reported": "2026-12-06T16:53:53Z",
+   "last_reported": "2026-12-06T17:20:41Z",
    "outlets": 34,
    "countries": 21,
    "risk_score": 2.7,
    "risk_band": "moderate",
-   "confidence_pct": 90,
+   "confidence_pct": 89,
    "status": "peaking"
   },
   {
@@ -386,6 +386,20 @@
    "status": "spreading"
   },
   {
+   "id": 414397,
+   "url": "https://athenaglauxintelligence.news/event/414397.html",
+   "title": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-06T08:19:58Z",
+   "last_reported": "2026-12-06T17:12:50Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 76,
+   "status": "emerging"
+  },
+  {
    "id": 414375,
    "url": "https://athenaglauxintelligence.news/event/414375.html",
    "title": "Mitsotakis at Doha Forum Defends Migration Policy, Eyes Third Term",
@@ -442,20 +456,6 @@
    "status": "spreading"
   },
   {
-   "id": 414058,
-   "url": "https://athenaglauxintelligence.news/event/414058.html",
-   "title": "Man dies after being pulled from Tasman river",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-06T07:54:17Z",
-   "last_reported": "2026-12-06T08:30:14Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 48,
-   "status": "spreading"
-  },
-  {
    "id": 414057,
    "url": "https://athenaglauxintelligence.news/event/414057.html",
    "title": "Australian Premier Albanese 'unequivocally' condemns Pakistan mine attack that killed 9",
@@ -489,13 +489,13 @@
    "title": "Meloni and Le Pen seek to mend ties as Europe’s right eyes electoral gains",
    "section": "Geopolitics",
    "first_reported": "2026-12-06T06:23:21Z",
-   "last_reported": "2026-12-06T16:55:23Z",
-   "outlets": 16,
-   "countries": 11,
+   "last_reported": "2026-12-06T17:09:55Z",
+   "outlets": 17,
+   "countries": 12,
    "risk_score": 2.0,
    "risk_band": "moderate",
-   "confidence_pct": 91,
-   "status": "peaking"
+   "confidence_pct": 92,
+   "status": "spreading"
   },
   {
    "id": 412812,
@@ -626,16 +626,16 @@
   {
    "id": 413585,
    "url": "https://athenaglauxintelligence.news/event/413585.html",
-   "title": "Weatherald pips Bancroft for last spot as Australia prepares to be booed on home soil",
+   "title": "Australia recall Weatherald for NZ series — and brace for boos over Bancroft snub",
    "section": "Business",
    "first_reported": "2026-12-06T03:08:35Z",
-   "last_reported": "2026-12-06T08:42:04Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 3.0,
+   "last_reported": "2026-12-06T17:14:45Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 3.7,
    "risk_band": "moderate",
-   "confidence_pct": 81,
-   "status": "spreading"
+   "confidence_pct": 85,
+   "status": "fading"
   },
   {
    "id": 411599,
@@ -644,12 +644,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-06T02:43:46Z",
    "last_reported": "2026-12-06T17:56:40Z",
-   "outlets": 17,
+   "outlets": 18,
    "countries": 8,
-   "risk_score": 7.5,
+   "risk_score": 7.4,
    "risk_band": "high",
    "confidence_pct": 89,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 410194,
@@ -691,6 +691,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 76,
+   "status": "peaking"
+  },
+  {
+   "id": 410085,
+   "url": "https://athenaglauxintelligence.news/event/410085.html",
+   "title": "Aliko Dangote: When Vision Becomes History",
+   "section": "Business",
+   "first_reported": "2026-12-06T01:08:00Z",
+   "last_reported": "2026-12-06T16:08:32Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 67,
    "status": "peaking"
   },
   {
@@ -741,13 +755,13 @@
    "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
    "section": "Geopolitics",
    "first_reported": "2026-12-06T00:03:26Z",
-   "last_reported": "2026-12-06T16:40:41Z",
+   "last_reported": "2026-12-06T17:17:06Z",
    "outlets": 25,
    "countries": 16,
    "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 410679,
@@ -797,12 +811,12 @@
    "title": "British businessman Ryan Cornelius freed after 18 years in Dubai jail",
    "section": "Economy & Markets",
    "first_reported": "2026-12-05T22:29:39Z",
-   "last_reported": "2026-12-06T14:19:12Z",
-   "outlets": 8,
-   "countries": 2,
-   "risk_score": 1.0,
+   "last_reported": "2026-12-06T17:10:00Z",
+   "outlets": 9,
+   "countries": 3,
+   "risk_score": 0.8,
    "risk_band": "low",
-   "confidence_pct": 78,
+   "confidence_pct": 83,
    "status": "peaking"
   },
   {
@@ -1203,13 +1217,13 @@
    "title": "Yemen’s Houthis threaten to hit Saudi skyscraper, Aramco HQ",
    "section": "Geopolitics",
    "first_reported": "2026-12-05T15:14:46Z",
-   "last_reported": "2026-12-06T02:15:00Z",
-   "outlets": 9,
-   "countries": 7,
-   "risk_score": 4.3,
+   "last_reported": "2026-12-06T17:20:08Z",
+   "outlets": 11,
+   "countries": 8,
+   "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 90,
-   "status": "emerging"
+   "confidence_pct": 92,
+   "status": "peaking"
   },
   {
    "id": 402290,
@@ -1385,13 +1399,13 @@
    "title": "Study underway to restore Syria’s railway network, connect to broader region, president says",
    "section": "Trade & Industry",
    "first_reported": "2026-12-05T13:14:08Z",
-   "last_reported": "2026-12-05T22:09:00Z",
-   "outlets": 4,
+   "last_reported": "2026-12-06T16:36:28Z",
+   "outlets": 5,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 76,
-   "status": "emerging"
+   "confidence_pct": 81,
+   "status": "fading"
   },
   {
    "id": 400887,
@@ -1679,13 +1693,13 @@
    "title": "Death Toll From Russian Strike on Zaporizhzhia’s Shevchenkivskyi District Rises to 4",
    "section": "Geopolitics",
    "first_reported": "2026-12-05T10:51:00Z",
-   "last_reported": "2026-12-05T16:25:00Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 5.9,
+   "last_reported": "2026-12-06T17:10:13Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 66,
-   "status": "peaking"
+   "confidence_pct": 75,
+   "status": "fading"
   },
   {
    "id": 398942,
@@ -2589,12 +2603,12 @@
    "title": "Two countries, several groups linked to KNF: Home minister",
    "section": "Geopolitics",
    "first_reported": "2026-12-04T18:35:00Z",
-   "last_reported": "2026-12-06T13:16:30Z",
-   "outlets": 3,
-   "countries": 1,
+   "last_reported": "2026-12-06T16:59:02Z",
+   "outlets": 4,
+   "countries": 2,
    "risk_score": 4.2,
    "risk_band": "elevated",
-   "confidence_pct": 51,
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -2870,9 +2884,9 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-04T16:00:00Z",
    "last_reported": "2026-12-06T16:36:13Z",
-   "outlets": 18,
-   "countries": 11,
-   "risk_score": 4.9,
+   "outlets": 19,
+   "countries": 12,
+   "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "peaking"
@@ -17449,48 +17463,6 @@
    "risk_score": 3.6,
    "risk_band": "moderate",
    "confidence_pct": 69,
-   "status": "dormant"
-  },
-  {
-   "id": 348822,
-   "url": "https://athenaglauxintelligence.news/event/348822.html",
-   "title": "7.4-Magnitude Earthquake off Alaska Triggers Tsunami Warning",
-   "section": "Energy & Environment",
-   "first_reported": "2026-11-29T17:26:23Z",
-   "last_reported": "2026-11-30T17:32:04Z",
-   "outlets": 20,
-   "countries": 14,
-   "risk_score": 6.0,
-   "risk_band": "elevated",
-   "confidence_pct": 93,
-   "status": "dormant"
-  },
-  {
-   "id": 347634,
-   "url": "https://athenaglauxintelligence.news/event/347634.html",
-   "title": "Thames Water creditors submit final £10bn rescue plan to get Government backing",
-   "section": "Business",
-   "first_reported": "2026-11-29T17:18:09Z",
-   "last_reported": "2026-12-01T14:12:35Z",
-   "outlets": 7,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 69,
-   "status": "dormant"
-  },
-  {
-   "id": 347356,
-   "url": "https://athenaglauxintelligence.news/event/347356.html",
-   "title": "2027: FCT residents solely behind Tinubu’s re-election — Wike",
-   "section": "Geopolitics",
-   "first_reported": "2026-11-29T17:18:07Z",
-   "last_reported": "2026-12-02T14:19:46Z",
-   "outlets": 5,
-   "countries": 1,
-   "risk_score": 1.5,
-   "risk_band": "low",
-   "confidence_pct": 66,
    "status": "dormant"
   }
  ]
