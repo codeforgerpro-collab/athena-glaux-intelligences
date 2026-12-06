@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-06T00:28:52Z",
+ "generated": "2026-12-06T00:59:44Z",
  "window_days": 7,
  "language": "fr",
- "count": 1209,
+ "count": 1210,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -251,13 +251,13 @@
    "title": "Man United’s season hits new low as protest delays kickoff",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-05T13:26:36Z",
-   "last_reported": "2026-12-05T20:05:55Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 4.3,
+   "last_reported": "2026-12-06T00:57:13Z",
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 74,
-   "status": "peaking"
+   "status": "emerging"
   },
   {
    "id": 400807,
@@ -318,16 +318,16 @@
   {
    "id": 400370,
    "url": "https://athenaglauxintelligence.news/fr/event/400370.html",
-   "title": "Hegseth Holding Up Transfer of 60 Ally-Funded Patriot Missiles to Ukraine",
+   "title": "US defense chief presses for massive Pentagon spending boost",
    "section": "Géopolitique",
    "first_reported": "2026-12-05T12:38:00Z",
-   "last_reported": "2026-12-06T00:27:56Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "emerging"
+   "last_reported": "2026-12-06T00:46:28Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 2.5,
+   "risk_band": "moderate",
+   "confidence_pct": 83,
+   "status": "spreading"
   },
   {
    "id": 399975,
@@ -398,6 +398,20 @@
    "risk_band": "elevated",
    "confidence_pct": 61,
    "status": "peaking"
+  },
+  {
+   "id": 403869,
+   "url": "https://athenaglauxintelligence.news/fr/event/403869.html",
+   "title": "Five injured as torrential rains lash Portugal’s Azores archipelago",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-05T11:17:19Z",
+   "last_reported": "2026-12-06T00:21:19Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.3,
+   "risk_band": "elevated",
+   "confidence_pct": 67,
+   "status": "fading"
   },
   {
    "id": 399494,
@@ -770,12 +784,12 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-12-05T06:01:17Z",
    "last_reported": "2026-12-05T17:27:32Z",
-   "outlets": 8,
-   "countries": 7,
-   "risk_score": 1.8,
+   "outlets": 9,
+   "countries": 8,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 87,
-   "status": "spreading"
+   "confidence_pct": 89,
+   "status": "fading"
   },
   {
    "id": 395007,
@@ -867,13 +881,13 @@
    "title": "Singapore-KL travellers to get greater flight flexibility under new fare arrangement",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-05T02:34:00Z",
-   "last_reported": "2026-12-05T06:20:00Z",
+   "last_reported": "2026-12-06T00:37:04Z",
    "outlets": 5,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 75,
-   "status": "emerging"
+   "status": "fading"
   },
   {
    "id": 393498,
@@ -951,12 +965,12 @@
    "title": "Trump renames national forest after John Wayne in response to airport name change",
    "section": "Géopolitique",
    "first_reported": "2026-12-05T01:42:31Z",
-   "last_reported": "2026-12-05T21:22:44Z",
-   "outlets": 14,
+   "last_reported": "2026-12-06T00:28:49Z",
+   "outlets": 15,
    "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 85,
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -1192,7 +1206,7 @@
    "last_reported": "2026-12-05T23:57:02Z",
    "outlets": 70,
    "countries": 30,
-   "risk_score": 8.1,
+   "risk_score": 8.0,
    "risk_band": "critical",
    "confidence_pct": 86,
    "status": "peaking"
@@ -1483,13 +1497,13 @@
    "title": "Trump says pilot rescued after F-16 lost near Iran",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T15:39:10Z",
-   "last_reported": "2026-12-05T22:16:18Z",
-   "outlets": 11,
-   "countries": 8,
-   "risk_score": 2.0,
-   "risk_band": "low",
-   "confidence_pct": 91,
-   "status": "fading"
+   "last_reported": "2026-12-06T00:41:00Z",
+   "outlets": 14,
+   "countries": 11,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 92,
+   "status": "spreading"
   },
   {
    "id": 388827,
@@ -2715,13 +2729,13 @@
    "title": "More Than 80 Lebanese Soldiers, Security Personnel Injured in Hezbollah Supporters' Protests",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T09:30:24Z",
-   "last_reported": "2026-12-05T19:56:04Z",
-   "outlets": 6,
-   "countries": 6,
-   "risk_score": 6.0,
+   "last_reported": "2026-12-06T00:38:30Z",
+   "outlets": 7,
+   "countries": 7,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "spreading"
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 383846,
@@ -6812,6 +6826,20 @@
    "status": "fading"
   },
   {
+   "id": 374092,
+   "url": "https://athenaglauxintelligence.news/fr/event/374092.html",
+   "title": "Trump asks allies about possible replacements for Hegseth: Report",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-03T01:05:14Z",
+   "last_reported": "2026-12-03T14:53:45Z",
+   "outlets": 9,
+   "countries": 6,
+   "risk_score": 3.3,
+   "risk_band": "moderate",
+   "confidence_pct": 90,
+   "status": "dormant"
+  },
+  {
    "id": 376801,
    "url": "https://athenaglauxintelligence.news/fr/event/376801.html",
    "title": "Everllence to supply advanced propulsion systems for two TT-Line ferries",
@@ -6880,20 +6908,6 @@
    "risk_band": "elevated",
    "confidence_pct": 77,
    "status": "fading"
-  },
-  {
-   "id": 374092,
-   "url": "https://athenaglauxintelligence.news/fr/event/374092.html",
-   "title": "Trump asks allies about possible replacements for Hegseth: Report",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-03T00:30:01Z",
-   "last_reported": "2026-12-03T14:53:45Z",
-   "outlets": 10,
-   "countries": 7,
-   "risk_score": 3.7,
-   "risk_band": "moderate",
-   "confidence_pct": 91,
-   "status": "dormant"
   },
   {
    "id": 376839,
