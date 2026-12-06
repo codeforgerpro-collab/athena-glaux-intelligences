@@ -1,24 +1,52 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-06T23:14:03Z",
+ "generated": "2026-12-06T23:44:40Z",
  "window_days": 7,
  "language": "el",
- "count": 1250,
+ "count": 1255,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 425971,
+   "url": "https://athenaglauxintelligence.news/el/event/425971.html",
+   "title": "Israel's Eisenkot says he has formed new government for parliament approval",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-06T22:14:12Z",
+   "last_reported": "2026-12-06T23:22:30Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.5,
+   "risk_band": "low",
+   "confidence_pct": 69,
+   "status": "spreading"
+  },
+  {
+   "id": 425209,
+   "url": "https://athenaglauxintelligence.news/el/event/425209.html",
+   "title": "Israel's Eisenkot says he has formed gov't for parliamentary vote",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-06T20:50:44Z",
+   "last_reported": "2026-12-06T23:26:42Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
+   "status": "spreading"
+  },
   {
    "id": 425222,
    "url": "https://athenaglauxintelligence.news/el/event/425222.html",
    "title": "F-16 jet went down after 'incorrect targeting' by friendly aircraft, US military says",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T20:45:10Z",
-   "last_reported": "2026-12-06T22:57:17Z",
-   "outlets": 15,
-   "countries": 9,
-   "risk_score": 2.0,
+   "last_reported": "2026-12-06T23:38:51Z",
+   "outlets": 19,
+   "countries": 13,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 91,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -41,12 +69,12 @@
    "title": "NSW man to be quarantined after possibly contracting Ebola while working in Congo",
    "section": "Υγεία & Επιστήμη",
    "first_reported": "2026-12-06T20:03:30Z",
-   "last_reported": "2026-12-06T22:06:53Z",
-   "outlets": 5,
+   "last_reported": "2026-12-06T23:39:05Z",
+   "outlets": 6,
    "countries": 4,
    "risk_score": 5.4,
    "risk_band": "elevated",
-   "confidence_pct": 76,
+   "confidence_pct": 73,
    "status": "spreading"
   },
   {
@@ -55,26 +83,26 @@
    "title": "PROFILE - Gadi Eisenkot, the former army chief who built coalition to unseat Netanyahu",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T19:22:11Z",
-   "last_reported": "2026-12-06T21:58:00Z",
-   "outlets": 17,
-   "countries": 11,
+   "last_reported": "2026-12-06T23:13:42Z",
+   "outlets": 18,
+   "countries": 12,
    "risk_score": 2.2,
    "risk_band": "moderate",
    "confidence_pct": 91,
    "status": "spreading"
   },
   {
-   "id": 424232,
-   "url": "https://athenaglauxintelligence.news/el/event/424232.html",
-   "title": "EU foreign policy chief accuses Kushner of accepting Russian narratives",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-06T19:16:34Z",
-   "last_reported": "2026-12-06T21:33:16Z",
+   "id": 422900,
+   "url": "https://athenaglauxintelligence.news/el/event/422900.html",
+   "title": "US lawmakers question Lutnick’s oversight amid Nvidia scandal",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-06T18:05:21Z",
+   "last_reported": "2026-12-06T23:10:00Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 67,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 64,
    "status": "peaking"
   },
   {
@@ -111,12 +139,12 @@
    "title": "Ukraine's military losses fell by 25% over past 4 months, army chief Drapatyi says",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T17:36:00Z",
-   "last_reported": "2026-12-06T22:14:25Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 1.0,
+   "last_reported": "2026-12-06T23:10:13Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 59,
+   "confidence_pct": 78,
    "status": "spreading"
   },
   {
@@ -314,6 +342,20 @@
    "risk_band": "none detected",
    "confidence_pct": 68,
    "status": "spreading"
+  },
+  {
+   "id": 423780,
+   "url": "https://athenaglauxintelligence.news/el/event/423780.html",
+   "title": "US stock exchanges move to 23-hour trading, five days a week",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-06T14:07:31Z",
+   "last_reported": "2026-12-06T21:36:24Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 69,
+   "status": "emerging"
   },
   {
    "id": 419108,
@@ -560,9 +602,9 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T10:19:09Z",
    "last_reported": "2026-12-06T22:47:52Z",
-   "outlets": 37,
+   "outlets": 38,
    "countries": 24,
-   "risk_score": 2.5,
+   "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 87,
    "status": "peaking"
@@ -918,6 +960,20 @@
    "status": "peaking"
   },
   {
+   "id": 412307,
+   "url": "https://athenaglauxintelligence.news/el/event/412307.html",
+   "title": "China's 'brazen' weapon test lifts veil on space warfare: US admiral",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-06T05:35:00Z",
+   "last_reported": "2026-12-06T23:26:54Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 66,
+   "status": "fading"
+  },
+  {
    "id": 412206,
    "url": "https://athenaglauxintelligence.news/el/event/412206.html",
    "title": "Book Box: Warren Buffett’s letters, a masterclass in voice",
@@ -1044,6 +1100,20 @@
    "status": "fading"
   },
   {
+   "id": 410317,
+   "url": "https://athenaglauxintelligence.news/el/event/410317.html",
+   "title": "Malaysia's data centre boom tests water, power, framework readiness",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-06T02:36:00Z",
+   "last_reported": "2026-12-06T23:30:39Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 56,
+   "status": "peaking"
+  },
+  {
    "id": 410194,
    "url": "https://athenaglauxintelligence.news/el/event/410194.html",
    "title": "Global IB forecasts for S. Korea's 2027 growth range from 2.9% to 4.2%",
@@ -1055,6 +1125,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 61,
+   "status": "fading"
+  },
+  {
+   "id": 410904,
+   "url": "https://athenaglauxintelligence.news/el/event/410904.html",
+   "title": "At Defense Forum, Hegseth Outlines War Department Initiatives",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-06T01:59:08Z",
+   "last_reported": "2026-12-06T23:23:58Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 2.9,
+   "risk_band": "moderate",
+   "confidence_pct": 66,
    "status": "fading"
   },
   {
@@ -1402,10 +1486,10 @@
    "last_reported": "2026-12-06T22:36:32Z",
    "outlets": 4,
    "countries": 4,
-   "risk_score": 5.3,
+   "risk_score": 5.4,
    "risk_band": "elevated",
-   "confidence_pct": 77,
-   "status": "peaking"
+   "confidence_pct": 78,
+   "status": "spreading"
   },
   {
    "id": 404600,
@@ -2044,12 +2128,12 @@
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-05T11:26:13Z",
    "last_reported": "2026-12-06T16:45:16Z",
-   "outlets": 4,
+   "outlets": 5,
    "countries": 2,
-   "risk_score": 5.3,
+   "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 67,
-   "status": "spreading"
+   "confidence_pct": 70,
+   "status": "fading"
   },
   {
    "id": 403869,
@@ -2124,16 +2208,16 @@
   {
    "id": 399190,
    "url": "https://athenaglauxintelligence.news/el/event/399190.html",
-   "title": "Search for missing MH370 resumes, families say",
+   "title": "Families say search for missing MH370 plane resumes",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-05T11:02:00Z",
-   "last_reported": "2026-12-06T13:35:13Z",
-   "outlets": 18,
-   "countries": 12,
+   "last_reported": "2026-12-06T23:07:00Z",
+   "outlets": 19,
+   "countries": 13,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 399024,
@@ -5263,12 +5347,12 @@
    "title": "Israel’s Eisenkot announces formation of new government",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-04T07:10:22Z",
-   "last_reported": "2026-12-06T21:05:56Z",
-   "outlets": 5,
+   "last_reported": "2026-12-06T22:49:07Z",
+   "outlets": 6,
    "countries": 5,
    "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 83,
+   "confidence_pct": 86,
    "status": "peaking"
   },
   {
@@ -10258,16 +10342,16 @@
   {
    "id": 398518,
    "url": "https://athenaglauxintelligence.news/el/event/398518.html",
-   "title": "Iran says US F-16 jet downed by 'friendly fire' over Strait of Hormuz",
+   "title": "Centcom confirms F-16 downed by friendly fire near Strait of Hormuz",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-02T14:20:05Z",
-   "last_reported": "2026-12-06T22:26:48Z",
+   "last_reported": "2026-12-06T23:00:16Z",
    "outlets": 100,
    "countries": 44,
-   "risk_score": 4.1,
+   "risk_score": 4.3,
    "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 368487,
@@ -17491,20 +17575,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 61,
-   "status": "dormant"
-  },
-  {
-   "id": 352275,
-   "url": "https://athenaglauxintelligence.news/el/event/352275.html",
-   "title": "Iran calls seized Starlink gear ‘lawful spoils’, does not address reported military use",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-11-29T23:36:22Z",
-   "last_reported": "2026-12-01T08:39:44Z",
-   "outlets": 11,
-   "countries": 8,
-   "risk_score": 6.2,
-   "risk_band": "high",
-   "confidence_pct": 86,
    "status": "dormant"
   }
  ]
