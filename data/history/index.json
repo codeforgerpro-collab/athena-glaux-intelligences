@@ -1,9 +1,9 @@
 {
  "name": "ATHENA Glaux Intelligence - daily risk history",
  "first_day": "2026-10-15",
- "last_day": "2026-12-05",
+ "last_day": "2026-12-06",
  "first_recorded_day": "2026-12-03",
- "days": 52,
+ "days": 53,
  "method": "Per UTC day: stories = stories about the country (or in the section) last reported that day; elevated = those scoring 6.0+; outlets = outlets that reported them; risk_max = highest story score; risk_top3 = mean of the three highest story scores. basis: recorded = written at publish time that day; rebuilt = reconstructed later from the archive (final story scores). Scores (0-10) describe how widely and how seriously a story is reported; they are not a probability.",
  "files": {
   "country_daily_csv": "https://athenaglauxintelligence.news/data/history/country-daily.csv",
