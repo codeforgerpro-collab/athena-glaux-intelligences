@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-07T13:15:59Z",
+ "generated": "2026-12-07T13:30:32Z",
  "window_days": 7,
  "language": "el",
- "count": 1287,
+ "count": 1286,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -27,9 +27,9 @@
    "title": "Tesla, SpaceX call off merger talks after valuation deadlock",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-07T11:59:09Z",
-   "last_reported": "2026-12-07T13:06:56Z",
-   "outlets": 25,
-   "countries": 12,
+   "last_reported": "2026-12-07T13:20:40Z",
+   "outlets": 27,
+   "countries": 13,
    "risk_score": 1.3,
    "risk_band": "low",
    "confidence_pct": 87,
@@ -125,13 +125,13 @@
    "title": "SpiceJet Auditor Quits Amid Crisis, Cites Issues In Obtaining Audit Evidence",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-07T09:15:00Z",
-   "last_reported": "2026-12-07T11:40:46Z",
+   "last_reported": "2026-12-07T13:15:10Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 2.0,
-   "risk_band": "low",
+   "risk_score": 3.5,
+   "risk_band": "moderate",
    "confidence_pct": 54,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 433123,
@@ -400,6 +400,20 @@
    "status": "spreading"
   },
   {
+   "id": 430744,
+   "url": "https://athenaglauxintelligence.news/el/event/430744.html",
+   "title": "Azerbaijan’s customs chief: Business support mechanisms in customs sector are being expanded",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-07T06:08:00Z",
+   "last_reported": "2026-12-07T13:23:52Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 59,
+   "status": "emerging"
+  },
+  {
    "id": 430657,
    "url": "https://athenaglauxintelligence.news/el/event/430657.html",
    "title": "Dr Samia jets off to UAE for the UN Water Conference",
@@ -573,13 +587,13 @@
    "title": "Cyberattacks hamper Asia Inc, from factory floors to IPO plans",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-07T03:44:27Z",
-   "last_reported": "2026-12-07T09:18:06Z",
-   "outlets": 9,
+   "last_reported": "2026-12-07T13:05:00Z",
+   "outlets": 10,
    "countries": 6,
    "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 81,
-   "status": "peaking"
+   "confidence_pct": 83,
+   "status": "emerging"
   },
   {
    "id": 428880,
@@ -951,12 +965,12 @@
    "title": "Global arms producers earned record US$766bn in 2025, Ukraine's Ukroboronprom among top 100 – SIPRI",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T23:01:00Z",
-   "last_reported": "2026-12-07T12:32:00Z",
-   "outlets": 11,
-   "countries": 8,
-   "risk_score": 2.2,
+   "last_reported": "2026-12-07T13:21:00Z",
+   "outlets": 12,
+   "countries": 9,
+   "risk_score": 2.3,
    "risk_band": "moderate",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -1287,13 +1301,13 @@
    "title": "US lawmakers question Lutnick’s oversight amid Nvidia scandal",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-06T18:05:21Z",
-   "last_reported": "2026-12-07T01:45:00Z",
-   "outlets": 5,
+   "last_reported": "2026-12-07T13:08:24Z",
+   "outlets": 6,
    "countries": 4,
-   "risk_score": 1.8,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 76,
-   "status": "spreading"
+   "confidence_pct": 78,
+   "status": "fading"
   },
   {
    "id": 422947,
@@ -1665,7 +1679,7 @@
    "title": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T14:57:00Z",
-   "last_reported": "2026-12-07T07:33:46Z",
+   "last_reported": "2026-12-07T13:29:31Z",
    "outlets": 6,
    "countries": 6,
    "risk_score": 1.9,
@@ -1819,12 +1833,12 @@
    "title": "U.S. Markets Shift To 23-Hour Trading: What It Means For Indian Investors | Ajay Bagga",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-06T14:07:31Z",
-   "last_reported": "2026-12-07T11:43:54Z",
-   "outlets": 15,
-   "countries": 10,
+   "last_reported": "2026-12-07T13:08:27Z",
+   "outlets": 16,
+   "countries": 11,
    "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 90,
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -1890,11 +1904,11 @@
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-06T13:10:06Z",
    "last_reported": "2026-12-07T13:13:52Z",
-   "outlets": 11,
-   "countries": 5,
-   "risk_score": 6.6,
+   "outlets": 12,
+   "countries": 6,
+   "risk_score": 6.7,
    "risk_band": "high",
-   "confidence_pct": 85,
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -1980,6 +1994,20 @@
    "risk_band": "low",
    "confidence_pct": 59,
    "status": "spreading"
+  },
+  {
+   "id": 418564,
+   "url": "https://athenaglauxintelligence.news/el/event/418564.html",
+   "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-06T12:15:21Z",
+   "last_reported": "2026-12-07T13:15:36Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 61,
+   "status": "peaking"
   },
   {
    "id": 417961,
@@ -2533,13 +2561,13 @@
    "title": "Israel Arrests Six, Including Soldier, on Suspicion of Spying for Iran",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T06:45:47Z",
-   "last_reported": "2026-12-06T13:24:35Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 4.3,
-   "risk_band": "elevated",
-   "confidence_pct": 79,
-   "status": "spreading"
+   "last_reported": "2026-12-07T13:15:29Z",
+   "outlets": 8,
+   "countries": 5,
+   "risk_score": 3.7,
+   "risk_band": "moderate",
+   "confidence_pct": 81,
+   "status": "fading"
   },
   {
    "id": 413919,
@@ -3779,10 +3807,10 @@
    "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-05T14:26:17Z",
-   "last_reported": "2026-12-07T13:09:35Z",
-   "outlets": 50,
-   "countries": 26,
-   "risk_score": 5.6,
+   "last_reported": "2026-12-07T13:23:54Z",
+   "outlets": 51,
+   "countries": 27,
+   "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "spreading"
@@ -4048,7 +4076,7 @@
    "last_reported": "2026-12-07T12:52:32Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 3.5,
+   "risk_score": 3.4,
    "risk_band": "moderate",
    "confidence_pct": 54,
    "status": "spreading"
@@ -5566,6 +5594,20 @@
    "status": "fading"
   },
   {
+   "id": 388870,
+   "url": "https://athenaglauxintelligence.news/el/event/388870.html",
+   "title": "New York Times to Shut Down APIs to Protect Content From Unauthorized Use",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-04T15:49:09Z",
+   "last_reported": "2026-12-07T13:22:42Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 1.2,
+   "risk_band": "low",
+   "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
    "id": 388771,
    "url": "https://athenaglauxintelligence.news/el/event/388771.html",
    "title": "US military probes possible friendly fire in F-16 crash near Strait of Hormuz",
@@ -6593,12 +6635,12 @@
    "title": "Petronas to acquire 30% interest in Equinor's Bay du Nord project",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-04T11:25:19Z",
-   "last_reported": "2026-12-07T07:45:43Z",
-   "outlets": 5,
+   "last_reported": "2026-12-07T12:50:22Z",
+   "outlets": 6,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 74,
+   "confidence_pct": 77,
    "status": "fading"
   },
   {
@@ -10303,10 +10345,10 @@
    "title": "Inquest opened into death of girl, 16, allegedly murdered by stepfather",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-03T09:13:13Z",
-   "last_reported": "2026-12-07T13:12:52Z",
+   "last_reported": "2026-12-07T13:18:34Z",
    "outlets": 68,
    "countries": 38,
-   "risk_score": 8.2,
+   "risk_score": 8.1,
    "risk_band": "critical",
    "confidence_pct": 86,
    "status": "spreading"
@@ -14027,7 +14069,7 @@
    "title": "Home loan rate hike after RBI raises repo rate",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-02T02:04:07Z",
-   "last_reported": "2026-12-07T10:59:18Z",
+   "last_reported": "2026-12-07T13:06:32Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 2.0,
@@ -14966,11 +15008,11 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-01T15:13:08Z",
    "last_reported": "2026-12-07T10:42:53Z",
-   "outlets": 10,
-   "countries": 7,
+   "outlets": 11,
+   "countries": 8,
    "risk_score": 2.0,
    "risk_band": "moderate",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -15110,7 +15152,7 @@
    "countries": 1,
    "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 54,
+   "confidence_pct": 55,
    "status": "spreading"
   },
   {
@@ -16242,7 +16284,7 @@
    "last_reported": "2026-12-07T12:57:34Z",
    "outlets": 14,
    "countries": 12,
-   "risk_score": 3.4,
+   "risk_score": 3.5,
    "risk_band": "moderate",
    "confidence_pct": 85,
    "status": "peaking"
@@ -17968,62 +18010,6 @@
    "risk_band": "none detected",
    "confidence_pct": 82,
    "status": "fading"
-  },
-  {
-   "id": 354296,
-   "url": "https://athenaglauxintelligence.news/el/event/354296.html",
-   "title": "Spain’s far-right party Vox refuses to enter coalition without mass deportations",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-11-30T13:24:28Z",
-   "last_reported": "2026-12-01T15:36:25Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 83,
-   "status": "dormant"
-  },
-  {
-   "id": 355848,
-   "url": "https://athenaglauxintelligence.news/el/event/355848.html",
-   "title": "Derecktor Begins Construction of Chartwell-Designed USACE Survey Vessel",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-11-30T13:22:46Z",
-   "last_reported": "2026-12-02T01:32:53Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 58,
-   "status": "dormant"
-  },
-  {
-   "id": 353517,
-   "url": "https://athenaglauxintelligence.news/el/event/353517.html",
-   "title": "IMO Net-Zero Framework Faces Major Overhaul as Climate Talks Stall Again",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-11-30T13:20:55Z",
-   "last_reported": "2026-12-03T15:24:38Z",
-   "outlets": 8,
-   "countries": 4,
-   "risk_score": 2.9,
-   "risk_band": "moderate",
-   "confidence_pct": 81,
-   "status": "fading"
-  },
-  {
-   "id": 357188,
-   "url": "https://athenaglauxintelligence.news/el/event/357188.html",
-   "title": "Europe, Russia to Hold Talks Ahead of Next Abu Dhabi Meeting",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-11-30T13:18:54Z",
-   "last_reported": "2026-12-02T00:00:00Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 78,
-   "status": "dormant"
   }
  ]
 }
