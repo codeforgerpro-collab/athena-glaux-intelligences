@@ -1,22 +1,30 @@
 {
  "name": "ATHENA Forecast Desk - public record",
- "generated": "2026-12-07T07:00:45Z",
+ "generated": "2026-12-07T07:14:20Z",
  "page": "https://athenaglauxintelligence.news/forecast-desk.html",
  "scorecard": "https://athenaglauxintelligence.news/forecast-scorecard.html",
  "desk": "https://forecast.athenaglauxintelligence.news/",
  "events": 10,
  "events_closed": 2,
  "questions": 61,
- "questions_resolved": 11,
- "scored": 11,
- "right_side": 6,
+ "questions_resolved": 12,
+ "scored": 12,
+ "right_side": 7,
  "brier": {
-  "desk_day_one": 0.1708,
-  "desk_latest": 0.1678,
-  "base_rate": 0.2101,
+  "desk_day_one": 0.1638,
+  "desk_latest": 0.1611,
+  "base_rate": 0.1999,
   "coin_flip": 0.25
  },
  "latest_resolved": [
+  {
+   "question": "Will Port Said be rated Watch or worse on the Maritime desk by 25 December 2026?",
+   "event": "Eastern Mediterranean shipping: Suez, Port Said, Piraeus, Turkish Straits - 21 days",
+   "resolved": "2026-12-07T07:00:46Z",
+   "sealed_p_yes": 0.705,
+   "outcome": "yes",
+   "brier": 0.087
+  },
   {
    "question": "Will the Suez Canal be back to Normal or better on the Maritime desk by 25 December 2026?",
    "event": "Eastern Mediterranean shipping: Suez, Port Said, Piraeus, Turkish Straits - 21 days",
@@ -72,14 +80,6 @@
    "sealed_p_yes": 0.524,
    "outcome": "yes",
    "brier": 0.227
-  },
-  {
-   "question": "Will the Strait of Hormuz return to normal commercial transit by 30 November?",
-   "event": "Iran's strikes on US forces in Bahrain and the mined Strait of Hormuz",
-   "resolved": "2026-12-01T06:15:44Z",
-   "sealed_p_yes": 0.084,
-   "outcome": "no",
-   "brier": 0.007
   }
  ],
  "note": "Sealed day-one calls, scored after each question resolves. Few resolved questions are an early sign, not proof."
