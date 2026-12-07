@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-07T19:41:57Z",
+ "generated": "2026-12-07T19:59:50Z",
  "window_days": 7,
  "language": "fr",
- "count": 1301,
+ "count": 1303,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -13,12 +13,26 @@
    "title": "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait",
    "section": "Géopolitique",
    "first_reported": "2026-12-07T19:09:58Z",
-   "last_reported": "2026-12-07T19:37:02Z",
-   "outlets": 4,
-   "countries": 4,
+   "last_reported": "2026-12-07T19:46:33Z",
+   "outlets": 6,
+   "countries": 6,
    "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 75,
+   "confidence_pct": 85,
+   "status": "spreading"
+  },
+  {
+   "id": 440574,
+   "url": "https://athenaglauxintelligence.news/fr/event/440574.html",
+   "title": "Trump warns US would pull troops from Asia, Europe, Africa, halt foreign aid if government shuts down",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-07T18:44:24Z",
+   "last_reported": "2026-12-07T19:49:06Z",
+   "outlets": 10,
+   "countries": 8,
+   "risk_score": 4.3,
+   "risk_band": "elevated",
+   "confidence_pct": 91,
    "status": "spreading"
   },
   {
@@ -405,9 +419,9 @@
    "title": "Iran's Nuclear Chief Says Supreme Leader has not Authorized Nuclear Talks",
    "section": "Géopolitique",
    "first_reported": "2026-12-07T11:26:48Z",
-   "last_reported": "2026-12-07T18:43:19Z",
-   "outlets": 12,
-   "countries": 7,
+   "last_reported": "2026-12-07T19:43:01Z",
+   "outlets": 13,
+   "countries": 8,
    "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 89,
@@ -472,15 +486,15 @@
   {
    "id": 434633,
    "url": "https://athenaglauxintelligence.news/fr/event/434633.html",
-   "title": "Tatneft Caps Fuel Sales as Ukrainian Drones Cripple Russian Supply",
+   "title": "First Gazprom Neft, now Tatneft: Another major Russian gas station chain starts rationing fuel again",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-07T10:56:34Z",
-   "last_reported": "2026-12-07T16:30:00Z",
-   "outlets": 3,
+   "last_reported": "2026-12-07T19:41:23Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 2.6,
-   "risk_band": "moderate",
-   "confidence_pct": 66,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 72,
    "status": "emerging"
   },
   {
@@ -610,6 +624,20 @@
    "status": "peaking"
   },
   {
+   "id": 433203,
+   "url": "https://athenaglauxintelligence.news/fr/event/433203.html",
+   "title": "Dozens reported killed in second day of clashes in Somalia",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-07T09:16:55Z",
+   "last_reported": "2026-12-07T19:13:29Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 72,
+   "status": "emerging"
+  },
+  {
    "id": 433200,
    "url": "https://athenaglauxintelligence.news/fr/event/433200.html",
    "title": "SpiceJet Auditor Quits Amid Crisis, Cites Issues In Obtaining Audit Evidence",
@@ -668,15 +696,15 @@
   {
    "id": 434360,
    "url": "https://athenaglauxintelligence.news/fr/event/434360.html",
-   "title": "Carney to meet premiers, Inuit leaders with interprovincial trade, major projects in focus",
-   "section": "Commerce et industrie",
+   "title": "Carney meets premiers, Inuit leaders with major projects in focus",
+   "section": "Géopolitique",
    "first_reported": "2026-12-07T09:00:00Z",
-   "last_reported": "2026-12-07T14:09:14Z",
+   "last_reported": "2026-12-07T19:50:00Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 51,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 47,
    "status": "emerging"
   },
   {
@@ -1567,12 +1595,12 @@
    "title": "SpaceX aims to land Starship on Mars within five to six years",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-07T02:20:00Z",
-   "last_reported": "2026-12-07T14:34:50Z",
-   "outlets": 3,
+   "last_reported": "2026-12-07T19:35:15Z",
+   "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 66,
+   "confidence_pct": 71,
    "status": "fading"
   },
   {
@@ -1665,12 +1693,12 @@
    "title": "Trump Administration Redirects $300 Million TikTok Settlement To Fund D.C. Makeover",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-07T01:05:21Z",
-   "last_reported": "2026-12-07T19:18:09Z",
-   "outlets": 14,
-   "countries": 7,
-   "risk_score": 1.9,
+   "last_reported": "2026-12-07T20:51:32Z",
+   "outlets": 16,
+   "countries": 8,
+   "risk_score": 2.0,
    "risk_band": "low",
-   "confidence_pct": 84,
+   "confidence_pct": 85,
    "status": "spreading"
   },
   {
@@ -1861,12 +1889,12 @@
    "title": "ICC states adopt resolution for trying to mitigate or delay US sanctions",
    "section": "Géopolitique",
    "first_reported": "2026-12-06T21:51:56Z",
-   "last_reported": "2026-12-07T15:46:32Z",
-   "outlets": 5,
+   "last_reported": "2026-12-07T19:25:14Z",
+   "outlets": 6,
    "countries": 5,
    "risk_score": 3.5,
    "risk_band": "moderate",
-   "confidence_pct": 83,
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -1948,7 +1976,7 @@
    "last_reported": "2026-12-07T15:57:00Z",
    "outlets": 42,
    "countries": 24,
-   "risk_score": 4.3,
+   "risk_score": 4.5,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "fading"
@@ -1987,7 +2015,7 @@
    "title": "Kiir welcomes rebel leader Stephen Buay back to Juba",
    "section": "Géopolitique",
    "first_reported": "2026-12-06T20:16:20Z",
-   "last_reported": "2026-12-07T18:56:07Z",
+   "last_reported": "2026-12-07T19:54:48Z",
    "outlets": 4,
    "countries": 2,
    "risk_score": 0.0,
@@ -2015,7 +2043,7 @@
    "title": "Australia tests for possible Ebola case in traveller from Congo",
    "section": "Santé et science",
    "first_reported": "2026-12-06T20:03:30Z",
-   "last_reported": "2026-12-07T19:16:01Z",
+   "last_reported": "2026-12-07T19:57:33Z",
    "outlets": 12,
    "countries": 8,
    "risk_score": 5.2,
@@ -2323,13 +2351,13 @@
    "title": "President Zelensky discusses strengthening air defence with UK Defence Secretary",
    "section": "Géopolitique",
    "first_reported": "2026-12-06T16:46:59Z",
-   "last_reported": "2026-12-07T19:16:38Z",
+   "last_reported": "2026-12-07T19:40:02Z",
    "outlets": 4,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 78,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 421606,
@@ -3163,12 +3191,12 @@
    "title": "Iran’s Islamic Revolutionary Guard Corps ‘calling the shots’ in country: CIA chief",
    "section": "Géopolitique",
    "first_reported": "2026-12-06T09:45:51Z",
-   "last_reported": "2026-12-07T15:40:39Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 0.9,
+   "last_reported": "2026-12-07T19:43:34Z",
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 82,
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -5025,12 +5053,12 @@
    "title": "Water, electricity and infrastructure top Mashaba’s 100-day plan for Joburg",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-05T11:46:53Z",
-   "last_reported": "2026-12-07T16:38:47Z",
-   "outlets": 3,
+   "last_reported": "2026-12-07T19:53:07Z",
+   "outlets": 4,
    "countries": 1,
-   "risk_score": 3.3,
+   "risk_score": 3.2,
    "risk_band": "moderate",
-   "confidence_pct": 54,
+   "confidence_pct": 58,
    "status": "fading"
   },
   {
@@ -5392,10 +5420,10 @@
    "last_reported": "2026-12-07T18:32:39Z",
    "outlets": 20,
    "countries": 9,
-   "risk_score": 6.8,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 396808,
@@ -7570,15 +7598,15 @@
   {
    "id": 386071,
    "url": "https://athenaglauxintelligence.news/fr/event/386071.html",
-   "title": "Sowore Reveals Grand Plot By APC, Former IGP Egbetokun, AGF Fagbemi, Others To Jail Investigative Journalists Soyombo, Ojukwu",
+   "title": "UN contacts families of detained Soyombo, Ojukwu",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-04T11:29:16Z",
    "last_reported": "2026-12-07T20:39:04Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 61,
+   "risk_score": 3.4,
+   "risk_band": "moderate",
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -11206,6 +11234,20 @@
    "risk_band": "elevated",
    "confidence_pct": 82,
    "status": "fading"
+  },
+  {
+   "id": 377849,
+   "url": "https://athenaglauxintelligence.news/fr/event/377849.html",
+   "title": "Estonia vows to close Baltic Sea to Russian ships if Moscow attacks NATO or EU",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-03T10:00:00Z",
+   "last_reported": "2026-12-05T14:38:46Z",
+   "outlets": 12,
+   "countries": 7,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 90,
+   "status": "dormant"
   },
   {
    "id": 376434,
@@ -18206,20 +18248,6 @@
    "risk_band": "low",
    "confidence_pct": 60,
    "status": "fading"
-  },
-  {
-   "id": 368772,
-   "url": "https://athenaglauxintelligence.news/fr/event/368772.html",
-   "title": "Syrian embassy reopens in Ankara after 15-year break",
-   "section": "Géopolitique",
-   "first_reported": "2026-11-30T19:45:45Z",
-   "last_reported": "2026-12-03T12:32:00Z",
-   "outlets": 8,
-   "countries": 5,
-   "risk_score": 0.6,
-   "risk_band": "low",
-   "confidence_pct": 87,
-   "status": "dormant"
   }
  ]
 }
