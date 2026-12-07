@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-07T17:04:52Z",
+ "generated": "2026-12-07T17:22:17Z",
  "window_days": 7,
  "language": "fr",
- "count": 1299,
+ "count": 1302,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -67,14 +67,14 @@
    "id": 436803,
    "url": "https://athenaglauxintelligence.news/fr/event/436803.html",
    "title": "India's AMCA programme: Bharat Forge-led consortium bags Rs 15,000 crore project",
-   "section": "Entreprises",
+   "section": "Géopolitique",
    "first_reported": "2026-12-07T13:24:00Z",
-   "last_reported": "2026-12-07T16:53:54Z",
-   "outlets": 5,
+   "last_reported": "2026-12-07T17:05:06Z",
+   "outlets": 6,
    "countries": 1,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 59,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 63,
    "status": "spreading"
   },
   {
@@ -125,18 +125,18 @@
    "title": "UK to deliver major Storm Shadow missile package to Ukraine",
    "section": "Géopolitique",
    "first_reported": "2026-12-07T12:52:00Z",
-   "last_reported": "2026-12-07T15:56:30Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 4.7,
+   "last_reported": "2026-12-07T16:15:42Z",
+   "outlets": 8,
+   "countries": 5,
+   "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 83,
-   "status": "spreading"
+   "confidence_pct": 85,
+   "status": "peaking"
   },
   {
    "id": 436272,
    "url": "https://athenaglauxintelligence.news/fr/event/436272.html",
-   "title": "Russia launched 150 attacks on Ukraine's energy infrastructure last week, Energy Ministry says",
+   "title": "Russia launches over 1,500 attacks on Ukraine’s energy infrastructure since September",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-07T12:50:00Z",
    "last_reported": "2026-12-07T16:26:00Z",
@@ -144,7 +144,7 @@
    "countries": 1,
    "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 62,
+   "confidence_pct": 61,
    "status": "spreading"
   },
   {
@@ -224,11 +224,11 @@
    "section": "Commerce et industrie",
    "first_reported": "2026-12-07T11:35:35Z",
    "last_reported": "2026-12-07T17:03:18Z",
-   "outlets": 3,
+   "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 54,
+   "confidence_pct": 59,
    "status": "peaking"
   },
   {
@@ -372,6 +372,20 @@
    "status": "peaking"
   },
   {
+   "id": 434188,
+   "url": "https://athenaglauxintelligence.news/fr/event/434188.html",
+   "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
+   "section": "Entreprises",
+   "first_reported": "2026-12-07T10:05:08Z",
+   "last_reported": "2026-12-07T17:01:21Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 78,
+   "status": "spreading"
+  },
+  {
    "id": 433742,
    "url": "https://athenaglauxintelligence.news/fr/event/433742.html",
    "title": "Cyberattacks cause LG Energy shutdown, derail Japan’s biggest IPO",
@@ -419,13 +433,13 @@
    "title": "German intelligence to start giving Ukraine coordinates of military targets in Russia",
    "section": "Géopolitique",
    "first_reported": "2026-12-07T09:31:44Z",
-   "last_reported": "2026-12-07T14:41:20Z",
-   "outlets": 8,
+   "last_reported": "2026-12-07T17:10:35Z",
+   "outlets": 9,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 83,
-   "status": "fading"
+   "confidence_pct": 84,
+   "status": "peaking"
   },
   {
    "id": 433200,
@@ -447,9 +461,9 @@
    "title": "Tesla, SpaceX call off merger talks after valuation deadlock",
    "section": "Entreprises",
    "first_reported": "2026-12-07T09:05:35Z",
-   "last_reported": "2026-12-07T16:05:47Z",
-   "outlets": 51,
-   "countries": 22,
+   "last_reported": "2026-12-07T17:15:18Z",
+   "outlets": 54,
+   "countries": 23,
    "risk_score": 3.9,
    "risk_band": "moderate",
    "confidence_pct": 87,
@@ -650,6 +664,20 @@
    "risk_band": "none detected",
    "confidence_pct": 68,
    "status": "peaking"
+  },
+  {
+   "id": 432064,
+   "url": "https://athenaglauxintelligence.news/fr/event/432064.html",
+   "title": "Solidigm cancels planned $45bn memory chip fab in Marcy, New York",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-07T07:35:25Z",
+   "last_reported": "2026-12-07T16:58:04Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 68,
+   "status": "emerging"
   },
   {
    "id": 431682,
@@ -979,13 +1007,13 @@
    "title": "French billionaire Vincent Bolloré slapped on way to court",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-07T05:39:47Z",
-   "last_reported": "2026-12-07T15:55:19Z",
-   "outlets": 21,
-   "countries": 13,
+   "last_reported": "2026-12-07T16:52:22Z",
+   "outlets": 22,
+   "countries": 14,
    "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 430325,
@@ -1385,12 +1413,12 @@
    "title": "Trump Administration Redirects $300 Million TikTok Settlement To Fund D.C. Makeover",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-07T01:05:21Z",
-   "last_reported": "2026-12-07T16:34:08Z",
-   "outlets": 10,
+   "last_reported": "2026-12-07T17:07:02Z",
+   "outlets": 11,
    "countries": 6,
    "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 82,
+   "confidence_pct": 83,
    "status": "peaking"
   },
   {
@@ -1682,10 +1710,10 @@
    "last_reported": "2026-12-07T15:57:00Z",
    "outlets": 42,
    "countries": 24,
-   "risk_score": 4.4,
+   "risk_score": 4.6,
    "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 425121,
@@ -1847,13 +1875,13 @@
    "title": "Iran’s foreign minister to visit Iraq on Tuesday, ISNA says",
    "section": "Géopolitique",
    "first_reported": "2026-12-06T18:27:00Z",
-   "last_reported": "2026-12-07T16:52:05Z",
-   "outlets": 14,
+   "last_reported": "2026-12-07T17:11:44Z",
+   "outlets": 15,
    "countries": 9,
-   "risk_score": 1.0,
+   "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 92,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 422900,
@@ -3240,6 +3268,20 @@
    "risk_band": "none detected",
    "confidence_pct": 61,
    "status": "fading"
+  },
+  {
+   "id": 412753,
+   "url": "https://athenaglauxintelligence.news/fr/event/412753.html",
+   "title": "Meta launches Muse AI agent in EU",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-06T06:14:48Z",
+   "last_reported": "2026-12-07T17:11:09Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 85,
+   "status": "spreading"
   },
   {
    "id": 413922,
@@ -4801,13 +4843,13 @@
    "title": "Search for missing Malaysia Airlines flight MH370 resumes",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-05T11:02:00Z",
-   "last_reported": "2026-12-07T16:53:02Z",
-   "outlets": 57,
+   "last_reported": "2026-12-07T17:17:55Z",
+   "outlets": 58,
    "countries": 31,
-   "risk_score": 2.5,
+   "risk_score": 2.8,
    "risk_band": "moderate",
-   "confidence_pct": 91,
-   "status": "fading"
+   "confidence_pct": 92,
+   "status": "peaking"
   },
   {
    "id": 399024,
@@ -11031,13 +11073,13 @@
    "title": "Inquest opened into death of girl, 16, allegedly murdered by stepfather",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-03T09:13:13Z",
-   "last_reported": "2026-12-07T17:02:57Z",
-   "outlets": 71,
+   "last_reported": "2026-12-07T17:11:30Z",
+   "outlets": 72,
    "countries": 39,
-   "risk_score": 8.1,
-   "risk_band": "critical",
+   "risk_score": 7.3,
+   "risk_band": "high",
    "confidence_pct": 86,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 378618,
@@ -17821,7 +17863,7 @@
    "title": "Govt increases petrol price by Rs2 per litre, reduces diesel price by Re1",
    "section": "Énergie et environnement",
    "first_reported": "2026-11-30T20:40:31Z",
-   "last_reported": "2026-12-05T00:10:48Z",
+   "last_reported": "2026-12-07T17:18:14Z",
    "outlets": 4,
    "countries": 1,
    "risk_score": 0.8,
