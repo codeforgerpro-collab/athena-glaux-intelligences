@@ -1,6 +1,6 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-07T21:21:34Z",
+ "generated": "2026-12-07T21:51:42Z",
  "window_days": 7,
  "language": "el",
  "count": 1300,
@@ -28,8 +28,8 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T18:44:24Z",
    "last_reported": "2026-12-07T21:01:51Z",
-   "outlets": 14,
-   "countries": 9,
+   "outlets": 15,
+   "countries": 10,
    "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 92,
@@ -160,6 +160,20 @@
    "risk_band": "low",
    "confidence_pct": 93,
    "status": "fading"
+  },
+  {
+   "id": 437665,
+   "url": "https://athenaglauxintelligence.news/el/event/437665.html",
+   "title": "Israeli strike in Gaza kills Hamas official and teen girl, Palestinians say",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-07T14:42:52Z",
+   "last_reported": "2026-12-07T21:25:47Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 68,
+   "status": "emerging"
   },
   {
    "id": 437940,
@@ -335,13 +349,13 @@
    "title": "Britain to provide more Storm Shadow missiles to Ukraine",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T12:52:00Z",
-   "last_reported": "2026-12-07T21:14:24Z",
-   "outlets": 15,
-   "countries": 12,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
+   "last_reported": "2026-12-07T21:44:09Z",
+   "outlets": 16,
+   "countries": 13,
+   "risk_score": 4.2,
+   "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 436272,
@@ -377,13 +391,13 @@
    "title": "Accenture fires Americas CEO over undisclosed employee relationship",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-07T12:29:54Z",
-   "last_reported": "2026-12-07T20:10:33Z",
-   "outlets": 11,
-   "countries": 5,
+   "last_reported": "2026-12-07T21:40:53Z",
+   "outlets": 12,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 85,
-   "status": "fading"
+   "confidence_pct": 86,
+   "status": "peaking"
   },
   {
    "id": 436002,
@@ -462,12 +476,12 @@
    "section": "Αθλητισμός",
    "first_reported": "2026-12-07T11:32:46Z",
    "last_reported": "2026-12-07T21:17:09Z",
-   "outlets": 23,
-   "countries": 13,
+   "outlets": 24,
+   "countries": 14,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 435232,
@@ -489,12 +503,12 @@
    "title": "Iran's Nuclear Chief Says Supreme Leader has not Authorized Nuclear Talks",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T11:26:48Z",
-   "last_reported": "2026-12-07T19:43:01Z",
-   "outlets": 13,
+   "last_reported": "2026-12-07T21:38:12Z",
+   "outlets": 14,
    "countries": 8,
-   "risk_score": 2.3,
+   "risk_score": 2.2,
    "risk_band": "moderate",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "peaking"
   },
   {
@@ -559,13 +573,13 @@
    "title": "UK signs upgraded free trade agreement with Switzerland",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-07T11:01:04Z",
-   "last_reported": "2026-12-07T12:20:58Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-12-07T21:20:56Z",
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 69,
-   "status": "spreading"
+   "confidence_pct": 77,
+   "status": "emerging"
   },
   {
    "id": 434633,
@@ -608,6 +622,20 @@
    "risk_band": "low",
    "confidence_pct": 77,
    "status": "peaking"
+  },
+  {
+   "id": 434159,
+   "url": "https://athenaglauxintelligence.news/el/event/434159.html",
+   "title": "Israeli siege compounds Gaza misery as 100,000 tents flood",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-07T10:25:08Z",
+   "last_reported": "2026-12-07T21:22:56Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 5.3,
+   "risk_band": "elevated",
+   "confidence_pct": 63,
+   "status": "emerging"
   },
   {
    "id": 434033,
@@ -699,13 +727,13 @@
    "title": "German intelligence to start giving Ukraine coordinates of military targets in Russia",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T09:31:44Z",
-   "last_reported": "2026-12-07T17:10:35Z",
-   "outlets": 9,
-   "countries": 4,
+   "last_reported": "2026-12-07T21:11:43Z",
+   "outlets": 10,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 84,
-   "status": "peaking"
+   "confidence_pct": 87,
+   "status": "emerging"
   },
   {
    "id": 433203,
@@ -811,13 +839,13 @@
    "title": "‘A vote for Peter Obi is a wasted vote’ – Shettima",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T08:49:39Z",
-   "last_reported": "2026-12-07T18:34:56Z",
-   "outlets": 5,
+   "last_reported": "2026-12-07T21:30:51Z",
+   "outlets": 6,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "spreading"
+   "confidence_pct": 69,
+   "status": "peaking"
   },
   {
    "id": 432455,
@@ -1315,8 +1343,8 @@
    "title": "French billionaire Vincent Bolloré slapped on way to court",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-07T05:39:47Z",
-   "last_reported": "2026-12-07T21:11:10Z",
-   "outlets": 29,
+   "last_reported": "2026-12-07T22:32:27Z",
+   "outlets": 30,
    "countries": 17,
    "risk_score": 2.0,
    "risk_band": "low",
@@ -2015,7 +2043,7 @@
    "title": "Hezbollah supporters protest in Beirut as unrest flares for 6th day",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T21:37:33Z",
-   "last_reported": "2026-12-07T18:00:11Z",
+   "last_reported": "2026-12-07T21:11:38Z",
    "outlets": 18,
    "countries": 12,
    "risk_score": 3.9,
@@ -2225,9 +2253,9 @@
    "title": "Health minister declares Nigeria Ebola-free after 42 days with no new cases",
    "section": "Υγεία & Επιστήμη",
    "first_reported": "2026-12-06T18:43:34Z",
-   "last_reported": "2026-12-07T20:51:37Z",
-   "outlets": 29,
-   "countries": 14,
+   "last_reported": "2026-12-07T21:45:54Z",
+   "outlets": 30,
+   "countries": 15,
    "risk_score": 5.9,
    "risk_band": "elevated",
    "confidence_pct": 92,
@@ -3127,6 +3155,20 @@
    "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 86,
+   "status": "fading"
+  },
+  {
+   "id": 417295,
+   "url": "https://athenaglauxintelligence.news/el/event/417295.html",
+   "title": "Hisense TV keeps tracking what you watch even with personalised ads turned off",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-06T11:30:00Z",
+   "last_reported": "2026-12-07T21:36:04Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 58,
    "status": "fading"
   },
   {
@@ -5053,12 +5095,12 @@
    "title": "Jesus Crispin Remulla on Sara Duterte persecution quip: Courts, not Ombudsman, order detention",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-05T12:27:13Z",
-   "last_reported": "2026-12-07T14:01:10Z",
+   "last_reported": "2026-12-07T21:26:38Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.5,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 52,
+   "confidence_pct": 50,
    "status": "fading"
   },
   {
@@ -12008,16 +12050,16 @@
   {
    "id": 375326,
    "url": "https://athenaglauxintelligence.news/el/event/375326.html",
-   "title": "Remulla denies political persecution in Legarda, Leviste cases",
+   "title": "Extradition eyed vs Legarda, Leviste",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-03T06:23:05Z",
-   "last_reported": "2026-12-07T13:45:38Z",
+   "last_reported": "2026-12-07T21:35:32Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
+   "risk_score": 1.8,
+   "risk_band": "low",
    "confidence_pct": 60,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 375018,
@@ -13649,7 +13691,7 @@
    "title": "US F-16 jet downed by suspected targeting error over Strait of Hormuz",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-02T14:20:05Z",
-   "last_reported": "2026-12-07T13:35:34Z",
+   "last_reported": "2026-12-07T20:55:34Z",
    "outlets": 100,
    "countries": 44,
    "risk_score": 4.4,
@@ -18163,48 +18205,6 @@
    "risk_score": 3.9,
    "risk_band": "moderate",
    "confidence_pct": 81,
-   "status": "dormant"
-  },
-  {
-   "id": 356267,
-   "url": "https://athenaglauxintelligence.news/el/event/356267.html",
-   "title": "Macron tells Trump 'not to interfere' in French election",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-11-30T21:49:45Z",
-   "last_reported": "2026-12-02T09:18:02Z",
-   "outlets": 9,
-   "countries": 8,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 89,
-   "status": "dormant"
-  },
-  {
-   "id": 358606,
-   "url": "https://athenaglauxintelligence.news/el/event/358606.html",
-   "title": "US licenses first uranium enrichment plant in 15 years",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-11-30T21:37:14Z",
-   "last_reported": "2026-12-02T08:41:52Z",
-   "outlets": 4,
-   "countries": 5,
-   "risk_score": 0.7,
-   "risk_band": "low",
-   "confidence_pct": 78,
-   "status": "dormant"
-  },
-  {
-   "id": 357051,
-   "url": "https://athenaglauxintelligence.news/el/event/357051.html",
-   "title": "Australian housing market suffers its worst downturn in four decades",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-11-30T21:25:47Z",
-   "last_reported": "2026-12-01T07:39:06Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 77,
    "status": "dormant"
   }
  ]
