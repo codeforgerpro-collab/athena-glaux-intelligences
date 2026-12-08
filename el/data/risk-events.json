@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-08T23:02:20Z",
+ "generated": "2026-12-08T23:32:42Z",
  "window_days": 7,
  "language": "el",
- "count": 1435,
+ "count": 1436,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -41,13 +41,13 @@
    "title": "White House Communications Director Steven Cheung To Depart",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-08T19:30:29Z",
-   "last_reported": "2026-12-08T22:00:31Z",
-   "outlets": 14,
-   "countries": 9,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
+   "last_reported": "2026-12-08T23:24:36Z",
+   "outlets": 15,
+   "countries": 10,
+   "risk_score": 1.6,
+   "risk_band": "low",
    "confidence_pct": 85,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 459732,
@@ -531,12 +531,12 @@
    "title": "US groups say giving up S-400s alone should not secure Turkey’s F-35 return: report",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-08T12:00:09Z",
-   "last_reported": "2026-12-08T21:00:30Z",
-   "outlets": 6,
-   "countries": 2,
-   "risk_score": 0.9,
+   "last_reported": "2026-12-08T23:25:19Z",
+   "outlets": 7,
+   "countries": 3,
+   "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 76,
+   "confidence_pct": 82,
    "status": "spreading"
   },
   {
@@ -601,13 +601,13 @@
    "title": "Atiku: Shehu Yar’Adua Can’t Be Fulfilled While Nigerians Cannot Afford To Live Comfortably",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-08T11:57:55Z",
-   "last_reported": "2026-12-08T14:26:36Z",
-   "outlets": 4,
+   "last_reported": "2026-12-09T00:01:59Z",
+   "outlets": 5,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 62,
-   "status": "spreading"
+   "confidence_pct": 65,
+   "status": "emerging"
   },
   {
    "id": 454063,
@@ -664,6 +664,20 @@
    "risk_band": "low",
    "confidence_pct": 89,
    "status": "peaking"
+  },
+  {
+   "id": 453501,
+   "url": "https://athenaglauxintelligence.news/el/event/453501.html",
+   "title": "Ad for Putin’s Annual Call-In Program Appears in Times Square",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-08T11:16:58Z",
+   "last_reported": "2026-12-08T23:05:46Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
+   "status": "fading"
   },
   {
    "id": 453589,
@@ -1217,12 +1231,12 @@
    "title": "Zelenskyy questions commitment of some Ukraine allies during Helsinki summit",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-08T06:43:40Z",
-   "last_reported": "2026-12-08T19:46:09Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 4.2,
+   "last_reported": "2026-12-08T23:16:28Z",
+   "outlets": 9,
+   "countries": 7,
+   "risk_score": 4.0,
    "risk_band": "elevated",
-   "confidence_pct": 85,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -1483,7 +1497,7 @@
    "title": "Pakistan claims 30 militants killed in Nimroz strike; Taliban report 3 dead",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-08T04:17:35Z",
-   "last_reported": "2026-12-08T21:15:38Z",
+   "last_reported": "2026-12-08T22:53:01Z",
    "outlets": 18,
    "countries": 12,
    "risk_score": 5.9,
@@ -1942,15 +1956,15 @@
   {
    "id": 444250,
    "url": "https://athenaglauxintelligence.news/el/event/444250.html",
-   "title": "Hegseth prepares Ukraine aid halt in event of US govt shutdown",
+   "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T23:49:00Z",
-   "last_reported": "2026-12-08T18:57:23Z",
+   "last_reported": "2026-12-08T22:47:04Z",
    "outlets": 15,
    "countries": 11,
    "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -2491,13 +2505,13 @@
    "title": "Trump threatens troop withdrawal, Ukraine cuts if US govt shuts down",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T18:44:24Z",
-   "last_reported": "2026-12-08T22:08:48Z",
-   "outlets": 49,
+   "last_reported": "2026-12-08T23:18:08Z",
+   "outlets": 50,
    "countries": 28,
-   "risk_score": 6.2,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 440665,
@@ -2652,6 +2666,20 @@
    "risk_band": "low",
    "confidence_pct": 62,
    "status": "emerging"
+  },
+  {
+   "id": 447895,
+   "url": "https://athenaglauxintelligence.news/el/event/447895.html",
+   "title": "Nigeria, WHO to Conduct National Survey on Antimicrobial Resistance",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-07T17:18:40Z",
+   "last_reported": "2026-12-08T23:13:24Z",
+   "outlets": 5,
+   "countries": 1,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 66,
+   "status": "peaking"
   },
   {
    "id": 439617,
@@ -6173,11 +6201,11 @@
    "title": "Hezbollah supporters protest in Beirut as unrest flares for 6th day",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T21:37:33Z",
-   "last_reported": "2026-12-08T01:53:52Z",
-   "outlets": 20,
-   "countries": 14,
-   "risk_score": 3.8,
-   "risk_band": "moderate",
+   "last_reported": "2026-12-08T23:25:30Z",
+   "outlets": 21,
+   "countries": 15,
+   "risk_score": 4.8,
+   "risk_band": "elevated",
    "confidence_pct": 89,
    "status": "fading"
   },
@@ -10104,16 +10132,16 @@
   {
    "id": 396260,
    "url": "https://athenaglauxintelligence.news/el/event/396260.html",
-   "title": "Samsung nears record $15b deal for US cooling firm Modexus: report",
+   "title": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-05T07:04:22Z",
-   "last_reported": "2026-12-07T05:43:31Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-12-08T23:24:53Z",
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 61,
-   "status": "fading"
+   "confidence_pct": 78,
+   "status": "spreading"
   },
   {
    "id": 402023,
@@ -20082,20 +20110,6 @@
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "fading"
-  },
-  {
-   "id": 364588,
-   "url": "https://athenaglauxintelligence.news/el/event/364588.html",
-   "title": "Gov't to buy existing homes to expand rental housing supply",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-01T23:30:01Z",
-   "last_reported": "2026-12-02T04:58:47Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.8,
-   "risk_band": "low",
-   "confidence_pct": 46,
-   "status": "dormant"
   }
  ]
 }
