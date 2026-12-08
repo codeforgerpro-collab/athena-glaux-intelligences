@@ -1,22 +1,46 @@
 {
  "name": "ATHENA Forecast Desk - public record",
- "generated": "2026-12-08T07:11:54Z",
+ "generated": "2026-12-08T07:27:04Z",
  "page": "https://athenaglauxintelligence.news/forecast-desk.html",
  "scorecard": "https://athenaglauxintelligence.news/forecast-scorecard.html",
  "desk": "https://forecast.athenaglauxintelligence.news/",
  "events": 10,
- "events_closed": 2,
+ "events_closed": 3,
  "questions": 61,
- "questions_resolved": 12,
- "scored": 12,
- "right_side": 7,
+ "questions_resolved": 15,
+ "scored": 15,
+ "right_side": 10,
  "brier": {
-  "desk_day_one": 0.1638,
-  "desk_latest": 0.1611,
-  "base_rate": 0.1999,
+  "desk_day_one": 0.1364,
+  "desk_latest": 0.1342,
+  "base_rate": 0.183,
   "coin_flip": 0.25
  },
  "latest_resolved": [
+  {
+   "question": "Will there be a Greek-Turkish military incident at sea (collision, reported near-miss, warning or live fire) by 7 December?",
+   "event": "The Crete-Cyprus power cable (GSI) survey resumes and Turkey's naval response",
+   "resolved": "2026-12-08T07:22:33Z",
+   "sealed_p_yes": 0.128,
+   "outcome": "no",
+   "brier": 0.016
+  },
+  {
+   "question": "Will Turkey issue a NAVTEX or counter-NAVTEX covering waters claimed by Greece or Cyprus by 7 December?",
+   "event": "The Crete-Cyprus power cable (GSI) survey resumes and Turkey's naval response",
+   "resolved": "2026-12-08T07:22:33Z",
+   "sealed_p_yes": 0.872,
+   "outcome": "yes",
+   "brier": 0.016
+  },
+  {
+   "question": "Will a Turkish naval vessel obstruct, shadow or confront the cable-survey vessel, or Greek and Turkish naval units face off, by 7 December?",
+   "event": "The Crete-Cyprus power cable (GSI) survey resumes and Turkey's naval response",
+   "resolved": "2026-12-08T07:22:33Z",
+   "sealed_p_yes": 0.216,
+   "outcome": "no",
+   "brier": 0.047
+  },
   {
    "question": "Will Port Said be rated Watch or worse on the Maritime desk by 25 December 2026?",
    "event": "Eastern Mediterranean shipping: Suez, Port Said, Piraeus, Turkish Straits - 21 days",
@@ -56,30 +80,6 @@
    "sealed_p_yes": 0.5,
    "outcome": "yes",
    "brier": 0.25
-  },
-  {
-   "question": "Will Port Said be rated Watch or worse on the Maritime desk by 20 December 2026?",
-   "event": "Eastern Mediterranean shipping: Suez, Port Said, Piraeus, Turkish Straits - 21 days",
-   "resolved": "2026-12-02T07:24:50Z",
-   "sealed_p_yes": 0.705,
-   "outcome": "yes",
-   "brier": 0.087
-  },
-  {
-   "question": "Will the Turkish Straits be rated Watch or worse on the Maritime desk by 20 December 2026?",
-   "event": "Eastern Mediterranean shipping: Suez, Port Said, Piraeus, Turkish Straits - 21 days",
-   "resolved": "2026-12-02T07:24:50Z",
-   "sealed_p_yes": 0.705,
-   "outcome": "yes",
-   "brier": 0.087
-  },
-  {
-   "question": "Will the United States carry out an overt military strike on Iranian territory or Iranian forces by 30 November?",
-   "event": "Iran's strikes on US forces in Bahrain and the mined Strait of Hormuz",
-   "resolved": "2026-12-01T06:54:59Z",
-   "sealed_p_yes": 0.524,
-   "outcome": "yes",
-   "brier": 0.227
   }
  ],
  "note": "Sealed day-one calls, scored after each question resolves. Few resolved questions are an early sign, not proof."
