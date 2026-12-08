@@ -1,26 +1,12 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-08T20:12:14Z",
+ "generated": "2026-12-08T20:29:03Z",
  "window_days": 7,
  "language": "fr",
  "count": 1430,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
-  {
-   "id": 460505,
-   "url": "https://athenaglauxintelligence.news/fr/event/460505.html",
-   "title": "White House Communications Director Steven Cheung To Depart",
-   "section": "Entreprises",
-   "first_reported": "2026-12-08T19:30:29Z",
-   "last_reported": "2026-12-08T20:06:16Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 62,
-   "status": "spreading"
-  },
   {
    "id": 459410,
    "url": "https://athenaglauxintelligence.news/fr/event/459410.html",
@@ -321,13 +307,13 @@
    "title": "US trade deficit widens to 19-month high of $120.3b in October on AI-driven imports",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-08T13:30:11Z",
-   "last_reported": "2026-12-08T17:20:09Z",
-   "outlets": 11,
+   "last_reported": "2026-12-08T19:59:07Z",
+   "outlets": 12,
    "countries": 8,
-   "risk_score": 1.9,
+   "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 456320,
@@ -573,9 +559,9 @@
    "title": "Macron sets France on course for major nuclear expansion",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-08T11:31:37Z",
-   "last_reported": "2026-12-08T18:24:27Z",
-   "outlets": 14,
-   "countries": 11,
+   "last_reported": "2026-12-08T19:53:48Z",
+   "outlets": 15,
+   "countries": 12,
    "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 89,
@@ -587,13 +573,13 @@
    "title": "AFC and ACP announce $306m investment in Gridworks",
    "section": "Entreprises",
    "first_reported": "2026-12-08T11:08:44Z",
-   "last_reported": "2026-12-08T14:15:23Z",
+   "last_reported": "2026-12-08T19:33:26Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 72,
-   "status": "peaking"
+   "confidence_pct": 71,
+   "status": "emerging"
   },
   {
    "id": 453313,
@@ -706,6 +692,20 @@
    "risk_band": "moderate",
    "confidence_pct": 86,
    "status": "peaking"
+  },
+  {
+   "id": 452631,
+   "url": "https://athenaglauxintelligence.news/fr/event/452631.html",
+   "title": "Fighting in Somalia's Baidoa enters third day as hospitals struggle to treat wounded",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-08T10:13:39Z",
+   "last_reported": "2026-12-08T19:59:45Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 67,
+   "status": "emerging"
   },
   {
    "id": 452886,
@@ -1539,8 +1539,8 @@
    "title": "UK to ban social media for under-16s from May 26",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-08T02:02:51Z",
-   "last_reported": "2026-12-08T19:49:34Z",
-   "outlets": 50,
+   "last_reported": "2026-12-08T20:19:59Z",
+   "outlets": 51,
    "countries": 30,
    "risk_score": 4.7,
    "risk_band": "elevated",
@@ -1679,13 +1679,13 @@
    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
    "section": "Géopolitique",
    "first_reported": "2026-12-08T00:35:00Z",
-   "last_reported": "2026-12-08T17:17:00Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 3.1,
+   "last_reported": "2026-12-08T20:26:05Z",
+   "outlets": 11,
+   "countries": 9,
+   "risk_score": 2.8,
    "risk_band": "moderate",
-   "confidence_pct": 90,
-   "status": "peaking"
+   "confidence_pct": 91,
+   "status": "fading"
   },
   {
    "id": 444821,
@@ -2883,13 +2883,13 @@
    "title": "Israeli strike in Gaza kills Hamas official and teen girl, Palestinians say",
    "section": "Géopolitique",
    "first_reported": "2026-12-07T14:42:52Z",
-   "last_reported": "2026-12-07T21:25:47Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 68,
-   "status": "emerging"
+   "last_reported": "2026-12-08T20:19:53Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 6.2,
+   "risk_band": "high",
+   "confidence_pct": 75,
+   "status": "fading"
   },
   {
    "id": 437556,
@@ -2911,13 +2911,13 @@
    "title": "Japan PM Takaichi tops Forbes list of world's most powerful women",
    "section": "Géopolitique",
    "first_reported": "2026-12-07T14:31:54Z",
-   "last_reported": "2026-12-08T19:29:48Z",
-   "outlets": 7,
-   "countries": 6,
+   "last_reported": "2026-12-08T20:20:24Z",
+   "outlets": 8,
+   "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 86,
-   "status": "fading"
+   "confidence_pct": 88,
+   "status": "peaking"
   },
   {
    "id": 437438,
@@ -5123,13 +5123,13 @@
    "title": "NYC Mayor Zohran Mamdani wants to ‘tax the rich.’ Here’s how he would do it",
    "section": "Économie et marchés",
    "first_reported": "2026-12-07T04:36:28Z",
-   "last_reported": "2026-12-08T14:48:49Z",
-   "outlets": 8,
-   "countries": 4,
+   "last_reported": "2026-12-08T20:13:20Z",
+   "outlets": 10,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
-   "status": "spreading"
+   "confidence_pct": 85,
+   "status": "peaking"
   },
   {
    "id": 429574,
@@ -6208,6 +6208,20 @@
    "risk_band": "moderate",
    "confidence_pct": 93,
    "status": "spreading"
+  },
+  {
+   "id": 423202,
+   "url": "https://athenaglauxintelligence.news/fr/event/423202.html",
+   "title": "California jury awards man $21.1m in In-N-Out disability discrimination case",
+   "section": "Entreprises",
+   "first_reported": "2026-12-06T18:12:54Z",
+   "last_reported": "2026-12-08T19:58:18Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 422900,
@@ -12042,7 +12056,7 @@
    "last_reported": "2026-12-08T16:24:56Z",
    "outlets": 9,
    "countries": 1,
-   "risk_score": 3.5,
+   "risk_score": 3.3,
    "risk_band": "moderate",
    "confidence_pct": 74,
    "status": "fading"
@@ -15693,13 +15707,13 @@
    "title": "AfD wins first German state premiership in Saxony-Anhalt",
    "section": "Géopolitique",
    "first_reported": "2026-12-03T10:03:00Z",
-   "last_reported": "2026-12-08T16:28:44Z",
-   "outlets": 10,
-   "countries": 6,
-   "risk_score": 1.1,
+   "last_reported": "2026-12-08T20:01:27Z",
+   "outlets": 11,
+   "countries": 7,
+   "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 84,
-   "status": "spreading"
+   "confidence_pct": 85,
+   "status": "fading"
   },
   {
    "id": 379136,
@@ -17541,13 +17555,13 @@
    "title": "Australia’s Woolworths Says Customer Data Sample Published Online After Cyber Attack",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-02T18:15:52Z",
-   "last_reported": "2026-12-08T18:50:18Z",
+   "last_reported": "2026-12-08T20:09:04Z",
    "outlets": 8,
    "countries": 5,
-   "risk_score": 5.4,
+   "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 373349,
@@ -20012,20 +20026,6 @@
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "spreading"
-  },
-  {
-   "id": 365440,
-   "url": "https://athenaglauxintelligence.news/fr/event/365440.html",
-   "title": "Russia's GDP grows 0.8 pct in first 9 months of 2026: Putin",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-01T20:28:00Z",
-   "last_reported": "2026-12-04T12:37:14Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 51,
-   "status": "fading"
   }
  ]
 }
