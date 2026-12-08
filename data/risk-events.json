@@ -1,24 +1,24 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-08T07:21:55Z",
+ "generated": "2026-12-08T07:36:31Z",
  "window_days": 7,
  "language": "en",
- "count": 1356,
+ "count": 1355,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
   {
    "id": 449582,
    "url": "https://athenaglauxintelligence.news/event/449582.html",
-   "title": "Korea to decide by late December on $7.6 bil. US funding request for Texas energy project",
-   "section": "Trade & Industry",
+   "title": "(LEAD) S. Korea reviews U.S. request for 2nd payment for Texas energy project",
+   "section": "Energy & Environment",
    "first_reported": "2026-12-08T07:00:50Z",
-   "last_reported": "2026-12-08T07:02:03Z",
-   "outlets": 3,
-   "countries": 1,
+   "last_reported": "2026-12-08T07:25:45Z",
+   "outlets": 4,
+   "countries": 2,
    "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 52,
+   "confidence_pct": 62,
    "status": "spreading"
   },
   {
@@ -116,8 +116,8 @@
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 51,
-   "status": "fading"
+   "confidence_pct": 50,
+   "status": "peaking"
   },
   {
    "id": 445581,
@@ -125,12 +125,12 @@
    "title": "UK to ban under-16s from around 200 online platforms",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-08T02:02:51Z",
-   "last_reported": "2026-12-08T07:13:32Z",
-   "outlets": 13,
-   "countries": 12,
-   "risk_score": 4.6,
+   "last_reported": "2026-12-08T07:29:00Z",
+   "outlets": 16,
+   "countries": 14,
+   "risk_score": 4.4,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "peaking"
   },
   {
@@ -174,34 +174,6 @@
    "risk_band": "elevated",
    "confidence_pct": 76,
    "status": "spreading"
-  },
-  {
-   "id": 444913,
-   "url": "https://athenaglauxintelligence.news/event/444913.html",
-   "title": "Bangladesh remains 'repressed' in global civic freedom rankings: Civicus",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-08T01:05:00Z",
-   "last_reported": "2026-12-08T05:16:17Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.2,
-   "risk_band": "low",
-   "confidence_pct": 61,
-   "status": "peaking"
-  },
-  {
-   "id": 444315,
-   "url": "https://athenaglauxintelligence.news/event/444315.html",
-   "title": "LG Energy resumes operations at 13 plants after cyberattack",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-08T00:09:44Z",
-   "last_reported": "2026-12-08T06:41:20Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 4.8,
-   "risk_band": "elevated",
-   "confidence_pct": 45,
-   "status": "emerging"
   },
   {
    "id": 444211,
@@ -257,7 +229,7 @@
    "risk_score": 4.3,
    "risk_band": "elevated",
    "confidence_pct": 85,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 444250,
@@ -265,13 +237,13 @@
    "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
    "section": "Geopolitics",
    "first_reported": "2026-12-07T23:49:00Z",
-   "last_reported": "2026-12-08T05:35:45Z",
-   "outlets": 9,
+   "last_reported": "2026-12-08T07:12:16Z",
+   "outlets": 10,
    "countries": 8,
-   "risk_score": 1.5,
+   "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 83,
-   "status": "fading"
+   "confidence_pct": 84,
+   "status": "peaking"
   },
   {
    "id": 443985,
@@ -322,9 +294,9 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-07T23:01:00Z",
    "last_reported": "2026-12-08T06:25:03Z",
-   "outlets": 6,
-   "countries": 6,
-   "risk_score": 6.4,
+   "outlets": 7,
+   "countries": 7,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 79,
    "status": "spreading"
@@ -447,8 +419,8 @@
    "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
    "section": "Energy & Environment",
    "first_reported": "2026-12-07T20:52:14Z",
-   "last_reported": "2026-12-08T07:04:29Z",
-   "outlets": 8,
+   "last_reported": "2026-12-08T07:34:20Z",
+   "outlets": 9,
    "countries": 6,
    "risk_score": 1.5,
    "risk_band": "low",
@@ -487,15 +459,15 @@
    "id": 441670,
    "url": "https://athenaglauxintelligence.news/event/441670.html",
    "title": "UN Security Council adopts resolution on medical protection in conflicts",
-   "section": "Technology & Cyber",
+   "section": "Geopolitics",
    "first_reported": "2026-12-07T20:17:06Z",
    "last_reported": "2026-12-08T03:40:23Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 5.9,
-   "risk_band": "elevated",
-   "confidence_pct": 78,
-   "status": "peaking"
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 7.2,
+   "risk_band": "high",
+   "confidence_pct": 80,
+   "status": "emerging"
   },
   {
    "id": 441346,
@@ -559,7 +531,7 @@
    "title": "More than 100 states sign declaration to uphold rules of war amid rising global violations",
    "section": "Geopolitics",
    "first_reported": "2026-12-07T18:55:23Z",
-   "last_reported": "2026-12-08T04:04:32Z",
+   "last_reported": "2026-12-08T07:31:29Z",
    "outlets": 6,
    "countries": 5,
    "risk_score": 6.1,
@@ -579,7 +551,7 @@
    "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 440496,
@@ -904,6 +876,20 @@
    "status": "emerging"
   },
   {
+   "id": 437977,
+   "url": "https://athenaglauxintelligence.news/event/437977.html",
+   "title": "Japan PM Takaichi tops Forbes list of world's most powerful women",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-07T14:31:54Z",
+   "last_reported": "2026-12-08T07:22:23Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 81,
+   "status": "peaking"
+  },
+  {
    "id": 437438,
    "url": "https://athenaglauxintelligence.news/event/437438.html",
    "title": "Another Russian Fuel Retailer Imposes Gasoline Curbs",
@@ -951,13 +937,13 @@
    "title": "Hezbollah Escalates Street Protests Against Lebanese Govt While Clinging to Its Cabinet Seats",
    "section": "Geopolitics",
    "first_reported": "2026-12-07T14:14:44Z",
-   "last_reported": "2026-12-08T06:07:26Z",
-   "outlets": 3,
+   "last_reported": "2026-12-08T07:30:25Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 5.9,
-   "risk_band": "elevated",
-   "confidence_pct": 67,
-   "status": "fading"
+   "risk_score": 6.3,
+   "risk_band": "high",
+   "confidence_pct": 72,
+   "status": "peaking"
   },
   {
    "id": 437713,
@@ -1413,7 +1399,7 @@
    "title": "Bezos consortium wins approval to buy Liverpool stake",
    "section": "Sport",
    "first_reported": "2026-12-07T11:32:46Z",
-   "last_reported": "2026-12-08T07:04:46Z",
+   "last_reported": "2026-12-08T07:29:29Z",
    "outlets": 27,
    "countries": 16,
    "risk_score": 0.0,
@@ -1548,6 +1534,20 @@
    "status": "emerging"
   },
   {
+   "id": 434631,
+   "url": "https://athenaglauxintelligence.news/event/434631.html",
+   "title": "FG opens subscription for savings bonds, offers 14.90% interest",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-07T10:54:56Z",
+   "last_reported": "2026-12-08T06:30:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 59,
+   "status": "fading"
+  },
+  {
    "id": 434690,
    "url": "https://athenaglauxintelligence.news/event/434690.html",
    "title": "Dubai changes Al Maktoum Bridge opening schedule from December 14",
@@ -1644,6 +1644,20 @@
    "risk_band": "none detected",
    "confidence_pct": 78,
    "status": "spreading"
+  },
+  {
+   "id": 433870,
+   "url": "https://athenaglauxintelligence.news/event/433870.html",
+   "title": "Marubeni to source Papua New Guinea LNG for East Asia under 15-year deal",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-07T10:03:26Z",
+   "last_reported": "2026-12-08T07:16:56Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 2.2,
+   "risk_band": "moderate",
+   "confidence_pct": 62,
+   "status": "fading"
   },
   {
    "id": 433742,
@@ -1763,13 +1777,13 @@
    "title": "Tesla, SpaceX terminate merger talks over valuation disagreements",
    "section": "Business",
    "first_reported": "2026-12-07T09:05:35Z",
-   "last_reported": "2026-12-08T06:14:02Z",
-   "outlets": 73,
+   "last_reported": "2026-12-08T07:30:00Z",
+   "outlets": 75,
    "countries": 30,
-   "risk_score": 3.3,
+   "risk_score": 3.6,
    "risk_band": "moderate",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 433036,
@@ -1998,7 +2012,7 @@
   {
    "id": 431870,
    "url": "https://athenaglauxintelligence.news/event/431870.html",
-   "title": "Netherlands allocates additional EUR 350M to support Ukraine",
+   "title": "Netherlands pledges additional $380m in military support to Ukraine",
    "section": "Geopolitics",
    "first_reported": "2026-12-07T07:43:53Z",
    "last_reported": "2026-12-08T05:31:00Z",
@@ -2006,7 +2020,7 @@
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 76,
+   "confidence_pct": 77,
    "status": "fading"
   },
   {
@@ -2421,7 +2435,7 @@
    "title": "Plateau Killings: Tinubu orders military shake-up, deploys more troops to troubled communities",
    "section": "Geopolitics",
    "first_reported": "2026-12-07T05:34:07Z",
-   "last_reported": "2026-12-08T06:35:00Z",
+   "last_reported": "2026-12-08T07:26:24Z",
    "outlets": 9,
    "countries": 1,
    "risk_score": 4.7,
@@ -2760,10 +2774,10 @@
    "last_reported": "2026-12-08T07:21:37Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 3.1,
+   "risk_score": 3.3,
    "risk_band": "moderate",
    "confidence_pct": 52,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 428501,
@@ -3079,13 +3093,13 @@
    "title": "Gold subdued as markets await US Fed decision",
    "section": "Economy & Markets",
    "first_reported": "2026-12-07T00:36:00Z",
-   "last_reported": "2026-12-08T06:41:20Z",
-   "outlets": 6,
-   "countries": 6,
+   "last_reported": "2026-12-08T07:34:51Z",
+   "outlets": 7,
+   "countries": 7,
    "risk_score": 2.9,
    "risk_band": "moderate",
-   "confidence_pct": 84,
-   "status": "peaking"
+   "confidence_pct": 86,
+   "status": "spreading"
   },
   {
    "id": 427359,
@@ -3100,6 +3114,20 @@
    "risk_band": "low",
    "confidence_pct": 78,
    "status": "fading"
+  },
+  {
+   "id": 426386,
+   "url": "https://athenaglauxintelligence.news/event/426386.html",
+   "title": "Nigeria: Nigerian Stocks Fall As Dangote Refinery Listing Lifts Market Value",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-07T00:00:19Z",
+   "last_reported": "2026-12-08T07:21:04Z",
+   "outlets": 6,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 76,
+   "status": "peaking"
   },
   {
    "id": 426803,
@@ -6814,15 +6842,15 @@
   {
    "id": 399997,
    "url": "https://athenaglauxintelligence.news/event/399997.html",
-   "title": "Germany's far-right AfD party bids to win power in Saxony-Anhalt",
+   "title": "Germany's AfD bids for first far-right state government since World War Two",
    "section": "Geopolitics",
    "first_reported": "2026-12-05T10:23:00Z",
-   "last_reported": "2026-12-08T06:53:25Z",
-   "outlets": 8,
-   "countries": 8,
-   "risk_score": 4.3,
+   "last_reported": "2026-12-08T07:30:27Z",
+   "outlets": 9,
+   "countries": 9,
+   "risk_score": 4.4,
    "risk_band": "elevated",
-   "confidence_pct": 86,
+   "confidence_pct": 85,
    "status": "spreading"
   },
   {
@@ -18947,48 +18975,6 @@
    "risk_score": 2.0,
    "risk_band": "low",
    "confidence_pct": 79,
-   "status": "dormant"
-  },
-  {
-   "id": 362078,
-   "url": "https://athenaglauxintelligence.news/event/362078.html",
-   "title": "Photos: A deluge of rain triggers flooding and mudslides in Southern California",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-01T07:32:00Z",
-   "last_reported": "2026-12-02T16:07:21Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 4.9,
-   "risk_band": "elevated",
-   "confidence_pct": 62,
-   "status": "dormant"
-  },
-  {
-   "id": 361720,
-   "url": "https://athenaglauxintelligence.news/event/361720.html",
-   "title": "Opec is not breaking up, says Saudi energy minister after reports of Iraq leaving",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-01T07:30:00Z",
-   "last_reported": "2026-12-01T15:20:18Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 82,
-   "status": "dormant"
-  },
-  {
-   "id": 359458,
-   "url": "https://athenaglauxintelligence.news/event/359458.html",
-   "title": "BPCL in talks to sell 20% stake in refinery to Aramco",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-01T07:28:25Z",
-   "last_reported": "2026-12-02T10:57:03Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
    "status": "dormant"
   }
  ]
