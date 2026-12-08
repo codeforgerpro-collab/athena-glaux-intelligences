@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-07T23:24:11Z",
+ "generated": "2026-12-07T23:54:31Z",
  "window_days": 7,
  "language": "el",
- "count": 1315,
+ "count": 1318,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 443174,
+   "url": "https://athenaglauxintelligence.news/el/event/443174.html",
+   "title": "Nvidia lawyer says Megaspeed raised no ‘red flags’ during customer review",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-07T22:30:00Z",
+   "last_reported": "2026-12-07T22:57:44Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 71,
+   "status": "spreading"
+  },
   {
    "id": 442481,
    "url": "https://athenaglauxintelligence.news/el/event/442481.html",
@@ -36,6 +50,20 @@
    "status": "spreading"
   },
   {
+   "id": 441670,
+   "url": "https://athenaglauxintelligence.news/el/event/441670.html",
+   "title": "UN Security Council adopts resolution on medical protection in conflicts",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-07T20:17:06Z",
+   "last_reported": "2026-12-07T23:23:05Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 65,
+   "status": "peaking"
+  },
+  {
    "id": 440834,
    "url": "https://athenaglauxintelligence.news/el/event/440834.html",
    "title": "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait",
@@ -55,13 +83,13 @@
    "title": "More than 100 states sign declaration to uphold rules of war amid rising global violations",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T18:55:23Z",
-   "last_reported": "2026-12-07T19:46:33Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 5.9,
+   "last_reported": "2026-12-07T23:28:56Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 57,
-   "status": "spreading"
+   "confidence_pct": 69,
+   "status": "fading"
   },
   {
    "id": 440574,
@@ -69,10 +97,10 @@
    "title": "Trump threatens troop, Ukraine aid cuts if government shuts down",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T18:44:24Z",
-   "last_reported": "2026-12-07T23:02:43Z",
-   "outlets": 18,
-   "countries": 13,
-   "risk_score": 7.0,
+   "last_reported": "2026-12-07T23:54:24Z",
+   "outlets": 20,
+   "countries": 15,
+   "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 92,
    "status": "peaking"
@@ -136,15 +164,15 @@
   {
    "id": 439238,
    "url": "https://athenaglauxintelligence.news/el/event/439238.html",
-   "title": "US Removes Iran-Linked Tankers From Sanctions List",
+   "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T16:20:25Z",
-   "last_reported": "2026-12-07T18:53:04Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 4.2,
+   "last_reported": "2026-12-07T23:46:30Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 4.4,
    "risk_band": "elevated",
-   "confidence_pct": 75,
+   "confidence_pct": 83,
    "status": "spreading"
   },
   {
@@ -174,6 +202,20 @@
    "risk_band": "low",
    "confidence_pct": 80,
    "status": "fading"
+  },
+  {
+   "id": 438743,
+   "url": "https://athenaglauxintelligence.news/el/event/438743.html",
+   "title": "Eisenkot says he has a government, but is it a done deal? What happens now",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-07T16:02:07Z",
+   "last_reported": "2026-12-07T23:40:49Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 71,
+   "status": "emerging"
   },
   {
    "id": 438402,
@@ -262,15 +304,29 @@
   {
    "id": 437940,
    "url": "https://athenaglauxintelligence.news/el/event/437940.html",
-   "title": "2027: Atiku’s aide challenges Shettima to prove money-making allegation or apologise",
+   "title": "2027: Atiku dares Shettima to prove money-making allegation",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T14:23:05Z",
-   "last_reported": "2026-12-07T16:03:08Z",
+   "last_reported": "2026-12-08T00:26:23Z",
    "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 61,
+   "confidence_pct": 62,
+   "status": "emerging"
+  },
+  {
+   "id": 437431,
+   "url": "https://athenaglauxintelligence.news/el/event/437431.html",
+   "title": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-07T14:20:25Z",
+   "last_reported": "2026-12-07T23:09:41Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 64,
    "status": "spreading"
   },
   {
@@ -559,13 +615,13 @@
    "title": "Greece and Bahrain announce UN ‘group of friends’ for freedom of navigation",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-07T12:00:26Z",
-   "last_reported": "2026-12-07T20:30:12Z",
-   "outlets": 8,
-   "countries": 6,
+   "last_reported": "2026-12-07T23:35:02Z",
+   "outlets": 9,
+   "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 80,
-   "status": "spreading"
+   "confidence_pct": 83,
+   "status": "fading"
   },
   {
    "id": 439418,
@@ -615,13 +671,13 @@
    "title": "Billionaire Jeff Bezos-backed consortium gets approval to buy Liverpool stake",
    "section": "Αθλητισμός",
    "first_reported": "2026-12-07T11:32:46Z",
-   "last_reported": "2026-12-07T21:17:09Z",
-   "outlets": 24,
-   "countries": 14,
+   "last_reported": "2026-12-07T23:38:00Z",
+   "outlets": 25,
+   "countries": 15,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 87,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 435232,
@@ -862,6 +918,20 @@
    "status": "emerging"
   },
   {
+   "id": 433946,
+   "url": "https://athenaglauxintelligence.news/el/event/433946.html",
+   "title": "Leadway Assurance partners Bank of Agriculture, Pula to safeguard dry season farming",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-07T09:54:20Z",
+   "last_reported": "2026-12-07T23:12:00Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 60,
+   "status": "peaking"
+  },
+  {
    "id": 433597,
    "url": "https://athenaglauxintelligence.news/el/event/433597.html",
    "title": "ICC Witness: Duterte's drug war violence unlikely coincidental",
@@ -923,10 +993,10 @@
    "title": "Tesla, SpaceX call off merger talks after valuation deadlock",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-07T09:05:35Z",
-   "last_reported": "2026-12-07T21:31:12Z",
+   "last_reported": "2026-12-07T23:36:15Z",
    "outlets": 68,
    "countries": 27,
-   "risk_score": 3.5,
+   "risk_score": 3.4,
    "risk_band": "moderate",
    "confidence_pct": 87,
    "status": "fading"
@@ -1273,13 +1343,13 @@
    "title": "Voters cheer housing cooldown as RBA prepares to keep rates on hold",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-07T06:41:27Z",
-   "last_reported": "2026-12-07T20:18:48Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 58,
-   "status": "peaking"
+   "last_reported": "2026-12-07T23:30:00Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 67,
+   "status": "fading"
   },
   {
    "id": 431066,
@@ -1406,20 +1476,6 @@
    "risk_band": "elevated",
    "confidence_pct": 79,
    "status": "peaking"
-  },
-  {
-   "id": 432157,
-   "url": "https://athenaglauxintelligence.news/el/event/432157.html",
-   "title": "Tinubu orders annual report on Nigeria’s fight against antimicrobial resistance",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-07T06:15:31Z",
-   "last_reported": "2026-12-07T20:20:30Z",
-   "outlets": 5,
-   "countries": 1,
-   "risk_score": 2.0,
-   "risk_band": "low",
-   "confidence_pct": 62,
-   "status": "fading"
   },
   {
    "id": 432428,
@@ -1758,20 +1814,6 @@
    "status": "fading"
   },
   {
-   "id": 434402,
-   "url": "https://athenaglauxintelligence.news/el/event/434402.html",
-   "title": "ADCB lending grows Dh66bn in nine months, says group CBO at ADFW",
-   "section": "Επιχειρήσεις",
-   "first_reported": "2026-12-07T03:00:00Z",
-   "last_reported": "2026-12-07T14:39:22Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 55,
-   "status": "peaking"
-  },
-  {
    "id": 428679,
    "url": "https://athenaglauxintelligence.news/el/event/428679.html",
    "title": "Rights groups accuse Microsoft of facilitating Israeli ‘apartheid’ via military permit app",
@@ -1783,6 +1825,20 @@
    "risk_score": 1.0,
    "risk_band": "low",
    "confidence_pct": 69,
+   "status": "peaking"
+  },
+  {
+   "id": 434402,
+   "url": "https://athenaglauxintelligence.news/el/event/434402.html",
+   "title": "ADCB lending grows Dh66bn in nine months, says group CBO at ADFW",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-07T03:00:00Z",
+   "last_reported": "2026-12-07T14:39:22Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 55,
    "status": "peaking"
   },
   {
@@ -1805,10 +1861,10 @@
    "title": "Farooq Sattar condemns terrorist attack at Reko Diq project",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T02:43:22Z",
-   "last_reported": "2026-12-07T18:52:06Z",
-   "outlets": 13,
+   "last_reported": "2026-12-07T23:01:51Z",
+   "outlets": 14,
    "countries": 7,
-   "risk_score": 6.2,
+   "risk_score": 6.1,
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "fading"
@@ -1959,7 +2015,7 @@
    "title": "Rostec showcases Dan-T loitering munition at Airshow China",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-07T01:27:14Z",
-   "last_reported": "2026-12-07T16:06:00Z",
+   "last_reported": "2026-12-07T23:54:24Z",
    "outlets": 5,
    "countries": 3,
    "risk_score": 0.0,
@@ -1987,13 +2043,13 @@
    "title": "Trump took $300M TikTok settlement to fund his 250-foot arch and ballroom: reports",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-07T01:05:21Z",
-   "last_reported": "2026-12-07T22:33:16Z",
+   "last_reported": "2026-12-07T22:59:40Z",
    "outlets": 22,
    "countries": 10,
    "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 86,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 427365,
@@ -2040,16 +2096,16 @@
   {
    "id": 427273,
    "url": "https://athenaglauxintelligence.news/el/event/427273.html",
-   "title": "Gold retreats to near $3,750 as traders reassess Fed rate outlook",
+   "title": "Gold retreats below $3,800 as traders await Fed rate decision",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-07T00:36:00Z",
-   "last_reported": "2026-12-07T22:18:46Z",
+   "last_reported": "2026-12-07T23:19:35Z",
    "outlets": 4,
    "countries": 4,
-   "risk_score": 3.4,
+   "risk_score": 3.1,
    "risk_band": "moderate",
-   "confidence_pct": 76,
-   "status": "fading"
+   "confidence_pct": 74,
+   "status": "peaking"
   },
   {
    "id": 427359,
@@ -2082,16 +2138,16 @@
   {
    "id": 426863,
    "url": "https://athenaglauxintelligence.news/el/event/426863.html",
-   "title": "Oando shares surge 25% on earnings recovery, N203.8bn rights issue",
+   "title": "Oando opens N203.8bn rights issue to fund oil production",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-06T23:48:15Z",
-   "last_reported": "2026-12-07T22:12:43Z",
-   "outlets": 4,
+   "last_reported": "2026-12-08T00:02:50Z",
+   "outlets": 5,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 59,
-   "status": "fading"
+   "confidence_pct": 63,
+   "status": "peaking"
   },
   {
    "id": 426980,
@@ -3328,16 +3384,16 @@
   {
    "id": 417964,
    "url": "https://athenaglauxintelligence.news/el/event/417964.html",
-   "title": "Hezbollah supporters target Lebanese politician's home as Salam confirms 80 security personnel hurt",
+   "title": "Lebanese army conducts operation to drive Hezbollah supporters out of downtown Beirut",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T11:47:38Z",
-   "last_reported": "2026-12-07T22:06:12Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-12-07T23:07:01Z",
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 3.1,
    "risk_band": "moderate",
-   "confidence_pct": 66,
-   "status": "fading"
+   "confidence_pct": 74,
+   "status": "peaking"
   },
   {
    "id": 416560,
@@ -3502,10 +3558,10 @@
    "last_reported": "2026-12-07T21:00:00Z",
    "outlets": 26,
    "countries": 16,
-   "risk_score": 6.0,
-   "risk_band": "high",
+   "risk_score": 5.7,
+   "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 417508,
@@ -16631,12 +16687,12 @@
    "title": "UML Chair Oli attends inauguration of Deuba faction’s 15th Nepali Congress convention",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-01T14:30:36Z",
-   "last_reported": "2026-12-07T15:45:23Z",
+   "last_reported": "2026-12-07T23:45:52Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.3,
+   "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 54,
+   "confidence_pct": 55,
    "status": "fading"
   },
   {
@@ -18401,20 +18457,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 53,
-   "status": "dormant"
-  },
-  {
-   "id": 357803,
-   "url": "https://athenaglauxintelligence.news/el/event/357803.html",
-   "title": "After Local Elections, Both Taiwan’s Parties Have Reason to Celebrate",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-11-30T23:35:38Z",
-   "last_reported": "2026-12-01T13:07:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 68,
    "status": "dormant"
   }
  ]
