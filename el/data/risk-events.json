@@ -1,24 +1,24 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-08T21:00:09Z",
+ "generated": "2026-12-08T21:30:57Z",
  "window_days": 7,
  "language": "el",
- "count": 1433,
+ "count": 1430,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
   {
-   "id": 460505,
-   "url": "https://athenaglauxintelligence.news/el/event/460505.html",
-   "title": "White House Communications Director Steven Cheung To Depart",
+   "id": 461022,
+   "url": "https://athenaglauxintelligence.news/el/event/461022.html",
+   "title": "The Local invests in Belong Europe to help foreigners navigate immigration bureaucracy",
    "section": "Επιχειρήσεις",
-   "first_reported": "2026-12-08T19:30:29Z",
-   "last_reported": "2026-12-08T21:40:26Z",
-   "outlets": 9,
-   "countries": 6,
+   "first_reported": "2026-12-08T20:14:55Z",
+   "last_reported": "2026-12-08T20:14:55Z",
+   "outlets": 4,
+   "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 83,
+   "confidence_pct": 36,
    "status": "spreading"
   },
   {
@@ -27,12 +27,12 @@
    "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-08T18:16:48Z",
-   "last_reported": "2026-12-08T20:29:49Z",
-   "outlets": 7,
+   "last_reported": "2026-12-08T21:22:47Z",
+   "outlets": 8,
    "countries": 4,
    "risk_score": 2.2,
    "risk_band": "moderate",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -55,8 +55,8 @@
    "title": "Vevo Shutting Down After 17 Years",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-08T17:26:26Z",
-   "last_reported": "2026-12-08T19:55:55Z",
-   "outlets": 6,
+   "last_reported": "2026-12-08T21:26:35Z",
+   "outlets": 7,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
@@ -118,20 +118,6 @@
    "risk_band": "elevated",
    "confidence_pct": 82,
    "status": "peaking"
-  },
-  {
-   "id": 458215,
-   "url": "https://athenaglauxintelligence.news/el/event/458215.html",
-   "title": "NIA court declares 26/11 accused Hafiz Saeed an absconder, directs proclamation in Pak newspapers",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-08T16:00:20Z",
-   "last_reported": "2026-12-08T19:01:45Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 2.8,
-   "risk_band": "moderate",
-   "confidence_pct": 58,
-   "status": "spreading"
   },
   {
    "id": 457606,
@@ -229,20 +215,6 @@
    "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 67,
-   "status": "spreading"
-  },
-  {
-   "id": 456785,
-   "url": "https://athenaglauxintelligence.news/el/event/456785.html",
-   "title": "CIA Skewed Havana Syndrome Work, Panel Says",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-08T14:48:00Z",
-   "last_reported": "2026-12-08T20:54:25Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 73,
    "status": "spreading"
   },
   {
@@ -489,13 +461,13 @@
    "title": "Microsoft president urges mandatory safety testing for advanced AI",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-08T12:00:01Z",
-   "last_reported": "2026-12-08T16:43:09Z",
-   "outlets": 9,
+   "last_reported": "2026-12-08T20:30:00Z",
+   "outlets": 10,
    "countries": 6,
-   "risk_score": 1.8,
+   "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 458401,
@@ -601,13 +573,13 @@
    "title": "Macron sets France on course for major nuclear expansion",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-08T11:31:37Z",
-   "last_reported": "2026-12-08T19:53:48Z",
+   "last_reported": "2026-12-08T21:09:23Z",
    "outlets": 15,
    "countries": 12,
-   "risk_score": 0.9,
+   "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 89,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 453589,
@@ -727,13 +699,13 @@
    "title": "Alexandria Ocasio-Cortez to run for US Senate",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-08T10:26:54Z",
-   "last_reported": "2026-12-08T19:50:32Z",
+   "last_reported": "2026-12-08T20:46:24Z",
    "outlets": 29,
    "countries": 19,
-   "risk_score": 2.4,
+   "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 452631,
@@ -790,6 +762,20 @@
    "risk_band": "low",
    "confidence_pct": 70,
    "status": "emerging"
+  },
+  {
+   "id": 456785,
+   "url": "https://athenaglauxintelligence.news/el/event/456785.html",
+   "title": "CIA Skewed Havana Syndrome Work, Panel Says",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-08T10:00:03Z",
+   "last_reported": "2026-12-08T20:54:25Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 77,
+   "status": "spreading"
   },
   {
    "id": 452297,
@@ -1385,13 +1371,13 @@
    "title": "Pakistan claims 30 militants killed in Nimroz strike; Taliban report 3 dead",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-08T04:17:35Z",
-   "last_reported": "2026-12-08T20:46:29Z",
-   "outlets": 16,
-   "countries": 11,
-   "risk_score": 5.4,
+   "last_reported": "2026-12-08T21:15:38Z",
+   "outlets": 17,
+   "countries": 12,
+   "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 92,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 447452,
@@ -1434,6 +1420,20 @@
    "risk_band": "elevated",
    "confidence_pct": 85,
    "status": "spreading"
+  },
+  {
+   "id": 447008,
+   "url": "https://athenaglauxintelligence.news/el/event/447008.html",
+   "title": "UGS Sees ‘Fresh Start’ for Shipping Decarbonization",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-08T03:40:24Z",
+   "last_reported": "2026-12-08T19:40:20Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 60,
+   "status": "fading"
   },
   {
    "id": 446682,
@@ -1511,12 +1511,12 @@
    "title": "Parliament approves two-month extension of governor’s rule in KP",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-08T03:05:19Z",
-   "last_reported": "2026-12-08T13:11:38Z",
+   "last_reported": "2026-12-08T15:11:51Z",
    "outlets": 6,
    "countries": 1,
-   "risk_score": 1.6,
+   "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 59,
+   "confidence_pct": 60,
    "status": "fading"
   },
   {
@@ -1707,13 +1707,13 @@
    "title": "US plans to exclude Canadian forces from some military exercises",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-08T00:56:40Z",
-   "last_reported": "2026-12-08T17:58:47Z",
-   "outlets": 8,
+   "last_reported": "2026-12-08T20:54:27Z",
+   "outlets": 9,
    "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 88,
-   "status": "spreading"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 444884,
@@ -1884,6 +1884,20 @@
    "status": "fading"
   },
   {
+   "id": 443691,
+   "url": "https://athenaglauxintelligence.news/el/event/443691.html",
+   "title": "Georgia Ports sets November container record at Savannah",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-07T23:11:00Z",
+   "last_reported": "2026-12-08T18:00:45Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
+   "status": "fading"
+  },
+  {
    "id": 443654,
    "url": "https://athenaglauxintelligence.news/el/event/443654.html",
    "title": "State Department shuts embassy payment system after hack",
@@ -1900,16 +1914,16 @@
   {
    "id": 444095,
    "url": "https://athenaglauxintelligence.news/el/event/444095.html",
-   "title": "Amnesty hands rights prize to critics of Israel's Gaza war",
+   "title": "Critics of Israel’s Gaza genocide bag Amnesty’s rights prize",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T23:01:00Z",
    "last_reported": "2026-12-08T20:56:44Z",
-   "outlets": 12,
+   "outlets": 13,
    "countries": 10,
-   "risk_score": 7.2,
+   "risk_score": 6.7,
    "risk_band": "high",
-   "confidence_pct": 89,
-   "status": "spreading"
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 447459,
@@ -1917,12 +1931,12 @@
    "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-07T23:00:49Z",
-   "last_reported": "2026-12-08T16:24:24Z",
-   "outlets": 5,
+   "last_reported": "2026-12-08T21:12:00Z",
+   "outlets": 6,
    "countries": 4,
    "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 75,
+   "confidence_pct": 77,
    "status": "fading"
   },
   {
@@ -2040,16 +2054,16 @@
   {
    "id": 443144,
    "url": "https://athenaglauxintelligence.news/el/event/443144.html",
-   "title": "Iran war: US Navy reports 14 sailors committed suicide, 124 attempts",
+   "title": "US Navy confirms 14 suicides, 124 attempts by sailors since Iran war began",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T22:13:15Z",
-   "last_reported": "2026-12-08T19:36:16Z",
-   "outlets": 23,
+   "last_reported": "2026-12-08T21:01:19Z",
+   "outlets": 24,
    "countries": 14,
-   "risk_score": 7.0,
+   "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 442879,
@@ -3149,7 +3163,7 @@
    "title": "German 'firewall' falls as far-right AfD takes power in eastern state",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T13:37:22Z",
-   "last_reported": "2026-12-08T20:20:39Z",
+   "last_reported": "2026-12-08T20:46:07Z",
    "outlets": 24,
    "countries": 16,
    "risk_score": 6.2,
@@ -3687,7 +3701,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 68,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 436370,
@@ -6414,7 +6428,7 @@
    "last_reported": "2026-12-08T15:58:18Z",
    "outlets": 24,
    "countries": 13,
-   "risk_score": 5.5,
+   "risk_score": 5.4,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "fading"
@@ -9645,8 +9659,8 @@
    "title": "AfD forms Germany’s first far-right state government since World War II",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-05T10:23:00Z",
-   "last_reported": "2026-12-08T20:55:11Z",
-   "outlets": 43,
+   "last_reported": "2026-12-08T21:28:56Z",
+   "outlets": 44,
    "countries": 26,
    "risk_score": 7.7,
    "risk_band": "high",
@@ -10855,20 +10869,6 @@
    "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 76,
-   "status": "fading"
-  },
-  {
-   "id": 389780,
-   "url": "https://athenaglauxintelligence.news/el/event/389780.html",
-   "title": "RBNZ: Rate hike likely but 2027 path may disappoint markets - TD Securities",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-04T17:32:00Z",
-   "last_reported": "2026-12-06T16:00:00Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 3.2,
-   "risk_band": "moderate",
-   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -15960,12 +15960,12 @@
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-03T09:13:13Z",
    "last_reported": "2026-12-08T20:47:52Z",
-   "outlets": 84,
+   "outlets": 85,
    "countries": 42,
-   "risk_score": 7.9,
+   "risk_score": 7.2,
    "risk_band": "high",
    "confidence_pct": 85,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 378618,
@@ -20025,48 +20025,6 @@
    "risk_score": 4.4,
    "risk_band": "elevated",
    "confidence_pct": 84,
-   "status": "dormant"
-  },
-  {
-   "id": 366089,
-   "url": "https://athenaglauxintelligence.news/el/event/366089.html",
-   "title": "UN human rights chief tells states to act to curb violations by Israel and Hezbollah",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-01T21:28:16Z",
-   "last_reported": "2026-12-02T13:25:03Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 4.0,
-   "risk_band": "moderate",
-   "confidence_pct": 75,
-   "status": "dormant"
-  },
-  {
-   "id": 363805,
-   "url": "https://athenaglauxintelligence.news/el/event/363805.html",
-   "title": "3 carriers, 230 ships, 500 aircraft: India's naval blueprint amid China threat",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-01T21:17:59Z",
-   "last_reported": "2026-12-02T09:17:18Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 61,
-   "status": "dormant"
-  },
-  {
-   "id": 364736,
-   "url": "https://athenaglauxintelligence.news/el/event/364736.html",
-   "title": "Sydney faces scorching temperatures as nationwide heatwave looms",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-12-01T21:05:30Z",
-   "last_reported": "2026-12-02T22:16:00Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 72,
    "status": "dormant"
   }
  ]
