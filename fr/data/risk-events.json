@@ -1,24 +1,38 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-08T00:55:47Z",
+ "generated": "2026-12-08T01:12:47Z",
  "window_days": 7,
  "language": "fr",
- "count": 1321,
+ "count": 1325,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
   {
    "id": 444094,
    "url": "https://athenaglauxintelligence.news/fr/event/444094.html",
-   "title": "Suspected Chinese spy arrested in Sydney",
+   "title": "Australian suspected of spying for China arrested in Sydney",
    "section": "Géopolitique",
    "first_reported": "2026-12-07T23:57:41Z",
-   "last_reported": "2026-12-08T00:46:12Z",
-   "outlets": 5,
+   "last_reported": "2026-12-08T01:00:05Z",
+   "outlets": 6,
    "countries": 3,
-   "risk_score": 4.0,
-   "risk_band": "moderate",
-   "confidence_pct": 67,
+   "risk_score": 4.3,
+   "risk_band": "elevated",
+   "confidence_pct": 70,
+   "status": "spreading"
+  },
+  {
+   "id": 444250,
+   "url": "https://athenaglauxintelligence.news/fr/event/444250.html",
+   "title": "Urgent: Hegseth prepares Ukraine aid halt in event of gov't shutdown -- WSJ",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-07T23:49:00Z",
+   "last_reported": "2026-12-08T00:57:53Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 51,
    "status": "spreading"
   },
   {
@@ -27,12 +41,12 @@
    "title": "Nvidia lawyer says Megaspeed raised no ‘red flags’ during customer review",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-07T22:30:00Z",
-   "last_reported": "2026-12-07T22:57:44Z",
-   "outlets": 4,
-   "countries": 3,
+   "last_reported": "2026-12-08T00:43:42Z",
+   "outlets": 5,
+   "countries": 4,
    "risk_score": 0.8,
    "risk_band": "low",
-   "confidence_pct": 71,
+   "confidence_pct": 77,
    "status": "spreading"
   },
   {
@@ -70,11 +84,11 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-12-07T20:17:06Z",
    "last_reported": "2026-12-07T23:23:05Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 2.0,
-   "risk_band": "moderate",
-   "confidence_pct": 65,
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 5.8,
+   "risk_band": "elevated",
+   "confidence_pct": 72,
    "status": "peaking"
   },
   {
@@ -114,10 +128,10 @@
    "last_reported": "2026-12-08T00:44:36Z",
    "outlets": 22,
    "countries": 15,
-   "risk_score": 6.4,
+   "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 440496,
@@ -160,6 +174,20 @@
    "risk_band": "high",
    "confidence_pct": 66,
    "status": "spreading"
+  },
+  {
+   "id": 439680,
+   "url": "https://athenaglauxintelligence.news/fr/event/439680.html",
+   "title": "Putin Authorizes State Takeover of Private Data Centers That Fail to Reserve Capacity",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-07T17:20:46Z",
+   "last_reported": "2026-12-08T00:36:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.4,
+   "risk_band": "low",
+   "confidence_pct": 62,
+   "status": "emerging"
   },
   {
    "id": 439617,
@@ -1046,16 +1074,16 @@
   {
    "id": 435637,
    "url": "https://athenaglauxintelligence.news/fr/event/435637.html",
-   "title": "Tesla, SpaceX call off merger talks after valuation deadlock",
+   "title": "Elon Musk Loses Over $20 Billion As Tesla-SpaceX Merger Talks Crumble",
    "section": "Entreprises",
    "first_reported": "2026-12-07T09:05:35Z",
-   "last_reported": "2026-12-07T23:36:15Z",
+   "last_reported": "2026-12-08T00:59:01Z",
    "outlets": 68,
    "countries": 27,
-   "risk_score": 3.4,
+   "risk_score": 3.6,
    "risk_band": "moderate",
    "confidence_pct": 87,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 433036,
@@ -1186,16 +1214,16 @@
   {
    "id": 432210,
    "url": "https://athenaglauxintelligence.news/fr/event/432210.html",
-   "title": "Kyiv's Christmas tree brings light and happiness amid a difficult winter",
+   "title": "Kyiv’s Christmas tree brings light and happiness amid a difficult winter",
    "section": "Géopolitique",
    "first_reported": "2026-12-07T08:12:00Z",
-   "last_reported": "2026-12-07T20:11:59Z",
+   "last_reported": "2026-12-08T00:43:16Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 2.5,
-   "risk_band": "moderate",
-   "confidence_pct": 65,
-   "status": "peaking"
+   "risk_score": 4.0,
+   "risk_band": "elevated",
+   "confidence_pct": 62,
+   "status": "fading"
   },
   {
    "id": 432233,
@@ -1396,16 +1424,16 @@
   {
    "id": 431102,
    "url": "https://athenaglauxintelligence.news/fr/event/431102.html",
-   "title": "Voters cheer housing cooldown as RBA prepares to keep rates on hold",
+   "title": "RBA to deliver final rate call of the year",
    "section": "Économie et marchés",
    "first_reported": "2026-12-07T06:41:27Z",
-   "last_reported": "2026-12-08T00:32:00Z",
+   "last_reported": "2026-12-08T00:59:51Z",
    "outlets": 6,
    "countries": 2,
-   "risk_score": 2.1,
+   "risk_score": 2.0,
    "risk_band": "moderate",
-   "confidence_pct": 71,
-   "status": "peaking"
+   "confidence_pct": 70,
+   "status": "spreading"
   },
   {
    "id": 431066,
@@ -1424,16 +1452,16 @@
   {
    "id": 431071,
    "url": "https://athenaglauxintelligence.news/fr/event/431071.html",
-   "title": "9yo boy dies, girl critical after car drives off cliff in NSW Blue Mountains",
-   "section": "Accidents et urgences",
+   "title": "Car plunges off cliff in Blue Mountains",
+   "section": "Économie et marchés",
    "first_reported": "2026-12-07T06:38:06Z",
-   "last_reported": "2026-12-08T00:53:58Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 4.6,
+   "last_reported": "2026-12-08T01:00:00Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 61,
-   "status": "fading"
+   "confidence_pct": 67,
+   "status": "peaking"
   },
   {
    "id": 434369,
@@ -1700,6 +1728,20 @@
    "risk_band": "none detected",
    "confidence_pct": 50,
    "status": "spreading"
+  },
+  {
+   "id": 429843,
+   "url": "https://athenaglauxintelligence.news/fr/event/429843.html",
+   "title": "Qantas Sydney international lounge",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-07T05:06:01Z",
+   "last_reported": "2026-12-08T00:45:21Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 61,
+   "status": "fading"
   },
   {
    "id": 429977,
@@ -2122,6 +2164,20 @@
    "status": "fading"
   },
   {
+   "id": 427696,
+   "url": "https://athenaglauxintelligence.news/fr/event/427696.html",
+   "title": "S. Korea's largest land defense exhibition to kick off Tuesday",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-07T01:13:17Z",
+   "last_reported": "2026-12-08T01:07:03Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 51,
+   "status": "fading"
+  },
+  {
    "id": 427682,
    "url": "https://athenaglauxintelligence.news/fr/event/427682.html",
    "title": "OpenAI’s Altman Says US Government to Oversee Cryptography",
@@ -2142,7 +2198,7 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-12-07T01:05:21Z",
    "last_reported": "2026-12-08T00:52:43Z",
-   "outlets": 23,
+   "outlets": 24,
    "countries": 10,
    "risk_score": 2.0,
    "risk_band": "moderate",
@@ -2502,16 +2558,16 @@
   {
    "id": 424753,
    "url": "https://athenaglauxintelligence.news/fr/event/424753.html",
-   "title": "Australia tests for possible Ebola case in traveller from Congo",
+   "title": "Australian man tests negative for Ebola after returning from DR Congo",
    "section": "Santé et science",
    "first_reported": "2026-12-06T20:03:30Z",
-   "last_reported": "2026-12-07T20:24:35Z",
+   "last_reported": "2026-12-08T01:10:24Z",
    "outlets": 13,
    "countries": 8,
-   "risk_score": 5.6,
+   "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 424834,
@@ -4710,6 +4766,20 @@
    "risk_band": "none detected",
    "confidence_pct": 65,
    "status": "spreading"
+  },
+  {
+   "id": 438293,
+   "url": "https://athenaglauxintelligence.news/fr/event/438293.html",
+   "title": "DAP says Loke to resume duties as transport minister",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-05T23:30:00Z",
+   "last_reported": "2026-12-08T00:59:39Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 69,
+   "status": "peaking"
   },
   {
    "id": 410679,
@@ -12011,13 +12081,13 @@
    "title": "Afghan man arrested over deaths of 2 migrants in Channel crossing",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-03T09:13:13Z",
-   "last_reported": "2026-12-08T00:49:33Z",
+   "last_reported": "2026-12-08T01:00:00Z",
    "outlets": 75,
    "countries": 40,
-   "risk_score": 7.0,
+   "risk_score": 7.5,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 378618,
@@ -18485,20 +18555,6 @@
    "risk_score": 1.9,
    "risk_band": "low",
    "confidence_pct": 91,
-   "status": "dormant"
-  },
-  {
-   "id": 357550,
-   "url": "https://athenaglauxintelligence.news/fr/event/357550.html",
-   "title": "US military kills 6 in strike on alleged drug boat in Caribbean Sea",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-01T00:59:09Z",
-   "last_reported": "2026-12-02T09:00:36Z",
-   "outlets": 16,
-   "countries": 10,
-   "risk_score": 6.3,
-   "risk_band": "high",
-   "confidence_pct": 89,
    "status": "dormant"
   }
  ]
