@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-09T20:40:46Z",
+ "generated": "2026-12-09T20:58:17Z",
  "window_days": 7,
  "language": "en",
- "count": 1590,
+ "count": 1591,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 479407,
+   "url": "https://athenaglauxintelligence.news/event/479407.html",
+   "title": "Rubio calls Zelenskyy ‘ungrateful’, says Ukraine would not exist without US support",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-09T18:18:46Z",
+   "last_reported": "2026-12-09T20:48:09Z",
+   "outlets": 11,
+   "countries": 9,
+   "risk_score": 5.4,
+   "risk_band": "elevated",
+   "confidence_pct": 91,
+   "status": "spreading"
+  },
   {
    "id": 479789,
    "url": "https://athenaglauxintelligence.news/event/479789.html",
@@ -70,12 +84,26 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-09T16:37:55Z",
    "last_reported": "2026-12-09T19:52:00Z",
-   "outlets": 8,
+   "outlets": 9,
    "countries": 3,
-   "risk_score": 5.5,
+   "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 75,
    "status": "spreading"
+  },
+  {
+   "id": 478110,
+   "url": "https://athenaglauxintelligence.news/event/478110.html",
+   "title": "Greece to halt contribution to NATO initiative buying arms for Ukraine",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-09T15:51:00Z",
+   "last_reported": "2026-12-09T19:40:12Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 76,
+   "status": "fading"
   },
   {
    "id": 477290,
@@ -204,6 +232,20 @@
    "status": "spreading"
   },
   {
+   "id": 476540,
+   "url": "https://athenaglauxintelligence.news/event/476540.html",
+   "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-09T14:14:13Z",
+   "last_reported": "2026-12-09T20:47:14Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 1.4,
+   "risk_band": "low",
+   "confidence_pct": 62,
+   "status": "peaking"
+  },
+  {
    "id": 475599,
    "url": "https://athenaglauxintelligence.news/event/475599.html",
    "title": "CENTCOM: 4,500 Commercial Vessels Transit Strait of Hormuz under US Military Protection",
@@ -258,6 +300,20 @@
    "risk_band": "elevated",
    "confidence_pct": 68,
    "status": "spreading"
+  },
+  {
+   "id": 475333,
+   "url": "https://athenaglauxintelligence.news/event/475333.html",
+   "title": "CBN governor Cardoso emerges Chairman of Islamic Financial Services Board",
+   "section": "Business",
+   "first_reported": "2026-12-09T13:52:43Z",
+   "last_reported": "2026-12-09T21:47:50Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 57,
+   "status": "peaking"
   },
   {
    "id": 474958,
@@ -336,11 +392,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-09T12:56:43Z",
    "last_reported": "2026-12-09T20:25:41Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 2.1,
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 2.7,
    "risk_band": "moderate",
-   "confidence_pct": 82,
+   "confidence_pct": 84,
    "status": "peaking"
   },
   {
@@ -462,12 +518,12 @@
    "section": "Trade & Industry",
    "first_reported": "2026-12-09T11:57:10Z",
    "last_reported": "2026-12-09T20:31:37Z",
-   "outlets": 9,
+   "outlets": 10,
    "countries": 5,
    "risk_score": 4.7,
    "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "peaking"
+   "confidence_pct": 87,
+   "status": "spreading"
   },
   {
    "id": 473905,
@@ -490,12 +546,12 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-09T11:46:13Z",
    "last_reported": "2026-12-09T20:36:12Z",
-   "outlets": 5,
+   "outlets": 6,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 77,
-   "status": "spreading"
+   "status": "emerging"
   },
   {
    "id": 473003,
@@ -1791,12 +1847,12 @@
    "title": "Ethereum Foundation targets early 2027 for quantum security upgrade",
    "section": "Economy & Markets",
    "first_reported": "2026-12-09T00:23:27Z",
-   "last_reported": "2026-12-09T14:00:00Z",
-   "outlets": 7,
+   "last_reported": "2026-12-09T20:46:04Z",
+   "outlets": 8,
    "countries": 4,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 81,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -2533,13 +2589,13 @@
    "title": "Syrians celebrate the anniversary of the fall of a dictator",
    "section": "Geopolitics",
    "first_reported": "2026-12-08T17:59:12Z",
-   "last_reported": "2026-12-09T10:00:00Z",
-   "outlets": 3,
-   "countries": 4,
+   "last_reported": "2026-12-09T20:42:58Z",
+   "outlets": 5,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 77,
-   "status": "peaking"
+   "confidence_pct": 79,
+   "status": "fading"
   },
   {
    "id": 459462,
@@ -2701,13 +2757,13 @@
    "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
    "section": "Economy & Markets",
    "first_reported": "2026-12-08T16:12:17Z",
-   "last_reported": "2026-12-09T19:07:49Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 2.1,
+   "last_reported": "2026-12-09T20:32:44Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 3.1,
    "risk_band": "moderate",
-   "confidence_pct": 75,
-   "status": "peaking"
+   "confidence_pct": 87,
+   "status": "spreading"
   },
   {
    "id": 458203,
@@ -3010,12 +3066,12 @@
    "section": "Trade & Industry",
    "first_reported": "2026-12-08T14:58:16Z",
    "last_reported": "2026-12-09T19:16:44Z",
-   "outlets": 4,
-   "countries": 2,
+   "outlets": 5,
+   "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 72,
-   "status": "fading"
+   "confidence_pct": 79,
+   "status": "peaking"
   },
   {
    "id": 457077,
@@ -3200,31 +3256,17 @@
    "status": "peaking"
   },
   {
-   "id": 455885,
-   "url": "https://athenaglauxintelligence.news/event/455885.html",
-   "title": "Subway attack on Jacky Liang stirs a familiar dread among Asian American New Yorkers",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-08T13:50:00Z",
-   "last_reported": "2026-12-09T14:12:58Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 5.4,
-   "risk_band": "elevated",
-   "confidence_pct": 79,
-   "status": "peaking"
-  },
-  {
    "id": 455997,
    "url": "https://athenaglauxintelligence.news/event/455997.html",
-   "title": "Zelenskiy says US troops in Europe vital to deter Russia after Trump threatens pullout",
+   "title": "Top US diplomat Rubio raps Ukraine's Zelenskiy for \"ungrateful\" comment, urges gratitude",
    "section": "Geopolitics",
    "first_reported": "2026-12-08T13:50:00Z",
    "last_reported": "2026-12-09T18:16:47Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 3.5,
-   "risk_band": "moderate",
-   "confidence_pct": 69,
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 4.7,
+   "risk_band": "elevated",
+   "confidence_pct": 74,
    "status": "fading"
   },
   {
@@ -4136,20 +4178,6 @@
    "risk_band": "low",
    "confidence_pct": 62,
    "status": "peaking"
-  },
-  {
-   "id": 452631,
-   "url": "https://athenaglauxintelligence.news/event/452631.html",
-   "title": "Fighting in Somalia's Baidoa enters third day as hospitals struggle to treat wounded",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-08T10:13:39Z",
-   "last_reported": "2026-12-09T07:11:00Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 5.2,
-   "risk_band": "elevated",
-   "confidence_pct": 68,
-   "status": "fading"
   },
   {
    "id": 452660,
@@ -5334,7 +5362,7 @@
    "section": "Energy & Environment",
    "first_reported": "2026-12-08T03:49:21Z",
    "last_reported": "2026-12-09T08:54:54Z",
-   "outlets": 14,
+   "outlets": 13,
    "countries": 7,
    "risk_score": 5.1,
    "risk_band": "elevated",
@@ -6078,7 +6106,7 @@
    "last_reported": "2026-12-08T19:02:42Z",
    "outlets": 11,
    "countries": 9,
-   "risk_score": 2.2,
+   "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 86,
    "status": "fading"
@@ -7286,6 +7314,20 @@
    "risk_band": "low",
    "confidence_pct": 60,
    "status": "peaking"
+  },
+  {
+   "id": 438212,
+   "url": "https://athenaglauxintelligence.news/event/438212.html",
+   "title": "‘The spirit of my ancestors’: Syrian entrepreneurs come home, two years after Assad",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-07T15:26:02Z",
+   "last_reported": "2026-12-09T15:17:30Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 4.0,
+   "risk_band": "moderate",
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 438224,
@@ -8550,16 +8592,16 @@
   {
    "id": 434463,
    "url": "https://athenaglauxintelligence.news/event/434463.html",
-   "title": "Turkish media report claims of F-16 strikes on Baidoa civilians",
+   "title": "Türkiye rejects reports its F-16s hit Somalia’s Baidoa city",
    "section": "Geopolitics",
    "first_reported": "2026-12-07T10:43:56Z",
-   "last_reported": "2026-12-08T15:45:53Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 4.7,
+   "last_reported": "2026-12-09T20:43:13Z",
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 66,
-   "status": "spreading"
+   "confidence_pct": 83,
+   "status": "fading"
   },
   {
    "id": 434323,
@@ -8679,13 +8721,13 @@
    "title": "Over 23,000 affected by Cyclone Kaani in Sri Lanka",
    "section": "Energy & Environment",
    "first_reported": "2026-12-07T10:01:56Z",
-   "last_reported": "2026-12-09T18:36:13Z",
-   "outlets": 13,
-   "countries": 9,
-   "risk_score": 6.2,
+   "last_reported": "2026-12-09T20:48:10Z",
+   "outlets": 20,
+   "countries": 12,
+   "risk_score": 6.1,
    "risk_band": "high",
-   "confidence_pct": 83,
-   "status": "spreading"
+   "confidence_pct": 84,
+   "status": "peaking"
   },
   {
    "id": 433786,
@@ -12154,10 +12196,10 @@
    "last_reported": "2026-12-09T19:28:45Z",
    "outlets": 11,
    "countries": 4,
-   "risk_score": 1.6,
+   "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 82,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 416860,
@@ -13467,7 +13509,7 @@
    "title": "US Air Force Secretary confirms the U.S. has started testing space weapons as China races ahead",
    "section": "Geopolitics",
    "first_reported": "2026-12-05T20:20:00Z",
-   "last_reported": "2026-12-09T17:46:59Z",
+   "last_reported": "2026-12-09T20:55:59Z",
    "outlets": 6,
    "countries": 5,
    "risk_score": 0.0,
@@ -22238,34 +22280,6 @@
    "risk_band": "none detected",
    "confidence_pct": 72,
    "status": "peaking"
-  },
-  {
-   "id": 374502,
-   "url": "https://athenaglauxintelligence.news/event/374502.html",
-   "title": "Former Brazil international Palhinha dies in traffic accident — club",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-02T20:56:00Z",
-   "last_reported": "2026-12-03T07:39:30Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 3.6,
-   "risk_band": "moderate",
-   "confidence_pct": 74,
-   "status": "dormant"
-  },
-  {
-   "id": 373220,
-   "url": "https://athenaglauxintelligence.news/event/373220.html",
-   "title": "Saudi Arabia has denied plans to take Turkey’s S-400s, Greek defense minister says",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-02T20:41:28Z",
-   "last_reported": "2026-12-04T13:11:56Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "fading"
   }
  ]
 }
