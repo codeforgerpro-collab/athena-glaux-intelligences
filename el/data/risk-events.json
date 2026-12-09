@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-09T22:34:09Z",
+ "generated": "2026-12-09T22:52:07Z",
  "window_days": 7,
  "language": "el",
- "count": 1600,
+ "count": 1599,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 482015,
+   "url": "https://athenaglauxintelligence.news/el/event/482015.html",
+   "title": "\"Stupidity\": Trump Says US Fed Trying To \"Kll\" Economy With Rate Hike",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-09T21:48:14Z",
+   "last_reported": "2026-12-09T22:25:11Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.2,
+   "risk_band": "elevated",
+   "confidence_pct": 71,
+   "status": "spreading"
+  },
   {
    "id": 480539,
    "url": "https://athenaglauxintelligence.news/el/event/480539.html",
@@ -34,6 +48,20 @@
    "risk_band": "high",
    "confidence_pct": 93,
    "status": "spreading"
+  },
+  {
+   "id": 479221,
+   "url": "https://athenaglauxintelligence.news/el/event/479221.html",
+   "title": "China’s Tencent invests €448mil in struggling Ubisoft",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-09T18:16:54Z",
+   "last_reported": "2026-12-09T21:41:00Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 75,
+   "status": "fading"
   },
   {
    "id": 479789,
@@ -66,16 +94,16 @@
   {
    "id": 478836,
    "url": "https://athenaglauxintelligence.news/el/event/478836.html",
-   "title": "Russian Strikes on Chernihiv: Shopping Mall, Preschool Hit, 29 Wounded",
+   "title": "Russian strike on shopping centre in northern Ukraine injures 20, president says",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-09T17:07:00Z",
-   "last_reported": "2026-12-09T20:59:00Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 5.9,
+   "last_reported": "2026-12-09T22:37:05Z",
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 65,
-   "status": "spreading"
+   "confidence_pct": 73,
+   "status": "peaking"
   },
   {
    "id": 478522,
@@ -167,13 +195,13 @@
    "title": "Some 13,000 Airbus jets may have risk of sudden engine shutdown, investigators warn",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-09T15:43:42Z",
-   "last_reported": "2026-12-09T21:05:03Z",
-   "outlets": 11,
+   "last_reported": "2026-12-09T22:32:06Z",
+   "outlets": 12,
    "countries": 6,
-   "risk_score": 2.8,
+   "risk_score": 2.9,
    "risk_band": "moderate",
-   "confidence_pct": 88,
-   "status": "fading"
+   "confidence_pct": 87,
+   "status": "peaking"
   },
   {
    "id": 477229,
@@ -391,12 +419,12 @@
    "title": "Cardoso to chair Islamic Financial Services Board Council",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-09T13:52:43Z",
-   "last_reported": "2026-12-09T22:17:21Z",
-   "outlets": 5,
+   "last_reported": "2026-12-09T22:36:58Z",
+   "outlets": 6,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 62,
+   "confidence_pct": 65,
    "status": "spreading"
   },
   {
@@ -629,13 +657,13 @@
    "title": "Powerful storm kills 11 and triggers mass power outages in Paraguay",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-09T11:54:55Z",
-   "last_reported": "2026-12-09T19:05:00Z",
-   "outlets": 12,
-   "countries": 9,
-   "risk_score": 6.3,
-   "risk_band": "high",
+   "last_reported": "2026-12-09T23:34:16Z",
+   "outlets": 13,
+   "countries": 10,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 473309,
@@ -1007,7 +1035,7 @@
    "title": "Greece's economic recovery can be sustained through fiscal prudence, reforms: OECD",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-09T09:28:15Z",
-   "last_reported": "2026-12-09T15:35:20Z",
+   "last_reported": "2026-12-09T22:46:43Z",
    "outlets": 6,
    "countries": 3,
    "risk_score": 1.0,
@@ -1357,12 +1385,12 @@
    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-09T06:42:54Z",
-   "last_reported": "2026-12-09T15:52:58Z",
-   "outlets": 4,
+   "last_reported": "2026-12-09T22:30:29Z",
+   "outlets": 6,
    "countries": 3,
    "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 73,
+   "confidence_pct": 79,
    "status": "peaking"
   },
   {
@@ -3029,20 +3057,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 86,
-   "status": "fading"
-  },
-  {
-   "id": 457744,
-   "url": "https://athenaglauxintelligence.news/el/event/457744.html",
-   "title": "Billionaire heiress calls out her nanny for ordering lobster salad",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-08T15:42:18Z",
-   "last_reported": "2026-12-09T21:00:58Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 2.2,
-   "risk_band": "moderate",
-   "confidence_pct": 68,
    "status": "fading"
   },
   {
@@ -22377,34 +22391,6 @@
    "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 373988,
-   "url": "https://athenaglauxintelligence.news/el/event/373988.html",
-   "title": "Six things to watch for in today's Scottish Budget",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-02T22:48:25Z",
-   "last_reported": "2026-12-04T06:26:00Z",
-   "outlets": 5,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 61,
-   "status": "fading"
-  },
-  {
-   "id": 371954,
-   "url": "https://athenaglauxintelligence.news/el/event/371954.html",
-   "title": "US suffers heavier losses in Iran war than Pentagon says: report",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-02T22:37:42Z",
-   "last_reported": "2026-12-03T21:29:31Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 5.4,
-   "risk_band": "elevated",
-   "confidence_pct": 70,
    "status": "fading"
   }
  ]
