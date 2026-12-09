@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-09T19:09:19Z",
+ "generated": "2026-12-09T19:40:19Z",
  "window_days": 7,
  "language": "en",
- "count": 1585,
+ "count": 1586,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -64,17 +64,31 @@
    "status": "spreading"
   },
   {
+   "id": 477229,
+   "url": "https://athenaglauxintelligence.news/event/477229.html",
+   "title": "Tanker Owners Invest Profits From Iran Conflict Into Conventional Fossil Fuel Vessels",
+   "section": "Business",
+   "first_reported": "2026-12-09T15:39:27Z",
+   "last_reported": "2026-12-09T18:40:34Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 55,
+   "status": "peaking"
+  },
+  {
    "id": 477045,
    "url": "https://athenaglauxintelligence.news/event/477045.html",
    "title": "Sweden Releases Chinese Product Tanker Detained Since May",
    "section": "Trade & Industry",
    "first_reported": "2026-12-09T15:35:57Z",
    "last_reported": "2026-12-09T18:46:20Z",
-   "outlets": 4,
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 74,
+   "risk_score": 4.3,
+   "risk_band": "elevated",
+   "confidence_pct": 77,
    "status": "spreading"
   },
   {
@@ -111,13 +125,13 @@
    "title": "Competition watchdog investigates Meta over rival AI access to WhatsApp",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-09T15:12:16Z",
-   "last_reported": "2026-12-09T18:56:34Z",
-   "outlets": 11,
+   "last_reported": "2026-12-09T19:32:42Z",
+   "outlets": 12,
    "countries": 7,
    "risk_score": 2.0,
    "risk_band": "moderate",
-   "confidence_pct": 84,
-   "status": "spreading"
+   "confidence_pct": 85,
+   "status": "peaking"
   },
   {
    "id": 476562,
@@ -347,15 +361,15 @@
    "id": 473914,
    "url": "https://athenaglauxintelligence.news/event/473914.html",
    "title": "Des Bishop's brother tragically dies after being struck by train in New York",
-   "section": "Trade & Industry",
+   "section": "Accidents & emergencies",
    "first_reported": "2026-12-09T12:24:51Z",
-   "last_reported": "2026-12-09T18:19:58Z",
-   "outlets": 5,
+   "last_reported": "2026-12-09T19:34:15Z",
+   "outlets": 6,
    "countries": 1,
-   "risk_score": 6.4,
-   "risk_band": "high",
-   "confidence_pct": 57,
-   "status": "spreading"
+   "risk_score": 5.4,
+   "risk_band": "elevated",
+   "confidence_pct": 60,
+   "status": "peaking"
   },
   {
    "id": 473541,
@@ -406,12 +420,12 @@
    "section": "Trade & Industry",
    "first_reported": "2026-12-09T11:57:10Z",
    "last_reported": "2026-12-09T19:06:30Z",
-   "outlets": 7,
-   "countries": 4,
+   "outlets": 9,
+   "countries": 5,
    "risk_score": 4.7,
    "risk_band": "elevated",
-   "confidence_pct": 84,
-   "status": "spreading"
+   "confidence_pct": 86,
+   "status": "peaking"
   },
   {
    "id": 473905,
@@ -741,12 +755,12 @@
    "title": "Anand unveils new global foreign policy",
    "section": "Geopolitics",
    "first_reported": "2026-12-09T09:00:14Z",
-   "last_reported": "2026-12-09T16:53:40Z",
-   "outlets": 6,
+   "last_reported": "2026-12-09T19:04:07Z",
+   "outlets": 7,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 72,
+   "confidence_pct": 74,
    "status": "peaking"
   },
   {
@@ -916,6 +930,20 @@
    "risk_band": "none detected",
    "confidence_pct": 61,
    "status": "emerging"
+  },
+  {
+   "id": 472999,
+   "url": "https://athenaglauxintelligence.news/event/472999.html",
+   "title": "Reading the Fed’s Projections Like a Pro.",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-09T07:43:52Z",
+   "last_reported": "2026-12-09T19:22:39Z",
+   "outlets": 4,
+   "countries": 5,
+   "risk_score": 3.5,
+   "risk_band": "moderate",
+   "confidence_pct": 80,
+   "status": "spreading"
   },
   {
    "id": 468947,
@@ -1133,13 +1161,13 @@
    "title": "Trump accused of giving Putin ‘Christmas gift’ with Ukraine aid threat",
    "section": "Geopolitics",
    "first_reported": "2026-12-09T05:55:00Z",
-   "last_reported": "2026-12-09T14:42:18Z",
+   "last_reported": "2026-12-09T19:23:33Z",
    "outlets": 3,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 64,
-   "status": "emerging"
+   "status": "fading"
   },
   {
    "id": 468380,
@@ -1196,6 +1224,20 @@
    "risk_band": "moderate",
    "confidence_pct": 72,
    "status": "spreading"
+  },
+  {
+   "id": 472760,
+   "url": "https://athenaglauxintelligence.news/event/472760.html",
+   "title": "Final version of the State Budget finalised today",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-09T05:41:36Z",
+   "last_reported": "2026-12-09T17:00:50Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 62,
+   "status": "peaking"
   },
   {
    "id": 467126,
@@ -1298,16 +1340,16 @@
   {
    "id": 466943,
    "url": "https://athenaglauxintelligence.news/event/466943.html",
-   "title": "ADB lifts India's FY27 growth forecast to 7.1% on stronger demand, exports",
+   "title": "ADB raises India’s growth forecast by 10 bps to 7.1% for FY27",
    "section": "Economy & Markets",
    "first_reported": "2026-12-09T05:00:00Z",
-   "last_reported": "2026-12-09T13:15:10Z",
-   "outlets": 6,
+   "last_reported": "2026-12-09T19:10:39Z",
+   "outlets": 7,
    "countries": 2,
-   "risk_score": 1.2,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 75,
-   "status": "emerging"
+   "confidence_pct": 77,
+   "status": "fading"
   },
   {
    "id": 468334,
@@ -1380,32 +1422,18 @@
    "status": "emerging"
   },
   {
-   "id": 476563,
-   "url": "https://athenaglauxintelligence.news/event/476563.html",
-   "title": "Trump demands rate cut in email to Fed governors",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-09T03:57:22Z",
-   "last_reported": "2026-12-09T18:30:33Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 74,
-   "status": "spreading"
-  },
-  {
    "id": 466327,
    "url": "https://athenaglauxintelligence.news/event/466327.html",
    "title": "Obuasi SHTS sex abuse scandal: 17 officials sanctioned by GES",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-09T03:40:00Z",
-   "last_reported": "2026-12-09T18:17:18Z",
+   "last_reported": "2026-12-09T19:38:08Z",
    "outlets": 5,
    "countries": 1,
    "risk_score": 2.2,
    "risk_band": "moderate",
    "confidence_pct": 66,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 466933,
@@ -2113,13 +2141,13 @@
    "title": "US Commerce Department eases export controls on Syria",
    "section": "Trade & Industry",
    "first_reported": "2026-12-08T20:17:39Z",
-   "last_reported": "2026-12-09T11:29:28Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 1.4,
+   "last_reported": "2026-12-09T19:30:00Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 86,
-   "status": "spreading"
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 461022,
@@ -2418,15 +2446,15 @@
   {
    "id": 466613,
    "url": "https://athenaglauxintelligence.news/event/466613.html",
-   "title": "Trump demands rate cut in reported e-mail appeal to Fed governors",
+   "title": "Fed raises interest rates to 4.00-4.25% despite Trump's objections",
    "section": "Economy & Markets",
    "first_reported": "2026-12-08T17:39:30Z",
-   "last_reported": "2026-12-09T16:16:41Z",
-   "outlets": 10,
-   "countries": 7,
-   "risk_score": 1.4,
+   "last_reported": "2026-12-09T19:25:27Z",
+   "outlets": 13,
+   "countries": 8,
+   "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -2435,12 +2463,12 @@
    "title": "Amid Digital Wariness, Kodak Bets on Bringing Back Microfilm",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-08T17:27:34Z",
-   "last_reported": "2026-12-09T18:19:40Z",
-   "outlets": 6,
+   "last_reported": "2026-12-09T19:04:45Z",
+   "outlets": 7,
    "countries": 2,
-   "risk_score": 5.2,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 71,
+   "confidence_pct": 73,
    "status": "spreading"
   },
   {
@@ -2516,16 +2544,16 @@
   {
    "id": 459414,
    "url": "https://athenaglauxintelligence.news/event/459414.html",
-   "title": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
+   "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
    "section": "Economy & Markets",
    "first_reported": "2026-12-08T16:35:00Z",
-   "last_reported": "2026-12-09T18:56:59Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 1.2,
+   "last_reported": "2026-12-09T19:23:11Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 80,
-   "status": "fading"
+   "confidence_pct": 84,
+   "status": "peaking"
   },
   {
    "id": 458464,
@@ -2561,7 +2589,7 @@
    "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
    "section": "Economy & Markets",
    "first_reported": "2026-12-08T16:12:17Z",
-   "last_reported": "2026-12-09T17:01:00Z",
+   "last_reported": "2026-12-09T19:07:49Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 2.2,
@@ -2855,12 +2883,12 @@
    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-08T15:02:56Z",
-   "last_reported": "2026-12-09T06:22:36Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 4.8,
+   "last_reported": "2026-12-09T19:05:07Z",
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 75,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -3113,6 +3141,20 @@
    "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 62,
+   "status": "peaking"
+  },
+  {
+   "id": 455661,
+   "url": "https://athenaglauxintelligence.news/event/455661.html",
+   "title": "Gulf Markets Fall After Continued Houthi Attacks",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-08T13:41:09Z",
+   "last_reported": "2026-12-09T18:42:42Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.2,
+   "risk_band": "low",
+   "confidence_pct": 54,
    "status": "peaking"
   },
   {
@@ -3408,6 +3450,20 @@
    "risk_band": "low",
    "confidence_pct": 63,
    "status": "spreading"
+  },
+  {
+   "id": 454566,
+   "url": "https://athenaglauxintelligence.news/event/454566.html",
+   "title": "Lavrio Mining and Metallurgy Museum opens its doors to the public",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-08T12:31:57Z",
+   "last_reported": "2026-12-09T18:30:31Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 54,
+   "status": "fading"
   },
   {
    "id": 454472,
@@ -3706,16 +3762,16 @@
   {
    "id": 453942,
    "url": "https://athenaglauxintelligence.news/event/453942.html",
-   "title": "US Fed raises interest rates by 25 basis points as inflation remains stubborn",
+   "title": "US Fed raises interest rates by 25 basis points and signals two more next year",
    "section": "Economy & Markets",
    "first_reported": "2026-12-08T11:26:43Z",
-   "last_reported": "2026-12-09T19:04:12Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 78,
-   "status": "peaking"
+   "last_reported": "2026-12-09T19:33:02Z",
+   "outlets": 19,
+   "countries": 11,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 91,
+   "status": "spreading"
   },
   {
    "id": 453598,
@@ -4269,13 +4325,13 @@
    "title": "Sri Lanka CERT to lead seven new cybersecurity projects",
    "section": "Trade & Industry",
    "first_reported": "2026-12-08T09:07:48Z",
-   "last_reported": "2026-12-09T08:23:10Z",
-   "outlets": 3,
+   "last_reported": "2026-12-09T19:05:30Z",
+   "outlets": 4,
    "countries": 1,
-   "risk_score": 1.5,
+   "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 50,
-   "status": "spreading"
+   "confidence_pct": 55,
+   "status": "fading"
   },
   {
    "id": 451591,
@@ -4367,13 +4423,13 @@
    "title": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
    "section": "Economy & Markets",
    "first_reported": "2026-12-08T08:42:40Z",
-   "last_reported": "2026-12-09T13:01:35Z",
-   "outlets": 14,
-   "countries": 9,
-   "risk_score": 3.2,
+   "last_reported": "2026-12-09T19:05:41Z",
+   "outlets": 19,
+   "countries": 11,
+   "risk_score": 2.8,
    "risk_band": "moderate",
-   "confidence_pct": 90,
-   "status": "peaking"
+   "confidence_pct": 89,
+   "status": "spreading"
   },
   {
    "id": 451424,
@@ -7332,14 +7388,14 @@
   {
    "id": 437431,
    "url": "https://athenaglauxintelligence.news/event/437431.html",
-   "title": "US House tees up vote to avert shutdown, but Senate pursues different approach",
+   "title": "US House votes to avert shutdown as Senate struggles to align on a strategy",
    "section": "Trade & Industry",
    "first_reported": "2026-12-07T14:20:25Z",
-   "last_reported": "2026-12-09T12:19:07Z",
-   "outlets": 14,
-   "countries": 12,
-   "risk_score": 2.4,
-   "risk_band": "moderate",
+   "last_reported": "2026-12-09T19:22:03Z",
+   "outlets": 17,
+   "countries": 13,
+   "risk_score": 4.2,
+   "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "spreading"
   },
@@ -10342,16 +10398,16 @@
   {
    "id": 427273,
    "url": "https://athenaglauxintelligence.news/event/427273.html",
-   "title": "Gold Trades Steady as Investors Await Fed Rate Decision",
+   "title": "Gold price nears $3,800 as Fed decision puts 2027 rates in focus",
    "section": "Economy & Markets",
    "first_reported": "2026-12-07T00:36:00Z",
-   "last_reported": "2026-12-09T08:38:10Z",
+   "last_reported": "2026-12-09T18:49:51Z",
    "outlets": 8,
    "countries": 8,
-   "risk_score": 1.7,
+   "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 81,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 427359,
@@ -10849,13 +10905,13 @@
    "title": "Vande Bharat mandatory meal charges: List of 39 trains where it will be implemented",
    "section": "Trade & Industry",
    "first_reported": "2026-12-06T18:02:16Z",
-   "last_reported": "2026-12-09T11:08:03Z",
+   "last_reported": "2026-12-09T19:18:45Z",
    "outlets": 6,
    "countries": 1,
-   "risk_score": 0.8,
+   "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 67,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 422730,
@@ -14559,7 +14615,7 @@
    "title": "Tinubu departs Abuja for G20 Summit in US",
    "section": "Geopolitics",
    "first_reported": "2026-12-05T07:05:00Z",
-   "last_reported": "2026-12-09T17:24:53Z",
+   "last_reported": "2026-12-09T18:01:17Z",
    "outlets": 21,
    "countries": 9,
    "risk_score": 6.1,
@@ -22153,48 +22209,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 79,
-   "status": "fading"
-  },
-  {
-   "id": 371130,
-   "url": "https://athenaglauxintelligence.news/event/371130.html",
-   "title": "A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-02T19:33:48Z",
-   "last_reported": "2026-12-06T09:34:36Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
-   "id": 374745,
-   "url": "https://athenaglauxintelligence.news/event/374745.html",
-   "title": "RUBIO REPORTEDLY TELLS NATO RUSSIA IS NOT SERIOUS ABOUT PEACE",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-02T19:33:15Z",
-   "last_reported": "2026-12-04T07:17:24Z",
-   "outlets": 13,
-   "countries": 10,
-   "risk_score": 4.5,
-   "risk_band": "elevated",
-   "confidence_pct": 93,
-   "status": "fading"
-  },
-  {
-   "id": 374758,
-   "url": "https://athenaglauxintelligence.news/event/374758.html",
-   "title": "Russian drones knocked off target over Kyiv now strike wherever they happen to be, Zelenskyy’s tech adviser says",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-02T19:19:24Z",
-   "last_reported": "2026-12-03T17:51:47Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
    "status": "fading"
   }
  ]
