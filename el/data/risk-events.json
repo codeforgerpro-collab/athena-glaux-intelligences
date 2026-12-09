@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-09T04:01:52Z",
+ "generated": "2026-12-09T04:22:58Z",
  "window_days": 7,
  "language": "el",
- "count": 1468,
+ "count": 1466,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -75,6 +75,34 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 52,
+   "status": "peaking"
+  },
+  {
+   "id": 463515,
+   "url": "https://athenaglauxintelligence.news/el/event/463515.html",
+   "title": "World on borrowed time with AI safety, Microsoft warns",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-08T23:56:00Z",
+   "last_reported": "2026-12-09T04:00:00Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 70,
+   "status": "peaking"
+  },
+  {
+   "id": 463367,
+   "url": "https://athenaglauxintelligence.news/el/event/463367.html",
+   "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-08T23:48:17Z",
+   "last_reported": "2026-12-09T03:39:44Z",
+   "outlets": 11,
+   "countries": 9,
+   "risk_score": 3.9,
+   "risk_band": "moderate",
+   "confidence_pct": 91,
    "status": "peaking"
   },
   {
@@ -237,13 +265,13 @@
    "title": "White House Communications Director Steven Cheung To Depart",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-08T19:30:29Z",
-   "last_reported": "2026-12-09T01:52:56Z",
-   "outlets": 19,
+   "last_reported": "2026-12-09T03:55:36Z",
+   "outlets": 20,
    "countries": 11,
-   "risk_score": 2.0,
+   "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 459890,
@@ -335,13 +363,13 @@
    "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-08T17:00:00Z",
-   "last_reported": "2026-12-08T19:46:03Z",
-   "outlets": 9,
+   "last_reported": "2026-12-09T04:02:54Z",
+   "outlets": 10,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
-   "status": "peaking"
+   "confidence_pct": 82,
+   "status": "emerging"
   },
   {
    "id": 458529,
@@ -405,13 +433,13 @@
    "title": "Bessent threatens 'devastating' US response if Iran attacks its forces, allies",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-08T16:09:45Z",
-   "last_reported": "2026-12-08T23:44:44Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 4.8,
+   "last_reported": "2026-12-09T03:55:13Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 4.6,
    "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "peaking"
+   "confidence_pct": 86,
+   "status": "emerging"
   },
   {
    "id": 457747,
@@ -489,13 +517,13 @@
    "title": "Global debt hits record US$372 trillion as AI, sovereigns compete for cash",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-08T15:30:00Z",
-   "last_reported": "2026-12-09T03:08:31Z",
-   "outlets": 5,
+   "last_reported": "2026-12-09T03:57:15Z",
+   "outlets": 6,
    "countries": 5,
-   "risk_score": 1.0,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 78,
-   "status": "fading"
+   "confidence_pct": 81,
+   "status": "peaking"
   },
   {
    "id": 457148,
@@ -517,7 +545,7 @@
    "title": "Pelosi urges sweeping change in farewell to US Congress",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-08T15:12:51Z",
-   "last_reported": "2026-12-09T03:02:46Z",
+   "last_reported": "2026-12-09T03:54:41Z",
    "outlets": 5,
    "countries": 3,
    "risk_score": 1.2,
@@ -1256,13 +1284,13 @@
   {
    "id": 452297,
    "url": "https://athenaglauxintelligence.news/el/event/452297.html",
-   "title": "Lebanon president: ‘No going back’ on referring Hezbollah explosives case to judicial body",
+   "title": "Hezbollah supporters protest after Lebanon president vows to press explosives case",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-08T09:56:27Z",
-   "last_reported": "2026-12-08T23:41:50Z",
+   "last_reported": "2026-12-09T04:14:21Z",
    "outlets": 10,
    "countries": 10,
-   "risk_score": 4.3,
+   "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "fading"
@@ -1290,10 +1318,10 @@
    "last_reported": "2026-12-09T03:47:01Z",
    "outlets": 11,
    "countries": 9,
-   "risk_score": 4.4,
+   "risk_score": 4.2,
    "risk_band": "elevated",
-   "confidence_pct": 84,
-   "status": "peaking"
+   "confidence_pct": 85,
+   "status": "spreading"
   },
   {
    "id": 453655,
@@ -2033,9 +2061,9 @@
    "outlets": 18,
    "countries": 9,
    "risk_score": 6.0,
-   "risk_band": "high",
+   "risk_band": "elevated",
    "confidence_pct": 84,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 447719,
@@ -2281,7 +2309,7 @@
    "title": "Up to 200 platforms face UK under-16 social media ban",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-08T02:02:51Z",
-   "last_reported": "2026-12-09T02:55:00Z",
+   "last_reported": "2026-12-09T04:00:00Z",
    "outlets": 54,
    "countries": 31,
    "risk_score": 4.3,
@@ -2295,7 +2323,7 @@
    "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-08T02:00:01Z",
-   "last_reported": "2026-12-09T03:45:00Z",
+   "last_reported": "2026-12-09T04:21:46Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 3.5,
@@ -2491,7 +2519,7 @@
    "title": "663 Sri Lanka Navy personnel receive promotions on 76th Anniversary",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-08T00:00:50Z",
-   "last_reported": "2026-12-09T03:44:11Z",
+   "last_reported": "2026-12-09T04:15:16Z",
    "outlets": 5,
    "countries": 3,
    "risk_score": 1.9,
@@ -2617,13 +2645,13 @@
    "title": "State Department shuts embassy payment system after hack",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-07T23:10:23Z",
-   "last_reported": "2026-12-08T16:05:00Z",
-   "outlets": 17,
+   "last_reported": "2026-12-09T03:53:29Z",
+   "outlets": 18,
    "countries": 9,
-   "risk_score": 5.7,
+   "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 90,
-   "status": "spreading"
+   "confidence_pct": 91,
+   "status": "fading"
   },
   {
    "id": 444095,
@@ -2757,13 +2785,13 @@
    "title": "US Navy confirms 14 suicides, 124 attempts by sailors since Iran war began",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T22:13:15Z",
-   "last_reported": "2026-12-09T02:18:37Z",
-   "outlets": 27,
+   "last_reported": "2026-12-09T04:02:41Z",
+   "outlets": 28,
    "countries": 15,
-   "risk_score": 7.1,
+   "risk_score": 7.0,
    "risk_band": "high",
-   "confidence_pct": 92,
-   "status": "peaking"
+   "confidence_pct": 91,
+   "status": "spreading"
   },
   {
    "id": 442879,
@@ -2911,7 +2939,7 @@
    "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-07T20:42:19Z",
-   "last_reported": "2026-12-08T19:16:03Z",
+   "last_reported": "2026-12-09T03:21:26Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 0.6,
@@ -2925,12 +2953,12 @@
    "title": "Urgent: 13 injured in Houthi attack on building in Riyadh: Saudi civil defense",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T20:33:52Z",
-   "last_reported": "2026-12-09T01:59:28Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 5.3,
+   "last_reported": "2026-12-09T03:51:36Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 5.4,
    "risk_band": "elevated",
-   "confidence_pct": 76,
+   "confidence_pct": 80,
    "status": "peaking"
   },
   {
@@ -3049,15 +3077,15 @@
    "id": 440811,
    "url": "https://athenaglauxintelligence.news/el/event/440811.html",
    "title": "Malawi civil servants in salary blackout",
-   "section": "Ενέργεια & Περιβάλλον",
+   "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-07T19:00:33Z",
-   "last_reported": "2026-12-08T19:36:48Z",
+   "last_reported": "2026-12-09T03:59:21Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 2.5,
-   "risk_band": "moderate",
-   "confidence_pct": 65,
-   "status": "peaking"
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 440998,
@@ -3110,7 +3138,7 @@
    "last_reported": "2026-12-09T03:20:35Z",
    "outlets": 51,
    "countries": 28,
-   "risk_score": 6.6,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "peaking"
@@ -3401,13 +3429,13 @@
    "title": "Herd of bison rescued from treacherous forest swamp in Poland",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-07T16:56:52Z",
-   "last_reported": "2026-12-08T21:57:53Z",
-   "outlets": 8,
-   "countries": 5,
+   "last_reported": "2026-12-09T04:06:07Z",
+   "outlets": 9,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 82,
-   "status": "peaking"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 439510,
@@ -7414,6 +7442,20 @@
    "status": "fading"
   },
   {
+   "id": 426955,
+   "url": "https://athenaglauxintelligence.news/el/event/426955.html",
+   "title": "Chinese-made humanoid robot soldiers make debut at Airshow China",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-06T16:47:00Z",
+   "last_reported": "2026-12-09T04:06:09Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 69,
+   "status": "peaking"
+  },
+  {
    "id": 424121,
    "url": "https://athenaglauxintelligence.news/el/event/424121.html",
    "title": "President Zelensky discusses strengthening air defence with UK Defence Secretary",
@@ -8371,13 +8413,13 @@
    "title": "US soldier on trial over $400,000 in bets on the operation against Maduro",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T09:55:00Z",
-   "last_reported": "2026-12-08T22:07:36Z",
-   "outlets": 17,
-   "countries": 12,
-   "risk_score": 2.0,
-   "risk_band": "moderate",
-   "confidence_pct": 88,
-   "status": "peaking"
+   "last_reported": "2026-12-09T04:06:08Z",
+   "outlets": 18,
+   "countries": 13,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 87,
+   "status": "fading"
   },
   {
    "id": 415886,
@@ -10863,13 +10905,13 @@
    "title": "Samsung to buy US HVAC firm Modexus Solutions for $14.46b",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-05T07:04:22Z",
-   "last_reported": "2026-12-09T02:05:49Z",
+   "last_reported": "2026-12-09T03:15:00Z",
    "outlets": 10,
    "countries": 6,
    "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 82,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 402023,
@@ -20488,76 +20530,6 @@
    "risk_band": "moderate",
    "confidence_pct": 79,
    "status": "dormant"
-  },
-  {
-   "id": 368682,
-   "url": "https://athenaglauxintelligence.news/el/event/368682.html",
-   "title": "Warren Buffett’s Paytm investment: How Berkshire Hathaway lost Rs 507 crore on its India bet",
-   "section": "Επιχειρήσεις",
-   "first_reported": "2026-12-02T04:22:18Z",
-   "last_reported": "2026-12-03T14:35:46Z",
-   "outlets": 15,
-   "countries": 6,
-   "risk_score": 4.3,
-   "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "fading"
-  },
-  {
-   "id": 368314,
-   "url": "https://athenaglauxintelligence.news/el/event/368314.html",
-   "title": "Warren Buffett Bet Billions on the AI Boom. But He Still Trusted 1 Person More Than Any Machine",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-02T04:21:06Z",
-   "last_reported": "2026-12-02T19:10:04Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 70,
-   "status": "dormant"
-  },
-  {
-   "id": 365460,
-   "url": "https://athenaglauxintelligence.news/el/event/365460.html",
-   "title": "Godzilla Minus Zero: The Inside Story On The ‘Scarier’ Black-And-White Minus Colour Version",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-02T04:16:26Z",
-   "last_reported": "2026-12-04T14:11:34Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 67,
-   "status": "fading"
-  },
-  {
-   "id": 367451,
-   "url": "https://athenaglauxintelligence.news/el/event/367451.html",
-   "title": "Senate Commerce members push to join Lutnick hearing",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-02T04:09:49Z",
-   "last_reported": "2026-12-04T19:45:44Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 79,
-   "status": "fading"
-  },
-  {
-   "id": 368798,
-   "url": "https://athenaglauxintelligence.news/el/event/368798.html",
-   "title": "Amazon lays off more white-collar staff in books, Kindle and HR",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-02T04:08:08Z",
-   "last_reported": "2026-12-05T00:31:19Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 2.0,
-   "risk_band": "moderate",
-   "confidence_pct": 64,
-   "status": "fading"
   }
  ]
 }
