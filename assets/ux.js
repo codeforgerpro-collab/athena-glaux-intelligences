@@ -763,3 +763,328 @@ var can=document.querySelector('link[rel="canonical"]'),base=(can&&can.href)||lo
 function abs(h){try{return new URL(h,base).href}catch(e){return base}}
 [].forEach.call(bs,function(b){b.hidden=false;b.addEventListener("click",function(ev){ev.stopPropagation();
 SH.open(b,{u:abs(b.getAttribute("data-u")||""),t:b.getAttribute("data-t")||document.title,d:b.getAttribute("data-d")||""})})})})();
+(function () {
+"use strict";
+var D = document, R = D.documentElement;
+if (!D.querySelector || !window.addEventListener) return;
+var LG = (R.getAttribute("lang") || "en").slice(0, 2).toLowerCase();
+var TX = {
+en: { hint: "Use the arrow keys to move between points, Escape to close.",
+hr: "{r} of {n} closed calls right · {p}%", hb: "Running Brier score {b}", hdu: "+{x} points since the previous day", hdd: "{x} points since the previous day",
+cg: "Chance given {lo}–{hi}%", cn: "{n} questions", ca: "Average chance {p}%", ch: "Happened {f}%", cgap: "Gap from the line: {g} points",
+ravg: "{x}× the 14-day average", avg: "avg",
+xh: "Explore the resolved questions", q: "Search the questions", calls: "Calls", all: "All", right: "Right", wrong: "Wrong",
+out: "Outcome", yes: "Yes", no: "No", when: "Resolved", any: "Any time", d7: "Last 7 days", d30: "Last 30 days",
+reset: "Reset", copy: "Copy link to this view", copied: "Link copied", none: "No question matches these filters.",
+cnt: "Showing {k} of {n} · {r} right ({p}%) · mean Brier {b}", cnt0: "Showing 0 of {n}",
+sorted: "Sorted by {c}, {d}", asc: "ascending", desc: "descending", okr: "Right call", okw: "Wrong call",
+prev: "Previous place", next: "Next place", vsavg: "Against the 14-day average" },
+el: { hint: "Χρησιμοποιήστε τα βέλη για να μετακινηθείτε ανάμεσα στα σημεία και το Escape για κλείσιμο.",
+hr: "{r} από {n} κλειστές προβλέψεις σωστές · {p}%", hb: "Τρέχων βαθμός Brier {b}", hdu: "+{x} μονάδες από την προηγούμενη ημέρα", hdd: "{x} μονάδες από την προηγούμενη ημέρα",
+cg: "Πιθανότητα {lo}–{hi}%", cn: "{n} ερωτήματα", ca: "Μέση πιθανότητα {p}%", ch: "Συνέβη {f}%", cgap: "Απόκλιση από τη γραμμή: {g} μονάδες",
+ravg: "{x}× ο μέσος όρος 14 ημερών", avg: "μ.ό.",
+xh: "Εξερεύνηση των ερωτημάτων που κρίθηκαν", q: "Αναζήτηση στα ερωτήματα", calls: "Προβλέψεις", all: "Όλες", right: "Σωστές", wrong: "Λάθος",
+out: "Έκβαση", yes: "Ναι", no: "Όχι", when: "Κρίθηκε", any: "Οποτεδήποτε", d7: "Τελευταίες 7 ημέρες", d30: "Τελευταίες 30 ημέρες",
+reset: "Επαναφορά", copy: "Αντιγραφή συνδέσμου αυτής της προβολής", copied: "Ο σύνδεσμος αντιγράφηκε", none: "Κανένα ερώτημα δεν ταιριάζει σε αυτά τα φίλτρα.",
+cnt: "Εμφανίζονται {k} από {n} · {r} σωστές ({p}%) · μέσος Brier {b}", cnt0: "Εμφανίζονται 0 από {n}",
+sorted: "Ταξινόμηση κατά {c}, {d}", asc: "αύξουσα", desc: "φθίνουσα", okr: "Σωστή πρόβλεψη", okw: "Λανθασμένη πρόβλεψη",
+prev: "Προηγούμενο σημείο", next: "Επόμενο σημείο", vsavg: "Έναντι του μέσου όρου 14 ημερών" },
+fr: { hint: "Utilisez les flèches pour passer d'un point à l'autre, Échap pour fermer.",
+hr: "{r} prévisions closes justes sur {n} · {p} %", hb: "Score de Brier cumulé {b}", hdu: "+{x} points depuis le jour précédent", hdd: "{x} points depuis le jour précédent",
+cg: "Probabilité donnée {lo}–{hi} %", cn: "{n} questions", ca: "Probabilité moyenne {p} %", ch: "Réalisé {f} %", cgap: "Écart à la ligne : {g} points",
+ravg: "{x} × la moyenne sur 14 jours", avg: "moy.",
+xh: "Explorer les questions résolues", q: "Rechercher dans les questions", calls: "Prévisions", all: "Toutes", right: "Justes", wrong: "Fausses",
+out: "Résultat", yes: "Oui", no: "Non", when: "Résolue", any: "Toute date", d7: "7 derniers jours", d30: "30 derniers jours",
+reset: "Réinitialiser", copy: "Copier le lien de cette vue", copied: "Lien copié", none: "Aucune question ne correspond à ces filtres.",
+cnt: "{k} sur {n} affichées · {r} justes ({p} %) · Brier moyen {b}", cnt0: "0 sur {n} affichée",
+sorted: "Trié par {c}, {d}", asc: "ordre croissant", desc: "ordre décroissant", okr: "Prévision juste", okw: "Prévision fausse",
+prev: "Lieu précédent", next: "Lieu suivant", vsavg: "Face à la moyenne sur 14 jours" }
+};
+var T = TX[LG] || TX.en;
+var SVGNS = "http://www.w3.org/2000/svg";
+var RM = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+function fm(s, o) { return String(s).replace(/\{(\w+)\}/g, function (m, k) { return o[k] == null ? m : o[k]; }); }
+function dec(v, d) { var s = Number(v).toFixed(d); return (LG === "el" || LG === "fr") ? s.replace(".", ",") : s; }
+function safe(name, fn) { try { fn(); } catch (e) { if (window.console && console.warn) console.warn("INT-1 " + name, e); } }
+function num(el, k) { var v = el.getAttribute("data-" + k); return v == null || v === "" ? null : Number(v); }
+var live = null;
+function say(t) {
+if (!live) { live = D.createElement("div"); live.className = "int-sr"; live.setAttribute("role", "status"); live.setAttribute("aria-live", "polite"); D.body.appendChild(live); }
+live.textContent = ""; setTimeout(function () { live.textContent = t; }, 40);
+}
+function hintId() {
+if (!D.getElementById("int-hint")) { var p = D.createElement("p"); p.id = "int-hint"; p.className = "int-sr"; p.textContent = T.hint; D.body.appendChild(p); }
+return "int-hint";
+}
+function copy(text, btn) {
+function done() { if (btn) { var o = btn.getAttribute("data-label") || btn.textContent; btn.setAttribute("data-label", o); btn.textContent = T.copied; setTimeout(function () { btn.textContent = o; }, 2000); } say(T.copied); }
+function fallback() { var ta = D.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", ""); ta.className = "int-sr"; D.body.appendChild(ta); ta.select();
+try { D.execCommand("copy"); done(); } catch (e) { /* nothing more to try */ } D.body.removeChild(ta); }
+if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+}
+var tip = null, clears = [];
+function showTip(lines, el) {
+if (!tip) { tip = D.createElement("div"); tip.className = "int-tip"; tip.setAttribute("aria-hidden", "true"); D.body.appendChild(tip); }
+tip.textContent = "";
+lines.forEach(function (s, i) { var n = D.createElement(i ? "span" : "b"); n.textContent = s; tip.appendChild(n); });
+tip.hidden = false;
+var r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight, vw = R.clientWidth;
+var x = Math.max(8, Math.min(r.left + r.width / 2 - w / 2, vw - w - 8)), y = r.top - h - 10;
+if (y < 8) y = r.bottom + 10;
+tip.style.left = Math.round(x + window.pageXOffset) + "px"; tip.style.top = Math.round(y + window.pageYOffset) + "px";
+}
+function hideTip() { if (tip) tip.hidden = true; }
+function pos(p) {
+if (p.tagName.toLowerCase() === "circle") return { x: +p.getAttribute("cx"), y: +p.getAttribute("cy") };
+return { x: +p.getAttribute("x") + (+p.getAttribute("width")) / 2, y: +p.getAttribute("y") };
+}
+function chart(svg, pts, mode, lines) {
+if (!svg || !pts.length || svg.getAttribute("data-int")) return;
+svg.setAttribute("data-int", "1"); svg.setAttribute("tabindex", "0"); svg.setAttribute("role", "group"); svg.setAttribute("aria-describedby", hintId());
+pts.forEach(function (p) { var t = p.querySelector("title"); if (t) { p.setAttribute("data-tt", t.textContent); p.removeChild(t); } });
+var cur = -1, guide = null;
+function set(i, announce) {
+if (i < 0 || i >= pts.length) return;
+if (cur >= 0 && pts[cur]) pts[cur].classList.remove("int-on");
+cur = i; var p = pts[i]; p.classList.add("int-on");
+if (mode === "x") {
+if (!guide) { var vb = svg.viewBox.baseVal; guide = D.createElementNS(SVGNS, "line"); guide.setAttribute("class", "int-guide");
+guide.setAttribute("y1", vb.y); guide.setAttribute("y2", vb.y + vb.height); svg.insertBefore(guide, svg.firstChild); }
+var q = pos(p); guide.setAttribute("x1", q.x); guide.setAttribute("x2", q.x); guide.style.display = "";
+}
+var ls = lines(p, i); showTip(ls, p); if (announce) say(ls.join(". "));
+}
+function clear() { if (cur >= 0 && pts[cur]) pts[cur].classList.remove("int-on"); cur = -1; if (guide) guide.style.display = "none"; hideTip(); }
+function near(ev) {
+var m = svg.getScreenCTM(); if (!m) return -1;
+var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY; var s = pt.matrixTransform(m.inverse()), best = -1, bd = 1e12;
+pts.forEach(function (p, i) { var q = pos(p), d = mode === "x" ? Math.abs(q.x - s.x) : (q.x - s.x) * (q.x - s.x) + (q.y - s.y) * (q.y - s.y); if (d < bd) { bd = d; best = i; } });
+return best;
+}
+svg.addEventListener("pointermove", function (ev) { var i = near(ev); if (i !== cur) set(i, false); });
+svg.addEventListener("pointerdown", function (ev) { if (ev.pointerType !== "mouse") set(near(ev), true); });
+svg.addEventListener("pointerleave", function (ev) { if (ev.pointerType === "mouse" && D.activeElement !== svg) clear(); });
+svg.addEventListener("keydown", function (ev) {
+var k = ev.key, i = cur;
+if (k === "ArrowRight" || k === "ArrowDown") i = Math.min(pts.length - 1, cur + 1);
+else if (k === "ArrowLeft" || k === "ArrowUp") i = Math.max(0, cur < 0 ? 0 : cur - 1);
+else if (k === "Home") i = 0; else if (k === "End") i = pts.length - 1;
+else if (k === "Escape") { clear(); ev.stopPropagation(); return; } else return;
+ev.preventDefault(); ev.stopPropagation(); set(i, true);
+});
+svg.addEventListener("focus", function () { if (cur < 0) set(pts.length - 1, true); });
+svg.addEventListener("blur", clear);
+clears.push({ svg: svg, clear: clear });
+}
+D.addEventListener("pointerdown", function (ev) {
+clears.forEach(function (c) { if (!(ev.target && c.svg.contains(ev.target))) c.clear(); });
+}, true);
+window.addEventListener("resize", hideTip);
+function hitLines(p, i, all) {
+var r = num(p, "r"), n = num(p, "n"), b = num(p, "b"), out;
+if (r == null || n == null || !n) return [p.getAttribute("data-tt") || ""];
+var pc = Math.round(100 * r / n);
+out = [p.getAttribute("data-d") || "", fm(T.hr, { r: r, n: n, p: pc })];
+if (b != null) out.push(fm(T.hb, { b: dec(b, 3) }));
+if (i > 0) { var q = all[i - 1], rr = num(q, "r"), nn = num(q, "n");
+if (rr != null && nn) { var dx = pc - Math.round(100 * rr / nn); out.push(fm(dx >= 0 ? T.hdu : T.hdd, { x: dx })); } }
+return out;
+}
+function calLines(p) {
+var n = num(p, "n"); if (n == null) return [p.getAttribute("data-tt") || ""];
+var pp = num(p, "p"), ff = num(p, "f");
+return [fm(T.cg, { lo: num(p, "lo"), hi: num(p, "hi") }), fm(T.cn, { n: n }), fm(T.ca, { p: pp }), fm(T.ch, { f: ff }), fm(T.cgap, { g: (ff - pp > 0 ? "+" : "") + (ff - pp) })];
+}
+function enhanceCharts(scope) {
+[].forEach.call((scope || D).querySelectorAll("svg.fhr-ch"), function (svg) {
+var pts = [].slice.call(svg.querySelectorAll("circle.pt"));
+chart(svg, pts, "x", function (p, i) { return hitLines(p, i, pts); });
+});
+[].forEach.call((scope || D).querySelectorAll("svg.prf-cal"), function (svg) {
+var pts = [].slice.call(svg.querySelectorAll("circle.d")).sort(function (a, b) { return pos(a).x - pos(b).x; });
+chart(svg, pts, "xy", calLines);
+});
+}
+safe("charts", function () { enhanceCharts(D); });
+safe("explorer", function () {
+var first = D.querySelector("table.sct tbody tr[data-p]"); if (!first) return;
+var table = first.closest("table"), body = table.tBodies[0], rows = [].slice.call(body.querySelectorAll("tr[data-p]")), N = rows.length;
+var wrap = table.closest(".sct-w") || table, ths = table.tHead ? [].slice.call(table.tHead.rows[0].cells) : [];
+var KEYS = ["q", "d", "p", "y", "b"], S = { q: "", c: "all", o: "all", t: "", s: "", dir: "" };
+function norm(s) { s = String(s || "").toLowerCase(); try { s = s.normalize("NFD").replace(/[̀-ͯ]/g, ""); } catch (e) { /* old browsers */ } return s; }
+rows.forEach(function (tr, i) {
+tr.setAttribute("data-i", i); tr.setAttribute("data-txt", norm(tr.cells[0] ? tr.cells[0].textContent : ""));
+var ok = tr.getAttribute("data-ok") === "1"; tr.classList.add(ok ? "int-ok" : "int-miss");
+if (tr.cells[0]) { var sr = D.createElement("span"); sr.className = "int-sr"; sr.textContent = " (" + (ok ? T.okr : T.okw) + ")"; tr.cells[0].appendChild(sr); }
+});
+var box = D.createElement("div"); box.className = "int-x"; box.setAttribute("role", "region"); box.setAttribute("aria-label", T.xh);
+var lab = D.createElement("label"), inp = D.createElement("input"); lab.appendChild(D.createTextNode(T.q));
+inp.type = "search"; inp.autocomplete = "off"; inp.spellcheck = false; lab.appendChild(inp); box.appendChild(lab);
+function seg(key, title, opts) {
+var g = D.createElement("div"), sp = D.createElement("span"), row = D.createElement("div"); g.className = "int-seg"; g.setAttribute("role", "group");
+sp.textContent = title; sp.id = "int-sg-" + key; g.setAttribute("aria-labelledby", sp.id); g.appendChild(sp);
+opts.forEach(function (o) { var b = D.createElement("button"); b.type = "button"; b.textContent = o[1]; b.setAttribute("data-v", o[0]); b.setAttribute("aria-pressed", "false");
+b.addEventListener("click", function () { S[key] = o[0]; apply(true); }); row.appendChild(b); });
+g.appendChild(row); box.appendChild(g); return row;
+}
+var segC = seg("c", T.calls, [["all", T.all], ["right", T.right], ["wrong", T.wrong]]);
+var segO = seg("o", T.out, [["all", T.all], ["yes", T.yes], ["no", T.no]]);
+var wl = D.createElement("label"), sel = D.createElement("select"); wl.appendChild(D.createTextNode(T.when));
+[["", T.any], ["7", T.d7], ["30", T.d30]].forEach(function (o) { var op = D.createElement("option"); op.value = o[0]; op.textContent = o[1]; sel.appendChild(op); });
+wl.appendChild(sel); box.appendChild(wl);
+var acts = D.createElement("div"), rb = D.createElement("button"), cb = D.createElement("button"); acts.className = "int-xa";
+rb.type = cb.type = "button"; rb.className = cb.className = "int-btn"; rb.textContent = T.reset; cb.textContent = T.copy;
+acts.appendChild(rb); acts.appendChild(cb); box.appendChild(acts);
+var cnt = D.createElement("p"); cnt.className = "int-cnt"; cnt.setAttribute("aria-live", "polite"); box.appendChild(cnt);
+wrap.parentNode.insertBefore(box, wrap);
+var empty = D.createElement("tr"), etd = D.createElement("td"); empty.className = "int-empty"; empty.hidden = true;
+etd.colSpan = ths.length || 5; etd.textContent = T.none; empty.appendChild(etd); body.appendChild(empty);
+ths.forEach(function (th, k) {
+if (!KEYS[k]) return;
+var b = D.createElement("button"); b.type = "button"; b.className = "int-sort";
+while (th.firstChild) b.appendChild(th.firstChild); th.appendChild(b); th.setAttribute("aria-sort", "none");
+b.addEventListener("click", function () {
+if (S.s === KEYS[k]) { if (S.dir === "asc") S.dir = "desc"; else { S.s = ""; S.dir = ""; } } else { S.s = KEYS[k]; S.dir = (KEYS[k] === "q" || KEYS[k] === "b") ? "asc" : "desc"; }
+apply(true); say(S.s ? fm(T.sorted, { c: b.textContent, d: S.dir === "asc" ? T.asc : T.desc }) : "");
+});
+});
+function val(tr, k) {
+if (k === "q") return tr.getAttribute("data-txt"); if (k === "d") return tr.getAttribute("data-d") || "";
+if (k === "y") return num(tr, "y"); return num(tr, k);
+}
+function cutoff(days) { var t = new Date(Date.now() - days * 86400000); return t.toISOString().slice(0, 10); }
+function toHash() {
+var o = [];
+if (S.q) o.push("q=" + encodeURIComponent(S.q)); if (S.c !== "all") o.push("c=" + S.c); if (S.o !== "all") o.push("o=" + S.o);
+if (S.t) o.push("t=" + S.t); if (S.s) o.push("s=" + S.s + "." + S.dir);
+var h = o.length ? "#v:" + o.join("&") : "";
+if (h) { if (location.hash !== h) history.replaceState(null, "", h); }
+else if ((location.hash || "").indexOf("#v:") === 0) history.replaceState(null, "", location.pathname + location.search);
+}
+function fromHash() {
+var h = location.hash || ""; if (h.indexOf("#v:") !== 0) return false;
+h.slice(3).split("&").forEach(function (kv) { var i = kv.indexOf("="), k = kv.slice(0, i), v = decodeURIComponent(kv.slice(i + 1) || "");
+if (k === "q") S.q = v.slice(0, 80); else if (k === "c" && /^(all|right|wrong)$/.test(v)) S.c = v; else if (k === "o" && /^(all|yes|no)$/.test(v)) S.o = v;
+else if (k === "t" && /^(7|30)$/.test(v)) S.t = v; else if (k === "s") { var p = v.split("."); if (KEYS.indexOf(p[0]) >= 0 && /^(asc|desc)$/.test(p[1])) { S.s = p[0]; S.dir = p[1]; } } });
+return true;
+}
+function apply(push) {
+var q = norm(S.q).trim(), cut = S.t ? cutoff(+S.t) : "", shown = [], right = 0, bs = 0;
+rows.forEach(function (tr) {
+var ok = tr.getAttribute("data-ok") === "1", y = tr.getAttribute("data-y") === "1", vis = true;
+if (q && tr.getAttribute("data-txt").indexOf(q) < 0) vis = false;
+if (S.c === "right" && !ok) vis = false; if (S.c === "wrong" && ok) vis = false;
+if (S.o === "yes" && !y) vis = false; if (S.o === "no" && y) vis = false;
+if (cut && (tr.getAttribute("data-d") || "") < cut) vis = false;
+tr.hidden = !vis; if (vis) { shown.push(tr); if (ok) right++; bs += num(tr, "b") || 0; }
+});
+var order = rows.slice();
+if (S.s) { var k = S.s, sg = S.dir === "asc" ? 1 : -1;
+order.sort(function (a, b) { var x = val(a, k), z = val(b, k); if (x === z) return (+a.getAttribute("data-i")) - (+b.getAttribute("data-i")); return (x > z ? 1 : -1) * sg; }); }
+order.forEach(function (tr) { body.appendChild(tr); }); body.appendChild(empty);
+empty.hidden = shown.length > 0;
+ths.forEach(function (th, i) { if (KEYS[i]) th.setAttribute("aria-sort", S.s === KEYS[i] ? (S.dir === "asc" ? "ascending" : "descending") : "none"); });
+[].forEach.call(segC.children, function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-v") === S.c ? "true" : "false"); });
+[].forEach.call(segO.children, function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-v") === S.o ? "true" : "false"); });
+if (inp.value !== S.q) inp.value = S.q; sel.value = S.t;
+cnt.textContent = shown.length ? fm(T.cnt, { k: shown.length, n: N, r: right, p: Math.round(100 * right / shown.length), b: dec(bs / shown.length, 3) }) : fm(T.cnt0, { n: N });
+if (push) toHash();
+}
+var tmr = 0;
+inp.addEventListener("input", function () { clearTimeout(tmr); tmr = setTimeout(function () { S.q = inp.value.slice(0, 80); apply(true); }, 140); });
+sel.addEventListener("change", function () { S.t = sel.value; apply(true); });
+rb.addEventListener("click", function () { S = { q: "", c: "all", o: "all", t: "", s: "", dir: "" }; apply(true); inp.focus(); });
+cb.addEventListener("click", function () { toHash(); copy(location.href, cb); });
+var had = fromHash(); apply(false);
+if (had) setTimeout(function () { box.scrollIntoView({ block: "start" }); }, 60);
+});
+safe("band", function () {
+var band = D.querySelector(".ohb"); if (!band) return;
+[].forEach.call(band.querySelectorAll("[data-spark]"), function (el) {
+var v = (el.getAttribute("data-spark") || "").split(",").map(Number).filter(function (x) { return isFinite(x); });
+if (v.length < 2) return;
+var W = 120, H = 24, mn = Math.min.apply(null, v), mx = Math.max.apply(null, v), sp = (mx - mn) || 1, pts = [];
+v.forEach(function (x, i) { pts.push((2 + i * (W - 4) / (v.length - 1)).toFixed(1) + "," + (H - 3 - (x - mn) / sp * (H - 6)).toFixed(1)); });
+var svg = D.createElementNS(SVGNS, "svg"), pl = D.createElementNS(SVGNS, "polyline"), c = D.createElementNS(SVGNS, "circle"), last = pts[pts.length - 1].split(",");
+svg.setAttribute("viewBox", "0 0 " + W + " " + H); svg.setAttribute("class", "int-spk"); svg.setAttribute("aria-hidden", "true"); svg.setAttribute("focusable", "false");
+pl.setAttribute("points", pts.join(" ")); c.setAttribute("cx", last[0]); c.setAttribute("cy", last[1]); c.setAttribute("r", "2.6");
+svg.appendChild(pl); svg.appendChild(c);
+var v0 = el.querySelector(".ohb-v");
+if (v0) v0.parentNode.insertBefore(svg, v0.nextSibling); else el.appendChild(svg);
+});
+if (RM || !("IntersectionObserver" in window)) return;
+var nodes = [];
+[].forEach.call(band.querySelectorAll(".ohb-v"), function (p) {
+var t = p.firstChild; if (!t || t.nodeType !== 3) return;
+var m = /^(\s*)(\d+)(?:([.,])(\d+))?(.*)$/.exec(t.nodeValue); if (!m) return;
+nodes.push({ t: t, orig: t.nodeValue, pre: m[1], v: parseFloat(m[2] + (m[4] ? "." + m[4] : "")), d: m[4] ? m[4].length : 0, sep: m[3] || ".", post: m[5] });
+});
+if (!nodes.length) return;
+var io = new IntersectionObserver(function (en) {
+if (!en.some(function (e) { return e.isIntersecting; })) return;
+io.disconnect();
+var t0 = 0, dur = 900;
+function step(ts) {
+if (!t0) t0 = ts; var k = Math.min(1, (ts - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+nodes.forEach(function (n) { n.t.nodeValue = k >= 1 ? n.orig : n.pre + (n.v * e).toFixed(n.d).replace(".", n.sep) + n.post; });
+if (k < 1) requestAnimationFrame(step);
+}
+requestAnimationFrame(step);
+}, { threshold: 0.35 });
+io.observe(band);
+});
+safe("maritime", function () {
+var panel = D.getElementById("mtpanel"), src = D.getElementById("mt-data"); if (!panel || !src) return;
+var MD = JSON.parse(src.textContent || "{}"), last = null, wasOpen = false;
+function cards() { return [].slice.call(D.querySelectorAll(".mtc[data-place]")); }
+D.addEventListener("click", function (e) { var c = e.target && e.target.closest && e.target.closest(".mtc[data-place]"); if (c) last = c; }, true);
+function go(step) {
+var cs = cards(), id = (location.hash || "").slice(1), i = -1;
+cs.forEach(function (c, k) { if (c.getAttribute("data-place") === id) i = k; });
+if (!cs.length) return; var c = cs[((i < 0 ? 0 : i + step) % cs.length + cs.length) % cs.length]; last = c; c.click();
+}
+function enhance() {
+var id = (location.hash || "").slice(1), b = (MD.board || []).filter(function (x) { return x.id === id; })[0];
+if (!b || panel.querySelector(".int-mnav")) return;
+var cs = cards(), i = -1; cs.forEach(function (c, k) { if (c.getAttribute("data-place") === id) i = k; });
+function nm(k) { var c = cs[(k + cs.length) % cs.length], h = c && c.querySelector("h3"); return h ? h.textContent : ""; }
+var nav = D.createElement("div"); nav.className = "int-mnav";
+[["prev", "← " + T.prev, -1], ["next", T.next + " →", 1]].forEach(function (o) {
+var bt = D.createElement("button"); bt.type = "button"; bt.className = "int-btn"; bt.textContent = o[1];
+if (cs.length > 1) bt.setAttribute("aria-label", o[1].replace(/[←→]/g, "").trim() + ": " + nm(i + o[2]));
+bt.addEventListener("click", function () { go(o[2]); }); nav.appendChild(bt);
+});
+var cb = D.createElement("button"); cb.type = "button"; cb.className = "int-btn"; cb.textContent = T.copy;
+cb.addEventListener("click", function () { copy(location.href, cb); }); nav.appendChild(cb);
+var head = panel.querySelector(".mtph"); if (head) head.parentNode.insertBefore(nav, head.nextSibling); else panel.insertBefore(nav, panel.firstChild);
+var base = Number(b.base) || 0, n24 = Number(b.n24) || 0, facts = panel.querySelector(".mtfacts");
+if (facts && base > 0) { var f = D.createElement("div"), fb = D.createElement("b"), fs = D.createElement("span");
+fb.textContent = dec(n24 / base, n24 / base >= 10 ? 0 : 1) + "×"; fs.textContent = T.vsavg; f.appendChild(fb); f.appendChild(fs); facts.appendChild(f); }
+var svg = panel.querySelector("svg.mtbars");
+if (svg) {
+var ser = b.series || [], m = Math.max.apply(null, ser.concat([1])), H = 150, W = 600;
+if (base > 0) { var y = (H - 20 - Math.min(base, m) / m * (H - 34)).toFixed(1), ln = D.createElementNS(SVGNS, "line"), tx = D.createElementNS(SVGNS, "text");
+ln.setAttribute("class", "int-avg"); ln.setAttribute("x1", 0); ln.setAttribute("x2", W); ln.setAttribute("y1", y); ln.setAttribute("y2", y);
+tx.setAttribute("class", "int-avgl"); tx.setAttribute("x", W - 4); tx.setAttribute("y", y - 4); tx.setAttribute("text-anchor", "end");
+tx.textContent = T.avg + " " + dec(base, base % 1 ? 1 : 0); svg.appendChild(ln); svg.appendChild(tx); }
+var rects = [].slice.call(svg.querySelectorAll("rect"));
+chart(svg, rects, "x", function (p, k) {
+var v = ser[k], out = [(MD.days || [])[k] || p.getAttribute("data-tt") || "", String(v == null ? "" : v)];
+if (p.getAttribute("data-tt")) out = [p.getAttribute("data-tt")];
+if (base > 0 && v != null) out.push(fm(T.ravg, { x: dec(v / base, 1) }));
+return out;
+});
+}
+}
+panel.addEventListener("keydown", function (e) {
+var t = e.target; if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT")) return;
+if (e.key === "ArrowRight") { e.preventDefault(); go(1); } else if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+});
+function check() {
+if (panel.hidden) { if (wasOpen && last && D.body.contains(last)) { try { last.focus({ preventScroll: true }); } catch (e) { last.focus(); } } wasOpen = false; return; }
+wasOpen = true; enhance();
+}
+new MutationObserver(check).observe(panel, { childList: true, attributes: true, attributeFilter: ["hidden"] });
+check();
+});
+})();
