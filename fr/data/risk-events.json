@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-10T05:32:36Z",
+ "generated": "2026-12-10T05:51:43Z",
  "window_days": 7,
  "language": "fr",
- "count": 1625,
+ "count": 1627,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -52,15 +52,15 @@
   {
    "id": 484932,
    "url": "https://athenaglauxintelligence.news/fr/event/484932.html",
-   "title": "Chow announces phase-out of Umno political appointments in Penang from year-end",
-   "section": "Entreprises",
+   "title": "UMNO Exco post retained, other appointments not renewed – Chow",
+   "section": "Géopolitique",
    "first_reported": "2026-12-10T02:53:00Z",
-   "last_reported": "2026-12-10T04:32:19Z",
-   "outlets": 4,
+   "last_reported": "2026-12-10T05:29:41Z",
+   "outlets": 5,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 60,
+   "confidence_pct": 65,
    "status": "spreading"
   },
   {
@@ -75,6 +75,20 @@
    "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 55,
+   "status": "spreading"
+  },
+  {
+   "id": 485030,
+   "url": "https://athenaglauxintelligence.news/fr/event/485030.html",
+   "title": "Russian Attack Leaves Parts of Ternopil Without Power and Water",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-10T02:28:00Z",
+   "last_reported": "2026-12-10T05:39:00Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 63,
    "status": "spreading"
   },
   {
@@ -97,7 +111,7 @@
    "title": "AI attacks hit at least 17 US states’ unemployment systems: Source",
    "section": "Économie et marchés",
    "first_reported": "2026-12-10T01:36:22Z",
-   "last_reported": "2026-12-10T04:49:02Z",
+   "last_reported": "2026-12-10T05:45:37Z",
    "outlets": 5,
    "countries": 4,
    "risk_score": 5.0,
@@ -106,32 +120,18 @@
    "status": "spreading"
   },
   {
-   "id": 483167,
-   "url": "https://athenaglauxintelligence.news/fr/event/483167.html",
-   "title": "Eisenkot on course to become Israel PM, ousting Netanyahu",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-10T00:04:00Z",
-   "last_reported": "2026-12-10T05:06:47Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 90,
-   "status": "spreading"
-  },
-  {
    "id": 483053,
    "url": "https://athenaglauxintelligence.news/fr/event/483053.html",
    "title": "Japan's wholesale prices rise 7.7% in November",
    "section": "Économie et marchés",
    "first_reported": "2026-12-10T00:00:25Z",
-   "last_reported": "2026-12-10T02:05:06Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 2.0,
+   "last_reported": "2026-12-10T05:50:43Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 68,
-   "status": "spreading"
+   "confidence_pct": 73,
+   "status": "fading"
   },
   {
    "id": 483019,
@@ -195,7 +195,7 @@
    "title": "US House passes stock buying ban for lawmakers, top officials",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-09T23:18:22Z",
-   "last_reported": "2026-12-10T02:55:00Z",
+   "last_reported": "2026-12-10T05:41:12Z",
    "outlets": 10,
    "countries": 7,
    "risk_score": 4.5,
@@ -363,13 +363,13 @@
    "title": "OpenAI reveals extent of ChatGPT’s water, electricity consumption",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-09T21:00:00Z",
-   "last_reported": "2026-12-10T03:48:11Z",
-   "outlets": 10,
+   "last_reported": "2026-12-10T05:34:54Z",
+   "outlets": 11,
    "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 84,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 481102,
@@ -384,6 +384,20 @@
    "risk_band": "high",
    "confidence_pct": 92,
    "status": "spreading"
+  },
+  {
+   "id": 480991,
+   "url": "https://athenaglauxintelligence.news/fr/event/480991.html",
+   "title": "Meink: USSF Targeting Space-Based Interceptors Test in 2027",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-09T20:39:30Z",
+   "last_reported": "2026-12-10T05:33:24Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 75,
+   "status": "peaking"
   },
   {
    "id": 480823,
@@ -405,13 +419,13 @@
    "title": "US sanctions 34 individuals, entities linked to Jalisco cartel in 2 Mexican states",
    "section": "Géopolitique",
    "first_reported": "2026-12-09T20:18:30Z",
-   "last_reported": "2026-12-10T03:38:52Z",
-   "outlets": 3,
+   "last_reported": "2026-12-10T05:42:50Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 2.9,
+   "risk_score": 3.8,
    "risk_band": "moderate",
-   "confidence_pct": 65,
-   "status": "emerging"
+   "confidence_pct": 71,
+   "status": "peaking"
   },
   {
    "id": 480644,
@@ -439,6 +453,20 @@
    "risk_score": 6.0,
    "risk_band": "high",
    "confidence_pct": 82,
+   "status": "spreading"
+  },
+  {
+   "id": 481414,
+   "url": "https://athenaglauxintelligence.news/fr/event/481414.html",
+   "title": "From Netanyahu to Eisenkot: How Israel's new gov't will be sworn in and what comes next - explainer",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-09T18:40:58Z",
+   "last_reported": "2026-12-10T05:46:31Z",
+   "outlets": 14,
+   "countries": 10,
+   "risk_score": 1.2,
+   "risk_band": "low",
+   "confidence_pct": 92,
    "status": "spreading"
   },
   {
@@ -562,9 +590,9 @@
    "last_reported": "2026-12-10T05:02:08Z",
    "outlets": 8,
    "countries": 4,
-   "risk_score": 5.7,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 78,
+   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -699,13 +727,13 @@
    "title": "Deputy NSA Pavan Kapoor appointed next Foreign Secretary, to succeed Vikram Misri",
    "section": "Géopolitique",
    "first_reported": "2026-12-09T15:35:34Z",
-   "last_reported": "2026-12-10T03:11:35Z",
-   "outlets": 10,
-   "countries": 1,
+   "last_reported": "2026-12-10T05:20:00Z",
+   "outlets": 11,
+   "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 73,
-   "status": "emerging"
+   "confidence_pct": 79,
+   "status": "peaking"
   },
   {
    "id": 476887,
@@ -882,12 +910,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-09T13:59:52Z",
    "last_reported": "2026-12-10T05:17:48Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 2.7,
-   "risk_band": "moderate",
-   "confidence_pct": 70,
-   "status": "spreading"
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 4.7,
+   "risk_band": "elevated",
+   "confidence_pct": 76,
+   "status": "fading"
   },
   {
    "id": 475448,
@@ -895,13 +923,13 @@
    "title": "Spotify cuts 5% of global workforce in restructuring move",
    "section": "Entreprises",
    "first_reported": "2026-12-09T13:59:48Z",
-   "last_reported": "2026-12-09T21:24:44Z",
-   "outlets": 8,
-   "countries": 3,
-   "risk_score": 4.8,
+   "last_reported": "2026-12-10T05:51:24Z",
+   "outlets": 9,
+   "countries": 4,
+   "risk_score": 4.6,
    "risk_band": "elevated",
-   "confidence_pct": 75,
-   "status": "peaking"
+   "confidence_pct": 77,
+   "status": "fading"
   },
   {
    "id": 475333,
@@ -1450,6 +1478,20 @@
    "status": "fading"
   },
   {
+   "id": 471126,
+   "url": "https://athenaglauxintelligence.news/fr/event/471126.html",
+   "title": "Vietnam seeks bigger role in arms supply chains as defence fair opens",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-09T09:52:44Z",
+   "last_reported": "2026-12-10T05:10:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
+   "status": "fading"
+  },
+  {
    "id": 471172,
    "url": "https://athenaglauxintelligence.news/fr/event/471172.html",
    "title": "Germany shaken as AfD wins post, first for a far-right party since Nazis",
@@ -1584,10 +1626,10 @@
    "last_reported": "2026-12-10T05:00:21Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 1.1,
+   "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 61,
-   "status": "spreading"
+   "confidence_pct": 60,
+   "status": "fading"
   },
   {
    "id": 470578,
@@ -2034,7 +2076,7 @@
    "countries": 2,
    "risk_score": 0.7,
    "risk_band": "low",
-   "confidence_pct": 65,
+   "confidence_pct": 66,
    "status": "spreading"
   },
   {
@@ -2662,10 +2704,24 @@
    "last_reported": "2026-12-10T05:32:37Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 4.0,
-   "risk_band": "elevated",
+   "risk_score": 3.7,
+   "risk_band": "moderate",
    "confidence_pct": 62,
-   "status": "peaking"
+   "status": "fading"
+  },
+  {
+   "id": 463634,
+   "url": "https://athenaglauxintelligence.news/fr/event/463634.html",
+   "title": "Thatcher Company pleads guilty, sentenced for environmental crimes, fined $11 million",
+   "section": "Entreprises",
+   "first_reported": "2026-12-09T00:26:52Z",
+   "last_reported": "2026-12-10T05:41:56Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.4,
+   "risk_band": "moderate",
+   "confidence_pct": 58,
+   "status": "fading"
   },
   {
    "id": 464105,
@@ -3009,7 +3065,7 @@
    "title": "Oil prices rise as Middle East supply concerns offset demand fears",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-08T22:13:13Z",
-   "last_reported": "2026-12-10T05:17:29Z",
+   "last_reported": "2026-12-10T05:41:55Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 1.3,
@@ -3121,10 +3177,10 @@
    "title": "2027 ‘very likely’ to be hottest on record: UK weather agency",
    "section": "Économie et marchés",
    "first_reported": "2026-12-08T21:04:09Z",
-   "last_reported": "2026-12-10T05:20:35Z",
-   "outlets": 18,
-   "countries": 12,
-   "risk_score": 2.1,
+   "last_reported": "2026-12-10T05:36:01Z",
+   "outlets": 19,
+   "countries": 13,
+   "risk_score": 2.2,
    "risk_band": "moderate",
    "confidence_pct": 88,
    "status": "peaking"
@@ -4787,13 +4843,13 @@
    "title": "With 35 journalists killed worldwide in 2026, Reporters Without Borders warns of a misleading decline",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-08T12:00:00Z",
-   "last_reported": "2026-12-10T04:41:52Z",
-   "outlets": 24,
+   "last_reported": "2026-12-10T05:45:25Z",
+   "outlets": 25,
    "countries": 15,
    "risk_score": 7.7,
    "risk_band": "high",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 458401,
@@ -6243,11 +6299,11 @@
    "title": "Israeli Airstrike Kills Two in Gaza as Heavy Rains Soak Tent Encampments",
    "section": "Géopolitique",
    "first_reported": "2026-12-08T05:05:02Z",
-   "last_reported": "2026-12-10T04:58:02Z",
+   "last_reported": "2026-12-10T05:39:08Z",
    "outlets": 13,
    "countries": 12,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
+   "risk_score": 6.0,
+   "risk_band": "high",
    "confidence_pct": 86,
    "status": "spreading"
   },
@@ -7559,7 +7615,7 @@
    "title": "TikTok gets first fine under Australia’s under-16 social media ban",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-07T19:14:03Z",
-   "last_reported": "2026-12-10T05:00:42Z",
+   "last_reported": "2026-12-10T05:50:00Z",
    "outlets": 150,
    "countries": 52,
    "risk_score": 7.1,
@@ -7674,7 +7730,7 @@
    "last_reported": "2026-12-09T14:59:42Z",
    "outlets": 52,
    "countries": 29,
-   "risk_score": 6.1,
+   "risk_score": 6.0,
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "fading"
@@ -9183,7 +9239,7 @@
    "title": "AfD forms Germany’s first far-right state govt since World War II",
    "section": "Géopolitique",
    "first_reported": "2026-12-07T12:19:56Z",
-   "last_reported": "2026-12-08T21:28:58Z",
+   "last_reported": "2026-12-10T00:26:50Z",
    "outlets": 11,
    "countries": 7,
    "risk_score": 5.4,
@@ -9813,12 +9869,12 @@
    "title": "Sri Lanka evacuates over 2,400 as Cyclone Kaani intensifies; Maldives on ‘white alert’",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-07T10:01:56Z",
-   "last_reported": "2026-12-10T04:09:35Z",
-   "outlets": 37,
-   "countries": 20,
-   "risk_score": 6.8,
+   "last_reported": "2026-12-10T03:51:14Z",
+   "outlets": 31,
+   "countries": 17,
+   "risk_score": 6.7,
    "risk_band": "high",
-   "confidence_pct": 85,
+   "confidence_pct": 84,
    "status": "peaking"
   },
   {
@@ -11857,8 +11913,8 @@
    "title": "Carney won’t attend Toronto rally for India PM Narendra Modi",
    "section": "Géopolitique",
    "first_reported": "2026-12-06T22:39:04Z",
-   "last_reported": "2026-12-10T04:25:00Z",
-   "outlets": 23,
+   "last_reported": "2026-12-10T05:33:31Z",
+   "outlets": 24,
    "countries": 11,
    "risk_score": 1.9,
    "risk_band": "low",
@@ -14238,11 +14294,11 @@
    "section": "Économie et marchés",
    "first_reported": "2026-12-06T02:11:48Z",
    "last_reported": "2026-12-10T05:24:22Z",
-   "outlets": 4,
+   "outlets": 5,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 66,
+   "confidence_pct": 70,
    "status": "spreading"
   },
   {
@@ -15270,16 +15326,16 @@
   {
    "id": 443676,
    "url": "https://athenaglauxintelligence.news/fr/event/443676.html",
-   "title": "The Taliban’s Afghanistan: From consolidation of power to a regional security challenge",
+   "title": "Afghanistan Freedom Front Reports Attack on Taliban Vehicle",
    "section": "Géopolitique",
    "first_reported": "2026-12-05T13:23:12Z",
    "last_reported": "2026-12-10T05:28:04Z",
    "outlets": 47,
    "countries": 25,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
+   "risk_score": 6.1,
+   "risk_band": "high",
    "confidence_pct": 87,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 400842,
@@ -16897,7 +16953,7 @@
    "title": "Honda names Mahito Shikama as President",
    "section": "Économie et marchés",
    "first_reported": "2026-12-04T17:35:10Z",
-   "last_reported": "2026-12-10T03:42:27Z",
+   "last_reported": "2026-12-10T05:42:25Z",
    "outlets": 4,
    "countries": 4,
    "risk_score": 0.0,
@@ -22727,34 +22783,6 @@
    "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 53,
-   "status": "peaking"
-  },
-  {
-   "id": 377415,
-   "url": "https://athenaglauxintelligence.news/fr/event/377415.html",
-   "title": "NSC reassures Malaysians after reports of increased Mossad activity in region",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-03T05:42:00Z",
-   "last_reported": "2026-12-04T07:52:14Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.8,
-   "risk_band": "low",
-   "confidence_pct": 75,
-   "status": "fading"
-  },
-  {
-   "id": 376147,
-   "url": "https://athenaglauxintelligence.news/fr/event/376147.html",
-   "title": "Prashant Kishor accuses RJD's Tejashwi Yadav of striking ‘deal’ amid delimitation cross-voting row",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-03T05:39:37Z",
-   "last_reported": "2026-12-04T11:08:16Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 60,
    "status": "peaking"
   }
  ]
