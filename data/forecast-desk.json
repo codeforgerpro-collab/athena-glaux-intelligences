@@ -1,22 +1,62 @@
 {
  "name": "ATHENA Forecast Desk - public record",
- "generated": "2026-12-10T07:12:47Z",
+ "generated": "2026-12-10T07:48:11Z",
  "page": "https://athenaglauxintelligence.news/forecast-desk.html",
  "scorecard": "https://athenaglauxintelligence.news/forecast-scorecard.html",
  "desk": "https://forecast.athenaglauxintelligence.news/",
- "events": 64,
+ "events": 66,
  "events_closed": 3,
- "questions": 230,
- "questions_resolved": 24,
- "scored": 24,
- "right_side": 15,
+ "questions": 232,
+ "questions_resolved": 29,
+ "scored": 29,
+ "right_side": 20,
  "brier": {
-  "desk_day_one": 0.1594,
-  "desk_latest": 0.158,
-  "base_rate": 0.1885,
+  "desk_day_one": 0.1433,
+  "desk_latest": 0.1421,
+  "base_rate": 0.1674,
   "coin_flip": 0.25
  },
  "latest_resolved": [
+  {
+   "question": "Will the Suez Canal be rated Watch or worse on the Maritime desk by 22 December 2026?",
+   "event": "Eastern Mediterranean shipping: Suez, Port Said, Piraeus, Thessaloniki, Turkish Straits - 14 days",
+   "resolved": "2026-12-10T07:12:48Z",
+   "sealed_p_yes": 0.562,
+   "outcome": "yes",
+   "brier": 0.191
+  },
+  {
+   "question": "Will the Suez Canal be rated Watch or worse on the Maritime desk by 07 January 2027?",
+   "event": "Eastern Mediterranean shipping: Suez, Port Said, Piraeus, Thessaloniki, Turkish Straits - 30 days",
+   "resolved": "2026-12-10T07:12:48Z",
+   "sealed_p_yes": 0.783,
+   "outcome": "yes",
+   "brier": 0.047
+  },
+  {
+   "question": "Will ATHENA's conflict-risk reading for the Atlantic & the Americas theatre fall to Guarded or lower on any day by 22 December 2026?",
+   "event": "Conflict risk: the Atlantic and the Americas - 14 days",
+   "resolved": "2026-12-10T07:12:48Z",
+   "sealed_p_yes": 0.765,
+   "outcome": "yes",
+   "brier": 0.055
+  },
+  {
+   "question": "Will ATHENA's conflict-risk reading for the Atlantic & the Americas theatre fall to Guarded or lower on any day by 29 December 2026?",
+   "event": "Conflict risk: the Atlantic and the Americas - 21 days",
+   "resolved": "2026-12-10T07:12:48Z",
+   "sealed_p_yes": 0.857,
+   "outcome": "yes",
+   "brier": 0.02
+  },
+  {
+   "question": "Will ATHENA's conflict-risk reading for the Atlantic & the Americas theatre fall to Guarded or lower on any day by 7 January 2027?",
+   "event": "Conflict risk: the Atlantic and the Americas - 30 days",
+   "resolved": "2026-12-10T07:12:48Z",
+   "sealed_p_yes": 0.875,
+   "outcome": "yes",
+   "brier": 0.016
+  },
   {
    "question": "Will Shanghai be back to Normal or better on the Maritime desk by 22 December 2026?",
    "event": "East Asia shipping: Taiwan Strait, Shanghai, Ningbo, Busan, Singapore, Malacca - 14 days",
@@ -40,46 +80,6 @@
    "sealed_p_yes": 0.562,
    "outcome": "yes",
    "brier": 0.191
-  },
-  {
-   "question": "Will Shanghai be back to Normal or better on the Maritime desk by 29 December 2026?",
-   "event": "East Asia shipping: Taiwan Strait, Shanghai, Ningbo, Busan, Singapore, Malacca - 21 days",
-   "resolved": "2026-12-09T07:04:35Z",
-   "sealed_p_yes": 0.5,
-   "outcome": "yes",
-   "brier": 0.25
-  },
-  {
-   "question": "Will Rotterdam be back to Normal or better on the Maritime desk by 29 December 2026?",
-   "event": "Northern Europe shipping: Rotterdam, Antwerp, Hamburg, Dover, Danish Straits - 21 days",
-   "resolved": "2026-12-09T07:04:35Z",
-   "sealed_p_yes": 0.5,
-   "outcome": "yes",
-   "brier": 0.25
-  },
-  {
-   "question": "Will the Cape of Good Hope be rated Watch or worse on the Maritime desk by 29 December 2026?",
-   "event": "Atlantic and Americas shipping: Panama, Houston, Santos, Cape of Good Hope, Gibraltar - 21 days",
-   "resolved": "2026-12-09T07:04:35Z",
-   "sealed_p_yes": 0.705,
-   "outcome": "yes",
-   "brier": 0.087
-  },
-  {
-   "question": "Will the Cape of Good Hope be rated Watch or worse on the Maritime desk by 07 January 2027?",
-   "event": "Atlantic and Americas shipping: Panama, Houston, Santos, Cape of Good Hope, Gibraltar - 30 days",
-   "resolved": "2026-12-09T07:04:35Z",
-   "sealed_p_yes": 0.783,
-   "outcome": "yes",
-   "brier": 0.047
-  },
-  {
-   "question": "Will Rotterdam be back to Normal or better on the Maritime desk by 07 January 2027?",
-   "event": "Northern Europe shipping: Rotterdam, Antwerp, Hamburg, Dover, Danish Straits - 30 days",
-   "resolved": "2026-12-09T07:04:35Z",
-   "sealed_p_yes": 0.5,
-   "outcome": "yes",
-   "brier": 0.25
   }
  ],
  "note": "Sealed day-one calls, scored after each question resolves. Few resolved questions are an early sign, not proof."
