@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-10T00:40:05Z",
+ "generated": "2026-12-10T01:10:45Z",
  "window_days": 7,
  "language": "en",
- "count": 1606,
+ "count": 1605,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 482640,
+   "url": "https://athenaglauxintelligence.news/event/482640.html",
+   "title": "Banks hauled in by regulators as cyberattacks continue",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-09T23:20:04Z",
+   "last_reported": "2026-12-10T00:46:38Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 4.3,
+   "risk_band": "elevated",
+   "confidence_pct": 45,
+   "status": "spreading"
+  },
   {
    "id": 482773,
    "url": "https://athenaglauxintelligence.news/event/482773.html",
@@ -14,11 +28,11 @@
    "section": "Economy & Markets",
    "first_reported": "2026-12-09T23:18:22Z",
    "last_reported": "2026-12-10T00:30:00Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 2.0,
-   "risk_band": "low",
-   "confidence_pct": 77,
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 2.2,
+   "risk_band": "moderate",
+   "confidence_pct": 80,
    "status": "spreading"
   },
   {
@@ -69,7 +83,7 @@
    "title": "\"Stupidity\": Trump Says US Fed Trying To \"Kll\" Economy With Rate Hike",
    "section": "Economy & Markets",
    "first_reported": "2026-12-09T21:48:14Z",
-   "last_reported": "2026-12-09T23:42:26Z",
+   "last_reported": "2026-12-10T01:08:19Z",
    "outlets": 4,
    "countries": 4,
    "risk_score": 5.5,
@@ -106,6 +120,34 @@
    "status": "spreading"
   },
   {
+   "id": 481697,
+   "url": "https://athenaglauxintelligence.news/event/481697.html",
+   "title": "Suspicious items found at business after firefighter’s arson attack at ex-partner’s home",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-09T21:41:56Z",
+   "last_reported": "2026-12-10T00:39:58Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 4.4,
+   "risk_band": "elevated",
+   "confidence_pct": 64,
+   "status": "spreading"
+  },
+  {
+   "id": 481592,
+   "url": "https://athenaglauxintelligence.news/event/481592.html",
+   "title": "House passes bill to ban US imports of Chinese autos",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-09T21:32:12Z",
+   "last_reported": "2026-12-10T00:36:53Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 79,
+   "status": "spreading"
+  },
+  {
    "id": 481731,
    "url": "https://athenaglauxintelligence.news/event/481731.html",
    "title": "Home Affairs Minister defends Woolworths",
@@ -120,31 +162,17 @@
    "status": "spreading"
   },
   {
-   "id": 481518,
-   "url": "https://athenaglauxintelligence.news/event/481518.html",
-   "title": "Broadcom quarterly revenue surges 97 pct on strong AI chip demand",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-09T21:20:31Z",
-   "last_reported": "2026-12-10T00:13:13Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "spreading"
-  },
-  {
    "id": 481294,
    "url": "https://athenaglauxintelligence.news/event/481294.html",
    "title": "OpenAI reveals extent of ChatGPT’s water, electricity consumption",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-09T21:00:00Z",
-   "last_reported": "2026-12-10T00:24:36Z",
-   "outlets": 5,
-   "countries": 5,
+   "last_reported": "2026-12-10T00:54:23Z",
+   "outlets": 6,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 75,
+   "confidence_pct": 80,
    "status": "spreading"
   },
   {
@@ -442,6 +470,20 @@
    "status": "fading"
   },
   {
+   "id": 477243,
+   "url": "https://athenaglauxintelligence.news/event/477243.html",
+   "title": "HURIWA lists Uba Sani’s feats, says performance should determine voting in 2027",
+   "section": "Business",
+   "first_reported": "2026-12-09T15:05:10Z",
+   "last_reported": "2026-12-10T00:49:40Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 2.2,
+   "risk_band": "moderate",
+   "confidence_pct": 53,
+   "status": "emerging"
+  },
+  {
    "id": 476562,
    "url": "https://athenaglauxintelligence.news/event/476562.html",
    "title": "Eloi Rondel may have had seizure before drowning near Kaikōura, coroner says",
@@ -510,20 +552,6 @@
    "risk_band": "low",
    "confidence_pct": 71,
    "status": "emerging"
-  },
-  {
-   "id": 476076,
-   "url": "https://athenaglauxintelligence.news/event/476076.html",
-   "title": "House passes stopgap funding in hopes of avoiding another government shutdown",
-   "section": "Trade & Industry",
-   "first_reported": "2026-12-09T14:10:00Z",
-   "last_reported": "2026-12-09T22:52:07Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 4.0,
-   "risk_band": "moderate",
-   "confidence_pct": 75,
-   "status": "spreading"
   },
   {
    "id": 475599,
@@ -727,13 +755,13 @@
    "title": "Tata Sons to tell RBI of 6-month listing timeline after shareholder approval: Report",
    "section": "Economy & Markets",
    "first_reported": "2026-12-09T12:32:43Z",
-   "last_reported": "2026-12-09T15:52:44Z",
-   "outlets": 5,
+   "last_reported": "2026-12-10T00:50:10Z",
+   "outlets": 6,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "peaking"
+   "confidence_pct": 67,
+   "status": "fading"
   },
   {
    "id": 473945,
@@ -1256,16 +1284,16 @@
   {
    "id": 471699,
    "url": "https://athenaglauxintelligence.news/event/471699.html",
-   "title": "Anand unveils new global foreign policy",
+   "title": "Canada unveils new foreign policy to cut US reliance, building on Carney's Davos speech",
    "section": "Geopolitics",
    "first_reported": "2026-12-09T09:00:14Z",
-   "last_reported": "2026-12-09T19:04:07Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 74,
-   "status": "peaking"
+   "last_reported": "2026-12-10T00:52:03Z",
+   "outlets": 8,
+   "countries": 5,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 79,
+   "status": "fading"
   },
   {
    "id": 470166,
@@ -1595,13 +1623,13 @@
    "title": "(2nd LD) Seoul shares dip over 1 pct ahead of Fed decision, Nvidia earnings",
    "section": "Economy & Markets",
    "first_reported": "2026-12-09T06:33:34Z",
-   "last_reported": "2026-12-10T00:17:03Z",
+   "last_reported": "2026-12-10T00:49:33Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.0,
+   "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 53,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 468668,
@@ -2127,13 +2155,13 @@
    "title": "Ringgit ends higher ahead of FOMC decision",
    "section": "Economy & Markets",
    "first_reported": "2026-12-09T02:34:56Z",
-   "last_reported": "2026-12-10T00:30:20Z",
+   "last_reported": "2026-12-10T00:41:08Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 0.8,
+   "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 63,
-   "status": "fading"
+   "confidence_pct": 64,
+   "status": "peaking"
   },
   {
    "id": 464836,
@@ -2197,13 +2225,13 @@
    "title": "Chinese police dismantle criminal network involved in illegal overseas sales of sensitive chemicals",
    "section": "Business",
    "first_reported": "2026-12-09T01:39:21Z",
-   "last_reported": "2026-12-09T08:41:25Z",
+   "last_reported": "2026-12-10T00:40:38Z",
    "outlets": 3,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 50,
-   "status": "peaking"
+   "confidence_pct": 49,
+   "status": "fading"
   },
   {
    "id": 464475,
@@ -2338,11 +2366,11 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-09T00:00:08Z",
    "last_reported": "2026-12-09T23:15:10Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 1.9,
-   "risk_band": "low",
-   "confidence_pct": 77,
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 2.2,
+   "risk_band": "moderate",
+   "confidence_pct": 81,
    "status": "peaking"
   },
   {
@@ -3051,13 +3079,13 @@
    "title": "Fed raises interest rates to 4.00-4.25% despite Trump's objections",
    "section": "Economy & Markets",
    "first_reported": "2026-12-08T17:39:30Z",
-   "last_reported": "2026-12-09T21:56:00Z",
-   "outlets": 19,
-   "countries": 11,
-   "risk_score": 2.1,
+   "last_reported": "2026-12-10T01:04:51Z",
+   "outlets": 22,
+   "countries": 13,
+   "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 459046,
@@ -3065,13 +3093,13 @@
    "title": "Amid Digital Wariness, Kodak Bets on Bringing Back Microfilm",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-08T17:27:34Z",
-   "last_reported": "2026-12-09T19:04:45Z",
-   "outlets": 7,
+   "last_reported": "2026-12-10T01:05:49Z",
+   "outlets": 8,
    "countries": 2,
-   "risk_score": 5.8,
+   "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 73,
-   "status": "spreading"
+   "confidence_pct": 75,
+   "status": "fading"
   },
   {
    "id": 458724,
@@ -3408,6 +3436,20 @@
    "risk_band": "low",
    "confidence_pct": 58,
    "status": "fading"
+  },
+  {
+   "id": 457233,
+   "url": "https://athenaglauxintelligence.news/event/457233.html",
+   "title": "111,000 ECRL tickets already sold ahead of Saturday’s start of commercial operations – MRL Chairman",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-08T15:22:35Z",
+   "last_reported": "2026-12-10T00:56:00Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
+   "status": "spreading"
   },
   {
    "id": 457237,
@@ -3933,12 +3975,12 @@
    "title": "Turkey nears deal to sell Russian S-400s as it eyes US F-35 jets",
    "section": "Geopolitics",
    "first_reported": "2026-12-08T13:00:23Z",
-   "last_reported": "2026-12-09T20:40:40Z",
-   "outlets": 3,
-   "countries": 2,
+   "last_reported": "2026-12-10T00:45:41Z",
+   "outlets": 4,
+   "countries": 3,
    "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 67,
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -7419,12 +7461,12 @@
    "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
    "section": "Economy & Markets",
    "first_reported": "2026-12-07T17:00:03Z",
-   "last_reported": "2026-12-09T08:56:08Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 2.6,
+   "last_reported": "2026-12-10T00:47:01Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 2.5,
    "risk_band": "moderate",
-   "confidence_pct": 73,
+   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -8994,6 +9036,20 @@
    "risk_band": "low",
    "confidence_pct": 86,
    "status": "fading"
+  },
+  {
+   "id": 481518,
+   "url": "https://athenaglauxintelligence.news/event/481518.html",
+   "title": "Broadcom quarterly revenue surges 97 pct on strong AI chip demand",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-07T10:58:01Z",
+   "last_reported": "2026-12-10T00:38:10Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 76,
+   "status": "peaking"
   },
   {
    "id": 434633,
@@ -12983,7 +13039,7 @@
    "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 414692,
@@ -22419,76 +22475,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 56,
-   "status": "fading"
-  },
-  {
-   "id": 374092,
-   "url": "https://athenaglauxintelligence.news/event/374092.html",
-   "title": "Trump asks allies about possible replacements for Hegseth: Report",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-03T01:05:14Z",
-   "last_reported": "2026-12-03T14:53:45Z",
-   "outlets": 9,
-   "countries": 6,
-   "risk_score": 3.3,
-   "risk_band": "moderate",
-   "confidence_pct": 90,
-   "status": "dormant"
-  },
-  {
-   "id": 376801,
-   "url": "https://athenaglauxintelligence.news/event/376801.html",
-   "title": "Everllence to supply advanced propulsion systems for two TT-Line ferries",
-   "section": "Trade & Industry",
-   "first_reported": "2026-12-03T01:00:50Z",
-   "last_reported": "2026-12-04T09:00:26Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 67,
-   "status": "fading"
-  },
-  {
-   "id": 372661,
-   "url": "https://athenaglauxintelligence.news/event/372661.html",
-   "title": "Over 196,000 households have electricity bill arrears of three months or more",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-03T00:59:29Z",
-   "last_reported": "2026-12-04T11:21:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 58,
-   "status": "fading"
-  },
-  {
-   "id": 377397,
-   "url": "https://athenaglauxintelligence.news/event/377397.html",
-   "title": "Small plane crashes into home in Texas and bursts into flames, killing two on board",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-03T00:52:21Z",
-   "last_reported": "2026-12-04T00:11:07Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 77,
-   "status": "fading"
-  },
-  {
-   "id": 373747,
-   "url": "https://athenaglauxintelligence.news/event/373747.html",
-   "title": "Syria says it will not repay Assad-era debts to Iran and Russia",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-03T00:42:00Z",
-   "last_reported": "2026-12-04T10:37:49Z",
-   "outlets": 8,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 86,
    "status": "fading"
   }
  ]
