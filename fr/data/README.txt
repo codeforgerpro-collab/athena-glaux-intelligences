@@ -5,4 +5,4 @@ Fields: id, url, title, section, first_reported, last_reported (UTC), outlets, c
 confidence_pct, status.
 history/: the daily risk history per country and section, every day since 3 Dec 2026 (see history/index.json).
 Risk scores describe the reporting, not a probability. Use: see https://athenaglauxintelligence.news/fr/terms.html. Please cite
-ATHENA Glaux Intelligence and link to the story page. Generated 2026-12-10T13:50:06Z.
+ATHENA Glaux Intelligence and link to the story page. Generated 2026-12-10T14:56:13Z.
