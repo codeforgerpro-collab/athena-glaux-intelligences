@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-09T23:44:26Z",
+ "generated": "2026-12-10T00:07:51Z",
  "window_days": 7,
  "language": "en",
- "count": 1601,
+ "count": 1599,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 482773,
+   "url": "https://athenaglauxintelligence.news/event/482773.html",
+   "title": "US House passes stock buying ban for lawmakers, top officials",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-09T23:18:22Z",
+   "last_reported": "2026-12-09T23:58:51Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 66,
+   "status": "spreading"
+  },
   {
    "id": 482286,
    "url": "https://athenaglauxintelligence.news/event/482286.html",
@@ -22,17 +36,45 @@
    "status": "spreading"
   },
   {
+   "id": 482016,
+   "url": "https://athenaglauxintelligence.news/event/482016.html",
+   "title": "Ellie Goulding Ends Lawsuit Against Former Managers Over Live Nation Ties",
+   "section": "Business",
+   "first_reported": "2026-12-09T22:13:12Z",
+   "last_reported": "2026-12-09T23:51:02Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 4.0,
+   "risk_band": "elevated",
+   "confidence_pct": 55,
+   "status": "spreading"
+  },
+  {
+   "id": 481902,
+   "url": "https://athenaglauxintelligence.news/event/481902.html",
+   "title": "Marco Rubio indicates he sees no quick and imminent end to Russia's war in Ukraine",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-09T22:00:05Z",
+   "last_reported": "2026-12-09T22:59:13Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 6.7,
+   "risk_band": "high",
+   "confidence_pct": 69,
+   "status": "spreading"
+  },
+  {
    "id": 482015,
    "url": "https://athenaglauxintelligence.news/event/482015.html",
    "title": "\"Stupidity\": Trump Says US Fed Trying To \"Kll\" Economy With Rate Hike",
    "section": "Economy & Markets",
    "first_reported": "2026-12-09T21:48:14Z",
    "last_reported": "2026-12-09T22:25:11Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 5.2,
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.4,
    "risk_band": "elevated",
-   "confidence_pct": 71,
+   "confidence_pct": 78,
    "status": "spreading"
   },
   {
@@ -116,7 +158,7 @@
    "countries": 13,
    "risk_score": 7.7,
    "risk_band": "high",
-   "confidence_pct": 92,
+   "confidence_pct": 91,
    "status": "peaking"
   },
   {
@@ -209,13 +251,13 @@
    "title": "Israeli leaders will face trial for Gaza one day: Nobel winner",
    "section": "Geopolitics",
    "first_reported": "2026-12-09T16:53:41Z",
-   "last_reported": "2026-12-09T21:22:52Z",
-   "outlets": 4,
+   "last_reported": "2026-12-09T23:46:46Z",
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 1.1,
+   "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 72,
-   "status": "fading"
+   "confidence_pct": 75,
+   "status": "peaking"
   },
   {
    "id": 477976,
@@ -391,27 +433,13 @@
    "title": "FG to TETFund: Stop Celebrating Buildings, Show Us Employable Graduates",
    "section": "Business",
    "first_reported": "2026-12-09T14:31:17Z",
-   "last_reported": "2026-12-09T18:23:38Z",
+   "last_reported": "2026-12-10T00:40:49Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 1.5,
+   "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 62,
-   "status": "spreading"
-  },
-  {
-   "id": 475905,
-   "url": "https://athenaglauxintelligence.news/event/475905.html",
-   "title": "Aoun warns Hezbollah protests 'threaten civil peace'",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-09T14:29:28Z",
-   "last_reported": "2026-12-09T16:35:25Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 4.4,
-   "risk_band": "elevated",
-   "confidence_pct": 66,
-   "status": "spreading"
+   "confidence_pct": 63,
+   "status": "emerging"
   },
   {
    "id": 475887,
@@ -475,13 +503,13 @@
    "title": "Ethanol in petrol: Tests show fuel within permissible limits in Keralam",
    "section": "Energy & Environment",
    "first_reported": "2026-12-09T14:05:28Z",
-   "last_reported": "2026-12-09T16:50:36Z",
-   "outlets": 3,
+   "last_reported": "2026-12-09T23:50:13Z",
+   "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 56,
-   "status": "spreading"
+   "confidence_pct": 62,
+   "status": "emerging"
   },
   {
    "id": 475396,
@@ -1982,20 +2010,6 @@
    "status": "emerging"
   },
   {
-   "id": 465020,
-   "url": "https://athenaglauxintelligence.news/event/465020.html",
-   "title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-09T02:49:33Z",
-   "last_reported": "2026-12-09T16:31:12Z",
-   "outlets": 6,
-   "countries": 6,
-   "risk_score": 2.2,
-   "risk_band": "moderate",
-   "confidence_pct": 81,
-   "status": "fading"
-  },
-  {
    "id": 464981,
    "url": "https://athenaglauxintelligence.news/event/464981.html",
    "title": "Indian Rupee extends winning streak amid lower oil prices, Fed policy awaited",
@@ -3037,13 +3051,13 @@
    "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
    "section": "Economy & Markets",
    "first_reported": "2026-12-08T16:35:00Z",
-   "last_reported": "2026-12-09T21:02:37Z",
-   "outlets": 8,
-   "countries": 5,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 85,
-   "status": "spreading"
+   "last_reported": "2026-12-09T23:54:51Z",
+   "outlets": 12,
+   "countries": 7,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 90,
+   "status": "peaking"
   },
   {
    "id": 458211,
@@ -3830,6 +3844,20 @@
    "status": "fading"
   },
   {
+   "id": 454944,
+   "url": "https://athenaglauxintelligence.news/event/454944.html",
+   "title": "‘Crimson Thread’: How an Israeli barrier in the West Bank is disrupting Palestinian life",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-08T12:55:10Z",
+   "last_reported": "2026-12-09T23:52:53Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 3.7,
+   "risk_band": "moderate",
+   "confidence_pct": 69,
+   "status": "fading"
+  },
+  {
    "id": 459628,
    "url": "https://athenaglauxintelligence.news/event/459628.html",
    "title": "Akhilesh Yadav's 'Low On Order' Jab At BJP After Ayodhya Convoy Attack",
@@ -3930,15 +3958,15 @@
   {
    "id": 454566,
    "url": "https://athenaglauxintelligence.news/event/454566.html",
-   "title": "Lavrio Mining and Metallurgy Museum opens its doors to the public",
+   "title": "New Museum Celebrates Centuries of Mining History in Lavrio",
    "section": "Energy & Environment",
    "first_reported": "2026-12-08T12:31:57Z",
    "last_reported": "2026-12-09T23:39:36Z",
-   "outlets": 3,
+   "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 54,
+   "confidence_pct": 59,
    "status": "fading"
   },
   {
@@ -4266,7 +4294,7 @@
   {
    "id": 453942,
    "url": "https://athenaglauxintelligence.news/event/453942.html",
-   "title": "US Fed raises interest rates by 25 basis points and indicates two more next year",
+   "title": "US Fed raises interest rates by 25 basis points and signals two more next year",
    "section": "Economy & Markets",
    "first_reported": "2026-12-08T11:26:43Z",
    "last_reported": "2026-12-09T20:55:07Z",
@@ -9054,10 +9082,10 @@
   {
    "id": 468430,
    "url": "https://athenaglauxintelligence.news/event/468430.html",
-   "title": "Over 23,000 affected by Cyclone Kaani in Sri Lanka",
+   "title": "Severe Cyclonic Storm “Kaani” heads towards Maldives after moving away from Sri Lanka",
    "section": "Energy & Environment",
    "first_reported": "2026-12-07T10:01:56Z",
-   "last_reported": "2026-12-09T20:48:10Z",
+   "last_reported": "2026-12-09T23:41:23Z",
    "outlets": 19,
    "countries": 12,
    "risk_score": 5.6,
@@ -22363,62 +22391,6 @@
    "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 77,
-   "status": "fading"
-  },
-  {
-   "id": 376839,
-   "url": "https://athenaglauxintelligence.news/event/376839.html",
-   "title": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-03T00:01:44Z",
-   "last_reported": "2026-12-04T20:00:36Z",
-   "outlets": 23,
-   "countries": 14,
-   "risk_score": 5.9,
-   "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
-   "id": 375686,
-   "url": "https://athenaglauxintelligence.news/event/375686.html",
-   "title": "UK’s first robotic mastectomy offers hope for normal appearance after surgery",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-03T00:01:00Z",
-   "last_reported": "2026-12-06T15:05:54Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.9,
-   "risk_band": "low",
-   "confidence_pct": 60,
-   "status": "fading"
-  },
-  {
-   "id": 376968,
-   "url": "https://athenaglauxintelligence.news/event/376968.html",
-   "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-03T00:00:00Z",
-   "last_reported": "2026-12-05T15:00:00Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 67,
-   "status": "fading"
-  },
-  {
-   "id": 374157,
-   "url": "https://athenaglauxintelligence.news/event/374157.html",
-   "title": "Houthi drone attack on tent kills 4 children in Yemen",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-02T23:57:40Z",
-   "last_reported": "2026-12-03T14:59:23Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 4.5,
-   "risk_band": "elevated",
-   "confidence_pct": 71,
    "status": "fading"
   }
  ]
