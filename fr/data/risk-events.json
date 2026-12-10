@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-10T21:37:15Z",
+ "generated": "2026-12-10T21:59:19Z",
  "window_days": 7,
  "language": "fr",
- "count": 1700,
+ "count": 1698,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -55,12 +55,12 @@
    "title": "Romanian Port Purchases Four Triton Drones for Black Sea Grain Surveillance",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-10T18:01:02Z",
-   "last_reported": "2026-12-10T19:03:53Z",
-   "outlets": 3,
+   "last_reported": "2026-12-10T22:36:37Z",
+   "outlets": 4,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 54,
+   "confidence_pct": 61,
    "status": "spreading"
   },
   {
@@ -181,12 +181,12 @@
    "title": "Gaza storm kills 11-day-old baby, four others",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T15:38:08Z",
-   "last_reported": "2026-12-10T19:14:25Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 5.6,
+   "last_reported": "2026-12-10T21:50:23Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 66,
+   "confidence_pct": 73,
    "status": "peaking"
   },
   {
@@ -195,9 +195,9 @@
    "title": "Canada will create foreign spy service to gather intelligence on trade and diplomacy",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T15:25:18Z",
-   "last_reported": "2026-12-10T21:29:25Z",
-   "outlets": 18,
-   "countries": 12,
+   "last_reported": "2026-12-10T21:51:35Z",
+   "outlets": 19,
+   "countries": 13,
    "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 89,
@@ -685,12 +685,12 @@
    "title": "Gadi Eisenkot: Unassuming Israeli ex-general who unseated Netanyahu",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T10:42:13Z",
-   "last_reported": "2026-12-10T21:36:16Z",
+   "last_reported": "2026-12-10T21:40:34Z",
    "outlets": 17,
    "countries": 13,
    "risk_score": 2.2,
    "risk_band": "moderate",
-   "confidence_pct": 90,
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -699,12 +699,12 @@
    "title": "UK bans visas for Eritreans over migrant return refusal",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-10T10:37:12Z",
-   "last_reported": "2026-12-10T19:18:26Z",
-   "outlets": 19,
-   "countries": 13,
-   "risk_score": 3.0,
+   "last_reported": "2026-12-10T21:48:45Z",
+   "outlets": 20,
+   "countries": 14,
+   "risk_score": 3.1,
    "risk_band": "moderate",
-   "confidence_pct": 91,
+   "confidence_pct": 92,
    "status": "peaking"
   },
   {
@@ -822,12 +822,12 @@
   {
    "id": 490109,
    "url": "https://athenaglauxintelligence.news/fr/event/490109.html",
-   "title": "ShinyHunters' FBI hack hit more than 100,000 people, including judges, White House staff, lawmaker says",
+   "title": "Over 100,000 hit in ShinyHunters' FBI hack, including judges, White House staff: Lawmaker",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-10T09:48:55Z",
-   "last_reported": "2026-12-10T21:09:39Z",
-   "outlets": 12,
-   "countries": 7,
+   "last_reported": "2026-12-10T21:50:51Z",
+   "outlets": 13,
+   "countries": 8,
    "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 89,
@@ -3550,6 +3550,20 @@
    "status": "fading"
   },
   {
+   "id": 475182,
+   "url": "https://athenaglauxintelligence.news/fr/event/475182.html",
+   "title": "Mexico’s inflation rate rises, led by a sharp increase in the cost of tomatoes (red and green)",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-09T13:01:43Z",
+   "last_reported": "2026-12-10T20:30:23Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 66,
+   "status": "peaking"
+  },
+  {
    "id": 474538,
    "url": "https://athenaglauxintelligence.news/fr/event/474538.html",
    "title": "New Setback For Google As Belgium Data Centre Permit Rejected",
@@ -3762,16 +3776,16 @@
   {
    "id": 473541,
    "url": "https://athenaglauxintelligence.news/fr/event/473541.html",
-   "title": "Countdown to the Dec. 10 Trilateral Meeting on the Cyprus Issue in New York",
+   "title": "Christodoulides arrives at UN headquarters for final Guterres meeting",
    "section": "Géopolitique",
    "first_reported": "2026-12-09T12:04:38Z",
-   "last_reported": "2026-12-10T16:39:52Z",
+   "last_reported": "2026-12-10T21:37:35Z",
    "outlets": 5,
    "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
-   "status": "peaking"
+   "confidence_pct": 80,
+   "status": "fading"
   },
   {
    "id": 473380,
@@ -11115,13 +11129,13 @@
    "title": "Australia sends notice to TikTok over failure to comply with under-16 social media ban, issues penalty",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-07T19:14:03Z",
-   "last_reported": "2026-12-10T20:55:19Z",
+   "last_reported": "2026-12-10T21:40:16Z",
    "outlets": 173,
    "countries": 57,
    "risk_score": 7.5,
    "risk_band": "high",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 441595,
@@ -20425,12 +20439,12 @@
    "title": "EU Commission President von der Leyen says she will not seek third term",
    "section": "Géopolitique",
    "first_reported": "2026-12-04T18:45:11Z",
-   "last_reported": "2026-12-10T20:26:50Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 2.0,
+   "last_reported": "2026-12-10T21:43:04Z",
+   "outlets": 9,
+   "countries": 7,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 83,
+   "confidence_pct": 84,
    "status": "spreading"
   },
   {
@@ -23764,48 +23778,6 @@
    "risk_band": "low",
    "confidence_pct": 91,
    "status": "peaking"
-  },
-  {
-   "id": 381371,
-   "url": "https://athenaglauxintelligence.news/fr/event/381371.html",
-   "title": "Former NASA Employee Stole Moon Rover Wheel to Sell on Facebook",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-03T21:55:57Z",
-   "last_reported": "2026-12-08T07:36:51Z",
-   "outlets": 20,
-   "countries": 9,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 92,
-   "status": "fading"
-  },
-  {
-   "id": 382524,
-   "url": "https://athenaglauxintelligence.news/fr/event/382524.html",
-   "title": "Moscow demands journalist’s release from ICE custody. DHS says he shouldn’t have been admitted to U.S.",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-03T21:52:01Z",
-   "last_reported": "2026-12-05T08:54:09Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 76,
-   "status": "fading"
-  },
-  {
-   "id": 380752,
-   "url": "https://athenaglauxintelligence.news/fr/event/380752.html",
-   "title": "Meta’s Muse Charm is so popular, it’s reportedly reviving the company’s smartphone and smartwatch plans",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-03T21:49:36Z",
-   "last_reported": "2026-12-04T22:51:33Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 63,
-   "status": "fading"
   }
  ]
 }
