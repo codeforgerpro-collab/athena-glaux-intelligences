@@ -1088,3 +1088,55 @@ new MutationObserver(check).observe(panel, { childList: true, attributes: true, 
 check();
 });
 })();
+(function () {
+"use strict";
+var S = document.querySelector && document.querySelector(".fdh");
+if (!S) return;
+var T = {};
+try { T = JSON.parse(S.getAttribute("data-t") || "{}"); } catch (e) { T = {}; }
+var LG = (document.documentElement.getAttribute("lang") || "en").slice(0, 2);
+function dec(v, d) { var s = Number(v).toFixed(d); return (LG === "el" || LG === "fr") ? s.replace(".", ",") : s; }
+function fm(s, o) { return String(s || "").replace(/\{(\w+)\}/g, function (m, k) { return o[k] == null ? m : o[k]; }); }
+try {
+var box = S.querySelector(".fdh-try");
+if (box) {
+box.hidden = false;
+var p = box.querySelector(".fdh-p"), pv = box.querySelector(".fdh-pv"), out = box.querySelector(".fdh-out"),
+bs = box.querySelectorAll(".fdh-b"), d1 = Number(box.getAttribute("data-d1")), y = 1;
+var run = function () {
+var q = Number(p.value) / 100, b = (q - y) * (q - y);
+pv.textContent = p.value + "%";
+while (out.firstChild) out.removeChild(out.firstChild);            // DOM nodes only - no HTML strings (CSP rule of INT-1)
+var bb = document.createElement("b");
+bb.textContent = fm(T.try_r, { b: dec(b, 3) });
+out.appendChild(bb);
+out.appendChild(document.createElement("br"));
+out.appendChild(document.createTextNode(T.try_c + " · " + fm(T.try_d, { d: dec(d1, 3) })));
+out.appendChild(document.createElement("br"));
+out.appendChild(document.createTextNode((b < 0.25 ? T.try_better : (b > 0.25 ? T.try_worse : "")) + (b < d1 ? " " + T.try_beat : "")));
+};
+p.addEventListener("input", run);
+for (var i = 0; i < bs.length; i++) bs[i].addEventListener("click", function () {
+y = Number(this.getAttribute("data-y"));
+for (var j = 0; j < bs.length; j++) bs[j].setAttribute("aria-pressed", bs[j] === this ? "true" : "false");
+run();
+});
+run();
+}
+} catch (e) { if (window.console) console.warn("FDH try", e); }
+try {
+var n = Number(S.getAttribute("data-n")), r = Number(S.getAttribute("data-r")), nd = S.getAttribute("data-nextd"),
+today = S.getAttribute("data-today"), el = S.querySelector(".fdh-since"), K = "athena.fdh.v1", prev = null;
+try { prev = JSON.parse(window.localStorage.getItem(K) || "null"); } catch (e) { prev = null; }
+if (el) {
+if (prev && typeof prev.n === "number") {
+if (n > prev.n) el.textContent = fm(T.back_l, { d: prev.d, k: n - prev.n, r: Math.max(0, r - prev.r) });
+else el.textContent = nd ? fm(T.back_same, { d: nd }) : "";
+} else if (nd) {
+el.textContent = fm(T.back_f, { d: nd });
+}
+el.hidden = !el.textContent;
+}
+try { window.localStorage.setItem(K, JSON.stringify({ n: n, r: r, d: today })); } catch (e) { /* private mode */ }
+} catch (e) { if (window.console) console.warn("FDH since", e); }
+})();
