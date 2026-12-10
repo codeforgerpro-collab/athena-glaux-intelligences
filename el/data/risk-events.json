@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-10T20:35:04Z",
+ "generated": "2026-12-10T21:06:30Z",
  "window_days": 7,
  "language": "el",
  "count": 1694,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 498116,
+   "url": "https://athenaglauxintelligence.news/el/event/498116.html",
+   "title": "Somalia Disputes Baidoa Market Death Toll",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-10T18:53:26Z",
+   "last_reported": "2026-12-10T20:57:31Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 4.2,
+   "risk_band": "elevated",
+   "confidence_pct": 62,
+   "status": "spreading"
+  },
   {
    "id": 496820,
    "url": "https://athenaglauxintelligence.news/el/event/496820.html",
@@ -36,17 +50,31 @@
    "status": "spreading"
   },
   {
+   "id": 496549,
+   "url": "https://athenaglauxintelligence.news/el/event/496549.html",
+   "title": "Foreign adversary hacked two US Cyber Command networks, NBC reports",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-10T17:11:26Z",
+   "last_reported": "2026-12-10T20:58:32Z",
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 84,
+   "status": "peaking"
+  },
+  {
    "id": 496499,
    "url": "https://athenaglauxintelligence.news/el/event/496499.html",
    "title": "'Tragic accident' after boy, 2, fell to his death in Cyprus on family holiday",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-10T17:08:49Z",
-   "last_reported": "2026-12-10T18:19:10Z",
-   "outlets": 4,
+   "last_reported": "2026-12-10T20:36:26Z",
+   "outlets": 5,
    "countries": 2,
-   "risk_score": 5.2,
+   "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 70,
+   "confidence_pct": 74,
    "status": "spreading"
   },
   {
@@ -83,13 +111,13 @@
    "title": "‘A Knight of the Seven Kingdoms’ Season 2 Trailer and Premiere Date Revealed",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-10T16:12:45Z",
-   "last_reported": "2026-12-10T18:41:42Z",
-   "outlets": 5,
+   "last_reported": "2026-12-10T20:55:46Z",
+   "outlets": 7,
    "countries": 2,
-   "risk_score": 2.1,
+   "risk_score": 2.0,
    "risk_band": "moderate",
-   "confidence_pct": 65,
-   "status": "spreading"
+   "confidence_pct": 71,
+   "status": "peaking"
   },
   {
    "id": 495414,
@@ -181,13 +209,13 @@
    "title": "EU to sanction Iran over supermarket fridge hack",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-10T14:17:14Z",
-   "last_reported": "2026-12-10T16:30:25Z",
-   "outlets": 4,
-   "countries": 4,
+   "last_reported": "2026-12-10T20:42:25Z",
+   "outlets": 5,
+   "countries": 5,
    "risk_score": 3.7,
    "risk_band": "moderate",
-   "confidence_pct": 77,
-   "status": "spreading"
+   "confidence_pct": 81,
+   "status": "emerging"
   },
   {
    "id": 494279,
@@ -279,13 +307,13 @@
    "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-10T12:35:04Z",
-   "last_reported": "2026-12-10T17:41:26Z",
-   "outlets": 6,
+   "last_reported": "2026-12-10T20:43:46Z",
+   "outlets": 7,
    "countries": 6,
-   "risk_score": 2.0,
+   "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 78,
-   "status": "peaking"
+   "confidence_pct": 81,
+   "status": "emerging"
   },
   {
    "id": 493565,
@@ -346,16 +374,16 @@
   {
    "id": 492609,
    "url": "https://athenaglauxintelligence.news/el/event/492609.html",
-   "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
+   "title": "Trump criticizes Fed's interest rate policy, blames it for stock market decline",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-10T12:19:49Z",
-   "last_reported": "2026-12-10T20:02:36Z",
-   "outlets": 4,
+   "last_reported": "2026-12-10T20:48:24Z",
+   "outlets": 5,
    "countries": 4,
    "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 77,
-   "status": "emerging"
+   "confidence_pct": 81,
+   "status": "peaking"
   },
   {
    "id": 492644,
@@ -391,13 +419,13 @@
    "title": "Putin says Moscow is ready to host Zelenskyy, guarantee his safety",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-10T12:09:00Z",
-   "last_reported": "2026-12-10T19:17:00Z",
-   "outlets": 5,
-   "countries": 4,
+   "last_reported": "2026-12-10T21:02:50Z",
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 2.3,
    "risk_band": "moderate",
-   "confidence_pct": 78,
-   "status": "emerging"
+   "confidence_pct": 82,
+   "status": "peaking"
   },
   {
    "id": 493123,
@@ -405,13 +433,13 @@
    "title": "Tinubu deploys Homeland Security Adviser to Plateau over killings",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-10T12:04:06Z",
-   "last_reported": "2026-12-10T19:47:21Z",
-   "outlets": 4,
+   "last_reported": "2026-12-10T21:49:20Z",
+   "outlets": 5,
    "countries": 1,
-   "risk_score": 5.1,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 60,
-   "status": "fading"
+   "confidence_pct": 62,
+   "status": "spreading"
   },
   {
    "id": 492213,
@@ -517,13 +545,13 @@
    "title": "UAE telecom authority rebrands, extends mandate to licensing data centres",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-10T11:15:11Z",
-   "last_reported": "2026-12-10T12:32:41Z",
-   "outlets": 3,
+   "last_reported": "2026-12-10T20:35:51Z",
+   "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 53,
-   "status": "spreading"
+   "confidence_pct": 59,
+   "status": "emerging"
   },
   {
    "id": 491362,
@@ -580,6 +608,20 @@
    "risk_band": "moderate",
    "confidence_pct": 84,
    "status": "emerging"
+  },
+  {
+   "id": 490996,
+   "url": "https://athenaglauxintelligence.news/el/event/490996.html",
+   "title": "Gadi Eisenkot: Unassuming Israeli ex-general who unseated Netanyahu",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-10T10:42:13Z",
+   "last_reported": "2026-12-10T21:36:16Z",
+   "outlets": 13,
+   "countries": 12,
+   "risk_score": 2.2,
+   "risk_band": "moderate",
+   "confidence_pct": 90,
+   "status": "spreading"
   },
   {
    "id": 491003,
@@ -1364,6 +1406,20 @@
    "risk_band": "none detected",
    "confidence_pct": 61,
    "status": "spreading"
+  },
+  {
+   "id": 486123,
+   "url": "https://athenaglauxintelligence.news/el/event/486123.html",
+   "title": "Head of National Bank of Ukraine resigns — paper",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-10T04:49:00Z",
+   "last_reported": "2026-12-10T20:39:25Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
+   "status": "peaking"
   },
   {
    "id": 486166,
@@ -2155,12 +2211,12 @@
    "title": "Colombian President reports assassination attempt involving drone",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-09T21:39:19Z",
-   "last_reported": "2026-12-10T15:13:10Z",
-   "outlets": 7,
+   "last_reported": "2026-12-10T20:10:37Z",
+   "outlets": 8,
    "countries": 6,
    "risk_score": 6.0,
-   "risk_band": "elevated",
-   "confidence_pct": 85,
+   "risk_band": "high",
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -2500,20 +2556,6 @@
    "status": "peaking"
   },
   {
-   "id": 479389,
-   "url": "https://athenaglauxintelligence.news/el/event/479389.html",
-   "title": "Israeli parliament begins vote on Eisenkot government, Netanyahu's fate",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-09T18:29:05Z",
-   "last_reported": "2026-12-10T20:27:46Z",
-   "outlets": 58,
-   "countries": 29,
-   "risk_score": 3.6,
-   "risk_band": "moderate",
-   "confidence_pct": 91,
-   "status": "peaking"
-  },
-  {
    "id": 479375,
    "url": "https://athenaglauxintelligence.news/el/event/479375.html",
    "title": "Manso Akataniase Chief admits involvement in galamsey, calls for sustainable alternatives",
@@ -2771,13 +2813,13 @@
    "title": "National Cyber Security Centre warns of ‘critical’ Microsoft vulnerability",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-09T17:01:15Z",
-   "last_reported": "2026-12-10T02:51:19Z",
-   "outlets": 10,
+   "last_reported": "2026-12-10T20:32:03Z",
+   "outlets": 11,
    "countries": 6,
-   "risk_score": 5.3,
+   "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 89,
-   "status": "peaking"
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 478330,
@@ -3219,13 +3261,13 @@
    "title": "Israel’s new leader Gadi Eisenkot has an early win: Stop settler violence in the West Bank. Here’s how.",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-09T14:00:00Z",
-   "last_reported": "2026-12-10T20:24:52Z",
-   "outlets": 3,
+   "last_reported": "2026-12-10T20:36:46Z",
+   "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "fading"
+   "confidence_pct": 70,
+   "status": "peaking"
   },
   {
    "id": 475841,
@@ -3975,8 +4017,8 @@
    "title": "Zelenskyy says Russia plans 40,000-strong army in Kaliningrad",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-09T10:50:46Z",
-   "last_reported": "2026-12-10T20:10:59Z",
-   "outlets": 22,
+   "last_reported": "2026-12-10T20:37:32Z",
+   "outlets": 23,
    "countries": 10,
    "risk_score": 5.7,
    "risk_band": "elevated",
@@ -4197,14 +4239,14 @@
    "id": 471694,
    "url": "https://athenaglauxintelligence.news/el/event/471694.html",
    "title": "Russian ballistic missiles attack Kyiv, hit infrastructure target, mayor says",
-   "section": "Γεωπολιτική",
+   "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-09T09:41:00Z",
-   "last_reported": "2026-12-10T19:48:32Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 6.0,
-   "risk_band": "elevated",
-   "confidence_pct": 77,
+   "last_reported": "2026-12-10T20:33:14Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 80,
    "status": "spreading"
   },
   {
@@ -4864,6 +4906,20 @@
    "risk_band": "low",
    "confidence_pct": 81,
    "status": "peaking"
+  },
+  {
+   "id": 497898,
+   "url": "https://athenaglauxintelligence.news/el/event/497898.html",
+   "title": "(URGENT) S. Korea, U.S. agree to swiftly resume talks on nuclear-powered submarines, nuclear fuel enrichment: Seoul official",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-09T06:29:00Z",
+   "last_reported": "2026-12-10T20:37:03Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 61,
+   "status": "spreading"
   },
   {
    "id": 467601,
@@ -8984,15 +9040,15 @@
   {
    "id": 451126,
    "url": "https://athenaglauxintelligence.news/el/event/451126.html",
-   "title": "Nestle confirms cyberattack after reported $80M ransom demand",
+   "title": "Nestle confirms cyberattack after hackers demand $80m",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-08T08:29:43Z",
-   "last_reported": "2026-12-10T19:00:27Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 5.6,
+   "last_reported": "2026-12-10T20:40:56Z",
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 85,
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -10922,7 +10978,7 @@
    "last_reported": "2026-12-10T20:00:00Z",
    "outlets": 171,
    "countries": 57,
-   "risk_score": 7.5,
+   "risk_score": 7.4,
    "risk_band": "high",
    "confidence_pct": 87,
    "status": "spreading"
@@ -12330,16 +12386,16 @@
   {
    "id": 437357,
    "url": "https://athenaglauxintelligence.news/el/event/437357.html",
-   "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+   "title": "Gadi Eisenkot is Israel’s new PM as Netanyahu era ends",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T13:10:26Z",
-   "last_reported": "2026-12-08T19:59:22Z",
-   "outlets": 21,
-   "countries": 10,
-   "risk_score": 4.0,
-   "risk_band": "moderate",
-   "confidence_pct": 92,
-   "status": "fading"
+   "last_reported": "2026-12-10T20:31:17Z",
+   "outlets": 68,
+   "countries": 31,
+   "risk_score": 4.7,
+   "risk_band": "elevated",
+   "confidence_pct": 91,
+   "status": "peaking"
   },
   {
    "id": 436549,
@@ -13058,16 +13114,16 @@
   {
    "id": 434463,
    "url": "https://athenaglauxintelligence.news/el/event/434463.html",
-   "title": "Türkiye rejects reports its F-16s hit Somalia’s Baidoa city",
+   "title": "Turkish media report claims of F-16 strikes on Baidoa civilians",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T10:43:56Z",
-   "last_reported": "2026-12-09T20:43:13Z",
+   "last_reported": "2026-12-10T20:57:29Z",
    "outlets": 6,
    "countries": 3,
-   "risk_score": 5.5,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 83,
-   "status": "fading"
+   "confidence_pct": 82,
+   "status": "peaking"
   },
   {
    "id": 467790,
@@ -14307,12 +14363,12 @@
    "title": "MYEFO: Jim Chalmers to announce $13bn in savings, but only $300m this financial year",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-07T06:00:19Z",
-   "last_reported": "2026-12-10T20:29:59Z",
-   "outlets": 4,
+   "last_reported": "2026-12-10T20:52:12Z",
+   "outlets": 5,
    "countries": 2,
    "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 60,
+   "confidence_pct": 67,
    "status": "spreading"
   },
   {
@@ -16474,13 +16530,13 @@
   {
    "id": 487240,
    "url": "https://athenaglauxintelligence.news/el/event/487240.html",
-   "title": "Read Gadi Eisenkot’s speech to Israel’s Parliament.",
+   "title": "Who is who in Gadi Eisenkot's new government",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T13:16:49Z",
-   "last_reported": "2026-12-10T20:25:07Z",
-   "outlets": 18,
-   "countries": 9,
-   "risk_score": 3.4,
+   "last_reported": "2026-12-10T21:03:38Z",
+   "outlets": 22,
+   "countries": 11,
+   "risk_score": 3.5,
    "risk_band": "moderate",
    "confidence_pct": 90,
    "status": "spreading"
@@ -16645,13 +16701,13 @@
    "title": "LG Energy's battery plants all back online after cyberattack",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-06T12:02:40Z",
-   "last_reported": "2026-12-10T15:59:57Z",
-   "outlets": 42,
-   "countries": 21,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
+   "last_reported": "2026-12-10T20:21:30Z",
+   "outlets": 43,
+   "countries": 22,
+   "risk_score": 4.0,
+   "risk_band": "moderate",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 417964,
@@ -16796,15 +16852,15 @@
   {
    "id": 470830,
    "url": "https://athenaglauxintelligence.news/el/event/470830.html",
-   "title": "AOC announces 2028 Senate bid, ruling out run for White House",
+   "title": "8 years ago, Alexandria Ocasio-Cortez was working as a bartender. Now she's running for Chuck Schumer's Senate seat.",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T10:42:24Z",
-   "last_reported": "2026-12-10T15:12:32Z",
-   "outlets": 13,
+   "last_reported": "2026-12-10T20:57:00Z",
+   "outlets": 14,
    "countries": 5,
    "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 83,
+   "confidence_pct": 84,
    "status": "fading"
   },
   {
@@ -23664,62 +23720,6 @@
    "countries": 4,
    "risk_score": 0.8,
    "risk_band": "low",
-   "confidence_pct": 77,
-   "status": "fading"
-  },
-  {
-   "id": 379384,
-   "url": "https://athenaglauxintelligence.news/el/event/379384.html",
-   "title": "Importers Sue for US$31 Billion in Refunds",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-03T20:52:09Z",
-   "last_reported": "2026-12-04T08:40:22Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 3.3,
-   "risk_band": "moderate",
-   "confidence_pct": 79,
-   "status": "fading"
-  },
-  {
-   "id": 379385,
-   "url": "https://athenaglauxintelligence.news/el/event/379385.html",
-   "title": "Trump says Fed chair praises US economy but may push for higher interest rates",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-03T20:47:46Z",
-   "last_reported": "2026-12-04T04:52:09Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 82,
-   "status": "fading"
-  },
-  {
-   "id": 380115,
-   "url": "https://athenaglauxintelligence.news/el/event/380115.html",
-   "title": "Coinbase CEO declares ‘Code Red’ to speed up post-quantum security work",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-03T20:47:33Z",
-   "last_reported": "2026-12-04T06:59:22Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 1.4,
-   "risk_band": "low",
-   "confidence_pct": 70,
-   "status": "fading"
-  },
-  {
-   "id": 379391,
-   "url": "https://athenaglauxintelligence.news/el/event/379391.html",
-   "title": "US Army Central says 2 US soldiers die in non-tactical vehicle accident in Jordan",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-03T20:43:06Z",
-   "last_reported": "2026-12-04T12:34:20Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 5.2,
-   "risk_band": "elevated",
    "confidence_pct": 77,
    "status": "fading"
   }
