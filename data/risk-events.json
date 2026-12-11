@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-11T04:14:42Z",
+ "generated": "2026-12-11T04:44:47Z",
  "window_days": 7,
  "language": "en",
- "count": 1722,
+ "count": 1723,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 502699,
+   "url": "https://athenaglauxintelligence.news/event/502699.html",
+   "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-11T01:09:52Z",
+   "last_reported": "2026-12-11T04:31:15Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 7.3,
+   "risk_band": "high",
+   "confidence_pct": 83,
+   "status": "spreading"
+  },
   {
    "id": 502174,
    "url": "https://athenaglauxintelligence.news/event/502174.html",
@@ -19,20 +33,6 @@
    "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 81,
-   "status": "spreading"
-  },
-  {
-   "id": 502699,
-   "url": "https://athenaglauxintelligence.news/event/502699.html",
-   "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-11T01:09:52Z",
-   "last_reported": "2026-12-11T03:20:39Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 7.0,
-   "risk_band": "high",
-   "confidence_pct": 72,
    "status": "spreading"
   },
   {
@@ -111,9 +111,9 @@
    "title": "US House backs resolution seeking to end Iran war",
    "section": "Geopolitics",
    "first_reported": "2026-12-10T23:03:42Z",
-   "last_reported": "2026-12-11T04:00:00Z",
-   "outlets": 16,
-   "countries": 12,
+   "last_reported": "2026-12-11T04:27:19Z",
+   "outlets": 18,
+   "countries": 13,
    "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 93,
@@ -188,6 +188,20 @@
    "risk_band": "none detected",
    "confidence_pct": 72,
    "status": "spreading"
+  },
+  {
+   "id": 498291,
+   "url": "https://athenaglauxintelligence.news/event/498291.html",
+   "title": "Nepal Flash Floods: Three-Month Update",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-10T19:34:19Z",
+   "last_reported": "2026-12-11T04:16:58Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 62,
+   "status": "peaking"
   },
   {
    "id": 498116,
@@ -321,9 +335,9 @@
    "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
    "section": "Geopolitics",
    "first_reported": "2026-12-10T17:23:11Z",
-   "last_reported": "2026-12-11T03:08:25Z",
-   "outlets": 23,
-   "countries": 14,
+   "last_reported": "2026-12-11T04:15:13Z",
+   "outlets": 26,
+   "countries": 16,
    "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 92,
@@ -405,12 +419,12 @@
    "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy",
    "section": "Geopolitics",
    "first_reported": "2026-12-10T16:30:56Z",
-   "last_reported": "2026-12-11T04:00:00Z",
-   "outlets": 9,
+   "last_reported": "2026-12-11T04:30:00Z",
+   "outlets": 11,
    "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -433,13 +447,13 @@
    "title": "Ukraine Hits Iskander Missile Propellant Plant, Zelensky Says",
    "section": "Geopolitics",
    "first_reported": "2026-12-10T16:15:19Z",
-   "last_reported": "2026-12-10T17:41:11Z",
+   "last_reported": "2026-12-11T03:26:42Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 0.9,
+   "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 67,
-   "status": "spreading"
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 495500,
@@ -510,6 +524,20 @@
    "risk_band": "elevated",
    "confidence_pct": 81,
    "status": "peaking"
+  },
+  {
+   "id": 494571,
+   "url": "https://athenaglauxintelligence.news/event/494571.html",
+   "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-10T15:03:04Z",
+   "last_reported": "2026-12-11T04:28:18Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 78,
+   "status": "spreading"
   },
   {
    "id": 495626,
@@ -685,13 +713,13 @@
    "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-10T12:35:04Z",
-   "last_reported": "2026-12-10T20:43:46Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 1.9,
+   "last_reported": "2026-12-11T03:04:00Z",
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 81,
-   "status": "emerging"
+   "confidence_pct": 83,
+   "status": "fading"
   },
   {
    "id": 493565,
@@ -727,13 +755,13 @@
    "title": "North Korea says nuclear program ‘irreversible’",
    "section": "Geopolitics",
    "first_reported": "2026-12-10T12:30:53Z",
-   "last_reported": "2026-12-10T18:26:41Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 83,
-   "status": "peaking"
+   "last_reported": "2026-12-11T04:20:35Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 1.5,
+   "risk_band": "low",
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 492591,
@@ -874,6 +902,20 @@
    "risk_band": "none detected",
    "confidence_pct": 71,
    "status": "peaking"
+  },
+  {
+   "id": 492070,
+   "url": "https://athenaglauxintelligence.news/event/492070.html",
+   "title": "Fed rate hike exposes Trump’s dimming influence over US central bank",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-10T11:48:25Z",
+   "last_reported": "2026-12-11T01:54:18Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 3.3,
+   "risk_band": "moderate",
+   "confidence_pct": 69,
+   "status": "fading"
   },
   {
    "id": 492083,
@@ -1077,13 +1119,13 @@
    "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-10T10:37:12Z",
-   "last_reported": "2026-12-11T03:31:51Z",
-   "outlets": 22,
+   "last_reported": "2026-12-11T04:35:42Z",
+   "outlets": 23,
    "countries": 16,
-   "risk_score": 3.0,
+   "risk_score": 3.1,
    "risk_band": "moderate",
-   "confidence_pct": 92,
-   "status": "peaking"
+   "confidence_pct": 91,
+   "status": "spreading"
   },
   {
    "id": 491317,
@@ -1217,13 +1259,13 @@
    "title": "Enugu Air begins London flight service",
    "section": "Trade & Industry",
    "first_reported": "2026-12-10T10:00:40Z",
-   "last_reported": "2026-12-11T01:14:34Z",
+   "last_reported": "2026-12-11T04:26:56Z",
    "outlets": 6,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 71,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 490319,
@@ -1294,6 +1336,20 @@
    "risk_band": "moderate",
    "confidence_pct": 75,
    "status": "peaking"
+  },
+  {
+   "id": 489715,
+   "url": "https://athenaglauxintelligence.news/event/489715.html",
+   "title": "Trump congratulates Israel's new PM Eisenkot, Axios reports",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-10T09:23:11Z",
+   "last_reported": "2026-12-11T04:30:21Z",
+   "outlets": 14,
+   "countries": 10,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 91,
+   "status": "fading"
   },
   {
    "id": 489673,
@@ -1567,12 +1623,12 @@
    "title": "8.7 million people in South Sudan face severe hunger in 2027, UN agencies warn",
    "section": "Trade & Industry",
    "first_reported": "2026-12-10T08:16:13Z",
-   "last_reported": "2026-12-11T01:16:16Z",
-   "outlets": 8,
-   "countries": 4,
-   "risk_score": 3.4,
+   "last_reported": "2026-12-11T04:22:42Z",
+   "outlets": 9,
+   "countries": 5,
+   "risk_score": 3.5,
    "risk_band": "moderate",
-   "confidence_pct": 83,
+   "confidence_pct": 85,
    "status": "fading"
   },
   {
@@ -1602,6 +1658,20 @@
    "risk_band": "moderate",
    "confidence_pct": 77,
    "status": "fading"
+  },
+  {
+   "id": 488625,
+   "url": "https://athenaglauxintelligence.news/event/488625.html",
+   "title": "Nigeria Passport Flaws Exposed Millions",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-10T08:00:00Z",
+   "last_reported": "2026-12-11T04:34:11Z",
+   "outlets": 11,
+   "countries": 7,
+   "risk_score": 4.7,
+   "risk_band": "elevated",
+   "confidence_pct": 83,
+   "status": "spreading"
   },
   {
    "id": 488472,
@@ -1648,14 +1718,14 @@
   {
    "id": 488483,
    "url": "https://athenaglauxintelligence.news/event/488483.html",
-   "title": "Britain secures over $700m in India deals as minister visits Delhi",
+   "title": "Whisky no more on the docks! India releases nearly 50,000 litres of confiscated Scotch over tariffs row",
    "section": "Trade & Industry",
    "first_reported": "2026-12-10T07:21:10Z",
-   "last_reported": "2026-12-10T16:02:41Z",
-   "outlets": 8,
+   "last_reported": "2026-12-11T04:21:30Z",
+   "outlets": 9,
    "countries": 5,
-   "risk_score": 1.8,
-   "risk_band": "low",
+   "risk_score": 3.0,
+   "risk_band": "moderate",
    "confidence_pct": 81,
    "status": "peaking"
   },
@@ -2365,13 +2435,13 @@
    "title": "China launches six new Yaogan-56 remote-sensing satellites",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-10T01:30:14Z",
-   "last_reported": "2026-12-11T03:13:09Z",
+   "last_reported": "2026-12-11T04:30:54Z",
    "outlets": 6,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 77,
-   "status": "fading"
+   "confidence_pct": 76,
+   "status": "peaking"
   },
   {
    "id": 483997,
@@ -3219,13 +3289,13 @@
    "title": "4.3 Magnitude Earthquake Hits Venezuela",
    "section": "Energy & Environment",
    "first_reported": "2026-12-09T19:00:03Z",
-   "last_reported": "2026-12-10T23:14:31Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 5.5,
+   "last_reported": "2026-12-11T04:10:00Z",
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 80,
-   "status": "spreading"
+   "confidence_pct": 86,
+   "status": "peaking"
   },
   {
    "id": 486430,
@@ -3622,16 +3692,16 @@
   {
    "id": 477821,
    "url": "https://athenaglauxintelligence.news/event/477821.html",
-   "title": "US House blocks $1.15 trillion defense bill amid Iran war dispute",
+   "title": "US House Blocks $1.15 Trillion Defence Bill Amid Iran War Dispute",
    "section": "Geopolitics",
    "first_reported": "2026-12-09T16:00:09Z",
-   "last_reported": "2026-12-10T21:46:15Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 6.2,
-   "risk_band": "high",
-   "confidence_pct": 77,
-   "status": "spreading"
+   "last_reported": "2026-12-11T04:20:52Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 81,
+   "status": "fading"
   },
   {
    "id": 477274,
@@ -3639,13 +3709,13 @@
    "title": "CBN targets $1.5bn monthly remittances, projects positive economic outlook for 2027",
    "section": "Economy & Markets",
    "first_reported": "2026-12-09T15:52:45Z",
-   "last_reported": "2026-12-11T00:32:39Z",
-   "outlets": 9,
+   "last_reported": "2026-12-11T04:20:49Z",
+   "outlets": 10,
    "countries": 2,
-   "risk_score": 1.4,
+   "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 80,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 478110,
@@ -5767,12 +5837,12 @@
    "title": "S. Korea, US agree to resume nuclear-powered submarine talks; no tangible progress on US-N. Korea dialogue: Seoul official",
    "section": "Geopolitics",
    "first_reported": "2026-12-09T06:29:00Z",
-   "last_reported": "2026-12-11T03:22:04Z",
-   "outlets": 5,
-   "countries": 3,
+   "last_reported": "2026-12-11T04:25:11Z",
+   "outlets": 6,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 74,
+   "confidence_pct": 79,
    "status": "spreading"
   },
   {
@@ -10188,16 +10258,16 @@
   {
    "id": 487550,
    "url": "https://athenaglauxintelligence.news/event/487550.html",
-   "title": "Cyclone Kaani: tracking the storm as it reaches the Maldives",
+   "title": "Maldives hit by cyclone for first time in 150 years",
    "section": "Energy & Environment",
    "first_reported": "2026-12-08T06:59:51Z",
-   "last_reported": "2026-12-11T04:01:32Z",
-   "outlets": 22,
-   "countries": 12,
-   "risk_score": 5.4,
+   "last_reported": "2026-12-11T04:17:49Z",
+   "outlets": 25,
+   "countries": 13,
+   "risk_score": 6.0,
    "risk_band": "elevated",
-   "confidence_pct": 88,
-   "status": "fading"
+   "confidence_pct": 89,
+   "status": "spreading"
   },
   {
    "id": 450593,
@@ -11871,10 +11941,10 @@
    "title": "Commentary: The world’s first social media ban can afford to fail",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-07T19:14:03Z",
-   "last_reported": "2026-12-11T03:52:14Z",
+   "last_reported": "2026-12-11T04:30:00Z",
    "outlets": 177,
    "countries": 57,
-   "risk_score": 7.4,
+   "risk_score": 7.5,
    "risk_band": "high",
    "confidence_pct": 86,
    "status": "spreading"
@@ -14993,13 +15063,13 @@
    "title": "Anthropic CEO Dario Amodei named Time’s ‘Person of the Year’",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-07T07:04:42Z",
-   "last_reported": "2026-12-11T01:54:22Z",
+   "last_reported": "2026-12-11T04:10:06Z",
    "outlets": 40,
    "countries": 19,
    "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 464102,
@@ -16390,12 +16460,12 @@
   {
    "id": 425795,
    "url": "https://athenaglauxintelligence.news/event/425795.html",
-   "title": "Thai PM Anutin Charnvirakul survives no-confidence vote",
+   "title": "Thai PM Anutin Charnvirakul wins no-confidence vote in parliament",
    "section": "Geopolitics",
    "first_reported": "2026-12-06T21:48:00Z",
-   "last_reported": "2026-12-11T03:33:30Z",
-   "outlets": 13,
-   "countries": 11,
+   "last_reported": "2026-12-11T04:32:05Z",
+   "outlets": 16,
+   "countries": 12,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 89,
@@ -24058,62 +24128,6 @@
    "risk_band": "none detected",
    "confidence_pct": 60,
    "status": "peaking"
-  },
-  {
-   "id": 383667,
-   "url": "https://athenaglauxintelligence.news/event/383667.html",
-   "title": "RBI hikes repo rate by 50 bps to 6% in fight against inflation",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-04T04:35:05Z",
-   "last_reported": "2026-12-08T04:35:55Z",
-   "outlets": 7,
-   "countries": 2,
-   "risk_score": 3.3,
-   "risk_band": "moderate",
-   "confidence_pct": 77,
-   "status": "fading"
-  },
-  {
-   "id": 383670,
-   "url": "https://athenaglauxintelligence.news/event/383670.html",
-   "title": "Plastic Notes Coming To India? RBI Governor Sanjay Malhotra Gives Big Update",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-04T04:34:07Z",
-   "last_reported": "2026-12-04T18:04:28Z",
-   "outlets": 6,
-   "countries": 1,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 70,
-   "status": "fading"
-  },
-  {
-   "id": 382623,
-   "url": "https://athenaglauxintelligence.news/event/382623.html",
-   "title": "ECONOMY BRIEF: Moscow’s magical assets",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-04T04:30:09Z",
-   "last_reported": "2026-12-05T10:17:16Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
-   "id": 382925,
-   "url": "https://athenaglauxintelligence.news/event/382925.html",
-   "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-04T04:19:14Z",
-   "last_reported": "2026-12-04T10:56:23Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 5.4,
-   "risk_band": "elevated",
-   "confidence_pct": 75,
-   "status": "fading"
   }
  ]
 }
