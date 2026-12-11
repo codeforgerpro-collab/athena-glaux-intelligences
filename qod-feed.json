@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-11T17:45Z",
+ "generated": "2026-12-11T18:08Z",
  "source": "https://athenaglauxintelligence.news/questions-of-the-day.html",
  "note": "Public view: questions, allowed answers, settlement source and date. No forecasts - those are on Omphalos.",
  "summary": {
-  "running": 15,
+  "running": 16,
   "resolved": 1,
   "scored": 1,
   "hits": 0,
@@ -26,7 +26,7 @@
   },
   {
    "cat": "economy",
-   "open": 4,
+   "open": 5,
    "next": 6,
    "resolved": 1,
    "scored": 1,
@@ -62,7 +62,7 @@
   },
   {
    "cat": "__all__",
-   "open": 15,
+   "open": 16,
    "next": 6,
    "resolved": 1,
    "scored": 1,
@@ -657,16 +657,52 @@
    "days": 135
   },
   {
-   "id": "QD-2026-018",
+   "id": "QD-2026-020",
    "area": {
-    "en": "Russia and Ukraine",
-    "el": "Ρωσία και Ουκρανία",
-    "fr": "La Russie et l'Ukraine"
+    "en": "Central banks, oil and prices",
+    "el": "Κεντρικές τράπεζες, πετρέλαιο και τιμές",
+    "fr": "Banques centrales, pétrole et prix"
    },
    "question": {
-    "en": "Will the government of Russia or the government of Ukraine officially announce that an exchange of prisoners of war between the two countries took place between 1 January 2027 and 31 January 2027 (inclusive)? (An agreement to exchange prisoners, without the exchange taking place in that period, does not count.)",
-    "el": "Θα ανακοινώσει επίσημα η κυβέρνηση της Ρωσίας ή η κυβέρνηση της Ουκρανίας ότι πραγματοποιήθηκε ανταλλαγή αιχμαλώτων πολέμου μεταξύ των δύο χωρών από 1 Ιανουαρίου 2027 έως 31 Ιανουαρίου 2027; (Συμφωνία για ανταλλαγή χωρίς να γίνει η ανταλλαγή στο διάστημα αυτό δεν μετρά.)",
-    "fr": "Le gouvernement russe ou le gouvernement ukrainien annoncera-t-il officiellement qu'un échange de prisonniers de guerre entre les deux pays a eu lieu entre le 1er janvier 2027 et le 31 janvier 2027 inclus ? (Un accord d'échange sans échange effectif durant cette période ne compte pas.)"
+    "en": "Will the policy rate of the US Federal Reserve for 31 January 2027, as recorded in the Bank for International Settlements' series of central bank policy rates, be higher than, equal to, or lower than its value for 11 December 2026? (Raise = higher; Hold = equal; Cut = lower.)",
+    "el": "Θα είναι το επιτόκιο πολιτικής της Ομοσπονδιακής Τράπεζας των ΗΠΑ (Fed) για τις 31 Ιανουαρίου 2027, όπως καταγράφεται στη σειρά επιτοκίων πολιτικής κεντρικών τραπεζών της Τράπεζας Διεθνών Διακανονισμών (BIS), υψηλότερο, ίσο ή χαμηλότερο από την τιμή του για τις 11 Δεκεμβρίου 2026; (Αύξηση = υψηλότερο· Διατήρηση = ίσο· Μείωση = χαμηλότερο.)",
+    "fr": "Le taux directeur de la Réserve fédérale américaine pour le 31 janvier 2027, tel qu'enregistré dans la série des taux directeurs des banques centrales de la Banque des règlements internationaux (BRI), sera-t-il supérieur, égal ou inférieur à sa valeur du 11 décembre 2026 ? (Hausse = supérieur ; Maintien = égal ; Baisse = inférieur.)"
+   },
+   "answers": [
+    "Raise",
+    "Hold",
+    "Cut",
+    "Other"
+   ],
+   "type": "multi",
+   "stakes": "medium",
+   "set_on": "2026-12-11",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "economy",
+   "sealed_at": "2026-12-11T18:08Z",
+   "fingerprint": "ad934094d30c9537c0a96fa81c3b5e62bd8f05e55c9ac632edda736c9d1fd469",
+   "revisions": 0,
+   "revised_at": null,
+   "source": {
+    "en": "BIS central bank policy rates (WS_CBPOL, daily), values for 11 December 2026 and 31 January 2027, read on 10 February 2027",
+    "el": "BIS, επιτόκια πολιτικής κεντρικών τραπεζών (WS_CBPOL, ημερήσια), τιμές για τις 11 Δεκεμβρίου 2026 και 31 Ιανουαρίου 2027, ανάγνωση στις 10 Φεβρουαρίου 2027",
+    "fr": "BRI, taux directeurs des banques centrales (WS_CBPOL, quotidien), valeurs du 11 décembre 2026 et du 31 janvier 2027, lu le 10 février 2027"
+   },
+   "date": "2027-02-10",
+   "days": 61
+  },
+  {
+   "id": "QD-2026-021",
+   "area": {
+    "en": "Korean Peninsula",
+    "el": "Κορεατική χερσόνησος",
+    "fr": "La péninsule coréenne"
+   },
+   "question": {
+    "en": "Will Japan's Ministry of Defense or South Korea's Joint Chiefs of Staff report a ballistic missile launch by North Korea that took place between 1 January 2027 and 31 January 2027 (inclusive)?",
+    "el": "Θα αναφέρει το υπουργείο Άμυνας της Ιαπωνίας ή το Μικτό Γενικό Επιτελείο (Joint Chiefs of Staff) της Νότιας Κορέας εκτόξευση βαλλιστικού πυραύλου από τη Βόρεια Κορέα που έγινε από 1 Ιανουαρίου 2027 έως 31 Ιανουαρίου 2027;",
+    "fr": "Le ministère japonais de la Défense ou l'état-major interarmées sud-coréen signalera-t-il un tir de missile balistique par la Corée du Nord ayant eu lieu entre le 1er janvier 2027 et le 31 janvier 2027 inclus ?"
    },
    "answers": [
     "Yes",
@@ -678,18 +714,14 @@
    "status": "open",
    "grade": "after_repair",
    "category": "geopolitics",
-   "sealed_at": "2026-12-11T17:24Z",
-   "fingerprint": "49eebdd82500c9cdda1c8073181edae2e76794771ae509d930f11d8f4dd37ca1",
+   "sealed_at": "2026-12-11T18:08Z",
+   "fingerprint": "5dab912c9be11d75000c61bf5d44ad1e476d3a990006c79b5668fc3796f76ecf",
    "revisions": 0,
    "revised_at": null,
-   "anchored": false,
-   "anchor_height": null,
-   "anchor_time": null,
-   "proof": "QD-2026-018.49eebdd82500.txt.ots",
    "source": {
-    "en": "Official announcements of the governments of Russia and Ukraine",
-    "el": "Επίσημες ανακοινώσεις των κυβερνήσεων της Ρωσίας και της Ουκρανίας",
-    "fr": "Annonces officielles des gouvernements russe et ukrainien"
+    "en": "Japan Ministry of Defense and South Korea Joint Chiefs of Staff announcements",
+    "el": "Ανακοινώσεις του υπουργείου Άμυνας της Ιαπωνίας και του Μικτού Γενικού Επιτελείου της Νότιας Κορέας",
+    "fr": "Communiqués du ministère japonais de la Défense et de l'état-major interarmées sud-coréen"
    },
    "date": "2027-01-31",
    "days": 51
