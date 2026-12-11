@@ -1,6 +1,6 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-11T22:53:55Z",
+ "generated": "2026-12-11T23:24:20Z",
  "window_days": 7,
  "language": "fr",
  "count": 1741,
@@ -8,17 +8,31 @@
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
   {
+   "id": 517010,
+   "url": "https://athenaglauxintelligence.news/fr/event/517010.html",
+   "title": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-11T20:00:41Z",
+   "last_reported": "2026-12-11T23:04:02Z",
+   "outlets": 36,
+   "countries": 19,
+   "risk_score": 6.5,
+   "risk_band": "high",
+   "confidence_pct": 85,
+   "status": "spreading"
+  },
+  {
    "id": 516729,
    "url": "https://athenaglauxintelligence.news/fr/event/516729.html",
    "title": "Maryland declares state of emergency after cyberattacks on government agencies in 17 states",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-11T19:53:47Z",
-   "last_reported": "2026-12-11T21:57:07Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 5.9,
-   "risk_band": "elevated",
-   "confidence_pct": 67,
+   "last_reported": "2026-12-11T23:07:13Z",
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 6.9,
+   "risk_band": "high",
+   "confidence_pct": 74,
    "status": "spreading"
   },
   {
@@ -27,13 +41,13 @@
    "title": "OpenAI launches its latest, most advanced model GPT-6.3 Astra",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-11T19:00:00Z",
-   "last_reported": "2026-12-11T20:59:16Z",
-   "outlets": 9,
+   "last_reported": "2026-12-11T23:07:54Z",
+   "outlets": 10,
    "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 515850,
@@ -52,15 +66,15 @@
   {
    "id": 515811,
    "url": "https://athenaglauxintelligence.news/fr/event/515811.html",
-   "title": "Bolton move into play-off spots after stretching winning run against Wrexham",
+   "title": "Wrexham's winning run comes to an end at Bolton",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-11T18:30:00Z",
-   "last_reported": "2026-12-11T22:17:20Z",
+   "last_reported": "2026-12-11T23:13:27Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 50,
+   "confidence_pct": 51,
    "status": "spreading"
   },
   {
@@ -335,13 +349,13 @@
    "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-11T14:05:00Z",
-   "last_reported": "2026-12-11T21:42:31Z",
-   "outlets": 4,
+   "last_reported": "2026-12-11T22:58:14Z",
+   "outlets": 5,
    "countries": 1,
-   "risk_score": 3.3,
+   "risk_score": 3.4,
    "risk_band": "moderate",
-   "confidence_pct": 55,
-   "status": "peaking"
+   "confidence_pct": 59,
+   "status": "spreading"
   },
   {
    "id": 512563,
@@ -447,13 +461,13 @@
    "title": "New Israel government reinstates military detention for violent West Bank settlers",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T12:30:42Z",
-   "last_reported": "2026-12-11T21:13:00Z",
-   "outlets": 6,
+   "last_reported": "2026-12-11T23:02:12Z",
+   "outlets": 7,
    "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 77,
-   "status": "fading"
+   "confidence_pct": 80,
+   "status": "peaking"
   },
   {
    "id": 511021,
@@ -1116,16 +1130,16 @@
   {
    "id": 504291,
    "url": "https://athenaglauxintelligence.news/fr/event/504291.html",
-   "title": "Flash: Amran Sulaiman elected Indonesia's vice president",
+   "title": "Amran Sulaiman elected Indonesia's vice president",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-11T04:30:56Z",
-   "last_reported": "2026-12-11T15:29:14Z",
-   "outlets": 10,
-   "countries": 8,
+   "last_reported": "2026-12-11T23:12:16Z",
+   "outlets": 11,
+   "countries": 9,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 83,
-   "status": "peaking"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 504412,
@@ -1993,6 +2007,20 @@
    "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 67,
+   "status": "fading"
+  },
+  {
+   "id": 498848,
+   "url": "https://athenaglauxintelligence.news/fr/event/498848.html",
+   "title": "Huawei Unveils Dual Wide Foldable Smartphone and Watch AIR for Global Launch",
+   "section": "Entreprises",
+   "first_reported": "2026-12-10T20:04:28Z",
+   "last_reported": "2026-12-11T22:55:11Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 52,
    "status": "fading"
   },
   {
@@ -2870,8 +2898,8 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-10T13:48:52Z",
    "last_reported": "2026-12-11T22:14:19Z",
-   "outlets": 66,
-   "countries": 32,
+   "outlets": 67,
+   "countries": 33,
    "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 91,
@@ -3667,13 +3695,13 @@
    "title": "'I regret nothing,' says 80-year-old who slapped French billionaire",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-10T10:37:42Z",
-   "last_reported": "2026-12-11T17:26:52Z",
+   "last_reported": "2026-12-11T23:03:55Z",
    "outlets": 11,
    "countries": 6,
-   "risk_score": 1.6,
+   "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 81,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 491317,
@@ -7322,7 +7350,7 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-09T13:00:43Z",
    "last_reported": "2026-12-11T22:20:52Z",
-   "outlets": 29,
+   "outlets": 30,
    "countries": 22,
    "risk_score": 7.4,
    "risk_band": "high",
@@ -10947,7 +10975,7 @@
    "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
    "section": "Géopolitique",
    "first_reported": "2026-12-08T16:52:06Z",
-   "last_reported": "2026-12-11T22:23:50Z",
+   "last_reported": "2026-12-11T23:14:50Z",
    "outlets": 62,
    "countries": 30,
    "risk_score": 4.9,
@@ -16542,20 +16570,6 @@
    "status": "emerging"
   },
   {
-   "id": 436681,
-   "url": "https://athenaglauxintelligence.news/fr/event/436681.html",
-   "title": "Australia’s CSIRO says renewables will deliver cheapest power by 2050",
-   "section": "Énergie et environnement",
-   "first_reported": "2026-12-07T13:30:00Z",
-   "last_reported": "2026-12-08T23:00:51Z",
-   "outlets": 7,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 78,
-   "status": "fading"
-  },
-  {
    "id": 436682,
    "url": "https://athenaglauxintelligence.news/fr/event/436682.html",
    "title": "Mashaba cuts 71 political posts to save R28.4m for Johannesburg service delivery",
@@ -16568,6 +16582,20 @@
    "risk_band": "low",
    "confidence_pct": 52,
    "status": "peaking"
+  },
+  {
+   "id": 436681,
+   "url": "https://athenaglauxintelligence.news/fr/event/436681.html",
+   "title": "Australia’s CSIRO says renewables will deliver cheapest power by 2050",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-07T13:30:00Z",
+   "last_reported": "2026-12-08T23:00:51Z",
+   "outlets": 7,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 78,
+   "status": "fading"
   },
   {
    "id": 436803,
@@ -24352,34 +24380,6 @@
    "risk_band": "low",
    "confidence_pct": 65,
    "status": "fading"
-  },
-  {
-   "id": 396866,
-   "url": "https://athenaglauxintelligence.news/fr/event/396866.html",
-   "title": "OpenAI, Anthropic find cryptography weaknesses but no immediate threat",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-04T23:08:59Z",
-   "last_reported": "2026-12-07T12:53:58Z",
-   "outlets": 42,
-   "countries": 23,
-   "risk_score": 2.9,
-   "risk_band": "moderate",
-   "confidence_pct": 92,
-   "status": "fading"
-  },
-  {
-   "id": 391740,
-   "url": "https://athenaglauxintelligence.news/fr/event/391740.html",
-   "title": "Albanese to dine with Trump at Mar-a-Lago in G20 schedule shake-up",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-04T22:54:21Z",
-   "last_reported": "2026-12-05T04:23:36Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 47,
-   "status": "emerging"
   }
  ]
 }
