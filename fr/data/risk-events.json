@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-11T20:26:29Z",
+ "generated": "2026-12-11T20:55:49Z",
  "window_days": 7,
  "language": "fr",
- "count": 1728,
+ "count": 1729,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -13,12 +13,12 @@
    "title": "Around 500,000 Ryanair passengers impacted in data breach",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-11T18:34:56Z",
-   "last_reported": "2026-12-11T20:16:48Z",
-   "outlets": 12,
-   "countries": 4,
-   "risk_score": 6.3,
+   "last_reported": "2026-12-11T20:51:19Z",
+   "outlets": 15,
+   "countries": 5,
+   "risk_score": 6.8,
    "risk_band": "high",
-   "confidence_pct": 84,
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -120,6 +120,20 @@
    "status": "spreading"
   },
   {
+   "id": 513303,
+   "url": "https://athenaglauxintelligence.news/fr/event/513303.html",
+   "title": "Mutharika sends Chaponda to Zambia",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-11T14:56:38Z",
+   "last_reported": "2026-12-11T20:24:24Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
+   "status": "peaking"
+  },
+  {
    "id": 513269,
    "url": "https://athenaglauxintelligence.news/fr/event/513269.html",
    "title": "Former British soldier jailed for defrauding the family of murdered journalist Martin O’Hagan",
@@ -209,10 +223,10 @@
    "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-11T13:48:43Z",
-   "last_reported": "2026-12-11T20:02:21Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 4.7,
+   "last_reported": "2026-12-11T20:46:33Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 82,
    "status": "spreading"
@@ -258,6 +272,20 @@
    "risk_band": "critical",
    "confidence_pct": 87,
    "status": "spreading"
+  },
+  {
+   "id": 511591,
+   "url": "https://athenaglauxintelligence.news/fr/event/511591.html",
+   "title": "15 missing, 10 rescued after fishing boat disappears off southern Brazil",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-11T13:03:59Z",
+   "last_reported": "2026-12-11T20:37:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 52,
+   "status": "peaking"
   },
   {
    "id": 511590,
@@ -374,16 +402,16 @@
   {
    "id": 513689,
    "url": "https://athenaglauxintelligence.news/fr/event/513689.html",
-   "title": "Elon Musk building 64ft wall around datacenter campus after noise complaints – reports",
+   "title": "Elon Musk plans Mississippi noise wall: 64-foot barrier taller than the Great Wall of China to contain noise as residents object",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-11T11:41:07Z",
-   "last_reported": "2026-12-11T20:05:31Z",
-   "outlets": 4,
+   "last_reported": "2026-12-11T20:39:53Z",
+   "outlets": 5,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 68,
-   "status": "spreading"
+   "confidence_pct": 69,
+   "status": "peaking"
   },
   {
    "id": 510038,
@@ -489,7 +517,7 @@
    "title": "Ruth Langsford denies family rift over ex-partner Eamonn Holmes' £5m will",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-11T09:33:22Z",
-   "last_reported": "2026-12-11T19:55:41Z",
+   "last_reported": "2026-12-11T20:39:24Z",
    "outlets": 7,
    "countries": 2,
    "risk_score": 5.7,
@@ -1231,13 +1259,13 @@
    "title": "Spain calls on EU to postpone decision to lift sanctions on Venezuela's Rodriguez",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T01:16:04Z",
-   "last_reported": "2026-12-11T19:45:45Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 3.4,
+   "last_reported": "2026-12-11T20:36:35Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 3.7,
    "risk_band": "moderate",
-   "confidence_pct": 72,
-   "status": "fading"
+   "confidence_pct": 77,
+   "status": "peaking"
   },
   {
    "id": 502179,
@@ -1567,12 +1595,12 @@
    "title": "Israeli ambassador to Washington plans to step down: Report",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T22:20:22Z",
-   "last_reported": "2026-12-11T18:31:50Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 85,
+   "last_reported": "2026-12-11T20:44:43Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 2.0,
+   "risk_band": "low",
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -1872,16 +1900,16 @@
   {
    "id": 497729,
    "url": "https://athenaglauxintelligence.news/fr/event/497729.html",
-   "title": "Parliament reschedules meeting with Sam George, MTN Ghana and NCA over December 9 network disruption",
+   "title": "MTN network outage was not a Cyberattack – Samuel George",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-10T18:38:21Z",
-   "last_reported": "2026-12-11T18:12:57Z",
-   "outlets": 5,
+   "last_reported": "2026-12-11T20:50:02Z",
+   "outlets": 6,
    "countries": 2,
-   "risk_score": 5.4,
+   "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 68,
-   "status": "spreading"
+   "confidence_pct": 70,
+   "status": "fading"
   },
   {
    "id": 497610,
@@ -2617,8 +2645,8 @@
    "title": "2027: Amnesty demands probe of Igboho’s threats against opposition",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-10T13:50:03Z",
-   "last_reported": "2026-12-11T17:06:57Z",
-   "outlets": 6,
+   "last_reported": "2026-12-11T20:49:42Z",
+   "outlets": 7,
    "countries": 1,
    "risk_score": 1.4,
    "risk_band": "low",
@@ -2631,13 +2659,13 @@
    "title": "Who is Israel’s 15th prime minister, Gadi Eisenkot? - explainer",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T13:48:52Z",
-   "last_reported": "2026-12-11T18:02:58Z",
+   "last_reported": "2026-12-11T20:31:19Z",
    "outlets": 64,
    "countries": 31,
    "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 494420,
@@ -2855,13 +2883,13 @@
    "title": "Israeli airstrike targets police vehicle in northern Gaza, killing, wounding officers",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T12:32:00Z",
-   "last_reported": "2026-12-10T15:26:25Z",
+   "last_reported": "2026-12-11T20:43:50Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 3.4,
+   "risk_score": 2.8,
    "risk_band": "moderate",
    "confidence_pct": 69,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 492691,
@@ -3317,7 +3345,7 @@
    "title": "Hezbollah official says Saudi envoy bin Farhan pushed for explosives case referral",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T11:15:00Z",
-   "last_reported": "2026-12-11T08:48:51Z",
+   "last_reported": "2026-12-11T20:39:16Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 1.8,
@@ -3443,13 +3471,13 @@
    "title": "Drones, darts, elephants: Tiger evades capture in India",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T10:33:17Z",
-   "last_reported": "2026-12-11T15:19:30Z",
-   "outlets": 16,
+   "last_reported": "2026-12-11T20:50:48Z",
+   "outlets": 17,
    "countries": 12,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
+   "risk_score": 6.1,
+   "risk_band": "high",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 495759,
@@ -7047,7 +7075,7 @@
    "risk_score": 7.7,
    "risk_band": "high",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 474511,
@@ -10639,10 +10667,10 @@
    "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
    "section": "Géopolitique",
    "first_reported": "2026-12-08T16:52:06Z",
-   "last_reported": "2026-12-11T20:08:14Z",
-   "outlets": 56,
+   "last_reported": "2026-12-11T20:37:25Z",
+   "outlets": 57,
    "countries": 27,
-   "risk_score": 5.3,
+   "risk_score": 5.4,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "spreading"
@@ -14920,16 +14948,16 @@
   {
    "id": 479371,
    "url": "https://athenaglauxintelligence.news/fr/event/479371.html",
-   "title": "The key flaw in Australia’s social media ban, one year on – and why the same could happen in the UK",
+   "title": "Young Africans back social media ban for kids",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-07T19:14:03Z",
-   "last_reported": "2026-12-11T18:00:00Z",
-   "outlets": 189,
+   "last_reported": "2026-12-11T20:46:00Z",
+   "outlets": 191,
    "countries": 62,
-   "risk_score": 7.5,
+   "risk_score": 7.4,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 441595,
@@ -19473,7 +19501,7 @@
    "title": "Hezbollah supporters block roads around Beirut",
    "section": "Géopolitique",
    "first_reported": "2026-12-06T21:37:33Z",
-   "last_reported": "2026-12-10T14:04:49Z",
+   "last_reported": "2026-12-11T20:47:10Z",
    "outlets": 28,
    "countries": 17,
    "risk_score": 4.0,
@@ -24183,20 +24211,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 53,
-   "status": "fading"
-  },
-  {
-   "id": 390877,
-   "url": "https://athenaglauxintelligence.news/fr/event/390877.html",
-   "title": "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-04T20:46:41Z",
-   "last_reported": "2026-12-05T14:27:29Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 4.1,
-   "risk_band": "elevated",
-   "confidence_pct": 83,
    "status": "fading"
   }
  ]
