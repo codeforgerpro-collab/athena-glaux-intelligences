@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-11T21:53:30Z",
+ "generated": "2026-12-11T22:23:39Z",
  "window_days": 7,
  "language": "el",
- "count": 1739,
+ "count": 1742,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -13,12 +13,12 @@
    "title": "Maryland declares state of emergency after cyberattacks on government agencies in 17 states",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-11T19:53:47Z",
-   "last_reported": "2026-12-11T21:17:05Z",
-   "outlets": 4,
+   "last_reported": "2026-12-11T21:57:07Z",
+   "outlets": 5,
    "countries": 2,
-   "risk_score": 6.0,
-   "risk_band": "high",
-   "confidence_pct": 63,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 67,
    "status": "spreading"
   },
   {
@@ -41,12 +41,26 @@
    "title": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T18:31:12Z",
-   "last_reported": "2026-12-11T21:50:24Z",
+   "last_reported": "2026-12-11T22:23:38Z",
    "outlets": 8,
    "countries": 8,
    "risk_score": 5.0,
    "risk_band": "elevated",
    "confidence_pct": 90,
+   "status": "spreading"
+  },
+  {
+   "id": 515811,
+   "url": "https://athenaglauxintelligence.news/el/event/515811.html",
+   "title": "Bolton move into play-off spots after stretching winning run against Wrexham",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-11T18:30:00Z",
+   "last_reported": "2026-12-11T22:17:20Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 50,
    "status": "spreading"
   },
   {
@@ -145,6 +159,20 @@
    "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 74,
+   "status": "peaking"
+  },
+  {
+   "id": 514053,
+   "url": "https://athenaglauxintelligence.news/el/event/514053.html",
+   "title": "Civil servant accused of being ‘risk to national security’ no longer employed by Public Service Commission",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-11T15:44:24Z",
+   "last_reported": "2026-12-11T21:47:36Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 60,
    "status": "peaking"
   },
   {
@@ -276,16 +304,16 @@
   {
    "id": 514563,
    "url": "https://athenaglauxintelligence.news/el/event/514563.html",
-   "title": "Friday death toll from Israeli strikes on Gaza rises to ten",
+   "title": "Israeli strikes kill 10 in Gaza on Eisenkot’s first day as PM",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T14:06:37Z",
-   "last_reported": "2026-12-11T19:31:16Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 5.0,
+   "last_reported": "2026-12-11T21:41:24Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 62,
-   "status": "peaking"
+   "confidence_pct": 77,
+   "status": "spreading"
   },
   {
    "id": 512745,
@@ -467,20 +495,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 68,
-   "status": "spreading"
-  },
-  {
-   "id": 510767,
-   "url": "https://athenaglauxintelligence.news/el/event/510767.html",
-   "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-   "section": "Επιχειρήσεις",
-   "first_reported": "2026-12-11T12:00:00Z",
-   "last_reported": "2026-12-11T17:26:43Z",
-   "outlets": 6,
-   "countries": 2,
-   "risk_score": 2.7,
-   "risk_band": "moderate",
-   "confidence_pct": 70,
    "status": "spreading"
   },
   {
@@ -678,6 +692,20 @@
    "risk_band": "elevated",
    "confidence_pct": 63,
    "status": "emerging"
+  },
+  {
+   "id": 507865,
+   "url": "https://athenaglauxintelligence.news/el/event/507865.html",
+   "title": "IAEA chief calls Iran war 'mistake,' says had little effect on nuclear program - report",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-11T08:44:15Z",
+   "last_reported": "2026-12-11T20:43:57Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 62,
+   "status": "fading"
   },
   {
    "id": 507571,
@@ -890,20 +918,6 @@
    "status": "emerging"
   },
   {
-   "id": 506039,
-   "url": "https://athenaglauxintelligence.news/el/event/506039.html",
-   "title": "Cow Masks, Slogans In Assembly As BJP Protests Karnataka's New Cattle Bill",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-11T06:28:27Z",
-   "last_reported": "2026-12-11T15:47:28Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 3.0,
-   "risk_band": "moderate",
-   "confidence_pct": 60,
-   "status": "spreading"
-  },
-  {
    "id": 505440,
    "url": "https://athenaglauxintelligence.news/el/event/505440.html",
    "title": "A $6 Indian whisky outsells every Scotch. It's now caught in India-UK tariff dispute",
@@ -929,6 +943,20 @@
    "risk_score": 2.0,
    "risk_band": "moderate",
    "confidence_pct": 84,
+   "status": "fading"
+  },
+  {
+   "id": 505275,
+   "url": "https://athenaglauxintelligence.news/el/event/505275.html",
+   "title": "Reliance and Centre settle KG basin gas migration case for ₹16,371 crore",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-11T05:44:17Z",
+   "last_reported": "2026-12-11T21:17:40Z",
+   "outlets": 16,
+   "countries": 5,
+   "risk_score": 1.5,
+   "risk_band": "low",
+   "confidence_pct": 83,
    "status": "fading"
   },
   {
@@ -1516,7 +1544,7 @@
    "countries": 8,
    "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 91,
+   "confidence_pct": 90,
    "status": "fading"
   },
   {
@@ -1940,20 +1968,6 @@
    "status": "spreading"
   },
   {
-   "id": 498975,
-   "url": "https://athenaglauxintelligence.news/el/event/498975.html",
-   "title": "Karnataka BJP MLAs Stage Overnight Protest At Assembly Over Passage Of 3 Bills",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-10T20:33:05Z",
-   "last_reported": "2026-12-11T16:31:38Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 3.1,
-   "risk_band": "moderate",
-   "confidence_pct": 62,
-   "status": "fading"
-  },
-  {
    "id": 498938,
    "url": "https://athenaglauxintelligence.news/el/event/498938.html",
    "title": "Pyshnyy submits resignation as NBU governor",
@@ -2040,16 +2054,16 @@
   {
    "id": 497784,
    "url": "https://athenaglauxintelligence.news/el/event/497784.html",
-   "title": "Saudi crown prince to skip G20 summit amid Houthi attacks",
+   "title": "Saudi crown prince cancels G20 summit participation to ‘oversee security’ of kingdom: Report",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-10T18:42:17Z",
    "last_reported": "2026-12-11T15:49:14Z",
-   "outlets": 10,
+   "outlets": 11,
    "countries": 8,
-   "risk_score": 3.4,
+   "risk_score": 4.0,
    "risk_band": "moderate",
    "confidence_pct": 91,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 497778,
@@ -2287,6 +2301,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 65,
+   "status": "fading"
+  },
+  {
+   "id": 495372,
+   "url": "https://athenaglauxintelligence.news/el/event/495372.html",
+   "title": "JAMB defends 2027 UTME novel, denies promoting religious interests",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-10T17:01:30Z",
+   "last_reported": "2026-12-11T22:06:42Z",
+   "outlets": 6,
+   "countries": 1,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -2827,9 +2855,9 @@
    "title": "Who is Israel’s 15th prime minister, Gadi Eisenkot? - explainer",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-10T13:48:52Z",
-   "last_reported": "2026-12-11T20:31:19Z",
-   "outlets": 64,
-   "countries": 31,
+   "last_reported": "2026-12-11T22:14:19Z",
+   "outlets": 66,
+   "countries": 32,
    "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 91,
@@ -2878,6 +2906,20 @@
    "status": "spreading"
   },
   {
+   "id": 493512,
+   "url": "https://athenaglauxintelligence.news/el/event/493512.html",
+   "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-10T13:30:00Z",
+   "last_reported": "2026-12-11T21:13:30Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 61,
+   "status": "fading"
+  },
+  {
    "id": 494109,
    "url": "https://athenaglauxintelligence.news/el/event/494109.html",
    "title": "Nigerian authorities confirm major data breach of world leaders' travel documents",
@@ -2911,13 +2953,13 @@
    "title": "Ukraine negotiating with Russia to include civilians in major prisoner swap – Lubinets",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-10T13:25:00Z",
-   "last_reported": "2026-12-11T20:32:44Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 4.5,
+   "last_reported": "2026-12-11T21:57:52Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 72,
-   "status": "fading"
+   "confidence_pct": 77,
+   "status": "peaking"
   },
   {
    "id": 493348,
@@ -3205,13 +3247,13 @@
    "title": "Predator Trial: Dilian Tells Court Greek Intelligence Bought and Operated Spyware",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-10T12:00:58Z",
-   "last_reported": "2026-12-11T17:52:05Z",
-   "outlets": 10,
+   "last_reported": "2026-12-11T22:18:42Z",
+   "outlets": 11,
    "countries": 6,
    "risk_score": 2.0,
    "risk_band": "moderate",
-   "confidence_pct": 85,
-   "status": "spreading"
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 492148,
@@ -3590,6 +3632,20 @@
    "risk_band": "moderate",
    "confidence_pct": 87,
    "status": "fading"
+  },
+  {
+   "id": 491066,
+   "url": "https://athenaglauxintelligence.news/el/event/491066.html",
+   "title": "The Federal Reserve’s Christopher Waller on where interest rates are headed in 2027",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-10T10:43:20Z",
+   "last_reported": "2026-12-11T21:35:14Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 60,
+   "status": "peaking"
   },
   {
    "id": 491736,
@@ -7262,15 +7318,15 @@
   {
    "id": 507626,
    "url": "https://athenaglauxintelligence.news/el/event/507626.html",
-   "title": "8 Palestinians killed in Gaza on Eisenkot's first day in office",
+   "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza on Friday",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-09T13:00:43Z",
-   "last_reported": "2026-12-11T21:22:06Z",
-   "outlets": 27,
-   "countries": 20,
-   "risk_score": 7.8,
+   "last_reported": "2026-12-11T22:20:52Z",
+   "outlets": 29,
+   "countries": 22,
+   "risk_score": 7.4,
    "risk_band": "high",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "peaking"
   },
   {
@@ -8189,11 +8245,11 @@
    "title": "Discovering a different side of Sri Lanka through its home-cooked food",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-09T09:30:51Z",
-   "last_reported": "2026-12-11T21:41:32Z",
-   "outlets": 11,
-   "countries": 8,
-   "risk_score": 4.0,
-   "risk_band": "moderate",
+   "last_reported": "2026-12-11T22:00:31Z",
+   "outlets": 12,
+   "countries": 9,
+   "risk_score": 4.3,
+   "risk_band": "elevated",
    "confidence_pct": 81,
    "status": "peaking"
   },
@@ -10891,9 +10947,9 @@
    "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-08T16:52:06Z",
-   "last_reported": "2026-12-11T21:39:28Z",
-   "outlets": 60,
-   "countries": 28,
+   "last_reported": "2026-12-11T22:21:00Z",
+   "outlets": 61,
+   "countries": 29,
    "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 90,
@@ -15161,13 +15217,13 @@
    "title": "Young Africans back social media ban for kids",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-07T19:14:03Z",
-   "last_reported": "2026-12-11T21:13:09Z",
-   "outlets": 191,
+   "last_reported": "2026-12-11T22:00:00Z",
+   "outlets": 192,
    "countries": 62,
-   "risk_score": 6.8,
+   "risk_score": 7.4,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 441595,
@@ -24338,20 +24394,6 @@
    "risk_band": "low",
    "confidence_pct": 65,
    "status": "fading"
-  },
-  {
-   "id": 391534,
-   "url": "https://athenaglauxintelligence.news/el/event/391534.html",
-   "title": "Lavrov stresses Russia will never accept Ukraine’s NATO membership",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-04T22:19:49Z",
-   "last_reported": "2026-12-05T17:48:33Z",
-   "outlets": 9,
-   "countries": 8,
-   "risk_score": 4.6,
-   "risk_band": "elevated",
-   "confidence_pct": 92,
-   "status": "spreading"
   }
  ]
 }
