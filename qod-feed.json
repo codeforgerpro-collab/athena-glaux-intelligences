@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-11T16:53Z",
+ "generated": "2026-12-11T17:25Z",
  "source": "https://athenaglauxintelligence.news/questions-of-the-day.html",
  "note": "Public view: questions, allowed answers, settlement source and date. No forecasts - those are on Omphalos.",
  "summary": {
-  "running": 9,
-  "resolved": 0,
-  "scored": 0,
+  "running": 18,
+  "resolved": 1,
+  "scored": 1,
   "hits": 0,
   "ratio": null,
   "min_resolved": 5,
   "chance": null,
   "range": null,
   "early": false,
-  "next_days": -2
+  "next_days": 6
  },
  "categories": [
   {
    "cat": "geopolitics",
-   "open": 1,
+   "open": 5,
    "next": 20,
    "resolved": 0,
    "scored": 0,
@@ -26,17 +26,17 @@
   },
   {
    "cat": "economy",
-   "open": 3,
-   "next": -2,
-   "resolved": 0,
-   "scored": 0,
+   "open": 5,
+   "next": 6,
+   "resolved": 1,
+   "scored": 1,
    "hits": 0,
    "ratio": null
   },
   {
    "cat": "politics",
-   "open": 0,
-   "next": null,
+   "open": 2,
+   "next": 51,
    "resolved": 0,
    "scored": 0,
    "hits": 0,
@@ -53,8 +53,8 @@
   },
   {
    "cat": "elections",
-   "open": 0,
-   "next": null,
+   "open": 1,
+   "next": 135,
    "resolved": 0,
    "scored": 0,
    "hits": 0,
@@ -62,10 +62,10 @@
   },
   {
    "cat": "__all__",
-   "open": 9,
-   "next": -2,
-   "resolved": 0,
-   "scored": 0,
+   "open": 18,
+   "next": 6,
+   "resolved": 1,
+   "scored": 1,
    "hits": 0,
    "ratio": null
   }
@@ -92,7 +92,7 @@
    "type": "multi",
    "stakes": "medium",
    "set_on": "2026-12-04",
-   "status": "open",
+   "status": "resolved",
    "grade": "after_repair",
    "category": "economy",
    "sealed_at": "2026-12-04T17:41Z",
@@ -109,7 +109,8 @@
     "fr": "Communiqué du FOMC, Réserve fédérale, 9 décembre 2026"
    },
    "date": "2026-12-09",
-   "days": -2
+   "days": -2,
+   "outcome": "Raise"
   },
   {
    "id": "QD-2026-002",
@@ -424,6 +425,374 @@
    },
    "date": "2027-01-06",
    "days": 26
+  },
+  {
+   "id": "QD-2026-010",
+   "area": {
+    "en": "Central banks, oil and prices",
+    "el": "Κεντρικές τράπεζες, πετρέλαιο και τιμές",
+    "fr": "Banques centrales, pétrole et prix"
+   },
+   "question": {
+    "en": "Will the policy rate of the European Central Bank for 31 January 2027, as recorded in the Bank for International Settlements' series of central bank policy rates, be higher than, equal to, or lower than its value for 11 December 2026? (Raise = higher; Hold = equal; Cut = lower.)",
+    "el": "Θα είναι το επιτόκιο πολιτικής της Ευρωπαϊκής Κεντρικής Τράπεζας για τις 31 Ιανουαρίου 2027, όπως καταγράφεται στη σειρά επιτοκίων πολιτικής κεντρικών τραπεζών της Τράπεζας Διεθνών Διακανονισμών (BIS), υψηλότερο, ίσο ή χαμηλότερο από την τιμή του για τις 11 Δεκεμβρίου 2026; (Αύξηση = υψηλότερο· Διατήρηση = ίσο· Μείωση = χαμηλότερο.)",
+    "fr": "Le taux directeur de la Banque centrale européenne pour le 31 janvier 2027, tel qu'enregistré dans la série des taux directeurs des banques centrales de la Banque des règlements internationaux (BRI), sera-t-il supérieur, égal ou inférieur à sa valeur du 11 décembre 2026 ? (Hausse = supérieur ; Maintien = égal ; Baisse = inférieur.)"
+   },
+   "answers": [
+    "Raise",
+    "Hold",
+    "Cut",
+    "Other"
+   ],
+   "type": "multi",
+   "stakes": "medium",
+   "set_on": "2026-12-11",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "economy",
+   "sealed_at": "2026-12-11T17:04Z",
+   "fingerprint": "e6e59af0d7c3b06e932bd7c2e0b8f0aa488d3e7a472385feaf6bb741001a42eb",
+   "revisions": 0,
+   "revised_at": null,
+   "anchored": false,
+   "anchor_height": null,
+   "anchor_time": null,
+   "proof": "QD-2026-010.e6e59af0d7c3.txt.ots",
+   "source": {
+    "en": "BIS central bank policy rates (WS_CBPOL, daily), values for 11 December 2026 and 31 January 2027, read on 10 February 2027",
+    "el": "BIS, επιτόκια πολιτικής κεντρικών τραπεζών (WS_CBPOL, ημερήσια), τιμές για τις 11 Δεκεμβρίου 2026 και 31 Ιανουαρίου 2027, ανάγνωση στις 10 Φεβρουαρίου 2027",
+    "fr": "BRI, taux directeurs des banques centrales (WS_CBPOL, quotidien), valeurs du 11 décembre 2026 et du 31 janvier 2027, lu le 10 février 2027"
+   },
+   "date": "2027-02-10",
+   "days": 61
+  },
+  {
+   "id": "QD-2026-011",
+   "area": {
+    "en": "Central banks, oil and prices",
+    "el": "Κεντρικές τράπεζες, πετρέλαιο και τιμές",
+    "fr": "Banques centrales, pétrole et prix"
+   },
+   "question": {
+    "en": "Will the annual HICP inflation rate of Greece for December 2026 (all items), as first published by Eurostat, be strictly higher than its November 2026 rate of 4.5%? (Eurostat's first publication of the December 2026 rate is expected around 20 January 2027.)",
+    "el": "Θα είναι ο ετήσιος πληθωρισμός ΕνΔΤΚ της Ελλάδας για τον Δεκέμβριο 2026 (γενικός δείκτης), όπως θα δημοσιευθεί πρώτα από τη Eurostat, αυστηρά υψηλότερος από τον ρυθμό του Νοεμβρίου 2026, 4,5%; (Η πρώτη δημοσίευση της Eurostat αναμένεται γύρω στις 20 Ιανουαρίου 2027.)",
+    "fr": "Le taux d'inflation annuel IPCH de la Grèce pour décembre 2026 (ensemble), tel que publié en premier par Eurostat, sera-t-il strictement supérieur à son taux de novembre 2026, 4,5 % ? (La première publication d'Eurostat est attendue vers le 20 janvier 2027.)"
+   },
+   "answers": [
+    "Yes",
+    "No"
+   ],
+   "type": "binary",
+   "stakes": "medium",
+   "set_on": "2026-12-11",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "economy",
+   "sealed_at": "2026-12-11T17:04Z",
+   "fingerprint": "29482d9105cc413fed9dbaced930d58308680c538b0800807e2502a1b6b13d73",
+   "revisions": 0,
+   "revised_at": null,
+   "anchored": false,
+   "anchor_height": null,
+   "anchor_time": null,
+   "proof": "QD-2026-011.29482d9105cc.txt.ots",
+   "source": {
+    "en": "Eurostat, HICP annual rate of change (prc_hicp_minr), Greece, December 2026, first publication",
+    "el": "Eurostat, ετήσιος ρυθμός μεταβολής ΕνΔΤΚ (prc_hicp_minr), Ελλάδας, Δεκέμβριο 2026, πρώτη δημοσίευση",
+    "fr": "Eurostat, taux de variation annuel de l'IPCH (prc_hicp_minr), Greece, décembre 2026, première publication"
+   },
+   "date": "2027-01-23",
+   "days": 43
+  },
+  {
+   "id": "QD-2026-012",
+   "area": {
+    "en": "Russia and Ukraine",
+    "el": "Ρωσία και Ουκρανία",
+    "fr": "La Russie et l'Ukraine"
+   },
+   "question": {
+    "en": "Will the defence ministry, armed forces command, or government of any NATO member state publicly state that a missile or drone it attributes to Russia entered that state's national airspace, where the entry occurred between 1 January 2027 and 31 January 2027 (inclusive) and the statement was published by 31 January 2027, 23:59 UTC? (Balloons and crewed aircraft do not count.)",
+    "el": "Θα δηλώσει δημόσια το υπουργείο Άμυνας, η διοίκηση των ενόπλων δυνάμεων ή η κυβέρνηση οποιουδήποτε κράτους-μέλους του ΝΑΤΟ ότι πύραυλος ή drone που αποδίδει στη Ρωσία εισήλθε στον εθνικό εναέριο χώρο του, εφόσον η είσοδος έγινε από 1 Ιανουαρίου 2027 έως 31 Ιανουαρίου 2027 και η δήλωση δημοσιεύθηκε έως τις 31 Ιανουαρίου 2027, 23:59 UTC; (Δεν μετρούν αερόστατα και επανδρωμένα αεροσκάφη.)",
+    "fr": "Le ministère de la Défense, le commandement des forces armées ou le gouvernement d'un État membre de l'OTAN déclarera-t-il publiquement qu'un missile ou un drone qu'il attribue à la Russie est entré dans son espace aérien national, l'entrée ayant eu lieu entre le 1er janvier 2027 et le 31 janvier 2027 inclus et la déclaration étant publiée au plus tard le 31 janvier 2027 à 23 h 59 UTC ? (Les ballons et les aéronefs avec équipage ne comptent pas.)"
+   },
+   "answers": [
+    "Yes",
+    "No"
+   ],
+   "type": "binary",
+   "stakes": "medium",
+   "set_on": "2026-12-11",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "geopolitics",
+   "sealed_at": "2026-12-11T17:04Z",
+   "fingerprint": "67d88c9b2019adb592af028f8fad908b97a58f5ae6e05ff6de0cda9253a10779",
+   "revisions": 0,
+   "revised_at": null,
+   "anchored": false,
+   "anchor_height": null,
+   "anchor_time": null,
+   "proof": "QD-2026-012.67d88c9b2019.txt.ots",
+   "source": {
+    "en": "Official statements of NATO member defence ministries, armed forces commands or governments",
+    "el": "Επίσημες δηλώσεις υπουργείων Άμυνας, διοικήσεων ενόπλων δυνάμεων ή κυβερνήσεων κρατών-μελών του ΝΑΤΟ",
+    "fr": "Déclarations officielles des ministères de la Défense, commandements ou gouvernements des États membres de l'OTAN"
+   },
+   "date": "2027-01-31",
+   "days": 51
+  },
+  {
+   "id": "QD-2026-013",
+   "area": {
+    "en": "Russia and Ukraine",
+    "el": "Ρωσία και Ουκρανία",
+    "fr": "La Russie et l'Ukraine"
+   },
+   "question": {
+    "en": "Will the government of Russia or the government of Ukraine officially announce that an exchange of prisoners of war between the two countries took place between 1 January 2027 and 31 January 2027 (inclusive)? (An agreement to exchange prisoners, without the exchange taking place in that period, does not count.)",
+    "el": "Θα ανακοινώσει επίσημα η κυβέρνηση της Ρωσίας ή η κυβέρνηση της Ουκρανίας ότι πραγματοποιήθηκε ανταλλαγή αιχμαλώτων πολέμου μεταξύ των δύο χωρών από 1 Ιανουαρίου 2027 έως 31 Ιανουαρίου 2027; (Συμφωνία για ανταλλαγή χωρίς να γίνει η ανταλλαγή στο διάστημα αυτό δεν μετρά.)",
+    "fr": "Le gouvernement russe ou le gouvernement ukrainien annoncera-t-il officiellement qu'un échange de prisonniers de guerre entre les deux pays a eu lieu entre le 1er janvier 2027 et le 31 janvier 2027 inclus ? (Un accord d'échange sans échange effectif durant cette période ne compte pas.)"
+   },
+   "answers": [
+    "Yes",
+    "No"
+   ],
+   "type": "binary",
+   "stakes": "medium",
+   "set_on": "2026-12-11",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "geopolitics",
+   "sealed_at": "2026-12-11T17:04Z",
+   "fingerprint": "de655e805daa8914962ac170149b8dd8ffd7d5ed5f9cbefa50d66cd8a1f29c78",
+   "revisions": 0,
+   "revised_at": null,
+   "anchored": false,
+   "anchor_height": null,
+   "anchor_time": null,
+   "proof": "QD-2026-013.de655e805daa.txt.ots",
+   "source": {
+    "en": "Official announcements of the governments of Russia and Ukraine",
+    "el": "Επίσημες ανακοινώσεις των κυβερνήσεων της Ρωσίας και της Ουκρανίας",
+    "fr": "Annonces officielles des gouvernements russe et ukrainien"
+   },
+   "date": "2027-01-31",
+   "days": 51
+  },
+  {
+   "id": "QD-2026-014",
+   "area": {
+    "en": "European politics",
+    "el": "Ευρωπαϊκή πολιτική",
+    "fr": "Politique européenne"
+   },
+   "question": {
+    "en": "Will the head of government (prime minister or chancellor) of any EU member state resign, or lose a vote of confidence or a motion of censure in the national parliament, between 1 January 2027 and 31 January 2027 (inclusive), as officially announced by the government, the head of state or the parliament? (A resignation offered but not accepted does not count.)",
+    "el": "Θα παραιτηθεί ο επικεφαλής της κυβέρνησης (πρωθυπουργός ή καγκελάριος) οποιουδήποτε κράτους-μέλους της ΕΕ ή θα χάσει ψηφοφορία εμπιστοσύνης ή πρόταση δυσπιστίας στο εθνικό κοινοβούλιο από 1 Ιανουαρίου 2027 έως 31 Ιανουαρίου 2027, όπως θα ανακοινωθεί επίσημα από την κυβέρνηση, τον αρχηγό του κράτους ή το κοινοβούλιο; (Παραίτηση που υποβάλλεται αλλά δεν γίνεται δεκτή δεν μετρά.)",
+    "fr": "Le chef du gouvernement (Premier ministre ou chancelier) d'un État membre de l'UE démissionnera-t-il, ou perdra-t-il un vote de confiance ou une motion de censure au parlement national, entre le 1er janvier 2027 et le 31 janvier 2027 inclus, selon l'annonce officielle du gouvernement, du chef de l'État ou du parlement ? (Une démission présentée mais non acceptée ne compte pas.)"
+   },
+   "answers": [
+    "Yes",
+    "No"
+   ],
+   "type": "binary",
+   "stakes": "medium",
+   "set_on": "2026-12-11",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "politics",
+   "sealed_at": "2026-12-11T17:04Z",
+   "fingerprint": "e7d46813279168e5ca73edf03173d37aceb26b50cbb2752b15cc013c41ef5544",
+   "revisions": 0,
+   "revised_at": null,
+   "anchored": false,
+   "anchor_height": null,
+   "anchor_time": null,
+   "proof": "QD-2026-014.e7d468132791.txt.ots",
+   "source": {
+    "en": "Official announcements of EU member state governments, heads of state and parliaments",
+    "el": "Επίσημες ανακοινώσεις κυβερνήσεων, αρχηγών κράτους και κοινοβουλίων των κρατών-μελών της ΕΕ",
+    "fr": "Annonces officielles des gouvernements, chefs d'État et parlements des États membres de l'UE"
+   },
+   "date": "2027-01-31",
+   "days": 51
+  },
+  {
+   "id": "QD-2026-015",
+   "area": {
+    "en": "Elections in Europe",
+    "el": "Εκλογές στην Ευρώπη",
+    "fr": "Élections en Europe"
+   },
+   "question": {
+    "en": "In the Finnish parliamentary election scheduled for 18 April 2027, will the party of the prime minister in office on election day receive the largest share of the national vote, according to the confirmed result published by the Finnish Ministry of Justice (vaalit.fi)? (If the election is not held by 30 June 2027, the question resolves No.)",
+    "el": "Στις βουλευτικές εκλογές της Φινλανδίας που έχουν οριστεί για τις 18 Απριλίου 2027, θα λάβει το κόμμα του πρωθυπουργού που βρίσκεται στην εξουσία την ημέρα των εκλογών το μεγαλύτερο ποσοστό ψήφων σε εθνικό επίπεδο, σύμφωνα με το επικυρωμένο αποτέλεσμα που δημοσιεύει το υπουργείο Δικαιοσύνης της Φινλανδίας (vaalit.fi); (Αν οι εκλογές δεν γίνουν έως τις 30 Ιουνίου 2027, η απάντηση είναι Όχι.)",
+    "fr": "Lors des élections législatives finlandaises prévues le 18 avril 2027, le parti du Premier ministre en fonction le jour du scrutin obtiendra-t-il la plus grande part des voix au niveau national, selon le résultat confirmé publié par le ministère finlandais de la Justice (vaalit.fi) ? (Si l'élection n'a pas lieu au plus tard le 30 juin 2027, la réponse est Non.)"
+   },
+   "answers": [
+    "Yes",
+    "No"
+   ],
+   "type": "binary",
+   "stakes": "medium",
+   "set_on": "2026-12-11",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "elections",
+   "sealed_at": "2026-12-11T17:04Z",
+   "fingerprint": "40097abddf2f85e8ecca4a052d311af9aec4323862b901ca51748c5dc4ed73fc",
+   "revisions": 0,
+   "revised_at": null,
+   "anchored": false,
+   "anchor_height": null,
+   "anchor_time": null,
+   "proof": "QD-2026-015.40097abddf2f.txt.ots",
+   "source": {
+    "en": "Finnish Ministry of Justice, confirmed result of the parliamentary election of 18 April 2027 (vaalit.fi)",
+    "el": "Υπουργείο Δικαιοσύνης της Φινλανδίας, επικυρωμένο αποτέλεσμα των βουλευτικών εκλογών της 18ης Απριλίου 2027 (vaalit.fi)",
+    "fr": "Ministère finlandais de la Justice, résultat confirmé des élections législatives du 18 avril 2027 (vaalit.fi)"
+   },
+   "date": "2027-04-25",
+   "days": 135
+  },
+  {
+   "id": "QD-2026-016",
+   "area": {
+    "en": "Central banks, oil and prices",
+    "el": "Κεντρικές τράπεζες, πετρέλαιο και τιμές",
+    "fr": "Banques centrales, pétrole et prix"
+   },
+   "question": {
+    "en": "Will the policy rate of the European Central Bank for 31 January 2027, as recorded in the Bank for International Settlements' series of central bank policy rates, be higher than, equal to, or lower than its value for 11 December 2026? (Raise = higher; Hold = equal; Cut = lower.)",
+    "el": "Θα είναι το επιτόκιο πολιτικής της Ευρωπαϊκής Κεντρικής Τράπεζας για τις 31 Ιανουαρίου 2027, όπως καταγράφεται στη σειρά επιτοκίων πολιτικής κεντρικών τραπεζών της Τράπεζας Διεθνών Διακανονισμών (BIS), υψηλότερο, ίσο ή χαμηλότερο από την τιμή του για τις 11 Δεκεμβρίου 2026; (Αύξηση = υψηλότερο· Διατήρηση = ίσο· Μείωση = χαμηλότερο.)",
+    "fr": "Le taux directeur de la Banque centrale européenne pour le 31 janvier 2027, tel qu'enregistré dans la série des taux directeurs des banques centrales de la Banque des règlements internationaux (BRI), sera-t-il supérieur, égal ou inférieur à sa valeur du 11 décembre 2026 ? (Hausse = supérieur ; Maintien = égal ; Baisse = inférieur.)"
+   },
+   "answers": [
+    "Raise",
+    "Hold",
+    "Cut",
+    "Other"
+   ],
+   "type": "multi",
+   "stakes": "medium",
+   "set_on": "2026-12-11",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "economy",
+   "sealed_at": "2026-12-11T17:04Z",
+   "fingerprint": "a0dc1739ed6b1a89357ca0b18e002523631410b84802f44daec698722e971e60",
+   "revisions": 0,
+   "revised_at": null,
+   "source": {
+    "en": "BIS central bank policy rates (WS_CBPOL, daily), values for 11 December 2026 and 31 January 2027, read on 10 February 2027",
+    "el": "BIS, επιτόκια πολιτικής κεντρικών τραπεζών (WS_CBPOL, ημερήσια), τιμές για τις 11 Δεκεμβρίου 2026 και 31 Ιανουαρίου 2027, ανάγνωση στις 10 Φεβρουαρίου 2027",
+    "fr": "BRI, taux directeurs des banques centrales (WS_CBPOL, quotidien), valeurs du 11 décembre 2026 et du 31 janvier 2027, lu le 10 février 2027"
+   },
+   "date": "2027-02-10",
+   "days": 61
+  },
+  {
+   "id": "QD-2026-017",
+   "area": {
+    "en": "Russia and Ukraine",
+    "el": "Ρωσία και Ουκρανία",
+    "fr": "La Russie et l'Ukraine"
+   },
+   "question": {
+    "en": "Will the defence ministry, armed forces command, or government of any NATO member state publicly state that a missile or drone it attributes to Russia entered that state's national airspace, where the entry occurred between 1 January 2027 and 31 January 2027 (inclusive) and the statement was published by 31 January 2027, 23:59 UTC? (Balloons and crewed aircraft do not count.)",
+    "el": "Θα δηλώσει δημόσια το υπουργείο Άμυνας, η διοίκηση των ενόπλων δυνάμεων ή η κυβέρνηση οποιουδήποτε κράτους-μέλους του ΝΑΤΟ ότι πύραυλος ή drone που αποδίδει στη Ρωσία εισήλθε στον εθνικό εναέριο χώρο του, εφόσον η είσοδος έγινε από 1 Ιανουαρίου 2027 έως 31 Ιανουαρίου 2027 και η δήλωση δημοσιεύθηκε έως τις 31 Ιανουαρίου 2027, 23:59 UTC; (Δεν μετρούν αερόστατα και επανδρωμένα αεροσκάφη.)",
+    "fr": "Le ministère de la Défense, le commandement des forces armées ou le gouvernement d'un État membre de l'OTAN déclarera-t-il publiquement qu'un missile ou un drone qu'il attribue à la Russie est entré dans son espace aérien national, l'entrée ayant eu lieu entre le 1er janvier 2027 et le 31 janvier 2027 inclus et la déclaration étant publiée au plus tard le 31 janvier 2027 à 23 h 59 UTC ? (Les ballons et les aéronefs avec équipage ne comptent pas.)"
+   },
+   "answers": [
+    "Yes",
+    "No"
+   ],
+   "type": "binary",
+   "stakes": "medium",
+   "set_on": "2026-12-11",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "geopolitics",
+   "sealed_at": "2026-12-11T17:24Z",
+   "fingerprint": "b56c7acfd6b7cb874e559c734897fa7a967962678c427ecbb12b302f2bb79bf2",
+   "revisions": 0,
+   "revised_at": null,
+   "source": {
+    "en": "Official statements of NATO member defence ministries, armed forces commands or governments",
+    "el": "Επίσημες δηλώσεις υπουργείων Άμυνας, διοικήσεων ενόπλων δυνάμεων ή κυβερνήσεων κρατών-μελών του ΝΑΤΟ",
+    "fr": "Déclarations officielles des ministères de la Défense, commandements ou gouvernements des États membres de l'OTAN"
+   },
+   "date": "2027-01-31",
+   "days": 51
+  },
+  {
+   "id": "QD-2026-018",
+   "area": {
+    "en": "Russia and Ukraine",
+    "el": "Ρωσία και Ουκρανία",
+    "fr": "La Russie et l'Ukraine"
+   },
+   "question": {
+    "en": "Will the government of Russia or the government of Ukraine officially announce that an exchange of prisoners of war between the two countries took place between 1 January 2027 and 31 January 2027 (inclusive)? (An agreement to exchange prisoners, without the exchange taking place in that period, does not count.)",
+    "el": "Θα ανακοινώσει επίσημα η κυβέρνηση της Ρωσίας ή η κυβέρνηση της Ουκρανίας ότι πραγματοποιήθηκε ανταλλαγή αιχμαλώτων πολέμου μεταξύ των δύο χωρών από 1 Ιανουαρίου 2027 έως 31 Ιανουαρίου 2027; (Συμφωνία για ανταλλαγή χωρίς να γίνει η ανταλλαγή στο διάστημα αυτό δεν μετρά.)",
+    "fr": "Le gouvernement russe ou le gouvernement ukrainien annoncera-t-il officiellement qu'un échange de prisonniers de guerre entre les deux pays a eu lieu entre le 1er janvier 2027 et le 31 janvier 2027 inclus ? (Un accord d'échange sans échange effectif durant cette période ne compte pas.)"
+   },
+   "answers": [
+    "Yes",
+    "No"
+   ],
+   "type": "binary",
+   "stakes": "medium",
+   "set_on": "2026-12-11",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "geopolitics",
+   "sealed_at": "2026-12-11T17:24Z",
+   "fingerprint": "49eebdd82500c9cdda1c8073181edae2e76794771ae509d930f11d8f4dd37ca1",
+   "revisions": 0,
+   "revised_at": null,
+   "source": {
+    "en": "Official announcements of the governments of Russia and Ukraine",
+    "el": "Επίσημες ανακοινώσεις των κυβερνήσεων της Ρωσίας και της Ουκρανίας",
+    "fr": "Annonces officielles des gouvernements russe et ukrainien"
+   },
+   "date": "2027-01-31",
+   "days": 51
+  },
+  {
+   "id": "QD-2026-019",
+   "area": {
+    "en": "European politics",
+    "el": "Ευρωπαϊκή πολιτική",
+    "fr": "Politique européenne"
+   },
+   "question": {
+    "en": "Will the head of government (prime minister or chancellor) of any EU member state resign, or lose a vote of confidence or a motion of censure in the national parliament, between 1 January 2027 and 31 January 2027 (inclusive), as officially announced by the government, the head of state or the parliament? (A resignation offered but not accepted does not count.)",
+    "el": "Θα παραιτηθεί ο επικεφαλής της κυβέρνησης (πρωθυπουργός ή καγκελάριος) οποιουδήποτε κράτους-μέλους της ΕΕ ή θα χάσει ψηφοφορία εμπιστοσύνης ή πρόταση δυσπιστίας στο εθνικό κοινοβούλιο από 1 Ιανουαρίου 2027 έως 31 Ιανουαρίου 2027, όπως θα ανακοινωθεί επίσημα από την κυβέρνηση, τον αρχηγό του κράτους ή το κοινοβούλιο; (Παραίτηση που υποβάλλεται αλλά δεν γίνεται δεκτή δεν μετρά.)",
+    "fr": "Le chef du gouvernement (Premier ministre ou chancelier) d'un État membre de l'UE démissionnera-t-il, ou perdra-t-il un vote de confiance ou une motion de censure au parlement national, entre le 1er janvier 2027 et le 31 janvier 2027 inclus, selon l'annonce officielle du gouvernement, du chef de l'État ou du parlement ? (Une démission présentée mais non acceptée ne compte pas.)"
+   },
+   "answers": [
+    "Yes",
+    "No"
+   ],
+   "type": "binary",
+   "stakes": "medium",
+   "set_on": "2026-12-11",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "politics",
+   "sealed_at": "2026-12-11T17:24Z",
+   "fingerprint": "a26b3cb2791060af2ffd5c6f9348c192faad18721eeed447f6311a6323fee793",
+   "revisions": 0,
+   "revised_at": null,
+   "source": {
+    "en": "Official announcements of EU member state governments, heads of state and parliaments",
+    "el": "Επίσημες ανακοινώσεις κυβερνήσεων, αρχηγών κράτους και κοινοβουλίων των κρατών-μελών της ΕΕ",
+    "fr": "Annonces officielles des gouvernements, chefs d'État et parlements des États membres de l'UE"
+   },
+   "date": "2027-01-31",
+   "days": 51
   }
  ]
 }
