@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-11T21:25:46Z",
+ "generated": "2026-12-11T21:53:30Z",
  "window_days": 7,
  "language": "el",
- "count": 1738,
+ "count": 1739,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 516729,
+   "url": "https://athenaglauxintelligence.news/el/event/516729.html",
+   "title": "Maryland declares state of emergency after cyberattacks on government agencies in 17 states",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-11T19:53:47Z",
+   "last_reported": "2026-12-11T21:17:05Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 6.0,
+   "risk_band": "high",
+   "confidence_pct": 63,
+   "status": "spreading"
+  },
   {
    "id": 516135,
    "url": "https://athenaglauxintelligence.news/el/event/516135.html",
@@ -22,15 +36,29 @@
    "status": "spreading"
   },
   {
+   "id": 515850,
+   "url": "https://athenaglauxintelligence.news/el/event/515850.html",
+   "title": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-11T18:31:12Z",
+   "last_reported": "2026-12-11T21:50:24Z",
+   "outlets": 8,
+   "countries": 8,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 90,
+   "status": "spreading"
+  },
+  {
    "id": 515888,
    "url": "https://athenaglauxintelligence.news/el/event/515888.html",
    "title": "Around 500,000 Ryanair passengers impacted in data breach",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-11T18:21:54Z",
-   "last_reported": "2026-12-11T20:51:19Z",
-   "outlets": 16,
+   "last_reported": "2026-12-11T21:22:27Z",
+   "outlets": 17,
    "countries": 6,
-   "risk_score": 6.4,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 88,
    "status": "spreading"
@@ -265,13 +293,13 @@
    "title": "EU Sanctions Chief Pushes Unprecedented Tourist Visa Ban for Russians",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T14:06:27Z",
-   "last_reported": "2026-12-11T19:54:53Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 3.7,
+   "last_reported": "2026-12-11T21:38:29Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 3.8,
    "risk_band": "moderate",
-   "confidence_pct": 67,
-   "status": "emerging"
+   "confidence_pct": 75,
+   "status": "peaking"
   },
   {
    "id": 513039,
@@ -335,13 +363,13 @@
    "title": "Russian army strikes two buses in Ukraine’s Zaporizhzhia, killing 25 and injuring 18",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T13:04:10Z",
-   "last_reported": "2026-12-11T18:12:26Z",
-   "outlets": 14,
-   "countries": 10,
-   "risk_score": 8.1,
-   "risk_band": "critical",
+   "last_reported": "2026-12-11T21:15:44Z",
+   "outlets": 15,
+   "countries": 11,
+   "risk_score": 6.6,
+   "risk_band": "high",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 511591,
@@ -920,16 +948,16 @@
   {
    "id": 506388,
    "url": "https://athenaglauxintelligence.news/el/event/506388.html",
-   "title": "Russian strikes on Ukraine bus kill 25, car bomb leaves four others dead in Kyiv",
+   "title": "Putin, Zelenskyy agree to ceasefire after Russian strikes kill 29",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T05:40:00Z",
-   "last_reported": "2026-12-11T19:53:36Z",
+   "last_reported": "2026-12-11T21:26:51Z",
    "outlets": 49,
    "countries": 25,
-   "risk_score": 7.9,
+   "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 87,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 505122,
@@ -1427,13 +1455,13 @@
    "title": "Oil prices sink to lowest level since August",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-11T01:12:02Z",
-   "last_reported": "2026-12-11T15:17:00Z",
-   "outlets": 9,
+   "last_reported": "2026-12-11T21:15:21Z",
+   "outlets": 10,
    "countries": 4,
-   "risk_score": 0.9,
+   "risk_score": 0.7,
    "risk_band": "low",
-   "confidence_pct": 82,
-   "status": "peaking"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 502142,
@@ -1670,7 +1698,7 @@
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 59,
+   "confidence_pct": 57,
    "status": "fading"
   },
   {
@@ -2592,10 +2620,10 @@
    "last_reported": "2026-12-11T21:23:34Z",
    "outlets": 7,
    "countries": 1,
-   "risk_score": 1.4,
+   "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 77,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 495626,
@@ -7242,7 +7270,7 @@
    "countries": 20,
    "risk_score": 7.8,
    "risk_band": "high",
-   "confidence_pct": 87,
+   "confidence_pct": 86,
    "status": "peaking"
   },
   {
@@ -7388,16 +7416,16 @@
   {
    "id": 473914,
    "url": "https://athenaglauxintelligence.news/el/event/473914.html",
-   "title": "Des Bishop pays tribute to late brother Michael",
+   "title": "Brother of comedian Des Bishop remembered as teacher, footballer and ‘great fellah’",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-09T12:24:51Z",
-   "last_reported": "2026-12-11T19:09:21Z",
+   "last_reported": "2026-12-11T21:36:54Z",
    "outlets": 6,
    "countries": 1,
-   "risk_score": 5.3,
+   "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 60,
-   "status": "fading"
+   "confidence_pct": 61,
+   "status": "peaking"
   },
   {
    "id": 473657,
@@ -8161,12 +8189,12 @@
    "title": "Discovering a different side of Sri Lanka through its home-cooked food",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-09T09:30:51Z",
-   "last_reported": "2026-12-11T21:11:59Z",
-   "outlets": 10,
+   "last_reported": "2026-12-11T21:41:32Z",
+   "outlets": 11,
    "countries": 8,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 80,
+   "risk_score": 4.0,
+   "risk_band": "moderate",
+   "confidence_pct": 81,
    "status": "peaking"
   },
   {
@@ -10863,12 +10891,12 @@
    "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-08T16:52:06Z",
-   "last_reported": "2026-12-11T21:22:06Z",
-   "outlets": 59,
+   "last_reported": "2026-12-11T21:39:28Z",
+   "outlets": 60,
    "countries": 28,
-   "risk_score": 4.9,
+   "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 91,
+   "confidence_pct": 90,
    "status": "fading"
   },
   {
@@ -24324,20 +24352,6 @@
    "risk_band": "elevated",
    "confidence_pct": 92,
    "status": "spreading"
-  },
-  {
-   "id": 391592,
-   "url": "https://athenaglauxintelligence.news/el/event/391592.html",
-   "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-04T21:44:24Z",
-   "last_reported": "2026-12-07T22:00:35Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 61,
-   "status": "fading"
   }
  ]
 }
