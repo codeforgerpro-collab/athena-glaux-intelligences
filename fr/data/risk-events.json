@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-12T05:48:44Z",
+ "generated": "2026-12-12T06:13:57Z",
  "window_days": 7,
  "language": "fr",
- "count": 1737,
+ "count": 1738,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -13,12 +13,26 @@
    "title": "Explosions rock area near explosives factory on outskirts of Belgrade",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-12T05:14:46Z",
-   "last_reported": "2026-12-12T05:43:43Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 5.8,
+   "last_reported": "2026-12-12T06:08:12Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 6.0,
    "risk_band": "elevated",
-   "confidence_pct": 77,
+   "confidence_pct": 82,
+   "status": "spreading"
+  },
+  {
+   "id": 524225,
+   "url": "https://athenaglauxintelligence.news/fr/event/524225.html",
+   "title": "Maharashtra: 5 killed in Sambhajinagar gas leak",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-12T05:14:02Z",
+   "last_reported": "2026-12-12T05:26:52Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 57,
    "status": "spreading"
   },
   {
@@ -27,13 +41,13 @@
    "title": "Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally",
    "section": "Géopolitique",
    "first_reported": "2026-12-12T01:06:44Z",
-   "last_reported": "2026-12-12T05:03:27Z",
-   "outlets": 8,
+   "last_reported": "2026-12-12T06:04:18Z",
+   "outlets": 9,
    "countries": 6,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 80,
-   "status": "spreading"
+   "risk_score": 2.7,
+   "risk_band": "moderate",
+   "confidence_pct": 82,
+   "status": "peaking"
   },
   {
    "id": 520215,
@@ -83,10 +97,10 @@
    "title": "19-year-old man kills 1 and wounds another in a 'targeted attack' at a Milwaukee mosque, police say",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T21:45:41Z",
-   "last_reported": "2026-12-12T05:03:37Z",
-   "outlets": 17,
+   "last_reported": "2026-12-12T06:05:46Z",
+   "outlets": 19,
    "countries": 11,
-   "risk_score": 7.5,
+   "risk_score": 7.3,
    "risk_band": "high",
    "confidence_pct": 86,
    "status": "peaking"
@@ -153,12 +167,12 @@
    "title": "US to impose export controls on quantum computing technology",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-11T19:14:32Z",
-   "last_reported": "2026-12-11T23:26:42Z",
-   "outlets": 3,
+   "last_reported": "2026-12-12T06:12:00Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 3.9,
+   "risk_score": 3.8,
    "risk_band": "moderate",
-   "confidence_pct": 63,
+   "confidence_pct": 68,
    "status": "emerging"
   },
   {
@@ -167,13 +181,13 @@
    "title": "OpenAI launches its latest, most advanced model GPT-6.3 Astra",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-11T19:00:00Z",
-   "last_reported": "2026-12-12T05:31:52Z",
-   "outlets": 13,
+   "last_reported": "2026-12-12T05:47:09Z",
+   "outlets": 14,
    "countries": 7,
    "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 515850,
@@ -209,13 +223,13 @@
    "title": "European airlines, including Ryanair, Wizz Air, Jet2 hit by data breach; over 575,000 customers affected | What we know",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-11T18:21:54Z",
-   "last_reported": "2026-12-12T05:20:59Z",
+   "last_reported": "2026-12-12T05:54:11Z",
    "outlets": 27,
    "countries": 13,
    "risk_score": 6.3,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 515810,
@@ -237,13 +251,13 @@
    "title": "Data breach: FG moves immigration data, visa systems to govt-owned facility",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-11T17:52:14Z",
-   "last_reported": "2026-12-12T01:51:27Z",
-   "outlets": 5,
+   "last_reported": "2026-12-12T05:35:14Z",
+   "outlets": 6,
    "countries": 1,
-   "risk_score": 5.4,
+   "risk_score": 4.7,
    "risk_band": "elevated",
-   "confidence_pct": 62,
-   "status": "peaking"
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 515107,
@@ -1030,6 +1044,20 @@
    "status": "emerging"
   },
   {
+   "id": 506559,
+   "url": "https://athenaglauxintelligence.news/fr/event/506559.html",
+   "title": "Doosan begins construction of 180 bln-won CCL plant in Thailand",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-11T07:10:13Z",
+   "last_reported": "2026-12-12T06:09:58Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 62,
+   "status": "fading"
+  },
+  {
    "id": 506483,
    "url": "https://athenaglauxintelligence.news/fr/event/506483.html",
    "title": "AI boost fails to stop UK economy unexpectedly stalling in October",
@@ -1190,12 +1218,12 @@
    "section": "Accidents et urgences",
    "first_reported": "2026-12-11T05:44:17Z",
    "last_reported": "2026-12-12T05:35:00Z",
-   "outlets": 16,
-   "countries": 5,
-   "risk_score": 1.8,
+   "outlets": 17,
+   "countries": 6,
+   "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 83,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 506115,
@@ -2418,15 +2446,15 @@
   {
    "id": 497729,
    "url": "https://athenaglauxintelligence.news/fr/event/497729.html",
-   "title": "MTN network outage was not a Cyberattack – Samuel George",
+   "title": "Parliament reschedules meeting with Sam George, MTN Ghana and NCA over December 9 network disruption",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-10T18:38:21Z",
-   "last_reported": "2026-12-11T20:50:02Z",
-   "outlets": 6,
+   "last_reported": "2026-12-12T06:00:00Z",
+   "outlets": 7,
    "countries": 2,
-   "risk_score": 4.9,
+   "risk_score": 4.7,
    "risk_band": "elevated",
-   "confidence_pct": 70,
+   "confidence_pct": 72,
    "status": "fading"
   },
   {
@@ -5776,6 +5804,20 @@
    "status": "peaking"
   },
   {
+   "id": 483089,
+   "url": "https://athenaglauxintelligence.news/fr/event/483089.html",
+   "title": "Anker Solix Discount Code: 5% Off",
+   "section": "Entreprises",
+   "first_reported": "2026-12-10T00:03:55Z",
+   "last_reported": "2026-12-12T06:00:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 58,
+   "status": "fading"
+  },
+  {
    "id": 511253,
    "url": "https://athenaglauxintelligence.news/fr/event/511253.html",
    "title": "Pakistan warns US of threat from 25 militant groups operating from Afghanistan",
@@ -7671,10 +7713,10 @@
    "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza on Friday",
    "section": "Géopolitique",
    "first_reported": "2026-12-09T13:00:43Z",
-   "last_reported": "2026-12-12T04:37:44Z",
-   "outlets": 31,
-   "countries": 23,
-   "risk_score": 7.5,
+   "last_reported": "2026-12-12T05:53:46Z",
+   "outlets": 30,
+   "countries": 22,
+   "risk_score": 7.6,
    "risk_band": "high",
    "confidence_pct": 87,
    "status": "spreading"
@@ -7734,6 +7776,20 @@
    "risk_band": "high",
    "confidence_pct": 89,
    "status": "peaking"
+  },
+  {
+   "id": 474579,
+   "url": "https://athenaglauxintelligence.news/fr/event/474579.html",
+   "title": "UNFPA urges FG, states to invest in 80m Nigerian youths",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-09T12:54:28Z",
+   "last_reported": "2026-12-12T05:36:04Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 68,
+   "status": "fading"
   },
   {
    "id": 474313,
@@ -8042,6 +8098,20 @@
    "risk_band": "none detected",
    "confidence_pct": 77,
    "status": "fading"
+  },
+  {
+   "id": 469281,
+   "url": "https://athenaglauxintelligence.news/fr/event/469281.html",
+   "title": "APC, ADC trade words over criticism of Tinubu at G20",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-09T11:26:00Z",
+   "last_reported": "2026-12-12T05:30:48Z",
+   "outlets": 47,
+   "countries": 23,
+   "risk_score": 6.2,
+   "risk_band": "high",
+   "confidence_pct": 88,
+   "status": "spreading"
   },
   {
    "id": 472831,
@@ -8912,17 +8982,17 @@
    "status": "peaking"
   },
   {
-   "id": 469281,
-   "url": "https://athenaglauxintelligence.news/fr/event/469281.html",
-   "title": "APC, ADC trade words over criticism of Tinubu at G20",
+   "id": 524569,
+   "url": "https://athenaglauxintelligence.news/fr/event/524569.html",
+   "title": "Six moments that reflect UAE diplomacy at G20",
    "section": "Géopolitique",
    "first_reported": "2026-12-09T08:08:18Z",
-   "last_reported": "2026-12-12T05:30:48Z",
-   "outlets": 53,
-   "countries": 26,
-   "risk_score": 6.1,
-   "risk_band": "high",
-   "confidence_pct": 88,
+   "last_reported": "2026-12-12T06:08:22Z",
+   "outlets": 12,
+   "countries": 12,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -9127,12 +9197,12 @@
    "title": "Ukrainian air defences down 81 out of 105 Russian drones, hits recorded at 14 locations",
    "section": "Géopolitique",
    "first_reported": "2026-12-09T07:17:00Z",
-   "last_reported": "2026-12-10T10:11:46Z",
+   "last_reported": "2026-12-12T05:45:00Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 67,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 65,
    "status": "fading"
   },
   {
@@ -9402,20 +9472,6 @@
    "status": "fading"
   },
   {
-   "id": 467299,
-   "url": "https://athenaglauxintelligence.news/fr/event/467299.html",
-   "title": "Allianz: Renewable energy boom brings new generation of risks",
-   "section": "Énergie et environnement",
-   "first_reported": "2026-12-09T06:00:00Z",
-   "last_reported": "2026-12-09T06:08:55Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 58,
-   "status": "spreading"
-  },
-  {
    "id": 467830,
    "url": "https://athenaglauxintelligence.news/fr/event/467830.html",
    "title": "Anger Against Indonesia Erupts in Papua",
@@ -9428,6 +9484,20 @@
    "risk_band": "moderate",
    "confidence_pct": 68,
    "status": "fading"
+  },
+  {
+   "id": 467299,
+   "url": "https://athenaglauxintelligence.news/fr/event/467299.html",
+   "title": "Allianz: Renewable energy boom brings new generation of risks",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-09T06:00:00Z",
+   "last_reported": "2026-12-09T06:08:55Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 58,
+   "status": "spreading"
   },
   {
    "id": 467125,
@@ -13324,16 +13394,16 @@
   {
    "id": 452015,
    "url": "https://athenaglauxintelligence.news/fr/event/452015.html",
-   "title": "Global oil prices continue to fall ahead of EPRA’s fuel prices review in Kenya",
+   "title": "Kenyan govt shares fuel prices update ahead of EPRA’s December review",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-08T09:23:31Z",
-   "last_reported": "2026-12-12T04:16:24Z",
+   "last_reported": "2026-12-12T05:49:59Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 58,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 452363,
@@ -24268,62 +24338,6 @@
    "risk_band": "moderate",
    "confidence_pct": 54,
    "status": "emerging"
-  },
-  {
-   "id": 395627,
-   "url": "https://athenaglauxintelligence.news/fr/event/395627.html",
-   "title": "Palestinian National Dialogue Stalls as Hamas Delays Response to Abbas’ Conditions",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-05T06:07:36Z",
-   "last_reported": "2026-12-05T23:06:16Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 395992,
-   "url": "https://athenaglauxintelligence.news/fr/event/395992.html",
-   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-05T06:01:17Z",
-   "last_reported": "2026-12-06T15:25:33Z",
-   "outlets": 10,
-   "countries": 9,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 90,
-   "status": "fading"
-  },
-  {
-   "id": 395515,
-   "url": "https://athenaglauxintelligence.news/fr/event/395515.html",
-   "title": "From the Opinions Editor: India’s young have aspirations. Public services must help fulfil them",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-05T05:54:05Z",
-   "last_reported": "2026-12-06T10:28:35Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 53,
-   "status": "fading"
-  },
-  {
-   "id": 395423,
-   "url": "https://athenaglauxintelligence.news/fr/event/395423.html",
-   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-05T05:51:09Z",
-   "last_reported": "2026-12-08T06:10:57Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 4.5,
-   "risk_band": "elevated",
-   "confidence_pct": 68,
-   "status": "fading"
   }
  ]
 }
