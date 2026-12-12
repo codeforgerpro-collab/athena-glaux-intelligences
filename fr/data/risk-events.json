@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-12T01:00:02Z",
+ "generated": "2026-12-12T01:30:28Z",
  "window_days": 7,
  "language": "fr",
- "count": 1737,
+ "count": 1739,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -41,13 +41,13 @@
    "title": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-11T20:00:41Z",
-   "last_reported": "2026-12-11T23:53:55Z",
-   "outlets": 40,
-   "countries": 21,
+   "last_reported": "2026-12-12T01:06:56Z",
+   "outlets": 43,
+   "countries": 22,
    "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 84,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 516729,
@@ -139,13 +139,13 @@
    "title": "Data breach: FG moves immigration data, visa systems to govt-owned facility",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-11T17:52:14Z",
-   "last_reported": "2026-12-11T20:55:54Z",
-   "outlets": 3,
+   "last_reported": "2026-12-12T01:16:17Z",
+   "outlets": 4,
    "countries": 1,
-   "risk_score": 5.3,
+   "risk_score": 5.4,
    "risk_band": "elevated",
-   "confidence_pct": 52,
-   "status": "peaking"
+   "confidence_pct": 57,
+   "status": "emerging"
   },
   {
    "id": 515107,
@@ -251,13 +251,13 @@
    "title": "Tinubu welcomes renewed US support in fight against terrorism",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T14:59:38Z",
-   "last_reported": "2026-12-11T18:14:55Z",
-   "outlets": 9,
+   "last_reported": "2026-12-12T00:57:29Z",
+   "outlets": 10,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 72,
-   "status": "spreading"
+   "confidence_pct": 73,
+   "status": "emerging"
   },
   {
    "id": 513303,
@@ -448,11 +448,11 @@
    "section": "Accidents et urgences",
    "first_reported": "2026-12-11T13:03:59Z",
    "last_reported": "2026-12-12T00:05:03Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 1.7,
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 64,
+   "confidence_pct": 71,
    "status": "peaking"
   },
   {
@@ -468,20 +468,6 @@
    "risk_band": "low",
    "confidence_pct": 61,
    "status": "spreading"
-  },
-  {
-   "id": 511493,
-   "url": "https://athenaglauxintelligence.news/fr/event/511493.html",
-   "title": "Japan to boost defence spending to 3% of GDP by 2031",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-11T12:57:39Z",
-   "last_reported": "2026-12-11T17:12:02Z",
-   "outlets": 8,
-   "countries": 7,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 81,
-   "status": "peaking"
   },
   {
    "id": 511183,
@@ -996,10 +982,10 @@
    "last_reported": "2026-12-12T00:30:05Z",
    "outlets": 7,
    "countries": 3,
-   "risk_score": 3.7,
+   "risk_score": 3.2,
    "risk_band": "moderate",
    "confidence_pct": 80,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 505371,
@@ -1252,6 +1238,20 @@
    "risk_band": "none detected",
    "confidence_pct": 71,
    "status": "fading"
+  },
+  {
+   "id": 504082,
+   "url": "https://athenaglauxintelligence.news/fr/event/504082.html",
+   "title": "French PM Survives Two No-Confidence Votes",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-11T04:09:23Z",
+   "last_reported": "2026-12-11T21:47:59Z",
+   "outlets": 13,
+   "countries": 12,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 89,
+   "status": "peaking"
   },
   {
    "id": 514468,
@@ -1604,6 +1604,20 @@
    "status": "peaking"
   },
   {
+   "id": 502025,
+   "url": "https://athenaglauxintelligence.news/fr/event/502025.html",
+   "title": "Japan's next 5-year defense spending to rise by 50% to 66.3 trillion yen",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-11T01:00:09Z",
+   "last_reported": "2026-12-12T01:10:40Z",
+   "outlets": 11,
+   "countries": 8,
+   "risk_score": 1.3,
+   "risk_band": "low",
+   "confidence_pct": 84,
+   "status": "peaking"
+  },
+  {
    "id": 501898,
    "url": "https://athenaglauxintelligence.news/fr/event/501898.html",
    "title": "Microsoft issues emergency fix for critical flaw under active attack",
@@ -1945,7 +1959,7 @@
    "title": "PM congratulates Israel’s new Prime Minister, Gadi Eisenkot",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T21:30:40Z",
-   "last_reported": "2026-12-11T19:28:21Z",
+   "last_reported": "2026-12-12T01:25:16Z",
    "outlets": 15,
    "countries": 13,
    "risk_score": 3.0,
@@ -2743,13 +2757,13 @@
    "title": "2027: My presidential ambition won’t divide South-West – Makinde",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T14:53:40Z",
-   "last_reported": "2026-12-12T00:44:05Z",
+   "last_reported": "2026-12-12T01:15:56Z",
    "outlets": 7,
    "countries": 1,
-   "risk_score": 1.3,
+   "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 77,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 495626,
@@ -2786,11 +2800,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-10T14:34:13Z",
    "last_reported": "2026-12-12T00:51:28Z",
-   "outlets": 5,
+   "outlets": 6,
    "countries": 3,
-   "risk_score": 5.2,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 78,
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -2953,10 +2967,10 @@
    "title": "Who is Israel’s 15th prime minister, Gadi Eisenkot? - explainer",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T13:48:52Z",
-   "last_reported": "2026-12-11T22:14:19Z",
-   "outlets": 67,
-   "countries": 33,
-   "risk_score": 5.2,
+   "last_reported": "2026-12-12T01:02:27Z",
+   "outlets": 68,
+   "countries": 34,
+   "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "peaking"
@@ -7394,7 +7408,7 @@
    "last_reported": "2026-12-11T22:20:52Z",
    "outlets": 30,
    "countries": 22,
-   "risk_score": 7.0,
+   "risk_score": 6.9,
    "risk_band": "high",
    "confidence_pct": 86,
    "status": "fading"
@@ -7500,16 +7514,16 @@
   {
    "id": 475132,
    "url": "https://athenaglauxintelligence.news/fr/event/475132.html",
-   "title": "Forced listing of Tata Sons is coerced transfer of control: Rahul Gandhi",
+   "title": "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
    "section": "Économie et marchés",
    "first_reported": "2026-12-09T12:32:43Z",
-   "last_reported": "2026-12-11T07:39:05Z",
-   "outlets": 9,
+   "last_reported": "2026-12-12T01:06:37Z",
+   "outlets": 10,
    "countries": 1,
-   "risk_score": 1.3,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 70,
-   "status": "peaking"
+   "confidence_pct": 71,
+   "status": "fading"
   },
   {
    "id": 474957,
@@ -11017,9 +11031,9 @@
    "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
    "section": "Géopolitique",
    "first_reported": "2026-12-08T16:52:06Z",
-   "last_reported": "2026-12-11T23:37:11Z",
-   "outlets": 63,
-   "countries": 30,
+   "last_reported": "2026-12-12T01:16:06Z",
+   "outlets": 64,
+   "countries": 31,
    "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 90,
@@ -13019,13 +13033,13 @@
    "title": "Nigeria: Despite CBN's Intervention, Naira Falls to N1,520/$ At Parallel Market",
    "section": "Économie et marchés",
    "first_reported": "2026-12-08T09:25:16Z",
-   "last_reported": "2026-12-11T06:29:56Z",
-   "outlets": 7,
+   "last_reported": "2026-12-12T01:11:56Z",
+   "outlets": 8,
    "countries": 2,
-   "risk_score": 1.9,
+   "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 83,
-   "status": "peaking"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 453981,
@@ -13164,6 +13178,20 @@
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
+   "confidence_pct": 61,
+   "status": "fading"
+  },
+  {
+   "id": 451533,
+   "url": "https://athenaglauxintelligence.news/fr/event/451533.html",
+   "title": "Israel rebukes Canada's governor general over Gaza war crimes allegations",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-08T09:00:00Z",
+   "last_reported": "2026-12-11T22:58:59Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.4,
+   "risk_band": "elevated",
    "confidence_pct": 61,
    "status": "fading"
   },
@@ -13999,12 +14027,12 @@
    "title": "Igboho dares Makinde, says governor cannot stop Iru Ekun",
    "section": "Géopolitique",
    "first_reported": "2026-12-08T04:59:51Z",
-   "last_reported": "2026-12-11T13:25:53Z",
+   "last_reported": "2026-12-12T01:00:26Z",
    "outlets": 11,
    "countries": 1,
    "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 78,
+   "confidence_pct": 77,
    "status": "fading"
   },
   {
