@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-12T05:18:07Z",
+ "generated": "2026-12-12T05:48:44Z",
  "window_days": 7,
  "language": "en",
- "count": 1736,
+ "count": 1737,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 524162,
+   "url": "https://athenaglauxintelligence.news/event/524162.html",
+   "title": "Explosions rock area near explosives factory on outskirts of Belgrade",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-12T05:14:46Z",
+   "last_reported": "2026-12-12T05:43:43Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 5.8,
+   "risk_band": "elevated",
+   "confidence_pct": 77,
+   "status": "spreading"
+  },
   {
    "id": 521280,
    "url": "https://athenaglauxintelligence.news/event/521280.html",
@@ -27,13 +41,13 @@
    "title": "'This is for Europa': Shooter at Milwaukee mosque kills imam's son, leaves white supremacy manifesto",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-11T23:38:40Z",
-   "last_reported": "2026-12-12T03:52:09Z",
+   "last_reported": "2026-12-12T05:42:47Z",
    "outlets": 4,
    "countries": 3,
-   "risk_score": 5.7,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 70,
-   "status": "peaking"
+   "confidence_pct": 72,
+   "status": "spreading"
   },
   {
    "id": 518912,
@@ -48,6 +62,20 @@
    "risk_band": "low",
    "confidence_pct": 71,
    "status": "spreading"
+  },
+  {
+   "id": 521341,
+   "url": "https://athenaglauxintelligence.news/event/521341.html",
+   "title": "Trump orders federal agencies to hunt down cyber vulnerabilities",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-11T21:57:17Z",
+   "last_reported": "2026-12-12T05:13:49Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 4.8,
+   "risk_band": "elevated",
+   "confidence_pct": 78,
+   "status": "fading"
   },
   {
    "id": 517972,
@@ -94,13 +122,13 @@
   {
    "id": 517010,
    "url": "https://athenaglauxintelligence.news/event/517010.html",
-   "title": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say",
+   "title": "19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-11T20:00:41Z",
-   "last_reported": "2026-12-12T03:12:11Z",
+   "last_reported": "2026-12-12T05:23:26Z",
    "outlets": 44,
    "countries": 23,
-   "risk_score": 5.9,
+   "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 85,
    "status": "fading"
@@ -139,12 +167,12 @@
    "title": "OpenAI launches its latest, most advanced model GPT-6.3 Astra",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-11T19:00:00Z",
-   "last_reported": "2026-12-12T02:55:12Z",
-   "outlets": 12,
-   "countries": 6,
-   "risk_score": 0.9,
+   "last_reported": "2026-12-12T05:31:52Z",
+   "outlets": 13,
+   "countries": 7,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "peaking"
   },
   {
@@ -181,10 +209,10 @@
    "title": "European airlines, including Ryanair, Wizz Air, Jet2 hit by data breach; over 575,000 customers affected | What we know",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-11T18:21:54Z",
-   "last_reported": "2026-12-12T04:03:26Z",
-   "outlets": 26,
-   "countries": 12,
-   "risk_score": 6.2,
+   "last_reported": "2026-12-12T05:20:59Z",
+   "outlets": 27,
+   "countries": 13,
+   "risk_score": 6.3,
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "spreading"
@@ -391,13 +419,13 @@
    "title": "Haryana issues advisory on Nipah virus; death of three Sirsa residents under scrutiny",
    "section": "Health & Science",
    "first_reported": "2026-12-11T14:37:24Z",
-   "last_reported": "2026-12-12T02:11:10Z",
-   "outlets": 3,
+   "last_reported": "2026-12-12T05:11:06Z",
+   "outlets": 4,
    "countries": 1,
-   "risk_score": 4.8,
+   "risk_score": 4.6,
    "risk_band": "elevated",
-   "confidence_pct": 56,
-   "status": "emerging"
+   "confidence_pct": 62,
+   "status": "fading"
   },
   {
    "id": 513056,
@@ -1161,7 +1189,7 @@
    "title": "Reliance and Centre settle KG basin gas migration case for ₹16,371 crore",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-11T05:44:17Z",
-   "last_reported": "2026-12-11T22:23:06Z",
+   "last_reported": "2026-12-12T05:35:00Z",
    "outlets": 16,
    "countries": 5,
    "risk_score": 1.8,
@@ -1287,13 +1315,13 @@
    "title": "IMF board clears $1.2bn disbursement for Pakistan under two programmes",
    "section": "Economy & Markets",
    "first_reported": "2026-12-11T04:55:23Z",
-   "last_reported": "2026-12-12T03:45:27Z",
-   "outlets": 5,
+   "last_reported": "2026-12-12T05:31:40Z",
+   "outlets": 6,
    "countries": 3,
-   "risk_score": 1.3,
+   "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 73,
-   "status": "spreading"
+   "confidence_pct": 76,
+   "status": "peaking"
   },
   {
    "id": 506058,
@@ -1861,7 +1889,7 @@
    "title": "Modi lauds Carney, says new energy, momentum in India-Canada ties",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T00:11:47Z",
-   "last_reported": "2026-12-12T05:01:47Z",
+   "last_reported": "2026-12-12T05:44:05Z",
    "outlets": 8,
    "countries": 2,
    "risk_score": 1.0,
@@ -2337,7 +2365,7 @@
    "title": "Somalia Disputes Baidoa Market Death Toll",
    "section": "Geopolitics",
    "first_reported": "2026-12-10T18:53:25Z",
-   "last_reported": "2026-12-11T18:57:16Z",
+   "last_reported": "2026-12-12T05:26:55Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 5.5,
@@ -2964,11 +2992,11 @@
   {
    "id": 494571,
    "url": "https://athenaglauxintelligence.news/event/494571.html",
-   "title": "Oil Prices Tumble as US Moves to Curb Iran War, Netanyahu Ousted",
+   "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
    "section": "Geopolitics",
    "first_reported": "2026-12-10T15:03:04Z",
-   "last_reported": "2026-12-12T00:39:12Z",
-   "outlets": 17,
+   "last_reported": "2026-12-12T05:30:32Z",
+   "outlets": 18,
    "countries": 11,
    "risk_score": 6.7,
    "risk_band": "high",
@@ -7246,20 +7274,6 @@
    "status": "peaking"
   },
   {
-   "id": 476562,
-   "url": "https://athenaglauxintelligence.news/event/476562.html",
-   "title": "Eloi Rondel may have had seizure before drowning near Kaikōura, coroner says",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-09T15:00:00Z",
-   "last_reported": "2026-12-09T16:00:00Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 53,
-   "status": "spreading"
-  },
-  {
    "id": 476605,
    "url": "https://athenaglauxintelligence.news/event/476605.html",
    "title": "2 orbiters of European-Japanese BepiColombo mission separate at Mercury",
@@ -7272,6 +7286,20 @@
    "risk_band": "low",
    "confidence_pct": 60,
    "status": "peaking"
+  },
+  {
+   "id": 476562,
+   "url": "https://athenaglauxintelligence.news/event/476562.html",
+   "title": "Eloi Rondel may have had seizure before drowning near Kaikōura, coroner says",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-09T15:00:00Z",
+   "last_reported": "2026-12-09T16:00:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 53,
+   "status": "spreading"
   },
   {
    "id": 477192,
@@ -8886,16 +8914,16 @@
   {
    "id": 469281,
    "url": "https://athenaglauxintelligence.news/event/469281.html",
-   "title": "(URGENT) Lee to attend G20 summit in Miami next week, followed by official visit to Peru",
+   "title": "APC, ADC trade words over criticism of Tinubu at G20",
    "section": "Geopolitics",
    "first_reported": "2026-12-09T08:08:18Z",
-   "last_reported": "2026-12-12T03:09:02Z",
-   "outlets": 10,
-   "countries": 7,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 87,
-   "status": "fading"
+   "last_reported": "2026-12-12T05:30:48Z",
+   "outlets": 53,
+   "countries": 26,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 88,
+   "status": "spreading"
   },
   {
    "id": 469327,
@@ -11269,13 +11297,13 @@
    "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
    "section": "Geopolitics",
    "first_reported": "2026-12-08T16:52:06Z",
-   "last_reported": "2026-12-12T04:17:22Z",
-   "outlets": 69,
+   "last_reported": "2026-12-12T05:29:06Z",
+   "outlets": 71,
    "countries": 34,
    "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 458682,
@@ -19991,13 +20019,13 @@
    "title": "Mark Carney to skip PM Modi’s Toronto rally amid protests, leaders to meet in Ottawa",
    "section": "Geopolitics",
    "first_reported": "2026-12-06T22:39:04Z",
-   "last_reported": "2026-12-11T11:34:26Z",
-   "outlets": 25,
-   "countries": 11,
-   "risk_score": 3.1,
+   "last_reported": "2026-12-12T05:29:00Z",
+   "outlets": 26,
+   "countries": 12,
+   "risk_score": 2.8,
    "risk_band": "moderate",
    "confidence_pct": 87,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 425888,
@@ -23435,11 +23463,11 @@
    "title": "Taliban bar women from polio vaccine drive",
    "section": "Geopolitics",
    "first_reported": "2026-12-05T13:23:12Z",
-   "last_reported": "2026-12-12T04:05:46Z",
+   "last_reported": "2026-12-12T05:42:08Z",
    "outlets": 53,
    "countries": 26,
-   "risk_score": 6.2,
-   "risk_band": "high",
+   "risk_score": 5.9,
+   "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "spreading"
   },
@@ -24296,20 +24324,6 @@
    "risk_band": "elevated",
    "confidence_pct": 68,
    "status": "fading"
-  },
-  {
-   "id": 395358,
-   "url": "https://athenaglauxintelligence.news/event/395358.html",
-   "title": "2 die after a market building collapses in Indonesia’s East Java",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-05T05:47:27Z",
-   "last_reported": "2026-12-06T16:32:34Z",
-   "outlets": 7,
-   "countries": 7,
-   "risk_score": 4.6,
-   "risk_band": "elevated",
-   "confidence_pct": 83,
-   "status": "peaking"
   }
  ]
 }
