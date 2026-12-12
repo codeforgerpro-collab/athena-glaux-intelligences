@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-12T02:53:25Z",
+ "generated": "2026-12-12T03:24:25Z",
  "window_days": 7,
  "language": "fr",
- "count": 1736,
+ "count": 1735,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -41,12 +41,12 @@
    "title": "Deloitte says US employee payroll data affected by cybersecurity incident",
    "section": "Économie et marchés",
    "first_reported": "2026-12-11T20:06:21Z",
-   "last_reported": "2026-12-11T23:54:08Z",
-   "outlets": 3,
+   "last_reported": "2026-12-12T03:20:00Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 2.6,
-   "risk_band": "moderate",
-   "confidence_pct": 67,
+   "risk_score": 4.9,
+   "risk_band": "elevated",
+   "confidence_pct": 72,
    "status": "emerging"
   },
   {
@@ -55,10 +55,10 @@
    "title": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-11T20:00:41Z",
-   "last_reported": "2026-12-12T01:42:30Z",
-   "outlets": 43,
-   "countries": 22,
-   "risk_score": 5.8,
+   "last_reported": "2026-12-12T03:12:11Z",
+   "outlets": 44,
+   "countries": 23,
+   "risk_score": 5.9,
    "risk_band": "elevated",
    "confidence_pct": 85,
    "status": "fading"
@@ -97,13 +97,13 @@
    "title": "OpenAI launches its latest, most advanced model GPT-6.3 Astra",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-11T19:00:00Z",
-   "last_reported": "2026-12-12T00:20:25Z",
-   "outlets": 11,
+   "last_reported": "2026-12-12T02:55:12Z",
+   "outlets": 12,
    "countries": 6,
-   "risk_score": 0.8,
+   "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 89,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 515850,
@@ -139,10 +139,10 @@
    "title": "Around 500,000 Ryanair passengers impacted in data breach",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-11T18:21:54Z",
-   "last_reported": "2026-12-12T02:47:19Z",
-   "outlets": 21,
-   "countries": 9,
-   "risk_score": 6.0,
+   "last_reported": "2026-12-12T03:05:00Z",
+   "outlets": 23,
+   "countries": 10,
+   "risk_score": 6.1,
    "risk_band": "high",
    "confidence_pct": 89,
    "status": "spreading"
@@ -1343,13 +1343,13 @@
    "title": "China and ASEAN deepen economic ties as upgraded free trade agreement takes effect",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-11T03:33:23Z",
-   "last_reported": "2026-12-11T09:42:45Z",
-   "outlets": 3,
+   "last_reported": "2026-12-12T03:09:02Z",
+   "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 63,
-   "status": "emerging"
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 503834,
@@ -2012,16 +2012,16 @@
   {
    "id": 499546,
    "url": "https://athenaglauxintelligence.news/fr/event/499546.html",
-   "title": "PM congratulates Israel’s new Prime Minister, Gadi Eisenkot",
+   "title": "UAE leaders congratulate Israel’s new Prime Minister",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T21:30:40Z",
-   "last_reported": "2026-12-12T01:25:16Z",
-   "outlets": 15,
+   "last_reported": "2026-12-12T03:09:02Z",
+   "outlets": 16,
    "countries": 13,
-   "risk_score": 2.7,
+   "risk_score": 2.9,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 499436,
@@ -2780,6 +2780,20 @@
    "status": "fading"
   },
   {
+   "id": 494780,
+   "url": "https://athenaglauxintelligence.news/fr/event/494780.html",
+   "title": "Fans descend on Cardiff from across the world for Fury v Joshua fight",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-10T15:09:51Z",
+   "last_reported": "2026-12-12T03:00:28Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 63,
+   "status": "peaking"
+  },
+  {
    "id": 494687,
    "url": "https://athenaglauxintelligence.news/fr/event/494687.html",
    "title": "2027: Amnesty International Reports 27 Deaths, 70 Attacks in 132 Violence Incidents",
@@ -3023,10 +3037,10 @@
    "title": "Who is Israel’s 15th prime minister, Gadi Eisenkot? - explainer",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T13:48:52Z",
-   "last_reported": "2026-12-12T01:02:27Z",
+   "last_reported": "2026-12-12T01:39:55Z",
    "outlets": 68,
    "countries": 34,
-   "risk_score": 5.1,
+   "risk_score": 5.0,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "peaking"
@@ -4745,13 +4759,13 @@
    "title": "25 years after WTO accession, China reaffirms determination to open up wider",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-10T06:05:13Z",
-   "last_reported": "2026-12-11T16:10:09Z",
+   "last_reported": "2026-12-12T03:17:14Z",
    "outlets": 6,
    "countries": 4,
-   "risk_score": 2.3,
+   "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 72,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 487105,
@@ -7461,12 +7475,12 @@
    "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza on Friday",
    "section": "Géopolitique",
    "first_reported": "2026-12-09T13:00:43Z",
-   "last_reported": "2026-12-11T22:20:52Z",
+   "last_reported": "2026-12-12T03:01:45Z",
    "outlets": 30,
    "countries": 22,
-   "risk_score": 6.9,
+   "risk_score": 7.0,
    "risk_band": "high",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -8388,10 +8402,10 @@
    "last_reported": "2026-12-12T00:10:53Z",
    "outlets": 13,
    "countries": 11,
-   "risk_score": 4.4,
+   "risk_score": 4.0,
    "risk_band": "elevated",
    "confidence_pct": 82,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 470713,
@@ -8707,12 +8721,12 @@
    "title": "(URGENT) Lee to attend G20 summit in Miami next week, followed by official visit to Peru",
    "section": "Géopolitique",
    "first_reported": "2026-12-09T08:08:18Z",
-   "last_reported": "2026-12-10T11:30:46Z",
-   "outlets": 8,
-   "countries": 6,
+   "last_reported": "2026-12-12T03:09:02Z",
+   "outlets": 10,
+   "countries": 7,
    "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -10502,7 +10516,7 @@
    "last_reported": "2026-12-11T21:04:23Z",
    "outlets": 38,
    "countries": 24,
-   "risk_score": 2.0,
+   "risk_score": 1.9,
    "risk_band": "low",
    "confidence_pct": 88,
    "status": "fading"
@@ -11087,13 +11101,13 @@
    "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
    "section": "Géopolitique",
    "first_reported": "2026-12-08T16:52:06Z",
-   "last_reported": "2026-12-12T02:31:58Z",
-   "outlets": 66,
+   "last_reported": "2026-12-12T02:40:44Z",
+   "outlets": 67,
    "countries": 33,
-   "risk_score": 4.9,
+   "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 458682,
@@ -19907,13 +19921,13 @@
    "title": "Thai PM Anutin, 17 ministers survive first no-confidence vote",
    "section": "Géopolitique",
    "first_reported": "2026-12-06T21:48:00Z",
-   "last_reported": "2026-12-11T08:38:55Z",
-   "outlets": 19,
+   "last_reported": "2026-12-12T03:09:02Z",
+   "outlets": 20,
    "countries": 15,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 425643,
@@ -24281,34 +24295,6 @@
    "risk_score": 2.7,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "fading"
-  },
-  {
-   "id": 393867,
-   "url": "https://athenaglauxintelligence.news/fr/event/393867.html",
-   "title": "Africa seeks increased funding to tackle antimicrobial resistance",
-   "section": "Entreprises",
-   "first_reported": "2026-12-05T03:10:10Z",
-   "last_reported": "2026-12-06T13:52:56Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 4.4,
-   "risk_band": "elevated",
-   "confidence_pct": 58,
-   "status": "peaking"
-  },
-  {
-   "id": 393769,
-   "url": "https://athenaglauxintelligence.news/fr/event/393769.html",
-   "title": "Indian startups take their pitch to GITEX Dubai",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-05T03:00:00Z",
-   "last_reported": "2026-12-06T13:29:28Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
    "status": "fading"
   }
  ]
