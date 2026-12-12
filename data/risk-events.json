@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-12T03:24:25Z",
+ "generated": "2026-12-12T03:54:31Z",
  "window_days": 7,
  "language": "en",
- "count": 1735,
+ "count": 1736,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -24,16 +24,16 @@
   {
    "id": 517972,
    "url": "https://athenaglauxintelligence.news/event/517972.html",
-   "title": "Teenager kills one in ‘targeted attack’ at mosque in Milwaukee",
+   "title": "Gunman with Swastika kills one at US mosque before being shot",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T21:45:41Z",
-   "last_reported": "2026-12-12T01:20:00Z",
-   "outlets": 12,
-   "countries": 8,
-   "risk_score": 7.5,
+   "last_reported": "2026-12-12T03:06:13Z",
+   "outlets": 13,
+   "countries": 9,
+   "risk_score": 7.6,
    "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "spreading"
+   "confidence_pct": 87,
+   "status": "peaking"
   },
   {
    "id": 516892,
@@ -69,13 +69,13 @@
    "title": "Maryland declares state of emergency over AI-driven cyberattacks",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-11T19:53:47Z",
-   "last_reported": "2026-12-12T00:00:01Z",
-   "outlets": 8,
-   "countries": 4,
-   "risk_score": 6.9,
+   "last_reported": "2026-12-12T03:14:14Z",
+   "outlets": 9,
+   "countries": 5,
+   "risk_score": 6.6,
    "risk_band": "high",
-   "confidence_pct": 80,
-   "status": "spreading"
+   "confidence_pct": 83,
+   "status": "fading"
   },
   {
    "id": 516369,
@@ -111,13 +111,13 @@
    "title": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T18:31:12Z",
-   "last_reported": "2026-12-12T00:21:06Z",
+   "last_reported": "2026-12-12T03:16:22Z",
    "outlets": 11,
    "countries": 11,
-   "risk_score": 5.2,
+   "risk_score": 4.6,
    "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 515811,
@@ -139,12 +139,12 @@
    "title": "Around 500,000 Ryanair passengers impacted in data breach",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-11T18:21:54Z",
-   "last_reported": "2026-12-12T03:05:00Z",
-   "outlets": 23,
-   "countries": 10,
-   "risk_score": 6.1,
+   "last_reported": "2026-12-12T03:45:00Z",
+   "outlets": 24,
+   "countries": 11,
+   "risk_score": 6.2,
    "risk_band": "high",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -876,6 +876,20 @@
    "status": "emerging"
   },
   {
+   "id": 506618,
+   "url": "https://athenaglauxintelligence.news/event/506618.html",
+   "title": "EAEU common electricity market to start operating from January 1, 2027",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-11T07:17:08Z",
+   "last_reported": "2026-12-12T03:37:18Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 57,
+   "status": "fading"
+  },
+  {
    "id": 506573,
    "url": "https://athenaglauxintelligence.news/event/506573.html",
    "title": "UK Economy Stalls in October but AI-linked Sectors Race Ahead",
@@ -1156,6 +1170,20 @@
    "status": "spreading"
   },
   {
+   "id": 504595,
+   "url": "https://athenaglauxintelligence.news/event/504595.html",
+   "title": "IMF board clears $1.2bn disbursement for Pakistan under two programmes",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-11T04:55:23Z",
+   "last_reported": "2026-12-12T03:45:27Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 1.3,
+   "risk_band": "low",
+   "confidence_pct": 73,
+   "status": "spreading"
+  },
+  {
    "id": 506058,
    "url": "https://athenaglauxintelligence.news/event/506058.html",
    "title": "Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France",
@@ -1372,7 +1400,7 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-11T03:25:02Z",
    "last_reported": "2026-12-11T13:45:34Z",
-   "outlets": 6,
+   "outlets": 5,
    "countries": 4,
    "risk_score": 5.4,
    "risk_band": "elevated",
@@ -1420,6 +1448,20 @@
    "risk_band": "none detected",
    "confidence_pct": 55,
    "status": "spreading"
+  },
+  {
+   "id": 504649,
+   "url": "https://athenaglauxintelligence.news/event/504649.html",
+   "title": "Albanese reassures Australians over cyberattack risks",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-11T03:05:08Z",
+   "last_reported": "2026-12-11T17:33:06Z",
+   "outlets": 7,
+   "countries": 3,
+   "risk_score": 5.3,
+   "risk_band": "elevated",
+   "confidence_pct": 72,
+   "status": "fading"
   },
   {
    "id": 503250,
@@ -1707,12 +1749,12 @@
    "title": "India-Canada Trade: Can Modi-Carney Reset Deliver $70 Billion By 2030? #IndiaCanada",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T00:11:47Z",
-   "last_reported": "2026-12-12T02:45:22Z",
+   "last_reported": "2026-12-12T03:52:59Z",
    "outlets": 7,
    "countries": 2,
    "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 75,
+   "confidence_pct": 76,
    "status": "spreading"
   },
   {
@@ -2449,7 +2491,7 @@
    "title": "UN water conference draws billions in financing plans, but focus turns to delivery",
    "section": "Energy & Environment",
    "first_reported": "2026-12-10T17:04:45Z",
-   "last_reported": "2026-12-11T22:20:32Z",
+   "last_reported": "2026-12-12T03:47:46Z",
    "outlets": 4,
    "countries": 4,
    "risk_score": 0.0,
@@ -2533,12 +2575,12 @@
    "title": "A divided US Congress lurches toward a weekend government shutdown",
    "section": "Trade & Industry",
    "first_reported": "2026-12-10T16:36:17Z",
-   "last_reported": "2026-12-11T19:44:03Z",
-   "outlets": 6,
+   "last_reported": "2026-12-12T03:39:20Z",
+   "outlets": 7,
    "countries": 6,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 78,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -13692,7 +13734,7 @@
    "section": "Energy & Environment",
    "first_reported": "2026-12-08T06:59:51Z",
    "last_reported": "2026-12-11T17:38:11Z",
-   "outlets": 43,
+   "outlets": 41,
    "countries": 19,
    "risk_score": 5.4,
    "risk_band": "elevated",
@@ -23278,16 +23320,16 @@
   {
    "id": 443676,
    "url": "https://athenaglauxintelligence.news/event/443676.html",
-   "title": "Taliban ban on Afghan women polio vaccine workers poses ‘serious’ health risk",
+   "title": "Taliban bar women from polio vaccine drive",
    "section": "Geopolitics",
    "first_reported": "2026-12-05T13:23:12Z",
-   "last_reported": "2026-12-12T02:20:33Z",
+   "last_reported": "2026-12-12T02:58:05Z",
    "outlets": 53,
    "countries": 26,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
+   "risk_score": 6.2,
+   "risk_band": "high",
    "confidence_pct": 87,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 400842,
@@ -24268,34 +24310,6 @@
    "risk_band": "none detected",
    "confidence_pct": 76,
    "status": "peaking"
-  },
-  {
-   "id": 399514,
-   "url": "https://athenaglauxintelligence.news/event/399514.html",
-   "title": "Opposition dismisses Obasanjo’s endorsement of Obi",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-05T03:49:46Z",
-   "last_reported": "2026-12-06T15:28:30Z",
-   "outlets": 6,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
-   "id": 394186,
-   "url": "https://athenaglauxintelligence.news/event/394186.html",
-   "title": "Trump appoints Michael Waltz as White House press secretary",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-05T03:34:35Z",
-   "last_reported": "2026-12-08T13:46:44Z",
-   "outlets": 71,
-   "countries": 34,
-   "risk_score": 2.7,
-   "risk_band": "moderate",
-   "confidence_pct": 90,
-   "status": "fading"
   }
  ]
 }
