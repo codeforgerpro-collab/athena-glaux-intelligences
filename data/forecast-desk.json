@@ -1,85 +1,85 @@
 {
  "name": "ATHENA Forecast Desk - public record",
- "generated": "2026-12-12T07:14:25Z",
+ "generated": "2026-12-12T07:30:38Z",
  "page": "https://athenaglauxintelligence.news/forecast-desk.html",
  "scorecard": "https://athenaglauxintelligence.news/forecast-scorecard.html",
  "desk": "https://forecast.athenaglauxintelligence.news/",
  "events": 67,
  "events_closed": 4,
  "questions": 233,
- "questions_resolved": 68,
- "scored": 68,
- "right_side": 48,
+ "questions_resolved": 77,
+ "scored": 77,
+ "right_side": 54,
  "brier": {
-  "desk_day_one": 0.1684,
-  "desk_latest": 0.1695,
-  "base_rate": 0.1787,
+  "desk_day_one": 0.1845,
+  "desk_latest": 0.1854,
+  "base_rate": 0.1936,
   "coin_flip": 0.25
  },
  "latest_resolved": [
   {
-   "question": "Will the Federal Reserve (FOMC projections, median) raise its inflation projection for the US 2026 above 3.7% in its December 2026 round (09 December 2026)?",
-   "event": "Official figures · Federal Reserve (FOMC projections, median), December 2026 round (source: The Oracle Hunters)",
-   "resolved": "2026-12-11T07:20:52Z",
-   "sealed_p_yes": 0.636,
-   "outcome": "no",
-   "brier": 0.405
+   "question": "Will Novorossiysk be rated Watch or worse on the Maritime desk by 22 December 2026?",
+   "event": "Black Sea shipping: Odesa, Novorossiysk, Kerch Strait - 14 days",
+   "resolved": "2026-12-12T07:14:26Z",
+   "sealed_p_yes": 0.562,
+   "outcome": "yes",
+   "brier": 0.191
   },
   {
-   "question": "Will the Federal Reserve (FOMC projections, median) lower its inflation projection for the US 2026 below 3.7% in its December 2026 round (09 December 2026)?",
-   "event": "Official figures · Federal Reserve (FOMC projections, median), December 2026 round (source: The Oracle Hunters)",
-   "resolved": "2026-12-11T07:20:52Z",
-   "sealed_p_yes": 0.227,
-   "outcome": "no",
-   "brier": 0.052
-  },
-  {
-   "question": "Will the Federal Reserve (FOMC projections, median) raise its inflation projection for the US 2027 above 2.3% in its December 2026 round (09 December 2026)?",
-   "event": "Official figures · Federal Reserve (FOMC projections, median), December 2026 round (source: The Oracle Hunters)",
-   "resolved": "2026-12-11T07:20:52Z",
+   "question": "Will Singapore be back to Elevated or better on the Maritime desk by 22 December 2026?",
+   "event": "East Asia shipping: Taiwan Strait, Shanghai, Ningbo, Busan, Singapore, Malacca - 14 days",
+   "resolved": "2026-12-12T07:14:26Z",
    "sealed_p_yes": 0.167,
    "outcome": "yes",
    "brier": 0.694
   },
   {
-   "question": "Will the Federal Reserve (FOMC projections, median) lower its inflation projection for the US 2027 below 2.3% in its December 2026 round (09 December 2026)?",
-   "event": "Official figures · Federal Reserve (FOMC projections, median), December 2026 round (source: The Oracle Hunters)",
-   "resolved": "2026-12-11T07:20:52Z",
-   "sealed_p_yes": 0.278,
-   "outcome": "no",
-   "brier": 0.077
-  },
-  {
-   "question": "Will the Federal Reserve (FOMC projections, median) raise its inflation projection for the US 2028 above 2.1% in its December 2026 round (09 December 2026)?",
-   "event": "Official figures · Federal Reserve (FOMC projections, median), December 2026 round (source: The Oracle Hunters)",
-   "resolved": "2026-12-11T07:20:52Z",
-   "sealed_p_yes": 0.311,
+   "question": "Will the Panama Canal be rated Watch or worse on the Maritime desk by 22 December 2026?",
+   "event": "Atlantic and Americas shipping: Panama, Houston, Santos, Cape of Good Hope, Gibraltar - 14 days",
+   "resolved": "2026-12-12T07:14:26Z",
+   "sealed_p_yes": 0.562,
    "outcome": "yes",
-   "brier": 0.475
+   "brier": 0.191
   },
   {
-   "question": "Will the Federal Reserve (FOMC projections, median) lower its inflation projection for the US 2028 below 2.1% in its December 2026 round (09 December 2026)?",
-   "event": "Official figures · Federal Reserve (FOMC projections, median), December 2026 round (source: The Oracle Hunters)",
-   "resolved": "2026-12-11T07:20:52Z",
-   "sealed_p_yes": 0.111,
-   "outcome": "no",
-   "brier": 0.012
-  },
-  {
-   "question": "Will the Federal Reserve (FOMC projections, median) raise its real GDP growth projection for the US 2026 above 2.3% in its December 2026 round (09 December 2026)?",
-   "event": "Official figures · Federal Reserve (FOMC projections, median), December 2026 round (source: The Oracle Hunters)",
-   "resolved": "2026-12-11T07:20:52Z",
-   "sealed_p_yes": 0.591,
+   "question": "Will Novorossiysk be rated Watch or worse on the Maritime desk by 29 December 2026?",
+   "event": "Black Sea shipping: Odesa, Novorossiysk, Kerch Strait - 21 days",
+   "resolved": "2026-12-12T07:14:26Z",
+   "sealed_p_yes": 0.705,
    "outcome": "yes",
-   "brier": 0.167
+   "brier": 0.087
   },
   {
-   "question": "Will the Federal Reserve (FOMC projections, median) lower its real GDP growth projection for the US 2026 below 2.3% in its December 2026 round (09 December 2026)?",
-   "event": "Official figures · Federal Reserve (FOMC projections, median), December 2026 round (source: The Oracle Hunters)",
-   "resolved": "2026-12-11T07:20:52Z",
-   "sealed_p_yes": 0.273,
-   "outcome": "no",
-   "brier": 0.074
+   "question": "Will Singapore be back to Elevated or better on the Maritime desk by 29 December 2026?",
+   "event": "East Asia shipping: Taiwan Strait, Shanghai, Ningbo, Busan, Singapore, Malacca - 21 days",
+   "resolved": "2026-12-12T07:14:26Z",
+   "sealed_p_yes": 0.125,
+   "outcome": "yes",
+   "brier": 0.766
+  },
+  {
+   "question": "Will the Panama Canal be rated Watch or worse on the Maritime desk by 29 December 2026?",
+   "event": "Atlantic and Americas shipping: Panama, Houston, Santos, Cape of Good Hope, Gibraltar - 21 days",
+   "resolved": "2026-12-12T07:14:26Z",
+   "sealed_p_yes": 0.705,
+   "outcome": "yes",
+   "brier": 0.087
+  },
+  {
+   "question": "Will the Panama Canal be rated Watch or worse on the Maritime desk by 07 January 2027?",
+   "event": "Atlantic and Americas shipping: Panama, Houston, Santos, Cape of Good Hope, Gibraltar - 30 days",
+   "resolved": "2026-12-12T07:14:26Z",
+   "sealed_p_yes": 0.783,
+   "outcome": "yes",
+   "brier": 0.047
+  },
+  {
+   "question": "Will Singapore be back to Elevated or better on the Maritime desk by 07 January 2027?",
+   "event": "East Asia shipping: Taiwan Strait, Shanghai, Ningbo, Busan, Singapore, Malacca - 30 days",
+   "resolved": "2026-12-12T07:14:26Z",
+   "sealed_p_yes": 0.2,
+   "outcome": "yes",
+   "brier": 0.64
   }
  ],
  "note": "Sealed day-one calls, scored after each question resolves. Few resolved questions are an early sign, not proof."
