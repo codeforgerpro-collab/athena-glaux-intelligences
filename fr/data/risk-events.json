@@ -1,12 +1,40 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-12T04:46:23Z",
+ "generated": "2026-12-12T05:18:07Z",
  "window_days": 7,
  "language": "fr",
- "count": 1738,
+ "count": 1736,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 521280,
+   "url": "https://athenaglauxintelligence.news/fr/event/521280.html",
+   "title": "Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-12T01:06:44Z",
+   "last_reported": "2026-12-12T05:03:27Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 80,
+   "status": "spreading"
+  },
+  {
+   "id": 520215,
+   "url": "https://athenaglauxintelligence.news/fr/event/520215.html",
+   "title": "'This is for Europa': Shooter at Milwaukee mosque kills imam's son, leaves white supremacy manifesto",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-11T23:38:40Z",
+   "last_reported": "2026-12-12T03:52:09Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 70,
+   "status": "peaking"
+  },
   {
    "id": 518912,
    "url": "https://athenaglauxintelligence.news/fr/event/518912.html",
@@ -24,16 +52,16 @@
   {
    "id": 517972,
    "url": "https://athenaglauxintelligence.news/fr/event/517972.html",
-   "title": "19-Year-Old Man Kills 1 and Injures Another in a ‘Targeted Attack’ at a Milwaukee Mosque, Police Say",
+   "title": "19-year-old man kills 1 and wounds another in a 'targeted attack' at a Milwaukee mosque, police say",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T21:45:41Z",
-   "last_reported": "2026-12-12T04:35:33Z",
-   "outlets": 16,
-   "countries": 10,
-   "risk_score": 6.7,
+   "last_reported": "2026-12-12T05:03:37Z",
+   "outlets": 17,
+   "countries": 11,
+   "risk_score": 7.5,
    "risk_band": "high",
-   "confidence_pct": 87,
-   "status": "fading"
+   "confidence_pct": 86,
+   "status": "peaking"
   },
   {
    "id": 517201,
@@ -307,13 +335,13 @@
    "title": "Mutharika sends Chaponda to Zambia",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-11T14:56:38Z",
-   "last_reported": "2026-12-11T20:24:24Z",
-   "outlets": 4,
+   "last_reported": "2026-12-12T05:00:32Z",
+   "outlets": 5,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "peaking"
+   "confidence_pct": 71,
+   "status": "fading"
   },
   {
    "id": 513269,
@@ -1105,12 +1133,12 @@
    "title": "South Africa offers US minerals deal, LNG buys to reset ties, FT reports",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-11T05:54:26Z",
-   "last_reported": "2026-12-11T17:52:42Z",
-   "outlets": 7,
-   "countries": 6,
+   "last_reported": "2026-12-12T04:48:41Z",
+   "outlets": 8,
+   "countries": 7,
    "risk_score": 2.0,
-   "risk_band": "moderate",
-   "confidence_pct": 84,
+   "risk_band": "low",
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -1433,20 +1461,6 @@
    "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 81,
-   "status": "fading"
-  },
-  {
-   "id": 504378,
-   "url": "https://athenaglauxintelligence.news/fr/event/504378.html",
-   "title": "AAP seizes on Gujarat gurdwara demolition to corner BJP, revive emotive sacrilege issue in Punjab",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-11T03:37:45Z",
-   "last_reported": "2026-12-12T01:43:47Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.8,
-   "risk_band": "low",
-   "confidence_pct": 57,
    "status": "fading"
   },
   {
@@ -1847,13 +1861,13 @@
    "title": "Modi lauds Carney, says new energy, momentum in India-Canada ties",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T00:11:47Z",
-   "last_reported": "2026-12-12T03:52:59Z",
-   "outlets": 7,
+   "last_reported": "2026-12-12T05:01:47Z",
+   "outlets": 8,
    "countries": 2,
    "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 76,
-   "status": "spreading"
+   "confidence_pct": 77,
+   "status": "peaking"
   },
   {
    "id": 501524,
@@ -6500,7 +6514,7 @@
    "countries": 9,
    "risk_score": 3.5,
    "risk_band": "moderate",
-   "confidence_pct": 90,
+   "confidence_pct": 85,
    "status": "fading"
   },
   {
@@ -7153,12 +7167,12 @@
    "title": "Govt plans to offload up to 7% stake in SAIL via OFS, eyes ₹4,279 crore",
    "section": "Économie et marchés",
    "first_reported": "2026-12-09T15:20:13Z",
-   "last_reported": "2026-12-11T03:15:51Z",
+   "last_reported": "2026-12-12T04:26:24Z",
    "outlets": 5,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 65,
+   "confidence_pct": 64,
    "status": "fading"
   },
   {
@@ -8553,11 +8567,11 @@
    "title": "Passport scandal: UK, Sri Lanka launch probes",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-09T09:30:51Z",
-   "last_reported": "2026-12-12T00:10:53Z",
+   "last_reported": "2026-12-12T04:53:16Z",
    "outlets": 13,
    "countries": 11,
    "risk_score": 4.0,
-   "risk_band": "elevated",
+   "risk_band": "moderate",
    "confidence_pct": 82,
    "status": "fading"
   },
@@ -12361,10 +12375,10 @@
    "title": "Mexican Peso Breaks 20 a Dollar in December",
    "section": "Économie et marchés",
    "first_reported": "2026-12-08T12:20:00Z",
-   "last_reported": "2026-12-10T19:08:19Z",
+   "last_reported": "2026-12-12T04:51:29Z",
    "outlets": 4,
    "countries": 4,
-   "risk_score": 1.5,
+   "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 77,
    "status": "fading"
@@ -23421,13 +23435,13 @@
    "title": "Taliban bar women from polio vaccine drive",
    "section": "Géopolitique",
    "first_reported": "2026-12-05T13:23:12Z",
-   "last_reported": "2026-12-12T02:58:05Z",
+   "last_reported": "2026-12-12T04:05:46Z",
    "outlets": 53,
    "countries": 26,
    "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 87,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 400842,
@@ -24296,48 +24310,6 @@
    "risk_band": "elevated",
    "confidence_pct": 83,
    "status": "peaking"
-  },
-  {
-   "id": 395007,
-   "url": "https://athenaglauxintelligence.news/fr/event/395007.html",
-   "title": "Malaysia and Singapore agree on final JS-SEZ master plan draft, eye early 2027 launch, Akmal Nasrullah says",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-05T05:11:12Z",
-   "last_reported": "2026-12-06T05:23:05Z",
-   "outlets": 6,
-   "countries": 2,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 71,
-   "status": "spreading"
-  },
-  {
-   "id": 397466,
-   "url": "https://athenaglauxintelligence.news/fr/event/397466.html",
-   "title": "MI6 chief says Britain has no plans to inflict a ‘strategic defeat’ on Russia",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-05T05:11:04Z",
-   "last_reported": "2026-12-07T17:40:56Z",
-   "outlets": 55,
-   "countries": 33,
-   "risk_score": 8.3,
-   "risk_band": "critical",
-   "confidence_pct": 89,
-   "status": "fading"
-  },
-  {
-   "id": 394906,
-   "url": "https://athenaglauxintelligence.news/fr/event/394906.html",
-   "title": "It’s time to stash cash under the mattress (yes really)",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-05T05:01:06Z",
-   "last_reported": "2026-12-07T21:59:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 52,
-   "status": "fading"
   }
  ]
 }
