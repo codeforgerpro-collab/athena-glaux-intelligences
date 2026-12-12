@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-12T02:32:55Z",
+ "generated": "2026-12-12T02:53:25Z",
  "window_days": 7,
  "language": "fr",
  "count": 1736,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 518912,
+   "url": "https://athenaglauxintelligence.news/fr/event/518912.html",
+   "title": "PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-11T22:25:40Z",
+   "last_reported": "2026-12-12T02:03:30Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 71,
+   "status": "spreading"
+  },
   {
    "id": 517972,
    "url": "https://athenaglauxintelligence.news/fr/event/517972.html",
@@ -125,13 +139,13 @@
    "title": "Around 500,000 Ryanair passengers impacted in data breach",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-11T18:21:54Z",
-   "last_reported": "2026-12-12T02:05:27Z",
-   "outlets": 20,
-   "countries": 8,
-   "risk_score": 5.6,
-   "risk_band": "elevated",
+   "last_reported": "2026-12-12T02:47:19Z",
+   "outlets": 21,
+   "countries": 9,
+   "risk_score": 6.0,
+   "risk_band": "high",
    "confidence_pct": 89,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 515381,
@@ -335,13 +349,13 @@
    "title": "AI targeting in Russian drones puts Ukraine’s civilians in greater peril, experts warn",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T14:35:59Z",
-   "last_reported": "2026-12-11T18:04:39Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 3.2,
-   "risk_band": "moderate",
-   "confidence_pct": 64,
-   "status": "emerging"
+   "last_reported": "2026-12-12T02:37:19Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 4.2,
+   "risk_band": "elevated",
+   "confidence_pct": 72,
+   "status": "fading"
   },
   {
    "id": 513341,
@@ -461,12 +475,12 @@
    "title": "15 missing, 10 rescued after fishing boat disappears off southern Brazil",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-11T13:03:59Z",
-   "last_reported": "2026-12-12T00:05:03Z",
-   "outlets": 5,
-   "countries": 5,
+   "last_reported": "2026-12-12T02:36:00Z",
+   "outlets": 6,
+   "countries": 6,
    "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 71,
+   "confidence_pct": 76,
    "status": "peaking"
   },
   {
@@ -776,20 +790,6 @@
    "risk_band": "low",
    "confidence_pct": 71,
    "status": "peaking"
-  },
-  {
-   "id": 507286,
-   "url": "https://athenaglauxintelligence.news/fr/event/507286.html",
-   "title": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-11T07:56:26Z",
-   "last_reported": "2026-12-12T02:11:47Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 67,
-   "status": "fading"
   },
   {
    "id": 506988,
@@ -1324,6 +1324,20 @@
    "status": "fading"
   },
   {
+   "id": 504378,
+   "url": "https://athenaglauxintelligence.news/fr/event/504378.html",
+   "title": "AAP seizes on Gujarat gurdwara demolition to corner BJP, revive emotive sacrilege issue in Punjab",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-11T03:37:45Z",
+   "last_reported": "2026-12-12T01:43:47Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 57,
+   "status": "fading"
+  },
+  {
    "id": 503908,
    "url": "https://athenaglauxintelligence.news/fr/event/503908.html",
    "title": "China and ASEAN deepen economic ties as upgraded free trade agreement takes effect",
@@ -1693,13 +1707,13 @@
    "title": "India-Canada Trade: Can Modi-Carney Reset Deliver $70 Billion By 2030? #IndiaCanada",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T00:11:47Z",
-   "last_reported": "2026-12-12T01:58:46Z",
-   "outlets": 6,
+   "last_reported": "2026-12-12T02:45:22Z",
+   "outlets": 7,
    "countries": 2,
-   "risk_score": 0.9,
+   "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 73,
-   "status": "peaking"
+   "confidence_pct": 75,
+   "status": "spreading"
   },
   {
    "id": 501524,
@@ -11073,9 +11087,9 @@
    "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
    "section": "Géopolitique",
    "first_reported": "2026-12-08T16:52:06Z",
-   "last_reported": "2026-12-12T01:37:00Z",
-   "outlets": 65,
-   "countries": 32,
+   "last_reported": "2026-12-12T02:31:58Z",
+   "outlets": 66,
+   "countries": 33,
    "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 90,
@@ -14052,16 +14066,16 @@
   {
    "id": 485152,
    "url": "https://athenaglauxintelligence.news/fr/event/485152.html",
-   "title": "Israeli Strikes Kill 8 in Gaza",
+   "title": "Israeli strikes kill 10 in Gaza: emergency workers",
    "section": "Géopolitique",
    "first_reported": "2026-12-08T05:05:02Z",
-   "last_reported": "2026-12-11T19:47:25Z",
+   "last_reported": "2026-12-12T02:47:35Z",
    "outlets": 31,
    "countries": 22,
-   "risk_score": 7.4,
+   "risk_score": 7.0,
    "risk_band": "high",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 447876,
@@ -24295,20 +24309,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
-   "id": 393585,
-   "url": "https://athenaglauxintelligence.news/fr/event/393585.html",
-   "title": "Singapore-KL travellers to get greater flight flexibility under new fare arrangement",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-05T02:34:00Z",
-   "last_reported": "2026-12-06T00:37:04Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 75,
    "status": "fading"
   }
  ]
