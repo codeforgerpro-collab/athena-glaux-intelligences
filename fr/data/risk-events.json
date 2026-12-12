@@ -1,6 +1,6 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-12T10:35:44Z",
+ "generated": "2026-12-12T10:59:01Z",
  "window_days": 7,
  "language": "fr",
  "count": 1750,
@@ -8,17 +8,31 @@
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
   {
-   "id": 529052,
-   "url": "https://athenaglauxintelligence.news/fr/event/529052.html",
-   "title": "Hundreds injured as town evacuated after blast at Serbia explosives factory",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-12T08:10:00Z",
-   "last_reported": "2026-12-12T10:35:18Z",
-   "outlets": 5,
+   "id": 529552,
+   "url": "https://athenaglauxintelligence.news/fr/event/529552.html",
+   "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well.",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-12T10:13:35Z",
+   "last_reported": "2026-12-12T10:48:58Z",
+   "outlets": 6,
    "countries": 4,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 74,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 72,
+   "status": "spreading"
+  },
+  {
+   "id": 529170,
+   "url": "https://athenaglauxintelligence.news/fr/event/529170.html",
+   "title": "A fire also broke out at the Zastava TERVO factory in Kragujevac",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-12T09:13:36Z",
+   "last_reported": "2026-12-12T10:45:00Z",
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 2.0,
+   "risk_band": "low",
+   "confidence_pct": 76,
    "status": "spreading"
   },
   {
@@ -78,20 +92,6 @@
    "status": "spreading"
   },
   {
-   "id": 528751,
-   "url": "https://athenaglauxintelligence.news/fr/event/528751.html",
-   "title": "Global media on explosions in Serbia: \"It was like a nuclear explosion.",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-12T07:43:00Z",
-   "last_reported": "2026-12-12T09:32:00Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 3.7,
-   "risk_band": "moderate",
-   "confidence_pct": 75,
-   "status": "spreading"
-  },
-  {
    "id": 529160,
    "url": "https://athenaglauxintelligence.news/fr/event/529160.html",
    "title": "A person was killed and windows shattered after the explosion in Barič",
@@ -111,12 +111,12 @@
    "title": "The director of the \"First Spark\" factory revealed where the explosion occurred: \"Object T3, it should have been safe",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-12T06:57:23Z",
-   "last_reported": "2026-12-12T09:35:21Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 57,
+   "last_reported": "2026-12-12T10:00:31Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 5.8,
+   "risk_band": "elevated",
+   "confidence_pct": 65,
    "status": "peaking"
   },
   {
@@ -136,15 +136,15 @@
   {
    "id": 524225,
    "url": "https://athenaglauxintelligence.news/fr/event/524225.html",
-   "title": "5 workers killed, 8 injured after gas leak at Maha's Sambhajinagar industrial unit",
+   "title": "Maharashtra: Five workers killed, 11 injured in acid leak at Chhatrapati Sambhajinagar pharma plant",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-12T05:14:02Z",
    "last_reported": "2026-12-12T10:11:03Z",
-   "outlets": 8,
+   "outlets": 9,
    "countries": 3,
    "risk_score": 5.1,
    "risk_band": "elevated",
-   "confidence_pct": 79,
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -181,12 +181,12 @@
    "title": "CONFIRMED: There are deaths in the Baric explosion, around 700 injured",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-12T04:54:33Z",
-   "last_reported": "2026-12-12T10:14:57Z",
-   "outlets": 15,
-   "countries": 6,
+   "last_reported": "2026-12-12T10:44:19Z",
+   "outlets": 17,
+   "countries": 7,
    "risk_score": 6.2,
    "risk_band": "high",
-   "confidence_pct": 83,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -201,7 +201,7 @@
    "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 53,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 526953,
@@ -223,13 +223,27 @@
    "title": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
    "section": "Économie et marchés",
    "first_reported": "2026-12-12T04:04:10Z",
-   "last_reported": "2026-12-12T08:05:45Z",
-   "outlets": 5,
+   "last_reported": "2026-12-12T10:32:30Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 73,
+   "status": "peaking"
+  },
+  {
+   "id": 527903,
+   "url": "https://athenaglauxintelligence.news/fr/event/527903.html",
+   "title": "Weather forecast of the state of time in Puerto Vallarta for this Saturday 12 December",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-12T04:03:26Z",
+   "last_reported": "2026-12-12T07:13:42Z",
+   "outlets": 4,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "peaking"
+   "confidence_pct": 75,
+   "status": "emerging"
   },
   {
    "id": 525944,
@@ -237,13 +251,13 @@
    "title": "700 people injured, deaths reported as powerful explosion rips through industrial area in Serbia",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-12T03:39:30Z",
-   "last_reported": "2026-12-12T10:16:01Z",
-   "outlets": 132,
-   "countries": 56,
+   "last_reported": "2026-12-12T10:48:55Z",
+   "outlets": 144,
+   "countries": 61,
    "risk_score": 7.6,
    "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "spreading"
+   "confidence_pct": 87,
+   "status": "peaking"
   },
   {
    "id": 527839,
@@ -293,13 +307,13 @@
    "title": "A house after the explosion in Barič",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-12T03:00:00Z",
-   "last_reported": "2026-12-12T09:25:22Z",
-   "outlets": 6,
-   "countries": 2,
-   "risk_score": 5.1,
+   "last_reported": "2026-12-12T09:48:00Z",
+   "outlets": 7,
+   "countries": 3,
+   "risk_score": 5.9,
    "risk_band": "elevated",
-   "confidence_pct": 69,
-   "status": "fading"
+   "confidence_pct": 75,
+   "status": "peaking"
   },
   {
    "id": 527838,
@@ -336,12 +350,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-11T23:37:14Z",
    "last_reported": "2026-12-12T08:09:16Z",
-   "outlets": 15,
+   "outlets": 16,
    "countries": 10,
-   "risk_score": 3.6,
+   "risk_score": 3.0,
    "risk_band": "moderate",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 518912,
@@ -475,12 +489,12 @@
    "title": "Report 700 wounded and dead after the explosion in Serbian ammunition factory",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-11T19:38:17Z",
-   "last_reported": "2026-12-12T10:08:17Z",
-   "outlets": 11,
-   "countries": 9,
-   "risk_score": 6.9,
+   "last_reported": "2026-12-12T10:52:23Z",
+   "outlets": 16,
+   "countries": 13,
+   "risk_score": 7.5,
    "risk_band": "high",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -528,13 +542,13 @@
   {
    "id": 515888,
    "url": "https://athenaglauxintelligence.news/fr/event/515888.html",
-   "title": "European airlines, including Ryanair, Wizz Air, Jet2 hit by data breach; over 575,000 customers affected | What we know",
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-11T18:21:54Z",
-   "last_reported": "2026-12-12T10:02:59Z",
-   "outlets": 41,
+   "last_reported": "2026-12-12T10:29:52Z",
+   "outlets": 43,
    "countries": 27,
-   "risk_score": 7.4,
+   "risk_score": 7.0,
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "spreading"
@@ -728,8 +742,8 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-11T15:32:41Z",
    "last_reported": "2026-12-12T10:29:15Z",
-   "outlets": 23,
-   "countries": 20,
+   "outlets": 25,
+   "countries": 21,
    "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 92,
@@ -848,18 +862,32 @@
    "status": "peaking"
   },
   {
+   "id": 513648,
+   "url": "https://athenaglauxintelligence.news/fr/event/513648.html",
+   "title": "Hacker says posts documents of world leaders in immigration breach",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-11T14:18:53Z",
+   "last_reported": "2026-12-12T02:33:24Z",
+   "outlets": 7,
+   "countries": 7,
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 82,
+   "status": "fading"
+  },
+  {
    "id": 514563,
    "url": "https://athenaglauxintelligence.news/fr/event/514563.html",
    "title": "Israeli strikes kill 10 in Gaza",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T14:06:37Z",
-   "last_reported": "2026-12-12T09:36:57Z",
+   "last_reported": "2026-12-12T10:37:40Z",
    "outlets": 6,
    "countries": 4,
    "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 81,
-   "status": "peaking"
+   "confidence_pct": 79,
+   "status": "spreading"
   },
   {
    "id": 513039,
@@ -952,9 +980,9 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-11T13:04:10Z",
    "last_reported": "2026-12-12T10:33:15Z",
-   "outlets": 19,
-   "countries": 13,
-   "risk_score": 6.9,
+   "outlets": 20,
+   "countries": 14,
+   "risk_score": 7.0,
    "risk_band": "high",
    "confidence_pct": 88,
    "status": "spreading"
@@ -1386,12 +1414,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-11T08:19:00Z",
    "last_reported": "2026-12-12T09:25:55Z",
-   "outlets": 5,
+   "outlets": 6,
    "countries": 2,
-   "risk_score": 1.2,
-   "risk_band": "low",
-   "confidence_pct": 71,
-   "status": "peaking"
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 77,
+   "status": "fading"
   },
   {
    "id": 506988,
@@ -1735,13 +1763,13 @@
    "title": "Narendra Modi to meet Carney on Saturday",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T05:35:15Z",
-   "last_reported": "2026-12-12T09:23:15Z",
+   "last_reported": "2026-12-12T10:35:52Z",
    "outlets": 5,
    "countries": 3,
-   "risk_score": 1.1,
+   "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 71,
-   "status": "fading"
+   "confidence_pct": 72,
+   "status": "peaking"
   },
   {
    "id": 505122,
@@ -2379,13 +2407,13 @@
    "title": "Japan's next 5-year defense spending to rise by 50% to 66.3 trillion yen",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T01:00:09Z",
-   "last_reported": "2026-12-12T08:02:34Z",
+   "last_reported": "2026-12-12T10:43:45Z",
    "outlets": 13,
    "countries": 10,
-   "risk_score": 1.3,
+   "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 85,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 501898,
@@ -2981,13 +3009,13 @@
    "title": "Parliament reschedules meeting with Sam George, MTN Ghana and NCA over December 9 network disruption",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-10T18:38:21Z",
-   "last_reported": "2026-12-12T08:56:56Z",
+   "last_reported": "2026-12-12T10:41:42Z",
    "outlets": 7,
    "countries": 2,
-   "risk_score": 5.2,
+   "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 72,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 497610,
@@ -8030,6 +8058,20 @@
    "status": "fading"
   },
   {
+   "id": 472219,
+   "url": "https://athenaglauxintelligence.news/fr/event/472219.html",
+   "title": "Zelenskyy says Russia plans 40,000-strong army in Kaliningrad",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-09T14:17:39Z",
+   "last_reported": "2026-12-11T04:00:11Z",
+   "outlets": 26,
+   "countries": 13,
+   "risk_score": 4.8,
+   "risk_band": "elevated",
+   "confidence_pct": 93,
+   "status": "fading"
+  },
+  {
    "id": 476540,
    "url": "https://athenaglauxintelligence.news/fr/event/476540.html",
    "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
@@ -9010,20 +9052,6 @@
    "status": "spreading"
   },
   {
-   "id": 472219,
-   "url": "https://athenaglauxintelligence.news/fr/event/472219.html",
-   "title": "Zelenskyy says Russia plans 40,000-strong army in Kaliningrad",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-09T10:50:46Z",
-   "last_reported": "2026-12-11T04:00:11Z",
-   "outlets": 26,
-   "countries": 13,
-   "risk_score": 4.7,
-   "risk_band": "elevated",
-   "confidence_pct": 93,
-   "status": "fading"
-  },
-  {
    "id": 471071,
    "url": "https://athenaglauxintelligence.news/fr/event/471071.html",
    "title": "Remi Tinubu, Soludo’s wife, others for Renewed Hope women summit in Anambra",
@@ -9323,10 +9351,10 @@
    "title": "Passport scandal: UK, Sri Lanka launch probes",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-09T09:30:51Z",
-   "last_reported": "2026-12-12T09:43:32Z",
+   "last_reported": "2026-12-12T10:52:21Z",
    "outlets": 15,
    "countries": 11,
-   "risk_score": 4.3,
+   "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 83,
    "status": "spreading"
@@ -9645,12 +9673,12 @@
    "title": "Six moments that reflect UAE diplomacy at G20",
    "section": "Géopolitique",
    "first_reported": "2026-12-09T08:08:18Z",
-   "last_reported": "2026-12-12T10:20:57Z",
-   "outlets": 21,
+   "last_reported": "2026-12-12T10:55:23Z",
+   "outlets": 23,
    "countries": 19,
-   "risk_score": 1.8,
+   "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "spreading"
   },
   {
@@ -13453,13 +13481,13 @@
    "title": "RSF: Iraq has third-most missing journalists worldwide",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-08T11:15:00Z",
-   "last_reported": "2026-12-11T16:15:08Z",
+   "last_reported": "2026-12-12T10:02:37Z",
    "outlets": 31,
    "countries": 16,
-   "risk_score": 7.2,
+   "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 453589,
@@ -24478,34 +24506,6 @@
    "risk_band": "none detected",
    "confidence_pct": 80,
    "status": "peaking"
-  },
-  {
-   "id": 399424,
-   "url": "https://athenaglauxintelligence.news/fr/event/399424.html",
-   "title": "Oshiomhole accuses Obasanjo of rigging elections, says he was a victim",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-05T10:53:02Z",
-   "last_reported": "2026-12-06T20:42:37Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 64,
-   "status": "peaking"
-  },
-  {
-   "id": 399407,
-   "url": "https://athenaglauxintelligence.news/fr/event/399407.html",
-   "title": "Russian airstrikes in Ukraine's Zaporizhzhia wound at least 24 people",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-05T10:51:00Z",
-   "last_reported": "2026-12-06T17:10:13Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 5.3,
-   "risk_band": "elevated",
-   "confidence_pct": 79,
-   "status": "fading"
   }
  ]
 }
