@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-12T02:01:42Z",
+ "generated": "2026-12-12T02:32:55Z",
  "window_days": 7,
  "language": "el",
- "count": 1737,
+ "count": 1736,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -125,10 +125,10 @@
    "title": "Around 500,000 Ryanair passengers impacted in data breach",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-11T18:21:54Z",
-   "last_reported": "2026-12-12T00:02:25Z",
-   "outlets": 19,
-   "countries": 7,
-   "risk_score": 5.8,
+   "last_reported": "2026-12-12T02:05:27Z",
+   "outlets": 20,
+   "countries": 8,
+   "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 89,
    "status": "fading"
@@ -251,13 +251,13 @@
    "title": "Tinubu welcomes renewed US support in fight against terrorism",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T14:59:38Z",
-   "last_reported": "2026-12-12T00:57:29Z",
+   "last_reported": "2026-12-12T01:58:49Z",
    "outlets": 10,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 73,
-   "status": "emerging"
+   "status": "peaking"
   },
   {
    "id": 513303,
@@ -314,6 +314,20 @@
    "risk_band": "low",
    "confidence_pct": 78,
    "status": "spreading"
+  },
+  {
+   "id": 513265,
+   "url": "https://athenaglauxintelligence.news/el/event/513265.html",
+   "title": "Haryana issues advisory on Nipah virus; death of three Sirsa residents under scrutiny",
+   "section": "Υγεία & Επιστήμη",
+   "first_reported": "2026-12-11T14:37:24Z",
+   "last_reported": "2026-12-12T02:11:10Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 4.8,
+   "risk_band": "elevated",
+   "confidence_pct": 56,
+   "status": "emerging"
   },
   {
    "id": 513056,
@@ -762,6 +776,20 @@
    "risk_band": "low",
    "confidence_pct": 71,
    "status": "peaking"
+  },
+  {
+   "id": 507286,
+   "url": "https://athenaglauxintelligence.news/el/event/507286.html",
+   "title": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-11T07:56:26Z",
+   "last_reported": "2026-12-12T02:11:47Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 67,
+   "status": "fading"
   },
   {
    "id": 506988,
@@ -1665,13 +1693,13 @@
    "title": "India-Canada Trade: Can Modi-Carney Reset Deliver $70 Billion By 2030? #IndiaCanada",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T00:11:47Z",
-   "last_reported": "2026-12-12T01:22:52Z",
+   "last_reported": "2026-12-12T01:58:46Z",
    "outlets": 6,
    "countries": 2,
-   "risk_score": 0.8,
+   "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 73,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 501524,
@@ -8038,7 +8066,7 @@
    "last_reported": "2026-12-11T04:00:11Z",
    "outlets": 26,
    "countries": 13,
-   "risk_score": 4.8,
+   "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 93,
    "status": "fading"
@@ -16962,6 +16990,20 @@
    "status": "peaking"
   },
   {
+   "id": 462103,
+   "url": "https://athenaglauxintelligence.news/el/event/462103.html",
+   "title": "US stock markets extend trading day to 23 hours",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-07T12:19:31Z",
+   "last_reported": "2026-12-12T02:00:43Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 76,
+   "status": "fading"
+  },
+  {
    "id": 435827,
    "url": "https://athenaglauxintelligence.news/el/event/435827.html",
    "title": "Shekel Mobility secures $40m financing facilities to accelerate inventory growth and liquidity for African auto dealers",
@@ -20943,10 +20985,10 @@
    "title": "Who is who in Gadi Eisenkot's new government",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T13:16:49Z",
-   "last_reported": "2026-12-11T21:09:34Z",
+   "last_reported": "2026-12-12T01:25:49Z",
    "outlets": 26,
    "countries": 12,
-   "risk_score": 2.9,
+   "risk_score": 3.0,
    "risk_band": "moderate",
    "confidence_pct": 90,
    "status": "fading"
@@ -23211,13 +23253,13 @@
    "title": "Taliban ban on Afghan women polio vaccine workers poses ‘serious’ health risk",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-05T13:23:12Z",
-   "last_reported": "2026-12-11T19:44:20Z",
+   "last_reported": "2026-12-12T02:20:33Z",
    "outlets": 53,
    "countries": 26,
-   "risk_score": 5.9,
+   "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 400842,
@@ -24267,62 +24309,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 75,
-   "status": "fading"
-  },
-  {
-   "id": 393498,
-   "url": "https://athenaglauxintelligence.news/el/event/393498.html",
-   "title": "Australia's McDonald says sandpaper fallout not a factor in decision on Bancroft recall",
-   "section": "Επιχειρήσεις",
-   "first_reported": "2026-12-05T02:31:38Z",
-   "last_reported": "2026-12-05T18:52:50Z",
-   "outlets": 10,
-   "countries": 6,
-   "risk_score": 4.0,
-   "risk_band": "moderate",
-   "confidence_pct": 83,
-   "status": "fading"
-  },
-  {
-   "id": 393422,
-   "url": "https://athenaglauxintelligence.news/el/event/393422.html",
-   "title": "Malaysia committed to protecting interests in maritime talks with Singapore: Anwar",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-05T02:19:42Z",
-   "last_reported": "2026-12-05T07:35:00Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 71,
-   "status": "peaking"
-  },
-  {
-   "id": 393813,
-   "url": "https://athenaglauxintelligence.news/el/event/393813.html",
-   "title": "China completes design finalization of world's fastest high-speed train",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-05T02:19:27Z",
-   "last_reported": "2026-12-05T07:56:47Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 71,
-   "status": "spreading"
-  },
-  {
-   "id": 393561,
-   "url": "https://athenaglauxintelligence.news/el/event/393561.html",
-   "title": "Ukrainian Forces Hit Elite Russian Rubicon Drone Base in Berdiansk for Third Time",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-05T02:08:24Z",
-   "last_reported": "2026-12-06T08:13:12Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 4.6,
-   "risk_band": "elevated",
-   "confidence_pct": 71,
    "status": "fading"
   }
  ]
