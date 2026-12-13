@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-13T02:01:10Z",
+ "generated": "2026-12-13T02:31:57Z",
  "window_days": 7,
  "language": "fr",
- "count": 1804,
+ "count": 1807,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -489,12 +489,26 @@
    "title": "Ukrainian grain flooded Poland in 2023, and farmers blocked border. Now, Warsaw blocks farm chapter of Ukraine’s EU membership talks",
    "section": "Géopolitique",
    "first_reported": "2026-12-12T11:44:56Z",
-   "last_reported": "2026-12-12T23:09:39Z",
+   "last_reported": "2026-12-13T02:14:38Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
+   "id": 530634,
+   "url": "https://athenaglauxintelligence.news/fr/event/530634.html",
+   "title": "Escaped tiger captured alive after days-long search in Tamil Nadu’s Vandalur",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-12T11:42:00Z",
+   "last_reported": "2026-12-13T02:12:37Z",
    "outlets": 3,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 62,
+   "confidence_pct": 59,
    "status": "peaking"
   },
   {
@@ -545,13 +559,13 @@
    "title": "Deadly Explosion Comes as Serbia Awaits a New Government",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-12T11:04:00Z",
-   "last_reported": "2026-12-12T21:46:58Z",
-   "outlets": 14,
-   "countries": 10,
-   "risk_score": 7.0,
+   "last_reported": "2026-12-13T01:58:06Z",
+   "outlets": 15,
+   "countries": 11,
+   "risk_score": 6.5,
    "risk_band": "high",
-   "confidence_pct": 86,
-   "status": "peaking"
+   "confidence_pct": 87,
+   "status": "fading"
   },
   {
    "id": 530153,
@@ -624,18 +638,32 @@
    "status": "fading"
   },
   {
+   "id": 528594,
+   "url": "https://athenaglauxintelligence.news/fr/event/528594.html",
+   "title": "IAEA chief must condemn aggression, not praise its outcomes: Iran",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-12T09:57:23Z",
+   "last_reported": "2026-12-13T02:15:30Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 66,
+   "status": "fading"
+  },
+  {
    "id": 529504,
    "url": "https://athenaglauxintelligence.news/fr/event/529504.html",
    "title": "Inter Milan defender Bisseck suffers minor injuries in road accident",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-12T09:56:54Z",
    "last_reported": "2026-12-13T00:00:00Z",
-   "outlets": 9,
-   "countries": 8,
+   "outlets": 10,
+   "countries": 9,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 86,
-   "status": "peaking"
+   "confidence_pct": 87,
+   "status": "fading"
   },
   {
    "id": 530150,
@@ -853,13 +881,13 @@
    "title": "Deadly blasts level Serbian explosives factory, injuring over 1,700 and killing 11",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-12T08:21:01Z",
-   "last_reported": "2026-12-13T01:35:02Z",
-   "outlets": 59,
-   "countries": 35,
-   "risk_score": 6.9,
+   "last_reported": "2026-12-13T02:00:02Z",
+   "outlets": 61,
+   "countries": 36,
+   "risk_score": 7.6,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 528713,
@@ -976,15 +1004,15 @@
   {
    "id": 528702,
    "url": "https://athenaglauxintelligence.news/fr/event/528702.html",
-   "title": "Apocalyptic footage from Barič after the explosion: Homes without roofs, streets filled with rubble.",
+   "title": "Historical footage before and after the explosion in Barič\" The catastrophe is visible from space (PHOTOS)",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-12T06:43:02Z",
-   "last_reported": "2026-12-12T21:43:22Z",
-   "outlets": 13,
-   "countries": 5,
-   "risk_score": 5.3,
+   "last_reported": "2026-12-13T01:23:04Z",
+   "outlets": 14,
+   "countries": 6,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 82,
+   "confidence_pct": 83,
    "status": "fading"
   },
   {
@@ -1021,10 +1049,10 @@
    "title": "Powerful blasts to Belgrade wounded more than 20 Chinese from neighbouring enterprises",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-12T06:00:00Z",
-   "last_reported": "2026-12-12T21:38:38Z",
-   "outlets": 13,
-   "countries": 12,
-   "risk_score": 6.5,
+   "last_reported": "2026-12-13T02:17:52Z",
+   "outlets": 14,
+   "countries": 13,
+   "risk_score": 6.4,
    "risk_band": "high",
    "confidence_pct": 87,
    "status": "fading"
@@ -1326,16 +1354,16 @@
   {
    "id": 522046,
    "url": "https://athenaglauxintelligence.news/fr/event/522046.html",
-   "title": "India, Canada ink mobility agreement for movement of skilled workers and students",
+   "title": "India, Canada sign five pacts on talent mobility",
    "section": "Géopolitique",
    "first_reported": "2026-12-12T02:13:10Z",
-   "last_reported": "2026-12-12T23:30:00Z",
+   "last_reported": "2026-12-13T02:11:28Z",
    "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 59,
-   "status": "peaking"
+   "confidence_pct": 61,
+   "status": "spreading"
   },
   {
    "id": 522231,
@@ -1413,13 +1441,13 @@
    "title": "Sarawak polls: PBM’s Larry Sng wins Pelagus with slim 188-vote majority",
    "section": "Géopolitique",
    "first_reported": "2026-12-12T00:30:00Z",
-   "last_reported": "2026-12-12T12:31:00Z",
+   "last_reported": "2026-12-13T01:59:46Z",
    "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 66,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 528691,
@@ -1732,11 +1760,11 @@
   {
    "id": 515888,
    "url": "https://athenaglauxintelligence.news/fr/event/515888.html",
-   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "title": "Ryanair and Jet2 hit by data breach involving 575,000 passengers",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-11T18:21:54Z",
    "last_reported": "2026-12-13T02:00:00Z",
-   "outlets": 53,
+   "outlets": 54,
    "countries": 31,
    "risk_score": 6.4,
    "risk_band": "high",
@@ -2066,6 +2094,20 @@
    "status": "fading"
   },
   {
+   "id": 513486,
+   "url": "https://athenaglauxintelligence.news/fr/event/513486.html",
+   "title": "UK draws up retaliation plans against Argentina over Falklands oil sanctions",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-11T15:05:33Z",
+   "last_reported": "2026-12-13T02:10:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 4.4,
+   "risk_band": "elevated",
+   "confidence_pct": 67,
+   "status": "fading"
+  },
+  {
    "id": 529943,
    "url": "https://athenaglauxintelligence.news/fr/event/529943.html",
    "title": "Supertanker catches fire after striking naval mine in Hormuz: Iran's IRGC",
@@ -2324,12 +2366,12 @@
    "section": "Accidents et urgences",
    "first_reported": "2026-12-11T13:20:56Z",
    "last_reported": "2026-12-13T00:41:08Z",
-   "outlets": 186,
-   "countries": 69,
-   "risk_score": 7.3,
+   "outlets": 187,
+   "countries": 70,
+   "risk_score": 7.4,
    "risk_band": "high",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 514417,
@@ -5185,6 +5227,20 @@
    "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 65,
+   "status": "fading"
+  },
+  {
+   "id": 495592,
+   "url": "https://athenaglauxintelligence.news/fr/event/495592.html",
+   "title": "‘How to Train Your Dragon 2’ Trailer: Hiccup Meets His Mom, Played by Cate Blanchett, and Prepares for Dragon War",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-10T16:19:15Z",
+   "last_reported": "2026-12-11T11:54:38Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 2.6,
+   "risk_band": "moderate",
+   "confidence_pct": 63,
    "status": "fading"
   },
   {
@@ -9194,16 +9250,16 @@
   {
    "id": 533088,
    "url": "https://athenaglauxintelligence.news/fr/event/533088.html",
-   "title": "What the Miami G20 Summit Could Offer the Caspian Electricity Corridor",
+   "title": "G20 in Miami: Kazakhstan to attend summit at US invitation",
    "section": "Géopolitique",
    "first_reported": "2026-12-09T18:51:51Z",
-   "last_reported": "2026-12-13T01:13:17Z",
-   "outlets": 20,
-   "countries": 14,
+   "last_reported": "2026-12-13T02:21:59Z",
+   "outlets": 22,
+   "countries": 15,
    "risk_score": 1.2,
    "risk_band": "low",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 479566,
@@ -10384,16 +10440,16 @@
   {
    "id": 507626,
    "url": "https://athenaglauxintelligence.news/fr/event/507626.html",
-   "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza",
+   "title": "Two Palestinians killed in Israeli attacks on Gaza",
    "section": "Géopolitique",
    "first_reported": "2026-12-09T13:00:43Z",
-   "last_reported": "2026-12-12T23:19:20Z",
-   "outlets": 46,
+   "last_reported": "2026-12-13T02:03:01Z",
+   "outlets": 47,
    "countries": 27,
-   "risk_score": 7.3,
+   "risk_score": 6.9,
    "risk_band": "high",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 474511,
@@ -11370,10 +11426,10 @@
    "last_reported": "2026-12-13T01:30:05Z",
    "outlets": 16,
    "countries": 10,
-   "risk_score": 4.0,
-   "risk_band": "moderate",
+   "risk_score": 4.2,
+   "risk_band": "elevated",
    "confidence_pct": 83,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 470713,
@@ -11686,16 +11742,16 @@
   {
    "id": 524569,
    "url": "https://athenaglauxintelligence.news/fr/event/524569.html",
-   "title": "Lavrov will lead Russia's delegation at the G20 summit in Miami",
+   "title": "Lavrov, the head of the Russian delegation will go to Miami for the G20 summit",
    "section": "Géopolitique",
    "first_reported": "2026-12-09T08:08:18Z",
-   "last_reported": "2026-12-13T01:28:03Z",
+   "last_reported": "2026-12-13T02:17:02Z",
    "outlets": 39,
    "countries": 24,
    "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 469327,
@@ -12774,6 +12830,20 @@
    "risk_band": "low",
    "confidence_pct": 86,
    "status": "peaking"
+  },
+  {
+   "id": 464509,
+   "url": "https://athenaglauxintelligence.news/fr/event/464509.html",
+   "title": "EYEKONS Finally Get Some Good News As Sophia Announces Her Return To KATSEYE",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-09T02:02:44Z",
+   "last_reported": "2026-12-11T12:27:27Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 74,
+   "status": "fading"
   },
   {
    "id": 465801,
@@ -17020,13 +17090,13 @@
   {
    "id": 498600,
    "url": "https://athenaglauxintelligence.news/fr/event/498600.html",
-   "title": "Ethiopia: Fitch Warns Renewed Ethiopia Conflict Threatens Regional Stability, Creditor Relations As It Rates Proposed $880 Million Bond",
+   "title": "Ethiopia: Conflict and Insecurity Deepen Humanitarian Crisis Facing Displaced Communities in Ethiopia's Amhara Region, UNHCR Says",
    "section": "Géopolitique",
    "first_reported": "2026-12-08T05:21:09Z",
-   "last_reported": "2026-12-12T10:00:47Z",
+   "last_reported": "2026-12-13T01:05:16Z",
    "outlets": 11,
    "countries": 8,
-   "risk_score": 5.9,
+   "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 86,
    "status": "fading"
@@ -25234,34 +25304,6 @@
    "risk_band": "low",
    "confidence_pct": 55,
    "status": "spreading"
-  },
-  {
-   "id": 410194,
-   "url": "https://athenaglauxintelligence.news/fr/event/410194.html",
-   "title": "Global IB forecasts for S. Korea's 2027 growth range from 2.9% to 4.2%",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-06T02:28:39Z",
-   "last_reported": "2026-12-06T12:45:37Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 61,
-   "status": "fading"
-  },
-  {
-   "id": 410048,
-   "url": "https://athenaglauxintelligence.news/fr/event/410048.html",
-   "title": "Senate approves P7.2-trillion 2027 national budget on final reading",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-06T02:11:48Z",
-   "last_reported": "2026-12-10T05:24:22Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 70,
-   "status": "peaking"
   }
  ]
 }
