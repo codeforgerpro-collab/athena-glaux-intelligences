@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-13T21:20:44Z",
+ "generated": "2026-12-13T21:32:17Z",
  "window_days": 7,
  "language": "en",
- "count": 1840,
+ "count": 1842,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -201,7 +201,7 @@
    "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 74,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 549521,
@@ -237,7 +237,7 @@
    "title": "Bondi shooting anniversary LIVE updates: Australia remembers 16 lives lost at Hanukkah celebration with memorials and commemorations",
    "section": "Geopolitics",
    "first_reported": "2026-12-13T16:05:24Z",
-   "last_reported": "2026-12-13T21:06:15Z",
+   "last_reported": "2026-12-13T21:10:17Z",
    "outlets": 7,
    "countries": 4,
    "risk_score": 4.1,
@@ -470,6 +470,20 @@
    "status": "fading"
   },
   {
+   "id": 547101,
+   "url": "https://athenaglauxintelligence.news/event/547101.html",
+   "title": "Lončar on the Barič explosion: 1,727 people examined, water in Belgrade safe, but not drinkable in Obrenovac.",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-13T11:24:47Z",
+   "last_reported": "2026-12-13T20:52:18Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 3.3,
+   "risk_band": "moderate",
+   "confidence_pct": 58,
+   "status": "peaking"
+  },
+  {
    "id": 546474,
    "url": "https://athenaglauxintelligence.news/event/546474.html",
    "title": "UK media industry facing ‘massive jeopardy’, BBC director-general says",
@@ -650,6 +664,20 @@
    "risk_band": "none detected",
    "confidence_pct": 64,
    "status": "emerging"
+  },
+  {
+   "id": 544997,
+   "url": "https://athenaglauxintelligence.news/event/544997.html",
+   "title": "Who is in the Strictly Come Dancing 2026 final? Three couples confirmed after major change",
+   "section": "Business",
+   "first_reported": "2026-12-13T08:53:30Z",
+   "last_reported": "2026-12-13T21:17:09Z",
+   "outlets": 5,
+   "countries": 1,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 65,
+   "status": "spreading"
   },
   {
    "id": 544930,
@@ -1595,13 +1623,13 @@
    "title": "Serbia’s arms industry for years sold to Ukraine’s military, an audit shows.",
    "section": "Geopolitics",
    "first_reported": "2026-12-12T17:06:36Z",
-   "last_reported": "2026-12-12T19:03:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 2.6,
+   "last_reported": "2026-12-13T20:07:00Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 65,
-   "status": "spreading"
+   "confidence_pct": 69,
+   "status": "fading"
   },
   {
    "id": 535411,
@@ -1732,16 +1760,16 @@
   {
    "id": 534707,
    "url": "https://athenaglauxintelligence.news/event/534707.html",
-   "title": "Russian defence: targeting of an electrical plant that feeds military industries in Ukraine",
+   "title": "Military operation in Ukraine. Online",
    "section": "Geopolitics",
    "first_reported": "2026-12-12T16:19:16Z",
-   "last_reported": "2026-12-12T21:00:00Z",
+   "last_reported": "2026-12-13T21:00:09Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 1.0,
+   "risk_score": 0.9,
    "risk_band": "low",
-   "confidence_pct": 69,
-   "status": "peaking"
+   "confidence_pct": 68,
+   "status": "fading"
   },
   {
    "id": 534718,
@@ -3863,12 +3891,12 @@
    "title": "Iran, Libya discuss regional issues, call for continued political coordination",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T17:35:13Z",
-   "last_reported": "2026-12-13T19:19:08Z",
-   "outlets": 12,
+   "last_reported": "2026-12-13T21:23:36Z",
+   "outlets": 13,
    "countries": 7,
    "risk_score": 3.2,
    "risk_band": "moderate",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "fading"
   },
   {
@@ -5207,7 +5235,7 @@
    "title": "Israeli fire kills 4 Palestinians, injures 7 across Gaza despite ceasefire",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T08:09:41Z",
-   "last_reported": "2026-12-13T20:05:38Z",
+   "last_reported": "2026-12-13T21:28:53Z",
    "outlets": 51,
    "countries": 33,
    "risk_score": 8.1,
@@ -5508,6 +5536,20 @@
    "risk_band": "low",
    "confidence_pct": 51,
    "status": "spreading"
+  },
+  {
+   "id": 506040,
+   "url": "https://athenaglauxintelligence.news/event/506040.html",
+   "title": "Dangote raises stake in Jaiz Bank to 18.05% with N32.2 billion share purchase",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-11T06:39:34Z",
+   "last_reported": "2026-12-11T10:51:08Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 62,
+   "status": "peaking"
   },
   {
    "id": 506316,
@@ -7304,11 +7346,11 @@
   {
    "id": 544316,
    "url": "https://athenaglauxintelligence.news/event/544316.html",
-   "title": "Miami Ad Truck: Diaspora group tackles Atiku over anti-Tinubu campaign",
+   "title": "Atiku’s Miami billboard attack on Tinubu shows desperation of worst order – Presidency",
    "section": "Geopolitics",
    "first_reported": "2026-12-10T18:10:35Z",
-   "last_reported": "2026-12-13T21:05:09Z",
-   "outlets": 58,
+   "last_reported": "2026-12-13T21:20:02Z",
+   "outlets": 57,
    "countries": 32,
    "risk_score": 5.3,
    "risk_band": "elevated",
@@ -9729,7 +9771,7 @@
    "title": "Xi arrives in Miami for G20 summit",
    "section": "Geopolitics",
    "first_reported": "2026-12-10T08:11:13Z",
-   "last_reported": "2026-12-13T21:08:33Z",
+   "last_reported": "2026-12-13T21:19:34Z",
    "outlets": 145,
    "countries": 62,
    "risk_score": 4.5,
@@ -14377,13 +14419,13 @@
    "title": "Lavrov, the head of the Russian delegation will go to Miami for the G20 summit",
    "section": "Geopolitics",
    "first_reported": "2026-12-09T08:08:18Z",
-   "last_reported": "2026-12-13T08:20:45Z",
+   "last_reported": "2026-12-13T21:14:38Z",
    "outlets": 49,
    "countries": 27,
-   "risk_score": 3.7,
+   "risk_score": 3.1,
    "risk_band": "moderate",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 469327,
@@ -25752,20 +25794,6 @@
    "risk_band": "moderate",
    "confidence_pct": 89,
    "status": "fading"
-  },
-  {
-   "id": 425514,
-   "url": "https://athenaglauxintelligence.news/event/425514.html",
-   "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-06T21:23:31Z",
-   "last_reported": "2026-12-07T00:47:03Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 54,
-   "status": "spreading"
   }
  ]
 }
