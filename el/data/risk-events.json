@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-13T18:42:36Z",
+ "generated": "2026-12-13T19:15:11Z",
  "window_days": 7,
  "language": "el",
- "count": 1825,
+ "count": 1828,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -27,8 +27,8 @@
    "title": "2026 GATI Ranking: Cross River Emerges 8th Best-Performing State in Governance, Transparency",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-13T16:49:59Z",
-   "last_reported": "2026-12-13T17:56:10Z",
-   "outlets": 4,
+   "last_reported": "2026-12-13T18:41:46Z",
+   "outlets": 5,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
@@ -36,17 +36,45 @@
    "status": "spreading"
   },
   {
+   "id": 549486,
+   "url": "https://athenaglauxintelligence.news/el/event/549486.html",
+   "title": "Veteran broadcaster, Ladi Akeredolu-Ale is dead",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-13T16:43:41Z",
+   "last_reported": "2026-12-13T19:50:19Z",
+   "outlets": 7,
+   "countries": 1,
+   "risk_score": 5.3,
+   "risk_band": "elevated",
+   "confidence_pct": 72,
+   "status": "spreading"
+  },
+  {
    "id": 549521,
    "url": "https://athenaglauxintelligence.news/el/event/549521.html",
-   "title": "Over 70 workers feared trapped after coal mine blast in West Bengal’s Asansol",
+   "title": "One worker dead, 48 feared trapped after blast at coal mine in Bengal",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-13T16:40:51Z",
-   "last_reported": "2026-12-13T18:03:46Z",
-   "outlets": 8,
-   "countries": 3,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 77,
+   "last_reported": "2026-12-13T18:33:16Z",
+   "outlets": 9,
+   "countries": 4,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 75,
+   "status": "spreading"
+  },
+  {
+   "id": 549411,
+   "url": "https://athenaglauxintelligence.news/el/event/549411.html",
+   "title": "India is strengthening its trade relations with major economies. Negotiations for an agreement with Canada have been finalised",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-13T16:30:00Z",
+   "last_reported": "2026-12-13T18:10:30Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 61,
    "status": "spreading"
   },
   {
@@ -148,6 +176,20 @@
    "status": "spreading"
   },
   {
+   "id": 549569,
+   "url": "https://athenaglauxintelligence.news/el/event/549569.html",
+   "title": "Overall 14 Injuries in the Explosion at Dačić's 'First Spark'\" Prva Iskra",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-13T12:24:44Z",
+   "last_reported": "2026-12-13T18:05:30Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 3.9,
+   "risk_band": "moderate",
+   "confidence_pct": 69,
+   "status": "spreading"
+  },
+  {
    "id": 547027,
    "url": "https://athenaglauxintelligence.news/el/event/547027.html",
    "title": "Maidari survives impeachment to remain labor minister",
@@ -168,12 +210,26 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-13T12:00:05Z",
    "last_reported": "2026-12-13T17:54:13Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 4.8,
+   "outlets": 12,
+   "countries": 10,
+   "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 88,
+   "confidence_pct": 90,
    "status": "spreading"
+  },
+  {
+   "id": 548917,
+   "url": "https://athenaglauxintelligence.news/el/event/548917.html",
+   "title": "Eisenkot urged to restore Gaza access to foreign journalists",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-13T11:43:38Z",
+   "last_reported": "2026-12-13T19:10:43Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 63,
+   "status": "emerging"
   },
   {
    "id": 547415,
@@ -419,12 +475,12 @@
    "title": "Rising French right-wing hopeful rallies 15,000 supporters",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-13T07:26:01Z",
-   "last_reported": "2026-12-13T17:58:20Z",
+   "last_reported": "2026-12-13T18:43:49Z",
    "outlets": 8,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 79,
+   "confidence_pct": 78,
    "status": "spreading"
   },
   {
@@ -496,6 +552,20 @@
    "risk_band": "elevated",
    "confidence_pct": 69,
    "status": "spreading"
+  },
+  {
+   "id": 543428,
+   "url": "https://athenaglauxintelligence.news/el/event/543428.html",
+   "title": "In Germany, \"FlixBus\" bus crashed; one killed and several injured",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-13T06:22:00Z",
+   "last_reported": "2026-12-13T18:00:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 4.3,
+   "risk_band": "elevated",
+   "confidence_pct": 71,
+   "status": "fading"
   },
   {
    "id": 543482,
@@ -708,6 +778,20 @@
    "status": "peaking"
   },
   {
+   "id": 540711,
+   "url": "https://athenaglauxintelligence.news/el/event/540711.html",
+   "title": "Hyundai, Kia's annual sales in India top 900,000 for 1st time",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-13T01:56:14Z",
+   "last_reported": "2026-12-13T18:45:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 55,
+   "status": "fading"
+  },
+  {
    "id": 540582,
    "url": "https://athenaglauxintelligence.news/el/event/540582.html",
    "title": "Nathan Lyon ignored as Australia call up surprise spin pair to cover Rocchiccioli absence",
@@ -909,7 +993,7 @@
    "title": "India-Canada trade deal: Gains on tariffs, agri concessions, and some unknowns",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-12T22:17:05Z",
-   "last_reported": "2026-12-13T15:13:55Z",
+   "last_reported": "2026-12-13T18:44:06Z",
    "outlets": 10,
    "countries": 1,
    "risk_score": 2.6,
@@ -1184,6 +1268,20 @@
    "status": "spreading"
   },
   {
+   "id": 535402,
+   "url": "https://athenaglauxintelligence.news/el/event/535402.html",
+   "title": "Iraq Rules Out OPEC Exit, Seeks Higher Production Quota",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-12T17:11:53Z",
+   "last_reported": "2026-12-13T19:07:41Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 74,
+   "status": "spreading"
+  },
+  {
    "id": 535446,
    "url": "https://athenaglauxintelligence.news/el/event/535446.html",
    "title": "Eisenkot names Ron Prosor as Israel’s next ambassador to US",
@@ -1231,12 +1329,12 @@
    "title": "Serbia increases security at military facilities after deadly blasts",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T17:05:30Z",
-   "last_reported": "2026-12-13T16:23:53Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 4.2,
+   "last_reported": "2026-12-13T18:21:32Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 4.1,
    "risk_band": "elevated",
-   "confidence_pct": 77,
+   "confidence_pct": 80,
    "status": "spreading"
   },
   {
@@ -1246,12 +1344,12 @@
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-12T17:04:58Z",
    "last_reported": "2026-12-13T18:07:15Z",
-   "outlets": 4,
+   "outlets": 5,
    "countries": 2,
-   "risk_score": 4.8,
+   "risk_score": 5.1,
    "risk_band": "elevated",
-   "confidence_pct": 72,
-   "status": "fading"
+   "confidence_pct": 76,
+   "status": "peaking"
   },
   {
    "id": 535240,
@@ -1441,12 +1539,12 @@
    "title": "One Bangladeshi missing, several others injured in Serbia factory explosions",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-12T15:46:42Z",
-   "last_reported": "2026-12-13T18:15:23Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 6.1,
+   "last_reported": "2026-12-13T19:01:59Z",
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 6.5,
    "risk_band": "high",
-   "confidence_pct": 84,
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -1637,13 +1735,13 @@
    "title": "Turkiye condemns continued Israeli attacks on Gaza, calls for international pressure",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T13:40:43Z",
-   "last_reported": "2026-12-13T17:06:42Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 5.3,
+   "last_reported": "2026-12-13T19:06:33Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "fading"
+   "confidence_pct": 88,
+   "status": "spreading"
   },
   {
    "id": 532785,
@@ -2287,6 +2385,20 @@
    "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 79,
+   "status": "fading"
+  },
+  {
+   "id": 527112,
+   "url": "https://athenaglauxintelligence.news/el/event/527112.html",
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-12T08:08:06Z",
+   "last_reported": "2026-12-13T18:24:01Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 69,
    "status": "fading"
   },
   {
@@ -4815,13 +4927,13 @@
    "title": "Israeli fire kills 4 Palestinians, injures 7 across Gaza despite ceasefire",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T08:09:41Z",
-   "last_reported": "2026-12-13T18:08:42Z",
+   "last_reported": "2026-12-13T19:12:54Z",
    "outlets": 49,
    "countries": 31,
-   "risk_score": 8.0,
-   "risk_band": "critical",
+   "risk_score": 7.9,
+   "risk_band": "high",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 507915,
@@ -6904,10 +7016,10 @@
    "last_reported": "2026-12-13T17:35:00Z",
    "outlets": 25,
    "countries": 17,
-   "risk_score": 4.7,
+   "risk_score": 4.3,
    "risk_band": "elevated",
    "confidence_pct": 85,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 544316,
@@ -9323,7 +9435,7 @@
    "title": "Xi arrives in Miami for G20 summit",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-10T08:11:13Z",
-   "last_reported": "2026-12-13T18:39:05Z",
+   "last_reported": "2026-12-13T18:59:33Z",
    "outlets": 134,
    "countries": 59,
    "risk_score": 3.3,
@@ -25486,76 +25598,6 @@
    "risk_band": "low",
    "confidence_pct": 83,
    "status": "peaking"
-  },
-  {
-   "id": 425572,
-   "url": "https://athenaglauxintelligence.news/el/event/425572.html",
-   "title": "Wayne Brown signs Auckland-Ahmedabad deal to boost trade, technology and investment",
-   "section": "Επιχειρήσεις",
-   "first_reported": "2026-12-06T19:00:00Z",
-   "last_reported": "2026-12-08T01:19:40Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 53,
-   "status": "fading"
-  },
-  {
-   "id": 423812,
-   "url": "https://athenaglauxintelligence.news/el/event/423812.html",
-   "title": "Zimbabwe: Climate Finance Gap Leaves Farmers Struggling to Adapt, Clim-Eat Delegation Warns",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-12-06T18:56:56Z",
-   "last_reported": "2026-12-08T00:12:32Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 1.5,
-   "risk_band": "low",
-   "confidence_pct": 68,
-   "status": "fading"
-  },
-  {
-   "id": 424308,
-   "url": "https://athenaglauxintelligence.news/el/event/424308.html",
-   "title": "Economists lift India peak rate forecasts after RBI's jumbo hike",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-06T18:56:35Z",
-   "last_reported": "2026-12-07T07:32:54Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 3.6,
-   "risk_band": "moderate",
-   "confidence_pct": 79,
-   "status": "peaking"
-  },
-  {
-   "id": 423939,
-   "url": "https://athenaglauxintelligence.news/el/event/423939.html",
-   "title": "Teenage boy, 17, dies and two others in hospital after car crash in north London",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-06T18:56:08Z",
-   "last_reported": "2026-12-07T19:44:40Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 4.7,
-   "risk_band": "elevated",
-   "confidence_pct": 54,
-   "status": "fading"
-  },
-  {
-   "id": 423799,
-   "url": "https://athenaglauxintelligence.news/el/event/423799.html",
-   "title": "Thousands flood Mexico streets in protest over election rules",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-06T18:55:07Z",
-   "last_reported": "2026-12-07T21:54:10Z",
-   "outlets": 9,
-   "countries": 8,
-   "risk_score": 1.9,
-   "risk_band": "low",
-   "confidence_pct": 86,
-   "status": "fading"
   }
  ]
 }
