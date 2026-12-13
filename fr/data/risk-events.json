@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-13T22:46:02Z",
+ "generated": "2026-12-13T22:58:24Z",
  "window_days": 7,
  "language": "fr",
- "count": 1838,
+ "count": 1839,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 551945,
+   "url": "https://athenaglauxintelligence.news/fr/event/551945.html",
+   "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-13T21:33:18Z",
+   "last_reported": "2026-12-13T22:32:14Z",
+   "outlets": 10,
+   "countries": 8,
+   "risk_score": 6.3,
+   "risk_band": "high",
+   "confidence_pct": 83,
+   "status": "spreading"
+  },
   {
    "id": 551520,
    "url": "https://athenaglauxintelligence.news/fr/event/551520.html",
@@ -112,9 +126,9 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-13T17:46:14Z",
    "last_reported": "2026-12-13T22:19:44Z",
-   "outlets": 27,
-   "countries": 18,
-   "risk_score": 4.0,
+   "outlets": 28,
+   "countries": 19,
+   "risk_score": 3.9,
    "risk_band": "moderate",
    "confidence_pct": 93,
    "status": "spreading"
@@ -923,13 +937,13 @@
    "title": "In Germany, \"FlixBus\" bus crashed; one killed and several injured",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-13T06:22:00Z",
-   "last_reported": "2026-12-13T19:58:00Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 4.7,
+   "last_reported": "2026-12-13T22:41:36Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 79,
-   "status": "spreading"
+   "confidence_pct": 84,
+   "status": "peaking"
   },
   {
    "id": 543482,
@@ -1084,6 +1098,20 @@
    "risk_band": "elevated",
    "confidence_pct": 71,
    "status": "peaking"
+  },
+  {
+   "id": 548797,
+   "url": "https://athenaglauxintelligence.news/fr/event/548797.html",
+   "title": "Negotiation of minimum wage 2027 enters decisive hour: there will have been final decision for an increase",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-13T04:30:00Z",
+   "last_reported": "2026-12-13T22:40:06Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.7,
+   "risk_band": "low",
+   "confidence_pct": 65,
+   "status": "fading"
   },
   {
    "id": 542018,
@@ -1525,12 +1553,12 @@
    "title": "VP Vance tells Fortune 100 CEOs that Trump ‘won the argument’ on immigration",
    "section": "Géopolitique",
    "first_reported": "2026-12-12T19:12:31Z",
-   "last_reported": "2026-12-13T07:34:00Z",
-   "outlets": 4,
-   "countries": 4,
+   "last_reported": "2026-12-13T20:30:15Z",
+   "outlets": 5,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 60,
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -2068,16 +2096,16 @@
   {
    "id": 544109,
    "url": "https://athenaglauxintelligence.news/fr/event/544109.html",
-   "title": "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800",
+   "title": "A fireman was killed in Montenegro due to a status about an explosion in Serbia",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-12T14:00:00Z",
-   "last_reported": "2026-12-13T20:16:17Z",
-   "outlets": 17,
+   "last_reported": "2026-12-13T22:30:00Z",
+   "outlets": 19,
    "countries": 10,
-   "risk_score": 6.1,
+   "risk_score": 6.4,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 533448,
@@ -9827,9 +9855,9 @@
    "title": "Xi arrives in Miami for G20 summit",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T08:11:13Z",
-   "last_reported": "2026-12-13T22:32:14Z",
-   "outlets": 144,
-   "countries": 61,
+   "last_reported": "2026-12-13T22:50:28Z",
+   "outlets": 147,
+   "countries": 63,
    "risk_score": 4.5,
    "risk_band": "elevated",
    "confidence_pct": 90,
@@ -25724,20 +25752,6 @@
    "risk_band": "none detected",
    "confidence_pct": 75,
    "status": "fading"
-  },
-  {
-   "id": 426219,
-   "url": "https://athenaglauxintelligence.news/fr/event/426219.html",
-   "title": "US NSA weighing restrictions on AI-powered cryptography work",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-06T22:47:14Z",
-   "last_reported": "2026-12-07T14:37:02Z",
-   "outlets": 17,
-   "countries": 11,
-   "risk_score": 1.4,
-   "risk_band": "low",
-   "confidence_pct": 89,
-   "status": "spreading"
   }
  ]
 }
