@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-13T22:34:06Z",
+ "generated": "2026-12-13T22:46:02Z",
  "window_days": 7,
  "language": "el",
- "count": 1839,
+ "count": 1838,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -224,12 +224,12 @@
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-13T16:40:51Z",
    "last_reported": "2026-12-13T21:10:31Z",
-   "outlets": 15,
-   "countries": 9,
-   "risk_score": 6.7,
+   "outlets": 16,
+   "countries": 10,
+   "risk_score": 6.1,
    "risk_band": "high",
    "confidence_pct": 84,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 549411,
@@ -1791,13 +1791,13 @@
    "title": "Cybersecurity incident that hit UK’s nuclear agency ‘contained’",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-12T17:02:26Z",
-   "last_reported": "2026-12-12T21:13:59Z",
-   "outlets": 5,
+   "last_reported": "2026-12-13T22:30:19Z",
+   "outlets": 6,
    "countries": 1,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 63,
-   "status": "spreading"
+   "risk_score": 3.9,
+   "risk_band": "moderate",
+   "confidence_pct": 67,
+   "status": "fading"
   },
   {
    "id": 535718,
@@ -2320,14 +2320,14 @@
   {
    "id": 530634,
    "url": "https://athenaglauxintelligence.news/el/event/530634.html",
-   "title": "Rescuers capture elusive tiger after frustrating 8-day search in southern India",
+   "title": "\"Man-eater\" tiger captured in India after 8-day search",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T11:42:00Z",
-   "last_reported": "2026-12-13T19:53:07Z",
-   "outlets": 30,
+   "last_reported": "2026-12-13T22:28:54Z",
+   "outlets": 31,
    "countries": 20,
-   "risk_score": 2.0,
-   "risk_band": "low",
+   "risk_score": 3.1,
+   "risk_band": "moderate",
    "confidence_pct": 86,
    "status": "peaking"
   },
@@ -3874,10 +3874,10 @@
   {
    "id": 515888,
    "url": "https://athenaglauxintelligence.news/el/event/515888.html",
-   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "title": "Ryanair and Jet2 hit by data breach involving 575,000 passengers",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-11T18:21:54Z",
-   "last_reported": "2026-12-13T12:03:37Z",
+   "last_reported": "2026-12-13T22:31:02Z",
    "outlets": 57,
    "countries": 33,
    "risk_score": 6.5,
@@ -3950,7 +3950,7 @@
    "last_reported": "2026-12-13T21:23:36Z",
    "outlets": 13,
    "countries": 7,
-   "risk_score": 3.2,
+   "risk_score": 3.1,
    "risk_band": "moderate",
    "confidence_pct": 90,
    "status": "fading"
@@ -5292,12 +5292,12 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T08:09:41Z",
    "last_reported": "2026-12-13T22:26:05Z",
-   "outlets": 51,
-   "countries": 33,
-   "risk_score": 7.9,
-   "risk_band": "high",
+   "outlets": 53,
+   "countries": 34,
+   "risk_score": 8.1,
+   "risk_band": "critical",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 507915,
@@ -9827,7 +9827,7 @@
    "title": "Xi arrives in Miami for G20 summit",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-10T08:11:13Z",
-   "last_reported": "2026-12-13T22:26:05Z",
+   "last_reported": "2026-12-13T22:32:14Z",
    "outlets": 144,
    "countries": 61,
    "risk_score": 4.5,
@@ -25738,20 +25738,6 @@
    "risk_band": "low",
    "confidence_pct": 89,
    "status": "spreading"
-  },
-  {
-   "id": 426586,
-   "url": "https://athenaglauxintelligence.news/el/event/426586.html",
-   "title": "Mark Carney to skip PM Modi’s Toronto rally amid protests, leaders to meet in Ottawa",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-06T22:39:04Z",
-   "last_reported": "2026-12-12T05:29:00Z",
-   "outlets": 26,
-   "countries": 12,
-   "risk_score": 2.8,
-   "risk_band": "moderate",
-   "confidence_pct": 87,
-   "status": "fading"
   }
  ]
 }
