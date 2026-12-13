@@ -1,24 +1,24 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-13T04:03:53Z",
+ "generated": "2026-12-13T04:24:31Z",
  "window_days": 7,
  "language": "en",
- "count": 1812,
+ "count": 1814,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
   {
-   "id": 541338,
-   "url": "https://athenaglauxintelligence.news/event/541338.html",
-   "title": "Explodes factory in Serbia, 11 dead. Proclaimed three days of mourning",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-13T02:00:40Z",
-   "last_reported": "2026-12-13T03:42:52Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 5.9,
-   "risk_band": "elevated",
-   "confidence_pct": 65,
+   "id": 541308,
+   "url": "https://athenaglauxintelligence.news/event/541308.html",
+   "title": "Trump says not considering military action on Cuba 'quite yet'",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-13T02:50:10Z",
+   "last_reported": "2026-12-13T04:09:20Z",
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -30,7 +30,7 @@
    "last_reported": "2026-12-13T03:50:18Z",
    "outlets": 6,
    "countries": 1,
-   "risk_score": 3.2,
+   "risk_score": 3.1,
    "risk_band": "moderate",
    "confidence_pct": 63,
    "status": "peaking"
@@ -97,10 +97,10 @@
    "title": "'Era of globalism is over,' Vance tells CEOs ahead of G20",
    "section": "Geopolitics",
    "first_reported": "2026-12-12T18:24:06Z",
-   "last_reported": "2026-12-13T03:11:35Z",
+   "last_reported": "2026-12-13T04:17:42Z",
    "outlets": 17,
    "countries": 11,
-   "risk_score": 1.7,
+   "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 87,
    "status": "peaking"
@@ -587,13 +587,13 @@
    "title": "Escaped tiger captured in India after frantic search",
    "section": "Geopolitics",
    "first_reported": "2026-12-12T11:42:00Z",
-   "last_reported": "2026-12-13T03:58:26Z",
-   "outlets": 4,
-   "countries": 3,
+   "last_reported": "2026-12-13T04:08:31Z",
+   "outlets": 5,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 69,
-   "status": "peaking"
+   "confidence_pct": 75,
+   "status": "spreading"
   },
   {
    "id": 530423,
@@ -918,6 +918,20 @@
    "status": "emerging"
   },
   {
+   "id": 527180,
+   "url": "https://athenaglauxintelligence.news/event/527180.html",
+   "title": "Modi’s Ottawa visit: India-Canada seal landmark CEPA trade deal, 21 bilateral pacts",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-12T08:37:53Z",
+   "last_reported": "2026-12-13T03:58:21Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 59,
+   "status": "spreading"
+  },
+  {
    "id": 526904,
    "url": "https://athenaglauxintelligence.news/event/526904.html",
    "title": "Germans hold mass protests against far right",
@@ -965,9 +979,9 @@
    "title": "Deadly blasts level Serbian explosives factory, injuring over 1,700 and killing 11",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-12T08:21:01Z",
-   "last_reported": "2026-12-13T03:12:08Z",
-   "outlets": 64,
-   "countries": 36,
+   "last_reported": "2026-12-13T03:30:18Z",
+   "outlets": 66,
+   "countries": 37,
    "risk_score": 7.7,
    "risk_band": "high",
    "confidence_pct": 86,
@@ -1500,9 +1514,9 @@
    "last_reported": "2026-12-13T03:58:10Z",
    "outlets": 10,
    "countries": 9,
-   "risk_score": 3.7,
+   "risk_score": 3.6,
    "risk_band": "moderate",
-   "confidence_pct": 91,
+   "confidence_pct": 90,
    "status": "fading"
   },
   {
@@ -1651,7 +1665,7 @@
    "title": "All but Belaga: EC confirms GPS’s 76-seat command of Sarawak",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T22:00:00Z",
-   "last_reported": "2026-12-13T03:51:57Z",
+   "last_reported": "2026-12-13T04:00:00Z",
    "outlets": 7,
    "countries": 4,
    "risk_score": 0.0,
@@ -1732,16 +1746,16 @@
   {
    "id": 517010,
    "url": "https://athenaglauxintelligence.news/event/517010.html",
-   "title": "One Killed, Others Injured in Milwaukee Islamic Center Shooting",
+   "title": "Trump says Milwaukee mosque shooting ‘terrible thing’",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-11T20:00:41Z",
    "last_reported": "2026-12-13T03:25:20Z",
    "outlets": 68,
    "countries": 35,
-   "risk_score": 6.8,
+   "risk_score": 6.3,
    "risk_band": "high",
    "confidence_pct": 85,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 516840,
@@ -2049,6 +2063,20 @@
    "risk_score": 4.6,
    "risk_band": "elevated",
    "confidence_pct": 88,
+   "status": "fading"
+  },
+  {
+   "id": 514508,
+   "url": "https://athenaglauxintelligence.news/event/514508.html",
+   "title": "Sudanese army says RSF commanders killed in West Kordofan operations",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-11T16:34:16Z",
+   "last_reported": "2026-12-13T03:36:49Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.3,
+   "risk_band": "elevated",
+   "confidence_pct": 68,
    "status": "fading"
   },
   {
@@ -2488,16 +2516,16 @@
   {
    "id": 511911,
    "url": "https://athenaglauxintelligence.news/event/511911.html",
-   "title": "Serbia declares three days of mourning, 1,772 people have requested help after the explosion near Obrenovac.",
+   "title": "Serbia holds 3 days of mourning after factory blasts kill 11, injure 1,772",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-11T13:20:56Z",
-   "last_reported": "2026-12-13T02:46:54Z",
-   "outlets": 192,
+   "last_reported": "2026-12-13T04:14:26Z",
+   "outlets": 195,
    "countries": 71,
-   "risk_score": 7.5,
+   "risk_score": 7.6,
    "risk_band": "high",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 514417,
@@ -2680,6 +2708,20 @@
    "risk_band": "low",
    "confidence_pct": 60,
    "status": "emerging"
+  },
+  {
+   "id": 510545,
+   "url": "https://athenaglauxintelligence.news/event/510545.html",
+   "title": "Bill Gates warns AI could fuel weekly cyberattacks in 2027",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-11T11:57:02Z",
+   "last_reported": "2026-12-12T22:10:47Z",
+   "outlets": 8,
+   "countries": 5,
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 87,
+   "status": "fading"
   },
   {
    "id": 510497,
@@ -5039,12 +5081,12 @@
    "title": "Romanian Port Purchases Four Triton Drones for Black Sea Grain Surveillance",
    "section": "Trade & Industry",
    "first_reported": "2026-12-10T18:01:02Z",
-   "last_reported": "2026-12-11T13:10:57Z",
-   "outlets": 6,
+   "last_reported": "2026-12-13T01:58:03Z",
+   "outlets": 7,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 75,
+   "confidence_pct": 78,
    "status": "fading"
   },
   {
@@ -15760,16 +15802,16 @@
   {
    "id": 485053,
    "url": "https://athenaglauxintelligence.news/event/485053.html",
-   "title": "G20: No country can go it alone, Indonesian journalist says",
+   "title": "Journalists lose archives, media institutions scale back operations in Gaza: Study",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-08T11:15:00Z",
-   "last_reported": "2026-12-13T02:49:15Z",
-   "outlets": 35,
+   "last_reported": "2026-12-13T04:17:42Z",
+   "outlets": 36,
    "countries": 20,
-   "risk_score": 6.9,
+   "risk_score": 7.3,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 453449,
@@ -25360,20 +25402,6 @@
    "risk_band": "low",
    "confidence_pct": 68,
    "status": "spreading"
-  },
-  {
-   "id": 417095,
-   "url": "https://athenaglauxintelligence.news/event/417095.html",
-   "title": "Will AI replace IT jobs? Infosys founder Narayana Murthy has advice for firms",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-06T04:24:22Z",
-   "last_reported": "2026-12-07T04:52:18Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 69,
-   "status": "peaking"
   }
  ]
 }
