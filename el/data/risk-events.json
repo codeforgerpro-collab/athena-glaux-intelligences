@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-13T06:26:57Z",
+ "generated": "2026-12-13T06:57:31Z",
  "window_days": 7,
  "language": "el",
- "count": 1799,
+ "count": 1806,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 542733,
+   "url": "https://athenaglauxintelligence.news/el/event/542733.html",
+   "title": "Serbia holds national mourning for victims of factory blasts",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-13T05:12:00Z",
+   "last_reported": "2026-12-13T06:48:52Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 3.9,
+   "risk_band": "moderate",
+   "confidence_pct": 65,
+   "status": "spreading"
+  },
   {
    "id": 542018,
    "url": "https://athenaglauxintelligence.news/el/event/542018.html",
@@ -22,6 +36,34 @@
    "status": "spreading"
   },
   {
+   "id": 542278,
+   "url": "https://athenaglauxintelligence.news/el/event/542278.html",
+   "title": "Trump Told Zelensky to ‘Go to Moscow’ and Signaled No New Patriot Missiles – FT",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-13T04:02:06Z",
+   "last_reported": "2026-12-13T06:28:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.2,
+   "risk_band": "moderate",
+   "confidence_pct": 69,
+   "status": "spreading"
+  },
+  {
+   "id": 541428,
+   "url": "https://athenaglauxintelligence.news/el/event/541428.html",
+   "title": "ECB set to close tumultuous year with third rate hike",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-13T03:20:30Z",
+   "last_reported": "2026-12-13T04:46:51Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.5,
+   "risk_band": "moderate",
+   "confidence_pct": 66,
+   "status": "spreading"
+  },
+  {
    "id": 541308,
    "url": "https://athenaglauxintelligence.news/el/event/541308.html",
    "title": "Trump says not considering military action on Cuba 'quite yet'",
@@ -34,6 +76,20 @@
    "risk_band": "moderate",
    "confidence_pct": 93,
    "status": "spreading"
+  },
+  {
+   "id": 540439,
+   "url": "https://athenaglauxintelligence.news/el/event/540439.html",
+   "title": "In Beirut theatre, survivors of Israel's Hezbollah device blasts tell their stories",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-13T01:30:33Z",
+   "last_reported": "2026-12-13T06:01:50Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 6.2,
+   "risk_band": "high",
+   "confidence_pct": 67,
+   "status": "emerging"
   },
   {
    "id": 540551,
@@ -90,6 +146,20 @@
    "risk_band": "none detected",
    "confidence_pct": 63,
    "status": "spreading"
+  },
+  {
+   "id": 537882,
+   "url": "https://athenaglauxintelligence.news/el/event/537882.html",
+   "title": "VP Vance tells Fortune 100 CEOs that Trump ‘won the argument’ on immigration",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-12T19:12:31Z",
+   "last_reported": "2026-12-13T00:42:02Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 47,
+   "status": "peaking"
   },
   {
    "id": 536777,
@@ -167,13 +237,13 @@
    "title": "NUJ demands justice for journalist stabbed multiple times in Abuja",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-12T17:26:52Z",
-   "last_reported": "2026-12-13T03:18:52Z",
+   "last_reported": "2026-12-13T04:15:45Z",
    "outlets": 6,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 68,
-   "status": "emerging"
+   "status": "fading"
   },
   {
    "id": 535711,
@@ -216,6 +286,20 @@
    "risk_band": "moderate",
    "confidence_pct": 65,
    "status": "spreading"
+  },
+  {
+   "id": 535411,
+   "url": "https://athenaglauxintelligence.news/el/event/535411.html",
+   "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-12T17:06:28Z",
+   "last_reported": "2026-12-13T06:20:00Z",
+   "outlets": 11,
+   "countries": 8,
+   "risk_score": 5.4,
+   "risk_band": "elevated",
+   "confidence_pct": 84,
+   "status": "peaking"
   },
   {
    "id": 535201,
@@ -489,11 +573,11 @@
    "title": "Iran's Mojtaba Khamenei declines title of top religious authority",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-12T13:05:30Z",
-   "last_reported": "2026-12-13T05:29:04Z",
+   "last_reported": "2026-12-13T06:40:03Z",
    "outlets": 18,
    "countries": 10,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
+   "risk_score": 1.0,
+   "risk_band": "low",
    "confidence_pct": 89,
    "status": "spreading"
   },
@@ -601,8 +685,8 @@
    "title": "Escaped tiger captured in India after frantic search",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T11:42:00Z",
-   "last_reported": "2026-12-13T05:54:38Z",
-   "outlets": 13,
+   "last_reported": "2026-12-13T06:00:06Z",
+   "outlets": 14,
    "countries": 9,
    "risk_score": 2.0,
    "risk_band": "moderate",
@@ -649,20 +733,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 82,
-   "status": "peaking"
-  },
-  {
-   "id": 533239,
-   "url": "https://athenaglauxintelligence.news/el/event/533239.html",
-   "title": "Deadly Explosion Comes as Serbia Awaits a New Government",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-12T11:04:00Z",
-   "last_reported": "2026-12-12T21:46:58Z",
-   "outlets": 14,
-   "countries": 10,
-   "risk_score": 7.0,
-   "risk_band": "high",
-   "confidence_pct": 86,
    "status": "peaking"
   },
   {
@@ -993,13 +1063,27 @@
    "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-12T08:21:01Z",
-   "last_reported": "2026-12-13T06:20:24Z",
-   "outlets": 68,
+   "last_reported": "2026-12-13T06:41:12Z",
+   "outlets": 69,
    "countries": 37,
-   "risk_score": 7.1,
+   "risk_score": 7.0,
    "risk_band": "high",
    "confidence_pct": 87,
    "status": "fading"
+  },
+  {
+   "id": 531065,
+   "url": "https://athenaglauxintelligence.news/el/event/531065.html",
+   "title": "Unofficial: Chong fails to reclaim Kota Sentosa from GPS",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-12T08:20:00Z",
+   "last_reported": "2026-12-12T14:37:08Z",
+   "outlets": 5,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 68,
+   "status": "spreading"
   },
   {
    "id": 528713,
@@ -1105,13 +1189,13 @@
    "title": "A three-day tragedy began in Serbia due to an explosion in Barić.",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-12T07:18:14Z",
-   "last_reported": "2026-12-13T06:19:12Z",
-   "outlets": 20,
+   "last_reported": "2026-12-13T06:37:18Z",
+   "outlets": 21,
    "countries": 8,
-   "risk_score": 5.5,
+   "risk_score": 6.0,
    "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 526545,
@@ -1173,15 +1257,15 @@
    "id": 528435,
    "url": "https://athenaglauxintelligence.news/el/event/528435.html",
    "title": "At least 20 Chinese workers among 1,770 injured after blast at Serbia explosives factory",
-   "section": "Εμπόριο & Βιομηχανία",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-12T06:00:00Z",
-   "last_reported": "2026-12-13T06:13:45Z",
-   "outlets": 16,
-   "countries": 14,
-   "risk_score": 6.7,
+   "last_reported": "2026-12-13T06:36:24Z",
+   "outlets": 17,
+   "countries": 15,
+   "risk_score": 6.9,
    "risk_band": "high",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 526998,
@@ -1282,31 +1366,17 @@
    "status": "fading"
   },
   {
-   "id": 537098,
-   "url": "https://athenaglauxintelligence.news/el/event/537098.html",
-   "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-12T05:12:48Z",
-   "last_reported": "2026-12-13T06:14:00Z",
-   "outlets": 28,
-   "countries": 18,
-   "risk_score": 6.5,
-   "risk_band": "high",
-   "confidence_pct": 86,
-   "status": "peaking"
-  },
-  {
    "id": 528013,
    "url": "https://athenaglauxintelligence.news/el/event/528013.html",
    "title": "Trump insisted Zelenski go to Moscow for peace talks with Putin",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T05:11:49Z",
-   "last_reported": "2026-12-13T03:11:40Z",
-   "outlets": 6,
+   "last_reported": "2026-12-13T06:28:00Z",
+   "outlets": 7,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 77,
+   "confidence_pct": 85,
    "status": "fading"
   },
   {
@@ -1847,12 +1917,12 @@
    "title": "Man-Eating Tiger That Escaped From Vandalur Zoo \"Safely Recaptured Alive\"",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-11T19:33:53Z",
-   "last_reported": "2026-12-13T06:08:59Z",
+   "last_reported": "2026-12-13T06:10:55Z",
    "outlets": 7,
    "countries": 2,
-   "risk_score": 3.0,
+   "risk_score": 3.4,
    "risk_band": "moderate",
-   "confidence_pct": 72,
+   "confidence_pct": 73,
    "status": "spreading"
   },
   {
@@ -1979,6 +2049,20 @@
    "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 82,
+   "status": "fading"
+  },
+  {
+   "id": 515573,
+   "url": "https://athenaglauxintelligence.news/el/event/515573.html",
+   "title": "Baltics and Balkans could be Russia’s next targets if it is not stopped in Ukraine – expert",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-11T18:04:45Z",
+   "last_reported": "2026-12-13T05:42:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 65,
    "status": "fading"
   },
   {
@@ -3214,6 +3298,20 @@
    "status": "fading"
   },
   {
+   "id": 542625,
+   "url": "https://athenaglauxintelligence.news/el/event/542625.html",
+   "title": "Israel's genocidal war erases archives of most Gaza journalists – study",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-11T08:09:41Z",
+   "last_reported": "2026-12-13T06:40:00Z",
+   "outlets": 18,
+   "countries": 15,
+   "risk_score": 7.0,
+   "risk_band": "high",
+   "confidence_pct": 90,
+   "status": "spreading"
+  },
+  {
    "id": 507915,
    "url": "https://athenaglauxintelligence.news/el/event/507915.html",
    "title": "India-Canada deal buzz grows as Union minister Piyush Goyal set to join PM Modi in Ottawa",
@@ -4066,6 +4164,20 @@
    "risk_band": "low",
    "confidence_pct": 59,
    "status": "peaking"
+  },
+  {
+   "id": 503435,
+   "url": "https://athenaglauxintelligence.news/el/event/503435.html",
+   "title": "Saving Kyiv: Ukraine’s air defence video game hits home",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-11T03:09:00Z",
+   "last_reported": "2026-12-13T06:52:47Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 69,
+   "status": "fading"
   },
   {
    "id": 503550,
@@ -4964,6 +5076,20 @@
    "status": "fading"
   },
   {
+   "id": 498985,
+   "url": "https://athenaglauxintelligence.news/el/event/498985.html",
+   "title": "New Zelensky invitation to Trump: Come to Kiev to see that Ukrainians want peace",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-10T20:18:00Z",
+   "last_reported": "2026-12-13T03:03:00Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 4.4,
+   "risk_band": "elevated",
+   "confidence_pct": 85,
+   "status": "fading"
+  },
+  {
    "id": 498942,
    "url": "https://athenaglauxintelligence.news/el/event/498942.html",
    "title": "Spain increases LNG imports from Russia in January-November — Enagas",
@@ -5627,7 +5753,7 @@
    "title": "Abang Johari sworn in for third term as Sarawak Premier",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-10T15:38:00Z",
-   "last_reported": "2026-12-13T05:35:10Z",
+   "last_reported": "2026-12-13T05:39:19Z",
    "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
@@ -7979,10 +8105,10 @@
    "title": "Party General Secretary, President Tô Lâm arrives in Miami for G20 Summit, bilateral activities",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-10T05:23:57Z",
-   "last_reported": "2026-12-13T06:47:49Z",
-   "outlets": 78,
-   "countries": 38,
-   "risk_score": 4.5,
+   "last_reported": "2026-12-13T06:57:15Z",
+   "outlets": 82,
+   "countries": 42,
+   "risk_score": 4.6,
    "risk_band": "elevated",
    "confidence_pct": 88,
    "status": "spreading"
@@ -16306,13 +16432,13 @@
   {
    "id": 452261,
    "url": "https://athenaglauxintelligence.news/el/event/452261.html",
-   "title": "Russia attacks Ukraine with ballistic missiles and drones: 50 UAVs downed, hits recorded at 24 locations",
+   "title": "Russian ballistic missile and drone attack on Ukraine: Air defenses down 50 UAVs overnight",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-08T09:55:36Z",
-   "last_reported": "2026-12-11T11:19:00Z",
+   "last_reported": "2026-12-13T06:23:00Z",
    "outlets": 4,
    "countries": 3,
-   "risk_score": 4.8,
+   "risk_score": 4.5,
    "risk_band": "elevated",
    "confidence_pct": 72,
    "status": "fading"
@@ -17026,7 +17152,7 @@
    "last_reported": "2026-12-12T22:30:19Z",
    "outlets": 45,
    "countries": 20,
-   "risk_score": 5.5,
+   "risk_score": 5.4,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "fading"
@@ -22466,16 +22592,16 @@
   {
    "id": 429445,
    "url": "https://athenaglauxintelligence.news/el/event/429445.html",
-   "title": "Over 12,000 affected by adverse weather across 14 districts",
+   "title": "Over 90,000 people affected by adverse weather across 23 districts",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-07T04:32:00Z",
-   "last_reported": "2026-12-13T05:13:25Z",
+   "last_reported": "2026-12-13T06:43:07Z",
    "outlets": 4,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 68,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 429421,
@@ -24538,13 +24664,13 @@
   {
    "id": 417961,
    "url": "https://athenaglauxintelligence.news/el/event/417961.html",
-   "title": "Hezbollah supporters stage ninth day of protests across Lebanon",
+   "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-06T12:06:40Z",
-   "last_reported": "2026-12-11T23:50:37Z",
+   "last_reported": "2026-12-13T06:25:30Z",
    "outlets": 10,
    "countries": 7,
-   "risk_score": 3.9,
+   "risk_score": 3.8,
    "risk_band": "moderate",
    "confidence_pct": 85,
    "status": "fading"
@@ -25164,34 +25290,6 @@
    "risk_band": "none detected",
    "confidence_pct": 52,
    "status": "spreading"
-  },
-  {
-   "id": 413650,
-   "url": "https://athenaglauxintelligence.news/el/event/413650.html",
-   "title": "Israel Arrests Six, Including Soldier, on Suspicion of Spying for Iran",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-06T06:45:47Z",
-   "last_reported": "2026-12-07T13:15:29Z",
-   "outlets": 8,
-   "countries": 5,
-   "risk_score": 3.7,
-   "risk_band": "moderate",
-   "confidence_pct": 81,
-   "status": "fading"
-  },
-  {
-   "id": 412954,
-   "url": "https://athenaglauxintelligence.news/el/event/412954.html",
-   "title": "Democracy has been hijacked: UML Chairman Oli",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-06T06:32:36Z",
-   "last_reported": "2026-12-07T11:26:01Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 52,
-   "status": "peaking"
   }
  ]
 }
