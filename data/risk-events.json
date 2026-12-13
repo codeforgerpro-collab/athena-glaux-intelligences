@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-13T14:00:02Z",
+ "generated": "2026-12-13T14:30:35Z",
  "window_days": 7,
  "language": "en",
- "count": 1830,
+ "count": 1835,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -13,12 +13,26 @@
    "title": "Bloomberg: NATO membership would be most cost-effective security guarantee for Ukraine",
    "section": "Geopolitics",
    "first_reported": "2026-12-13T12:59:00Z",
-   "last_reported": "2026-12-13T13:40:00Z",
-   "outlets": 3,
+   "last_reported": "2026-12-13T13:40:06Z",
+   "outlets": 4,
    "countries": 1,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 67,
+   "status": "spreading"
+  },
+  {
+   "id": 547027,
+   "url": "https://athenaglauxintelligence.news/event/547027.html",
+   "title": "Maidari survives impeachment to remain labor minister",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-13T12:13:33Z",
+   "last_reported": "2026-12-13T13:57:12Z",
+   "outlets": 3,
+   "countries": 2,
    "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 61,
+   "confidence_pct": 63,
    "status": "spreading"
   },
   {
@@ -50,17 +64,31 @@
    "status": "spreading"
   },
   {
+   "id": 546677,
+   "url": "https://athenaglauxintelligence.news/event/546677.html",
+   "title": "A shocking story from Serbia: 'I was looking for my mother and brother in hospitals. The body of the mother was found on a balcony, the brother is missing.'",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-13T10:59:00Z",
+   "last_reported": "2026-12-13T13:15:37Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 64,
+   "status": "emerging"
+  },
+  {
    "id": 546083,
    "url": "https://athenaglauxintelligence.news/event/546083.html",
    "title": "Indonesian military helicopter crash kills 6",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-13T10:42:51Z",
-   "last_reported": "2026-12-13T13:41:49Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 5.7,
+   "last_reported": "2026-12-13T13:49:54Z",
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 81,
+   "confidence_pct": 83,
    "status": "spreading"
   },
   {
@@ -167,27 +195,41 @@
    "title": "Putin says Russia has put Sarmat nuclear missile into operational service",
    "section": "Geopolitics",
    "first_reported": "2026-12-13T08:33:23Z",
-   "last_reported": "2026-12-13T12:16:59Z",
-   "outlets": 16,
+   "last_reported": "2026-12-13T14:10:00Z",
+   "outlets": 17,
    "countries": 11,
-   "risk_score": 2.7,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 91,
-   "status": "spreading"
+   "confidence_pct": 90,
+   "status": "fading"
   },
   {
    "id": 544715,
    "url": "https://athenaglauxintelligence.news/event/544715.html",
-   "title": "Embassies in Barič confirmed over 20 Chinese citizens have been injured, seeking three Indonesians",
+   "title": "Seven Indonesian workers injured and three missing following Baric blast",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-13T07:54:30Z",
-   "last_reported": "2026-12-13T12:32:59Z",
-   "outlets": 4,
+   "last_reported": "2026-12-13T12:58:00Z",
+   "outlets": 5,
    "countries": 2,
-   "risk_score": 5.3,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 67,
-   "status": "fading"
+   "confidence_pct": 72,
+   "status": "peaking"
+  },
+  {
+   "id": 544181,
+   "url": "https://athenaglauxintelligence.news/event/544181.html",
+   "title": "French right-wing presidential hopeful Lisnard kicks off key campaign rally",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-13T07:26:01Z",
+   "last_reported": "2026-12-13T10:42:11Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 64,
+   "status": "peaking"
   },
   {
    "id": 544092,
@@ -195,12 +237,12 @@
    "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal'",
    "section": "Geopolitics",
    "first_reported": "2026-12-13T07:19:51Z",
-   "last_reported": "2026-12-13T12:34:29Z",
-   "outlets": 4,
+   "last_reported": "2026-12-13T14:25:40Z",
+   "outlets": 5,
    "countries": 4,
-   "risk_score": 1.9,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 75,
+   "confidence_pct": 80,
    "status": "spreading"
   },
   {
@@ -271,6 +313,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 71,
+   "status": "spreading"
+  },
+  {
+   "id": 542568,
+   "url": "https://athenaglauxintelligence.news/event/542568.html",
+   "title": "Babu Owino to launch The Mwananchi Party at Kasarani Stadium on Sunday",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-13T05:08:06Z",
+   "last_reported": "2026-12-13T14:09:10Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 1.3,
+   "risk_band": "low",
+   "confidence_pct": 61,
    "status": "spreading"
   },
   {
@@ -710,16 +766,16 @@
   {
    "id": 536777,
    "url": "https://athenaglauxintelligence.news/event/536777.html",
-   "title": "Delta Goodrem scores first 40 as injured Lacey Turner forced to leave Strictly",
+   "title": "Lacey Turner injury confirmed after Strictly Come Dancing star forced to quit BBC show",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-12T19:01:04Z",
-   "last_reported": "2026-12-13T11:11:03Z",
+   "last_reported": "2026-12-13T14:15:29Z",
    "outlets": 7,
    "countries": 1,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
+   "risk_score": 3.9,
+   "risk_band": "moderate",
    "confidence_pct": 67,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 537198,
@@ -756,12 +812,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-12T17:54:47Z",
    "last_reported": "2026-12-13T13:55:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 4.7,
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 69,
-   "status": "spreading"
+   "confidence_pct": 82,
+   "status": "fading"
   },
   {
    "id": 535815,
@@ -804,6 +860,20 @@
    "risk_band": "elevated",
    "confidence_pct": 86,
    "status": "spreading"
+  },
+  {
+   "id": 536276,
+   "url": "https://athenaglauxintelligence.news/event/536276.html",
+   "title": "US rallies honour Chinese chef killed in NYC subway attack",
+   "section": "Culture & People",
+   "first_reported": "2026-12-12T17:30:19Z",
+   "last_reported": "2026-12-13T13:49:43Z",
+   "outlets": 18,
+   "countries": 15,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 535412,
@@ -1058,6 +1128,20 @@
    "status": "peaking"
   },
   {
+   "id": 534717,
+   "url": "https://athenaglauxintelligence.news/event/534717.html",
+   "title": "One Bangladeshi missing, several others injured in Serbia factory explosions",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-12T15:46:42Z",
+   "last_reported": "2026-12-13T13:55:29Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.6,
+   "risk_band": "elevated",
+   "confidence_pct": 66,
+   "status": "peaking"
+  },
+  {
    "id": 546633,
    "url": "https://athenaglauxintelligence.news/event/546633.html",
    "title": "Israeli FM vows new approach, deplores West Bank attacks",
@@ -1156,17 +1240,17 @@
    "status": "fading"
   },
   {
-   "id": 546959,
-   "url": "https://athenaglauxintelligence.news/event/546959.html",
-   "title": "Serbia: Death toll from factory blast rises to 13",
+   "id": 544109,
+   "url": "https://athenaglauxintelligence.news/event/544109.html",
+   "title": "Three-day mourning in Serbia following explosions at the factory in Barič",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-12T14:00:00Z",
-   "last_reported": "2026-12-13T13:43:09Z",
-   "outlets": 15,
-   "countries": 14,
-   "risk_score": 7.0,
+   "last_reported": "2026-12-13T13:52:09Z",
+   "outlets": 14,
+   "countries": 8,
+   "risk_score": 6.3,
    "risk_band": "high",
-   "confidence_pct": 90,
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -1184,20 +1268,6 @@
    "status": "peaking"
   },
   {
-   "id": 544109,
-   "url": "https://athenaglauxintelligence.news/event/544109.html",
-   "title": "Three-day mourning in Serbia following explosions at the factory in Barič",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-12T14:00:00Z",
-   "last_reported": "2026-12-13T11:59:16Z",
-   "outlets": 13,
-   "countries": 7,
-   "risk_score": 6.3,
-   "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "spreading"
-  },
-  {
    "id": 533229,
    "url": "https://athenaglauxintelligence.news/event/533229.html",
    "title": "Where to see River Plate - Central Rosary IN VIVO ONLINE at the end of the 2026 Closing Tournament? nnda nnrt",
@@ -1212,17 +1282,31 @@
    "status": "peaking"
   },
   {
+   "id": 546959,
+   "url": "https://athenaglauxintelligence.news/event/546959.html",
+   "title": "Serbia: Death toll from factory blast rises to 13",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-12T14:00:00Z",
+   "last_reported": "2026-12-13T13:43:09Z",
+   "outlets": 15,
+   "countries": 14,
+   "risk_score": 7.0,
+   "risk_band": "high",
+   "confidence_pct": 90,
+   "status": "spreading"
+  },
+  {
    "id": 533606,
    "url": "https://athenaglauxintelligence.news/event/533606.html",
    "title": "NATO issues a statement on the cause of the tragedy in Barič: \"Solidarity with the people of Serbia\" (VIDEO)",
    "section": "Geopolitics",
    "first_reported": "2026-12-12T13:50:15Z",
-   "last_reported": "2026-12-13T10:19:22Z",
+   "last_reported": "2026-12-13T14:16:25Z",
    "outlets": 6,
    "countries": 3,
-   "risk_score": 5.6,
+   "risk_score": 5.4,
    "risk_band": "elevated",
-   "confidence_pct": 77,
+   "confidence_pct": 78,
    "status": "fading"
   },
   {
@@ -1315,13 +1399,13 @@
    "title": "US ambassador welcomes launch of Türkiye-Syria power line set to supply 500 MW to Aleppo",
    "section": "Energy & Environment",
    "first_reported": "2026-12-12T12:37:37Z",
-   "last_reported": "2026-12-12T14:37:24Z",
-   "outlets": 4,
+   "last_reported": "2026-12-13T13:22:28Z",
+   "outlets": 5,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 71,
-   "status": "spreading"
+   "confidence_pct": 72,
+   "status": "fading"
   },
   {
    "id": 535362,
@@ -1408,6 +1492,20 @@
    "status": "spreading"
   },
   {
+   "id": 533499,
+   "url": "https://athenaglauxintelligence.news/event/533499.html",
+   "title": "Thousands rally in Turkish capital against poverty, for democracy",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-12T11:52:20Z",
+   "last_reported": "2026-12-12T18:00:33Z",
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 2.2,
+   "risk_band": "moderate",
+   "confidence_pct": 83,
+   "status": "peaking"
+  },
+  {
    "id": 538817,
    "url": "https://athenaglauxintelligence.news/event/538817.html",
    "title": "Ukrainian grain flooded Poland in 2023, and farmers blocked border. Now, Warsaw blocks farm chapter of Ukraine’s EU membership talks",
@@ -1428,7 +1526,7 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-12T11:42:00Z",
    "last_reported": "2026-12-13T13:52:02Z",
-   "outlets": 24,
+   "outlets": 25,
    "countries": 16,
    "risk_score": 1.9,
    "risk_band": "low",
@@ -1777,12 +1875,12 @@
    "title": "Modi’s Ottawa visit: India-Canada seal landmark CEPA trade deal, 21 bilateral pacts",
    "section": "Trade & Industry",
    "first_reported": "2026-12-12T08:37:53Z",
-   "last_reported": "2026-12-13T10:46:29Z",
-   "outlets": 5,
+   "last_reported": "2026-12-13T13:41:18Z",
+   "outlets": 6,
    "countries": 1,
    "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 63,
+   "confidence_pct": 65,
    "status": "peaking"
   },
   {
@@ -2374,6 +2472,20 @@
    "status": "fading"
   },
   {
+   "id": 527914,
+   "url": "https://athenaglauxintelligence.news/event/527914.html",
+   "title": "Weather forecast today for Curitiba (PR): sun with some clouds; rain fast during the day and at night",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-12T04:00:34Z",
+   "last_reported": "2026-12-13T13:50:51Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 68,
+   "status": "fading"
+  },
+  {
    "id": 523715,
    "url": "https://athenaglauxintelligence.news/event/523715.html",
    "title": "Umno’s Asyraf Wajdi backs GPS for ‘big win’ in Sarawak, calls for total rejection of DAP and Pakatan",
@@ -2715,13 +2827,13 @@
    "title": "French hard-left hails ‘historic’ decision by Greens to back Mélenchon for president",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T21:08:28Z",
-   "last_reported": "2026-12-13T11:59:00Z",
+   "last_reported": "2026-12-13T14:03:30Z",
    "outlets": 13,
    "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 91,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 517197,
@@ -2740,16 +2852,16 @@
   {
    "id": 531182,
    "url": "https://athenaglauxintelligence.news/event/531182.html",
-   "title": "Israel: New Foreign Minister Yair Lapid calls for a restoration of relations with Britain",
+   "title": "Israel and UK ‘must repair and strengthen ties’, new foreign minister says",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T20:41:15Z",
-   "last_reported": "2026-12-13T08:22:10Z",
-   "outlets": 9,
-   "countries": 7,
-   "risk_score": 2.0,
+   "last_reported": "2026-12-13T14:01:19Z",
+   "outlets": 12,
+   "countries": 9,
+   "risk_score": 3.4,
    "risk_band": "moderate",
-   "confidence_pct": 89,
-   "status": "fading"
+   "confidence_pct": 91,
+   "status": "spreading"
   },
   {
    "id": 517201,
@@ -3597,13 +3709,13 @@
    "title": "Serbia declares 3 days of national mourning after factory blasts kill 11 and injure nearly 1,800",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-11T13:20:56Z",
-   "last_reported": "2026-12-13T11:28:41Z",
-   "outlets": 202,
-   "countries": 74,
+   "last_reported": "2026-12-13T13:52:42Z",
+   "outlets": 205,
+   "countries": 75,
    "risk_score": 8.0,
    "risk_band": "critical",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 514417,
@@ -4297,12 +4409,12 @@
    "title": "Israel's genocidal war erases archives of most Gaza journalists – study",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T08:09:41Z",
-   "last_reported": "2026-12-13T13:03:04Z",
+   "last_reported": "2026-12-13T14:27:02Z",
    "outlets": 43,
    "countries": 28,
    "risk_score": 8.0,
    "risk_band": "critical",
-   "confidence_pct": 90,
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -4653,6 +4765,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 75,
+   "status": "fading"
+  },
+  {
+   "id": 505843,
+   "url": "https://athenaglauxintelligence.news/event/505843.html",
+   "title": "College students rise up against chief justice's impeachment",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-11T06:23:46Z",
+   "last_reported": "2026-12-13T13:46:27Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 3.9,
+   "risk_band": "moderate",
+   "confidence_pct": 46,
    "status": "fading"
   },
   {
@@ -6058,16 +6184,16 @@
   {
    "id": 505018,
    "url": "https://athenaglauxintelligence.news/event/505018.html",
-   "title": "Heavy clashes erupt in Yemen's Taiz as Houthi attacks, airstrikes intensify",
+   "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
    "section": "Geopolitics",
    "first_reported": "2026-12-10T20:54:51Z",
-   "last_reported": "2026-12-13T13:23:12Z",
+   "last_reported": "2026-12-13T13:54:56Z",
    "outlets": 10,
    "countries": 8,
    "risk_score": 7.0,
    "risk_band": "high",
-   "confidence_pct": 86,
-   "status": "peaking"
+   "confidence_pct": 87,
+   "status": "spreading"
   },
   {
    "id": 499024,
@@ -6316,9 +6442,9 @@
    "last_reported": "2026-12-13T13:58:35Z",
    "outlets": 22,
    "countries": 15,
-   "risk_score": 3.1,
+   "risk_score": 3.2,
    "risk_band": "moderate",
-   "confidence_pct": 84,
+   "confidence_pct": 85,
    "status": "spreading"
   },
   {
@@ -6327,9 +6453,9 @@
    "title": "Miami Ad Trucks: You’re damaging your children by attacking Tinubu abroad — Keyamo",
    "section": "Geopolitics",
    "first_reported": "2026-12-10T18:10:35Z",
-   "last_reported": "2026-12-13T13:50:42Z",
+   "last_reported": "2026-12-13T14:55:40Z",
    "outlets": 49,
-   "countries": 26,
+   "countries": 27,
    "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 89,
@@ -8735,13 +8861,13 @@
    "title": "What to expect from this week's G20 summit",
    "section": "Geopolitics",
    "first_reported": "2026-12-10T08:11:13Z",
-   "last_reported": "2026-12-13T13:39:19Z",
-   "outlets": 119,
+   "last_reported": "2026-12-13T14:25:17Z",
+   "outlets": 121,
    "countries": 54,
-   "risk_score": 3.2,
+   "risk_score": 2.9,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 488590,
@@ -17191,13 +17317,13 @@
    "title": "Journalists lose archives, media institutions scale back operations in Gaza: Study",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-08T11:15:00Z",
-   "last_reported": "2026-12-13T11:43:38Z",
-   "outlets": 35,
+   "last_reported": "2026-12-13T13:02:50Z",
+   "outlets": 36,
    "countries": 19,
-   "risk_score": 7.1,
+   "risk_score": 7.5,
    "risk_band": "high",
    "confidence_pct": 87,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 453449,
@@ -25568,62 +25694,6 @@
    "countries": 7,
    "risk_score": 3.1,
    "risk_band": "moderate",
-   "confidence_pct": 89,
-   "status": "fading"
-  },
-  {
-   "id": 419785,
-   "url": "https://athenaglauxintelligence.news/event/419785.html",
-   "title": "First big rally for centre-left candidate Glucksmann in Paris",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-06T14:23:35Z",
-   "last_reported": "2026-12-07T14:23:59Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 62,
-   "status": "peaking"
-  },
-  {
-   "id": 419720,
-   "url": "https://athenaglauxintelligence.news/event/419720.html",
-   "title": "North Cyprus pro-unification party wins most seats in election",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-06T14:22:02Z",
-   "last_reported": "2026-12-08T11:28:56Z",
-   "outlets": 9,
-   "countries": 6,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 89,
-   "status": "peaking"
-  },
-  {
-   "id": 419615,
-   "url": "https://athenaglauxintelligence.news/event/419615.html",
-   "title": "£10 Christmas bonus payments landing in people’s accounts",
-   "section": "Business",
-   "first_reported": "2026-12-06T14:10:22Z",
-   "last_reported": "2026-12-09T18:54:09Z",
-   "outlets": 10,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 76,
-   "status": "fading"
-  },
-  {
-   "id": 423780,
-   "url": "https://athenaglauxintelligence.news/event/423780.html",
-   "title": "Nvidia vs. SK hynix: 23-hour US trading challenges Korean stock market",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-06T14:07:31Z",
-   "last_reported": "2026-12-09T17:22:26Z",
-   "outlets": 21,
-   "countries": 13,
-   "risk_score": 1.1,
-   "risk_band": "low",
    "confidence_pct": 89,
    "status": "fading"
   }
