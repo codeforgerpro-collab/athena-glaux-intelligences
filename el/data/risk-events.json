@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-14T14:24:53Z",
+ "generated": "2026-12-14T14:40:06Z",
  "window_days": 7,
  "language": "el",
- "count": 1818,
+ "count": 1813,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -13,12 +13,12 @@
    "title": "EU sanctions Iran Guards over fridge hacks",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-14T12:40:20Z",
-   "last_reported": "2026-12-14T13:58:46Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 4.0,
+   "last_reported": "2026-12-14T14:30:00Z",
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 4.2,
    "risk_band": "elevated",
-   "confidence_pct": 74,
+   "confidence_pct": 83,
    "status": "spreading"
   },
   {
@@ -195,12 +195,12 @@
    "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-14T09:49:00Z",
-   "last_reported": "2026-12-14T14:13:55Z",
-   "outlets": 17,
-   "countries": 9,
-   "risk_score": 2.0,
+   "last_reported": "2026-12-14T14:30:22Z",
+   "outlets": 19,
+   "countries": 11,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "spreading"
   },
   {
@@ -405,7 +405,7 @@
    "title": "Vasseur resigns as Ferrari team principal",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-14T07:32:18Z",
-   "last_reported": "2026-12-14T13:44:47Z",
+   "last_reported": "2026-12-14T14:29:10Z",
    "outlets": 22,
    "countries": 18,
    "risk_score": 1.8,
@@ -596,6 +596,20 @@
    "status": "spreading"
   },
   {
+   "id": 557458,
+   "url": "https://athenaglauxintelligence.news/el/event/557458.html",
+   "title": "Social Security Administration cuts links to state systems",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-14T06:13:20Z",
+   "last_reported": "2026-12-14T14:24:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 4.8,
+   "risk_band": "elevated",
+   "confidence_pct": 53,
+   "status": "peaking"
+  },
+  {
    "id": 557600,
    "url": "https://athenaglauxintelligence.news/el/event/557600.html",
    "title": "'Had Fever, Still Sent On Patrolling Duty': Andhra Man Dies At Russian Army Camp In Belarus",
@@ -722,20 +736,6 @@
    "status": "peaking"
   },
   {
-   "id": 559287,
-   "url": "https://athenaglauxintelligence.news/el/event/559287.html",
-   "title": "India mobilises air force, rescue teams after mine blast traps 40 workers",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-14T05:06:57Z",
-   "last_reported": "2026-12-14T14:07:16Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 3.5,
-   "risk_band": "moderate",
-   "confidence_pct": 70,
-   "status": "emerging"
-  },
-  {
    "id": 556579,
    "url": "https://athenaglauxintelligence.news/el/event/556579.html",
    "title": "‘We will never break’: Bondi unites to honour the 16 lives lost one year on",
@@ -825,13 +825,13 @@
    "title": "Large fire reported in Russia's Taganrog amid Ukrainian drone attack",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-14T04:14:08Z",
-   "last_reported": "2026-12-14T08:42:31Z",
+   "last_reported": "2026-12-14T14:22:00Z",
    "outlets": 8,
    "countries": 3,
-   "risk_score": 6.4,
+   "risk_score": 6.1,
    "risk_band": "high",
-   "confidence_pct": 80,
-   "status": "peaking"
+   "confidence_pct": 81,
+   "status": "emerging"
   },
   {
    "id": 555888,
@@ -1270,16 +1270,16 @@
   {
    "id": 553428,
    "url": "https://athenaglauxintelligence.news/el/event/553428.html",
-   "title": "HRW finds widespread retaliation against garment workers in Bangladesh",
+   "title": "Bangladesh: End Retaliation Against Garment Worker Organizing",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-14T00:00:00Z",
    "last_reported": "2026-12-14T14:22:20Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 1.4,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 58,
-   "status": "peaking"
+   "confidence_pct": 57,
+   "status": "fading"
   },
   {
    "id": 552903,
@@ -1427,13 +1427,13 @@
    "title": "Oron in Nor after the explosion in Serbia",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-13T20:34:10Z",
-   "last_reported": "2026-12-14T11:22:48Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 79,
-   "status": "spreading"
+   "last_reported": "2026-12-14T14:28:32Z",
+   "outlets": 7,
+   "countries": 7,
+   "risk_score": 3.9,
+   "risk_band": "moderate",
+   "confidence_pct": 83,
+   "status": "fading"
   },
   {
    "id": 551520,
@@ -1483,13 +1483,13 @@
    "title": "Kuwait condemns renewed Iranian drone attacks, reserves right to defend sovereignty",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-13T20:00:00Z",
-   "last_reported": "2026-12-14T12:54:46Z",
-   "outlets": 11,
-   "countries": 7,
-   "risk_score": 5.9,
+   "last_reported": "2026-12-14T14:22:04Z",
+   "outlets": 12,
+   "countries": 8,
+   "risk_score": 6.0,
    "risk_band": "elevated",
-   "confidence_pct": 92,
-   "status": "spreading"
+   "confidence_pct": 93,
+   "status": "peaking"
   },
   {
    "id": 551029,
@@ -1665,13 +1665,13 @@
    "title": "57 still trapped after explosion at West Bengal coal mine; NDRF teams battle toxic gas to reach workers",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-13T16:40:51Z",
-   "last_reported": "2026-12-14T13:59:25Z",
+   "last_reported": "2026-12-14T14:07:16Z",
    "outlets": 54,
    "countries": 32,
-   "risk_score": 6.7,
+   "risk_score": 7.4,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 549391,
@@ -1834,11 +1834,11 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-13T14:32:13Z",
    "last_reported": "2026-12-14T14:07:45Z",
-   "outlets": 33,
-   "countries": 22,
-   "risk_score": 6.8,
+   "outlets": 34,
+   "countries": 23,
+   "risk_score": 7.2,
    "risk_band": "high",
-   "confidence_pct": 91,
+   "confidence_pct": 90,
    "status": "peaking"
   },
   {
@@ -2001,10 +2001,10 @@
    "title": "UN Secretary-General expresses condolences to families of explosion victims in Barič",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-13T12:49:19Z",
-   "last_reported": "2026-12-14T13:25:34Z",
-   "outlets": 14,
-   "countries": 7,
-   "risk_score": 6.3,
+   "last_reported": "2026-12-14T14:26:05Z",
+   "outlets": 15,
+   "countries": 8,
+   "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 87,
    "status": "peaking"
@@ -2262,20 +2262,6 @@
    "status": "peaking"
   },
   {
-   "id": 546178,
-   "url": "https://athenaglauxintelligence.news/el/event/546178.html",
-   "title": "Turkey’s S-400 conundrum takes a new turn as Indonesia says it has no plans to buy",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-13T10:54:21Z",
-   "last_reported": "2026-12-14T13:37:30Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 82,
-   "status": "peaking"
-  },
-  {
    "id": 546138,
    "url": "https://athenaglauxintelligence.news/el/event/546138.html",
    "title": "Court nullifies all NDC primaries in Enugu, orders fresh exercise within 14 days",
@@ -2295,13 +2281,13 @@
    "title": "Entire police force resigns in Oklahoma after officer pepper-sprays and tasers 70-year-old woman",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-13T10:48:40Z",
-   "last_reported": "2026-12-13T17:12:06Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 1.3,
+   "last_reported": "2026-12-14T14:25:19Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 65,
-   "status": "emerging"
+   "confidence_pct": 72,
+   "status": "fading"
   },
   {
    "id": 546384,
@@ -2715,13 +2701,13 @@
    "title": "Rising French right-wing hopeful rallies 15,000 supporters",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-13T07:26:01Z",
-   "last_reported": "2026-12-14T09:35:25Z",
+   "last_reported": "2026-12-14T14:34:18Z",
    "outlets": 11,
    "countries": 6,
-   "risk_score": 1.5,
+   "risk_score": 1.3,
    "risk_band": "low",
    "confidence_pct": 84,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 544092,
@@ -4082,6 +4068,20 @@
    "status": "fading"
   },
   {
+   "id": 565111,
+   "url": "https://athenaglauxintelligence.news/el/event/565111.html",
+   "title": "President Erdogan, Indonesia's Prabowo meet in Miami as S-400 transfer tops agenda",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-12T14:54:20Z",
+   "last_reported": "2026-12-14T13:37:30Z",
+   "outlets": 12,
+   "countries": 6,
+   "risk_score": 1.4,
+   "risk_band": "low",
+   "confidence_pct": 86,
+   "status": "fading"
+  },
+  {
    "id": 533193,
    "url": "https://athenaglauxintelligence.news/el/event/533193.html",
    "title": "Tinubu, AbdulRazaq administrations have delivered in Kwara – Shettima",
@@ -4913,10 +4913,10 @@
    "title": "Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T09:00:00Z",
-   "last_reported": "2026-12-14T11:44:18Z",
+   "last_reported": "2026-12-14T14:31:16Z",
    "outlets": 15,
    "countries": 8,
-   "risk_score": 5.3,
+   "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 84,
    "status": "peaking"
@@ -4928,12 +4928,12 @@
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-12T08:53:20Z",
    "last_reported": "2026-12-14T14:57:31Z",
-   "outlets": 11,
-   "countries": 8,
+   "outlets": 12,
+   "countries": 9,
    "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 90,
-   "status": "peaking"
+   "confidence_pct": 91,
+   "status": "spreading"
   },
   {
    "id": 530114,
@@ -5697,7 +5697,7 @@
    "title": "The interest rate increase is not a mere technical measure but a political decision",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-12T04:00:00Z",
-   "last_reported": "2026-12-14T00:00:00Z",
+   "last_reported": "2026-12-14T14:29:44Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 0.9,
@@ -5711,13 +5711,13 @@
    "title": "Burnham says he will confront Russia’s invasion of Ukraine at G20",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T03:53:21Z",
-   "last_reported": "2026-12-14T13:53:58Z",
+   "last_reported": "2026-12-14T14:08:47Z",
    "outlets": 38,
-   "countries": 25,
-   "risk_score": 5.6,
-   "risk_band": "elevated",
+   "countries": 24,
+   "risk_score": 6.0,
+   "risk_band": "high",
    "confidence_pct": 89,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 523715,
@@ -5963,8 +5963,8 @@
    "title": "Trump expects world leaders to be respectful if Putin joins G20 summit remotely",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T01:30:00Z",
-   "last_reported": "2026-12-14T14:17:16Z",
-   "outlets": 118,
+   "last_reported": "2026-12-14T14:30:06Z",
+   "outlets": 119,
    "countries": 54,
    "risk_score": 4.5,
    "risk_band": "elevated",
@@ -5974,16 +5974,16 @@
   {
    "id": 556096,
    "url": "https://athenaglauxintelligence.news/el/event/556096.html",
-   "title": "Trump to veto defense bill limiting strikes on Iran",
+   "title": "Trump says he may veto any defense spending bill with Iran restrictions",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T01:05:45Z",
    "last_reported": "2026-12-14T14:21:56Z",
-   "outlets": 49,
+   "outlets": 50,
    "countries": 32,
    "risk_score": 7.7,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 520773,
@@ -6369,10 +6369,10 @@
    "title": "Canada, India agree to slash or eliminate most tariffs: Carney",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T19:33:21Z",
-   "last_reported": "2026-12-14T14:08:54Z",
+   "last_reported": "2026-12-14T14:28:14Z",
    "outlets": 76,
    "countries": 35,
-   "risk_score": 4.8,
+   "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 88,
    "status": "peaking"
@@ -6453,13 +6453,13 @@
    "title": "G20 in Florida: Putin’s Video Link, European Pushback, and a Gilded Trump Statue at Miami Summit",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T18:38:19Z",
-   "last_reported": "2026-12-14T13:49:34Z",
-   "outlets": 47,
+   "last_reported": "2026-12-14T14:19:18Z",
+   "outlets": 50,
    "countries": 31,
-   "risk_score": 4.3,
-   "risk_band": "elevated",
-   "confidence_pct": 90,
-   "status": "peaking"
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 89,
+   "status": "fading"
   },
   {
    "id": 516126,
@@ -8735,8 +8735,8 @@
    "title": "Getting very close with India: Donald Trump on trade deal",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T05:00:47Z",
-   "last_reported": "2026-12-14T14:24:00Z",
-   "outlets": 131,
+   "last_reported": "2026-12-14T14:36:53Z",
+   "outlets": 132,
    "countries": 63,
    "risk_score": 5.7,
    "risk_band": "elevated",
@@ -9072,12 +9072,12 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T03:23:06Z",
    "last_reported": "2026-12-14T14:04:25Z",
-   "outlets": 152,
+   "outlets": 155,
    "countries": 62,
-   "risk_score": 4.2,
+   "risk_score": 4.4,
    "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 503508,
@@ -10275,7 +10275,7 @@
    "title": "Turkey’s Foreign Minister Praised the Draft of Armenia’s New Constitution",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-10T18:12:30Z",
-   "last_reported": "2026-12-14T14:01:33Z",
+   "last_reported": "2026-12-14T14:27:57Z",
    "outlets": 21,
    "countries": 14,
    "risk_score": 4.7,
@@ -18017,13 +18017,13 @@
    "title": "Northern Ireland could see warmest December day on record this week",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-09T06:00:00Z",
-   "last_reported": "2026-12-14T12:47:55Z",
+   "last_reported": "2026-12-14T14:23:00Z",
    "outlets": 6,
    "countries": 5,
-   "risk_score": 2.3,
+   "risk_score": 2.7,
    "risk_band": "moderate",
-   "confidence_pct": 78,
-   "status": "fading"
+   "confidence_pct": 77,
+   "status": "peaking"
   },
   {
    "id": 467299,
@@ -25387,76 +25387,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 437614,
-   "url": "https://athenaglauxintelligence.news/el/event/437614.html",
-   "title": "Sushiro apologises after ‘worms’ found on tuna sushi",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-07T14:39:37Z",
-   "last_reported": "2026-12-09T12:45:09Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 53,
-   "status": "fading"
-  },
-  {
-   "id": 437556,
-   "url": "https://athenaglauxintelligence.news/el/event/437556.html",
-   "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-07T14:33:53Z",
-   "last_reported": "2026-12-08T14:45:14Z",
-   "outlets": 9,
-   "countries": 3,
-   "risk_score": 5.4,
-   "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "spreading"
-  },
-  {
-   "id": 437543,
-   "url": "https://athenaglauxintelligence.news/el/event/437543.html",
-   "title": "Nepal Infrastructure Summit 2026 begins today in Kathmandu",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-07T14:33:46Z",
-   "last_reported": "2026-12-09T03:23:41Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 52,
-   "status": "peaking"
-  },
-  {
-   "id": 437977,
-   "url": "https://athenaglauxintelligence.news/el/event/437977.html",
-   "title": "Japan PM Takaichi tops Forbes list of world's most powerful women",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-07T14:31:54Z",
-   "last_reported": "2026-12-08T22:32:10Z",
-   "outlets": 9,
-   "countries": 8,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 89,
-   "status": "spreading"
-  },
-  {
-   "id": 437438,
-   "url": "https://athenaglauxintelligence.news/el/event/437438.html",
-   "title": "Another Russian Fuel Retailer Imposes Gasoline Curbs",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-12-07T14:25:56Z",
-   "last_reported": "2026-12-08T11:12:40Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 71,
    "status": "fading"
   }
  ]
