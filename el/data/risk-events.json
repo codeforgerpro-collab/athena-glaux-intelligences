@@ -1,26 +1,12 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-14T22:25:23Z",
+ "generated": "2026-12-14T22:37:16Z",
  "window_days": 7,
  "language": "el",
- "count": 1833,
+ "count": 1825,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
-  {
-   "id": 571089,
-   "url": "https://athenaglauxintelligence.news/el/event/571089.html",
-   "title": "Jensen Huang Won’t Attend Trump’s G20 Dinner",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-14T21:22:16Z",
-   "last_reported": "2026-12-14T22:09:56Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 70,
-   "status": "spreading"
-  },
   {
    "id": 571627,
    "url": "https://athenaglauxintelligence.news/el/event/571627.html",
@@ -33,20 +19,6 @@
    "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 64,
-   "status": "spreading"
-  },
-  {
-   "id": 570483,
-   "url": "https://athenaglauxintelligence.news/el/event/570483.html",
-   "title": "G20 leaders press Trump to rein in AI",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-14T20:44:01Z",
-   "last_reported": "2026-12-14T23:15:40Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 61,
    "status": "spreading"
   },
   {
@@ -237,12 +209,12 @@
    "title": "Trump says Turkey wants to buy large number of F-35s",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-14T15:13:48Z",
-   "last_reported": "2026-12-14T21:47:26Z",
-   "outlets": 5,
+   "last_reported": "2026-12-14T21:56:30Z",
+   "outlets": 6,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 73,
+   "confidence_pct": 76,
    "status": "spreading"
   },
   {
@@ -358,20 +330,6 @@
    "status": "peaking"
   },
   {
-   "id": 568607,
-   "url": "https://athenaglauxintelligence.news/el/event/568607.html",
-   "title": "Xi urges G20 to foster global growth through openness, cooperation and shared development",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-14T14:11:39Z",
-   "last_reported": "2026-12-14T19:18:09Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 57,
-   "status": "spreading"
-  },
-  {
    "id": 564613,
    "url": "https://athenaglauxintelligence.news/el/event/564613.html",
    "title": "Fed's Musalem: Economy strong enough to support rate hikes",
@@ -468,6 +426,20 @@
    "risk_band": "elevated",
    "confidence_pct": 80,
    "status": "peaking"
+  },
+  {
+   "id": 563860,
+   "url": "https://athenaglauxintelligence.news/el/event/563860.html",
+   "title": "Oil markets face fragile surplus in 2027 amid persistent Gulf supply risks",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-14T13:00:24Z",
+   "last_reported": "2026-12-14T21:04:42Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.3,
+   "risk_band": "low",
+   "confidence_pct": 63,
+   "status": "emerging"
   },
   {
    "id": 563883,
@@ -1385,7 +1357,7 @@
    "title": "Nigeria ranks as world’s second-deadliest country for conflict behind Ukraine",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-14T06:38:01Z",
-   "last_reported": "2026-12-14T21:19:08Z",
+   "last_reported": "2026-12-14T22:01:38Z",
    "outlets": 24,
    "countries": 13,
    "risk_score": 7.3,
@@ -1546,20 +1518,6 @@
    "risk_band": "low",
    "confidence_pct": 88,
    "status": "fading"
-  },
-  {
-   "id": 565867,
-   "url": "https://athenaglauxintelligence.news/el/event/565867.html",
-   "title": "US stocks rise as markets monitor G20",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-14T05:12:40Z",
-   "last_reported": "2026-12-14T15:21:26Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 63,
-   "status": "peaking"
   },
   {
    "id": 556859,
@@ -1928,16 +1886,16 @@
   {
    "id": 554730,
    "url": "https://athenaglauxintelligence.news/el/event/554730.html",
-   "title": "Ivanka Trump swiftly rules out UN ambassador role after Trump floats her name",
+   "title": "Trump floats Ivanka as US ambassador, she declines",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-14T02:26:56Z",
-   "last_reported": "2026-12-14T20:02:03Z",
-   "outlets": 31,
+   "last_reported": "2026-12-14T22:30:34Z",
+   "outlets": 32,
    "countries": 18,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 93,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 555242,
@@ -2018,10 +1976,10 @@
    "last_reported": "2026-12-14T22:20:07Z",
    "outlets": 15,
    "countries": 12,
-   "risk_score": 1.9,
+   "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 554337,
@@ -2379,7 +2337,7 @@
    "title": "Australia Post customer data for sale on dark web as Woolworths takes $180m hit from cyberattack",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-13T22:37:45Z",
-   "last_reported": "2026-12-14T22:15:14Z",
+   "last_reported": "2026-12-14T22:20:13Z",
    "outlets": 9,
    "countries": 5,
    "risk_score": 5.0,
@@ -2460,16 +2418,16 @@
   {
    "id": 551824,
    "url": "https://athenaglauxintelligence.news/el/event/551824.html",
-   "title": "Microsoft’s outage disrupts 287 IndiGo flights, and 51,000 passengers",
+   "title": "IndiGo cancels 280 flights after Microsoft Azure outage; impacts 51,000 passengers",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-13T20:55:28Z",
-   "last_reported": "2026-12-14T16:13:26Z",
+   "last_reported": "2026-12-14T22:11:25Z",
    "outlets": 37,
    "countries": 20,
-   "risk_score": 5.8,
+   "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 89,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 551642,
@@ -6229,7 +6187,7 @@
    "title": "Warren Buffett's will leaves $100,000 to each Berkshire Hathaway HQ employee",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-12T10:28:00Z",
-   "last_reported": "2026-12-14T22:00:00Z",
+   "last_reported": "2026-12-14T22:31:39Z",
    "outlets": 16,
    "countries": 8,
    "risk_score": 2.4,
@@ -6523,7 +6481,7 @@
    "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T09:00:00Z",
-   "last_reported": "2026-12-14T19:23:00Z",
+   "last_reported": "2026-12-14T22:11:10Z",
    "outlets": 27,
    "countries": 17,
    "risk_score": 4.9,
@@ -7349,13 +7307,13 @@
    "title": "Putin denies Russian ‘invasion’ of Ukraine in speech to G20",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T03:53:21Z",
-   "last_reported": "2026-12-14T21:23:00Z",
+   "last_reported": "2026-12-14T21:32:13Z",
    "outlets": 52,
    "countries": 33,
-   "risk_score": 8.2,
-   "risk_band": "critical",
-   "confidence_pct": 91,
-   "status": "peaking"
+   "risk_score": 7.5,
+   "risk_band": "high",
+   "confidence_pct": 92,
+   "status": "fading"
   },
   {
    "id": 523715,
@@ -7629,8 +7587,8 @@
    "title": "Burnham met AI leaders in Miami ahead of G20 summit, No 10 says",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T01:30:00Z",
-   "last_reported": "2026-12-14T22:11:35Z",
-   "outlets": 148,
+   "last_reported": "2026-12-14T22:46:49Z",
+   "outlets": 150,
    "countries": 62,
    "risk_score": 5.2,
    "risk_band": "elevated",
@@ -7719,7 +7677,7 @@
    "risk_score": 6.0,
    "risk_band": "elevated",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 520736,
@@ -7811,12 +7769,12 @@
    "title": "Eisenkot could meet Trump in Florida next week",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T23:05:07Z",
-   "last_reported": "2026-12-14T21:38:52Z",
-   "outlets": 20,
+   "last_reported": "2026-12-14T22:30:00Z",
+   "outlets": 21,
    "countries": 12,
-   "risk_score": 3.9,
+   "risk_score": 3.8,
    "risk_band": "moderate",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "peaking"
   },
   {
@@ -8959,13 +8917,13 @@
    "title": "Trump says G20 summit is focusing on 'mostly peace' as he announces new Ukraine ceasefire",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T13:17:14Z",
-   "last_reported": "2026-12-14T22:16:20Z",
-   "outlets": 153,
-   "countries": 68,
+   "last_reported": "2026-12-14T23:15:40Z",
+   "outlets": 158,
+   "countries": 71,
    "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 514417,
@@ -10782,10 +10740,10 @@
    "last_reported": "2026-12-14T22:05:26Z",
    "outlets": 154,
    "countries": 62,
-   "risk_score": 4.7,
+   "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 503508,
@@ -13417,7 +13375,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 70,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 492064,
@@ -13430,8 +13388,8 @@
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "peaking"
+   "confidence_pct": 64,
+   "status": "dormant"
   },
   {
    "id": 492031,
@@ -13459,7 +13417,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 69,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 492070,
@@ -13470,10 +13428,10 @@
    "last_reported": "2026-12-11T01:54:18Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 3.3,
+   "risk_score": 3.1,
    "risk_band": "moderate",
    "confidence_pct": 69,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 492301,
@@ -13529,7 +13487,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 65,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 492132,
@@ -13543,7 +13501,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 66,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 493433,
@@ -13568,10 +13526,10 @@
    "last_reported": "2026-12-10T18:44:25Z",
    "outlets": 4,
    "countries": 3,
-   "risk_score": 4.6,
+   "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 73,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 491738,
@@ -13596,24 +13554,24 @@
    "last_reported": "2026-12-11T09:18:19Z",
    "outlets": 7,
    "countries": 6,
-   "risk_score": 6.0,
+   "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 85,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 491713,
    "url": "https://athenaglauxintelligence.news/el/event/491713.html",
-   "title": "NDIS, infrastructure axed in $13b savings blitz as deficits swell and spending climbs",
+   "title": "Luck has run out: Chalmers urged to find more money after budget reset",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-10T11:30:00Z",
    "last_reported": "2026-12-10T21:30:00Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 2.0,
-   "risk_band": "moderate",
-   "confidence_pct": 45,
-   "status": "peaking"
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 38,
+   "status": "dormant"
   },
   {
    "id": 491674,
@@ -13627,7 +13585,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 54,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 491582,
@@ -13638,10 +13596,10 @@
    "last_reported": "2026-12-11T08:50:00Z",
    "outlets": 4,
    "countries": 3,
-   "risk_score": 1.2,
+   "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 69,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 491451,
@@ -13655,7 +13613,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 60,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 492945,
@@ -13697,7 +13655,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 55,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 491289,
@@ -13722,10 +13680,10 @@
    "last_reported": "2026-12-10T12:09:53Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 63,
-   "status": "spreading"
+   "risk_score": 2.4,
+   "risk_band": "moderate",
+   "confidence_pct": 59,
+   "status": "dormant"
   },
   {
    "id": 491219,
@@ -13736,10 +13694,10 @@
    "last_reported": "2026-12-10T19:24:40Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 2.6,
+   "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 63,
-   "status": "emerging"
+   "status": "dormant"
   },
   {
    "id": 491370,
@@ -13750,10 +13708,10 @@
    "last_reported": "2026-12-11T17:44:28Z",
    "outlets": 10,
    "countries": 8,
-   "risk_score": 3.6,
+   "risk_score": 3.4,
    "risk_band": "moderate",
    "confidence_pct": 87,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 491066,
@@ -13764,10 +13722,10 @@
    "last_reported": "2026-12-11T21:35:14Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.1,
+   "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 60,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 491736,
@@ -13809,7 +13767,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 54,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 490843,
@@ -13820,10 +13778,10 @@
    "last_reported": "2026-12-11T20:50:48Z",
    "outlets": 17,
    "countries": 12,
-   "risk_score": 6.1,
-   "risk_band": "high",
+   "risk_score": 5.8,
+   "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 495759,
@@ -13864,8 +13822,8 @@
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 78,
-   "status": "peaking"
+   "confidence_pct": 77,
+   "status": "dormant"
   },
   {
    "id": 490610,
@@ -13876,10 +13834,10 @@
    "last_reported": "2026-12-11T00:30:41Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 0.9,
+   "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 68,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 490669,
@@ -13935,7 +13893,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 65,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 491252,
@@ -13946,10 +13904,10 @@
    "last_reported": "2026-12-10T16:43:27Z",
    "outlets": 4,
    "countries": 2,
-   "risk_score": 4.9,
+   "risk_score": 4.3,
    "risk_band": "elevated",
    "confidence_pct": 76,
-   "status": "emerging"
+   "status": "dormant"
   },
   {
    "id": 490438,
@@ -13991,7 +13949,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 79,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 490278,
@@ -14019,7 +13977,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 46,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 524570,
@@ -14128,10 +14086,10 @@
    "last_reported": "2026-12-10T14:43:15Z",
    "outlets": 5,
    "countries": 3,
-   "risk_score": 2.9,
+   "risk_score": 2.4,
    "risk_band": "moderate",
-   "confidence_pct": 75,
-   "status": "peaking"
+   "confidence_pct": 73,
+   "status": "dormant"
   },
   {
    "id": 489715,
@@ -14478,10 +14436,10 @@
    "last_reported": "2026-12-10T14:01:37Z",
    "outlets": 8,
    "countries": 5,
-   "risk_score": 1.4,
+   "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 488785,
@@ -14772,10 +14730,10 @@
    "last_reported": "2026-12-10T12:06:46Z",
    "outlets": 4,
    "countries": 2,
-   "risk_score": 1.2,
+   "risk_score": 0.9,
    "risk_band": "low",
-   "confidence_pct": 66,
-   "status": "spreading"
+   "confidence_pct": 63,
+   "status": "dormant"
   },
   {
    "id": 488624,
@@ -15374,10 +15332,10 @@
    "last_reported": "2026-12-10T18:11:31Z",
    "outlets": 8,
    "countries": 3,
-   "risk_score": 3.7,
+   "risk_score": 3.1,
    "risk_band": "moderate",
    "confidence_pct": 80,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 484896,
@@ -19255,7 +19213,7 @@
    "risk_score": 3.4,
    "risk_band": "moderate",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 469327,
@@ -21467,7 +21425,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 62,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 460431,
@@ -23676,10 +23634,10 @@
    "last_reported": "2026-12-10T11:00:59Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 1.1,
+   "risk_score": 1.0,
    "risk_band": "low",
    "confidence_pct": 55,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 455923,
@@ -25597,76 +25555,6 @@
    "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 82,
-   "status": "dormant"
-  },
-  {
-   "id": 443180,
-   "url": "https://athenaglauxintelligence.news/el/event/443180.html",
-   "title": "Oil settles down almost 2% on mixed supply outlook",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-12-07T22:33:30Z",
-   "last_reported": "2026-12-08T05:59:14Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 70,
-   "status": "dormant"
-  },
-  {
-   "id": 443187,
-   "url": "https://athenaglauxintelligence.news/el/event/443187.html",
-   "title": "Yemen's Houthis report 6 killed in Saudi airstrikes as fresh blasts rock Sanaa",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-07T22:31:26Z",
-   "last_reported": "2026-12-09T08:56:32Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 4.7,
-   "risk_band": "elevated",
-   "confidence_pct": 81,
-   "status": "dormant"
-  },
-  {
-   "id": 443174,
-   "url": "https://athenaglauxintelligence.news/el/event/443174.html",
-   "title": "Nvidia lawyer says Megaspeed raised no ‘red flags’ during customer review",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-07T22:30:00Z",
-   "last_reported": "2026-12-08T19:02:42Z",
-   "outlets": 11,
-   "countries": 9,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 85,
-   "status": "dormant"
-  },
-  {
-   "id": 466276,
-   "url": "https://athenaglauxintelligence.news/el/event/466276.html",
-   "title": "Australians fear data no longer safe amid hacks",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-07T22:27:44Z",
-   "last_reported": "2026-12-11T04:29:14Z",
-   "outlets": 11,
-   "countries": 9,
-   "risk_score": 5.2,
-   "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "dormant"
-  },
-  {
-   "id": 443120,
-   "url": "https://athenaglauxintelligence.news/el/event/443120.html",
-   "title": "Mauritius hosts 18th US-Africa Business Summit with focus on stronger ties",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-07T22:26:07Z",
-   "last_reported": "2026-12-09T08:56:15Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 0.7,
-   "risk_band": "low",
-   "confidence_pct": 72,
    "status": "dormant"
   }
  ]
