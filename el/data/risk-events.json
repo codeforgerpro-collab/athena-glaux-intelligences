@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-14T21:04:15Z",
+ "generated": "2026-12-14T21:17:16Z",
  "window_days": 7,
  "language": "el",
- "count": 1828,
+ "count": 1830,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 570527,
+   "url": "https://athenaglauxintelligence.news/el/event/570527.html",
+   "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-14T20:17:06Z",
+   "last_reported": "2026-12-14T20:50:01Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 67,
+   "status": "spreading"
+  },
   {
    "id": 569967,
    "url": "https://athenaglauxintelligence.news/el/event/569967.html",
@@ -14,11 +28,25 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-14T20:01:57Z",
    "last_reported": "2026-12-14T20:57:26Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.1,
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 62,
+   "confidence_pct": 71,
+   "status": "spreading"
+  },
+  {
+   "id": 569656,
+   "url": "https://athenaglauxintelligence.news/el/event/569656.html",
+   "title": "Factory worker in Barič: False information is spreading. Our explosives do not burn easily",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-14T19:36:37Z",
+   "last_reported": "2026-12-14T20:00:03Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 56,
    "status": "spreading"
   },
   {
@@ -83,13 +111,13 @@
    "title": "Putin: Legitimacy of Ukraine’s Constitutional Court must be confirmed to conclude peace treaty",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-14T17:21:02Z",
-   "last_reported": "2026-12-14T19:46:00Z",
+   "last_reported": "2026-12-14T21:02:01Z",
    "outlets": 6,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 79,
-   "status": "spreading"
+   "confidence_pct": 80,
+   "status": "fading"
   },
   {
    "id": 567031,
@@ -134,12 +162,26 @@
    "status": "spreading"
   },
   {
+   "id": 565777,
+   "url": "https://athenaglauxintelligence.news/el/event/565777.html",
+   "title": "Trump says Turkey wants to buy large number of F-35s",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-14T15:13:48Z",
+   "last_reported": "2026-12-14T21:07:27Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 62,
+   "status": "peaking"
+  },
+  {
    "id": 568297,
    "url": "https://athenaglauxintelligence.news/el/event/568297.html",
    "title": "Zimbabwe pays US$60m in compensation to former white farmers",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-14T15:13:40Z",
-   "last_reported": "2026-12-14T19:05:22Z",
+   "last_reported": "2026-12-14T21:14:16Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
@@ -1092,12 +1134,12 @@
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-14T07:29:38Z",
    "last_reported": "2026-12-14T20:47:40Z",
-   "outlets": 4,
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 1.0,
+   "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 71,
-   "status": "fading"
+   "confidence_pct": 78,
+   "status": "peaking"
   },
   {
    "id": 558294,
@@ -1176,8 +1218,8 @@
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-14T06:58:42Z",
    "last_reported": "2026-12-14T21:01:59Z",
-   "outlets": 31,
-   "countries": 24,
+   "outlets": 32,
+   "countries": 25,
    "risk_score": 7.9,
    "risk_band": "high",
    "confidence_pct": 88,
@@ -1372,12 +1414,12 @@
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-14T05:46:00Z",
    "last_reported": "2026-12-14T21:01:59Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 2.2,
-   "risk_band": "moderate",
-   "confidence_pct": 68,
-   "status": "spreading"
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 74,
+   "status": "fading"
   },
   {
    "id": 556974,
@@ -1707,7 +1749,7 @@
    "title": "EU Agrees to 22nd Package of Russian Sanctions",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-14T03:05:00Z",
-   "last_reported": "2026-12-14T20:37:45Z",
+   "last_reported": "2026-12-14T20:51:49Z",
    "outlets": 12,
    "countries": 8,
    "risk_score": 5.4,
@@ -1805,13 +1847,13 @@
    "title": "Anthropic boss says 'we don't know how' AI models work",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-14T02:23:54Z",
-   "last_reported": "2026-12-14T13:46:02Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 1.6,
+   "last_reported": "2026-12-14T20:22:00Z",
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 83,
-   "status": "emerging"
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 554959,
@@ -1900,7 +1942,7 @@
   {
    "id": 554284,
    "url": "https://athenaglauxintelligence.news/el/event/554284.html",
-   "title": "Dollar edges higher as traders await spate of key central bank decisions",
+   "title": "US dollar nudges higher as traders await slew of key central bank decisions",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-14T01:41:02Z",
    "last_reported": "2026-12-14T16:26:19Z",
@@ -1937,7 +1979,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 79,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 554216,
@@ -2631,13 +2673,13 @@
    "title": "Rivers and birds on new euro banknotes",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-13T17:02:35Z",
-   "last_reported": "2026-12-14T20:20:38Z",
-   "outlets": 29,
+   "last_reported": "2026-12-14T21:00:17Z",
+   "outlets": 30,
    "countries": 21,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 93,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 549524,
@@ -2730,12 +2772,12 @@
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-13T16:37:35Z",
    "last_reported": "2026-12-14T20:56:20Z",
-   "outlets": 9,
+   "outlets": 10,
    "countries": 9,
-   "risk_score": 6.0,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "spreading"
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 550076,
@@ -2841,12 +2883,12 @@
    "title": "Gazans pessimistic about change under new Eisenkot government",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-13T15:29:54Z",
-   "last_reported": "2026-12-14T15:34:17Z",
-   "outlets": 4,
+   "last_reported": "2026-12-14T21:08:50Z",
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 2.4,
-   "risk_band": "moderate",
-   "confidence_pct": 78,
+   "risk_score": 4.0,
+   "risk_band": "elevated",
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -5460,8 +5502,8 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T14:54:20Z",
    "last_reported": "2026-12-14T21:01:11Z",
-   "outlets": 20,
-   "countries": 10,
+   "outlets": 21,
+   "countries": 11,
    "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 89,
@@ -5571,11 +5613,11 @@
    "title": "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-12T14:00:00Z",
-   "last_reported": "2026-12-14T06:20:00Z",
+   "last_reported": "2026-12-14T20:14:00Z",
    "outlets": 20,
    "countries": 10,
-   "risk_score": 6.0,
-   "risk_band": "elevated",
+   "risk_score": 6.1,
+   "risk_band": "high",
    "confidence_pct": 90,
    "status": "fading"
   },
@@ -6053,6 +6095,20 @@
    "risk_score": 2.7,
    "risk_band": "moderate",
    "confidence_pct": 91,
+   "status": "peaking"
+  },
+  {
+   "id": 529958,
+   "url": "https://athenaglauxintelligence.news/el/event/529958.html",
+   "title": "Warren Buffett's will leaves $100,000 to each Berkshire Hathaway HQ employee",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-12T10:28:00Z",
+   "last_reported": "2026-12-14T20:58:57Z",
+   "outlets": 13,
+   "countries": 7,
+   "risk_score": 2.4,
+   "risk_band": "moderate",
+   "confidence_pct": 85,
    "status": "peaking"
   },
   {
@@ -7041,7 +7097,7 @@
    "title": "G20 in Florida: Putin’s Video Link, European Pushback, and a Gilded Trump Statue at Miami Summit",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T04:08:55Z",
-   "last_reported": "2026-12-14T20:10:19Z",
+   "last_reported": "2026-12-14T21:09:50Z",
    "outlets": 74,
    "countries": 39,
    "risk_score": 6.1,
@@ -7154,9 +7210,9 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T03:53:21Z",
    "last_reported": "2026-12-14T20:32:04Z",
-   "outlets": 51,
-   "countries": 32,
-   "risk_score": 8.1,
+   "outlets": 52,
+   "countries": 33,
+   "risk_score": 8.2,
    "risk_band": "critical",
    "confidence_pct": 92,
    "status": "spreading"
@@ -7419,8 +7475,8 @@
    "title": "Burnham met AI leaders in Miami ahead of G20 summit, No 10 says",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T01:30:00Z",
-   "last_reported": "2026-12-14T20:43:59Z",
-   "outlets": 144,
+   "last_reported": "2026-12-14T21:02:24Z",
+   "outlets": 145,
    "countries": 60,
    "risk_score": 5.2,
    "risk_band": "elevated",
@@ -7856,7 +7912,7 @@
    "last_reported": "2026-12-14T20:33:34Z",
    "outlets": 78,
    "countries": 35,
-   "risk_score": 4.6,
+   "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 88,
    "status": "peaking"
@@ -8764,7 +8820,7 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T13:17:14Z",
    "last_reported": "2026-12-14T21:10:11Z",
-   "outlets": 152,
+   "outlets": 153,
    "countries": 68,
    "risk_score": 5.7,
    "risk_band": "elevated",
@@ -9701,12 +9757,12 @@
    "title": "Australian researchers create Sans AI font illegible for AI bots",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-11T07:27:57Z",
-   "last_reported": "2026-12-12T11:32:40Z",
-   "outlets": 5,
-   "countries": 5,
+   "last_reported": "2026-12-14T19:58:00Z",
+   "outlets": 6,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 80,
+   "confidence_pct": 84,
    "status": "fading"
   },
   {
@@ -10583,13 +10639,13 @@
    "title": "What Uzbekistan Brings to the G20 Summit",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T03:23:06Z",
-   "last_reported": "2026-12-14T20:53:46Z",
+   "last_reported": "2026-12-14T21:02:00Z",
    "outlets": 156,
    "countries": 62,
    "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 503508,
@@ -10961,13 +11017,13 @@
    "title": "EU foreign ministers approve 22nd package of sanctions against Russia — Reuters",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T01:35:00Z",
-   "last_reported": "2026-12-14T15:09:00Z",
-   "outlets": 6,
-   "countries": 6,
-   "risk_score": 3.8,
+   "last_reported": "2026-12-14T20:21:00Z",
+   "outlets": 7,
+   "countries": 7,
+   "risk_score": 3.5,
    "risk_band": "moderate",
-   "confidence_pct": 84,
-   "status": "spreading"
+   "confidence_pct": 85,
+   "status": "fading"
   },
   {
    "id": 503758,
@@ -16830,10 +16886,10 @@
    "last_reported": "2026-12-11T17:19:15Z",
    "outlets": 14,
    "countries": 9,
-   "risk_score": 5.0,
+   "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 478330,
@@ -16844,10 +16900,10 @@
    "last_reported": "2026-12-10T08:19:13Z",
    "outlets": 4,
    "countries": 3,
-   "risk_score": 4.9,
+   "risk_score": 4.6,
    "risk_band": "elevated",
    "confidence_pct": 72,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 477976,
@@ -16858,10 +16914,10 @@
    "last_reported": "2026-12-09T19:48:40Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 1.0,
+   "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 65,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 478051,
@@ -16872,10 +16928,10 @@
    "last_reported": "2026-12-11T15:31:30Z",
    "outlets": 10,
    "countries": 4,
-   "risk_score": 5.5,
+   "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 79,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 477973,
@@ -16889,7 +16945,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 72,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 485535,
@@ -16914,24 +16970,10 @@
    "last_reported": "2026-12-10T11:36:53Z",
    "outlets": 9,
    "countries": 6,
-   "risk_score": 4.3,
-   "risk_band": "elevated",
+   "risk_score": 3.7,
+   "risk_band": "moderate",
    "confidence_pct": 87,
-   "status": "peaking"
-  },
-  {
-   "id": 478161,
-   "url": "https://athenaglauxintelligence.news/el/event/478161.html",
-   "title": "She Hid An iPhone. Her Sister, Boyfriend Slit Her Throat, Burnt Body",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-09T16:25:18Z",
-   "last_reported": "2026-12-10T05:30:01Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 5.4,
-   "risk_band": "elevated",
-   "confidence_pct": 62,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 500606,
@@ -16956,10 +16998,10 @@
    "last_reported": "2026-12-11T07:00:53Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 5.0,
+   "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 56,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 477821,
@@ -16970,10 +17012,10 @@
    "last_reported": "2026-12-11T04:20:52Z",
    "outlets": 5,
    "countries": 5,
-   "risk_score": 5.9,
+   "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 81,
-   "status": "fading"
+   "confidence_pct": 82,
+   "status": "dormant"
   },
   {
    "id": 513937,
@@ -16998,10 +17040,10 @@
    "last_reported": "2026-12-11T11:56:56Z",
    "outlets": 10,
    "countries": 2,
-   "risk_score": 1.1,
+   "risk_score": 1.0,
    "risk_band": "low",
    "confidence_pct": 81,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 478110,
@@ -17012,10 +17054,10 @@
    "last_reported": "2026-12-10T14:49:21Z",
    "outlets": 7,
    "countries": 3,
-   "risk_score": 0.8,
+   "risk_score": 0.7,
    "risk_band": "low",
    "confidence_pct": 84,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 477508,
@@ -17028,8 +17070,8 @@
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 53,
-   "status": "fading"
+   "confidence_pct": 52,
+   "status": "dormant"
   },
   {
    "id": 477290,
@@ -17040,10 +17082,10 @@
    "last_reported": "2026-12-10T13:24:33Z",
    "outlets": 16,
    "countries": 7,
-   "risk_score": 4.6,
+   "risk_score": 4.0,
    "risk_band": "elevated",
    "confidence_pct": 89,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 478629,
@@ -17068,10 +17110,10 @@
    "last_reported": "2026-12-10T09:26:35Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 0.7,
+   "risk_score": 0.6,
    "risk_band": "low",
    "confidence_pct": 62,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 477045,
@@ -17085,7 +17127,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 85,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 477140,
@@ -17138,24 +17180,24 @@
    "last_reported": "2026-12-11T16:42:05Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 0.8,
+   "risk_score": 0.7,
    "risk_band": "low",
    "confidence_pct": 64,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 476887,
    "url": "https://athenaglauxintelligence.news/el/event/476887.html",
-   "title": "ASML warns U.S. chip export restrictions could have unintended consequences",
+   "title": "ASML warns of ‘unintended consequences’ if US passes tighter export controls",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-09T15:28:16Z",
    "last_reported": "2026-12-09T22:00:00Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 3.8,
+   "risk_score": 3.3,
    "risk_band": "moderate",
-   "confidence_pct": 59,
-   "status": "emerging"
+   "confidence_pct": 55,
+   "status": "dormant"
   },
   {
    "id": 476993,
@@ -17183,7 +17225,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 67,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 476813,
@@ -17194,10 +17236,10 @@
    "last_reported": "2026-12-10T16:46:10Z",
    "outlets": 4,
    "countries": 2,
-   "risk_score": 1.6,
+   "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 65,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 476918,
@@ -17208,10 +17250,10 @@
    "last_reported": "2026-12-10T04:12:00Z",
    "outlets": 14,
    "countries": 8,
-   "risk_score": 1.7,
+   "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 477243,
@@ -17222,10 +17264,10 @@
    "last_reported": "2026-12-10T06:28:27Z",
    "outlets": 4,
    "countries": 1,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
+   "risk_score": 1.9,
+   "risk_band": "low",
    "confidence_pct": 59,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 476547,
@@ -17238,22 +17280,22 @@
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 74,
-   "status": "peaking"
+   "confidence_pct": 71,
+   "status": "dormant"
   },
   {
    "id": 476562,
    "url": "https://athenaglauxintelligence.news/el/event/476562.html",
    "title": "Eloi Rondel may have had seizure before drowning near Kaikōura, coroner says",
-   "section": "Ενέργεια & Περιβάλλον",
+   "section": "Γεωπολιτική",
    "first_reported": "2026-12-09T15:00:00Z",
    "last_reported": "2026-12-09T16:00:00Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
+   "risk_score": 1.6,
+   "risk_band": "low",
    "confidence_pct": 53,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 476605,
@@ -17264,10 +17306,10 @@
    "last_reported": "2026-12-10T07:29:35Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 1.6,
+   "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 60,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 477192,
@@ -17278,10 +17320,10 @@
    "last_reported": "2026-12-10T04:15:56Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
+   "risk_score": 1.7,
+   "risk_band": "low",
    "confidence_pct": 70,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 476120,
@@ -17295,7 +17337,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 74,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 474999,
@@ -17334,10 +17376,10 @@
    "last_reported": "2026-12-11T01:51:58Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 1.3,
+   "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 66,
-   "status": "fading"
+   "confidence_pct": 65,
+   "status": "dormant"
   },
   {
    "id": 472219,
@@ -17362,10 +17404,10 @@
    "last_reported": "2026-12-09T23:39:57Z",
    "outlets": 5,
    "countries": 2,
-   "risk_score": 1.5,
+   "risk_score": 1.2,
    "risk_band": "low",
    "confidence_pct": 71,
-   "status": "emerging"
+   "status": "dormant"
   },
   {
    "id": 475678,
@@ -17420,8 +17462,8 @@
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 64,
-   "status": "peaking"
+   "confidence_pct": 61,
+   "status": "dormant"
   },
   {
    "id": 475570,
@@ -18073,12 +18115,12 @@
    "title": "Hottest November on record affects one billion people",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-09T11:53:41Z",
-   "last_reported": "2026-12-13T13:00:00Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 2.1,
+   "last_reported": "2026-12-14T21:05:46Z",
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 2.0,
    "risk_band": "moderate",
-   "confidence_pct": 78,
+   "confidence_pct": 81,
    "status": "fading"
   },
   {
@@ -20890,10 +20932,10 @@
    "last_reported": "2026-12-10T05:32:00Z",
    "outlets": 12,
    "countries": 8,
-   "risk_score": 6.4,
-   "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "spreading"
+   "risk_score": 5.6,
+   "risk_band": "elevated",
+   "confidence_pct": 86,
+   "status": "dormant"
   },
   {
    "id": 461376,
@@ -25583,20 +25625,6 @@
    "risk_score": 5.0,
    "risk_band": "elevated",
    "confidence_pct": 72,
-   "status": "dormant"
-  },
-  {
-   "id": 442319,
-   "url": "https://athenaglauxintelligence.news/el/event/442319.html",
-   "title": "Zelensky was asked if Trump was his friend. His six-word answer was brutal",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-07T21:09:51Z",
-   "last_reported": "2026-12-09T08:11:33Z",
-   "outlets": 9,
-   "countries": 5,
-   "risk_score": 2.8,
-   "risk_band": "moderate",
-   "confidence_pct": 87,
    "status": "dormant"
   }
  ]
