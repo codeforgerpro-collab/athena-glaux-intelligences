@@ -1,12 +1,40 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-14T20:02:18Z",
+ "generated": "2026-12-14T20:32:54Z",
  "window_days": 7,
  "language": "fr",
- "count": 1830,
+ "count": 1834,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 568898,
+   "url": "https://athenaglauxintelligence.news/fr/event/568898.html",
+   "title": "Meteora: Relics of Varlaam Monastery Founders Found After 500 Years",
+   "section": "Entreprises",
+   "first_reported": "2026-12-14T18:52:12Z",
+   "last_reported": "2026-12-14T20:11:37Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 55,
+   "status": "spreading"
+  },
+  {
+   "id": 568564,
+   "url": "https://athenaglauxintelligence.news/fr/event/568564.html",
+   "title": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-14T18:11:24Z",
+   "last_reported": "2026-12-14T20:13:39Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.3,
+   "risk_band": "low",
+   "confidence_pct": 65,
+   "status": "spreading"
+  },
   {
    "id": 568225,
    "url": "https://athenaglauxintelligence.news/fr/event/568225.html",
@@ -56,11 +84,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-14T16:47:45Z",
    "last_reported": "2026-12-14T19:30:09Z",
-   "outlets": 5,
+   "outlets": 6,
    "countries": 4,
-   "risk_score": 5.3,
+   "risk_score": 5.4,
    "risk_band": "elevated",
-   "confidence_pct": 78,
+   "confidence_pct": 80,
    "status": "spreading"
   },
   {
@@ -139,7 +167,7 @@
    "title": "Civilian casualties in Ukraine surge 76% as human cost of war reaches 'highest level' since 2022: UN rights chief",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T15:00:16Z",
-   "last_reported": "2026-12-14T19:32:10Z",
+   "last_reported": "2026-12-14T20:24:05Z",
    "outlets": 4,
    "countries": 4,
    "risk_score": 5.8,
@@ -531,13 +559,13 @@
    "title": "Serbian rescuers search for victims as blast site still dangerous",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-14T11:23:47Z",
-   "last_reported": "2026-12-14T18:59:23Z",
-   "outlets": 16,
+   "last_reported": "2026-12-14T20:13:52Z",
+   "outlets": 17,
    "countries": 10,
-   "risk_score": 6.7,
+   "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 562221,
@@ -601,13 +629,13 @@
    "title": "Offshore wind farm could wipe out tens of thousands of seabirds, charity warns",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-14T10:58:08Z",
-   "last_reported": "2026-12-14T18:01:04Z",
+   "last_reported": "2026-12-14T20:16:31Z",
    "outlets": 8,
    "countries": 3,
-   "risk_score": 2.1,
+   "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 76,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 561792,
@@ -755,13 +783,13 @@
    "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T09:49:00Z",
-   "last_reported": "2026-12-14T19:02:00Z",
-   "outlets": 35,
+   "last_reported": "2026-12-14T20:10:35Z",
+   "outlets": 36,
    "countries": 21,
-   "risk_score": 2.2,
+   "risk_score": 3.1,
    "risk_band": "moderate",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 560502,
@@ -1035,10 +1063,10 @@
    "title": "Vasseur resigns as Ferrari team principal",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T07:32:18Z",
-   "last_reported": "2026-12-14T17:30:08Z",
-   "outlets": 23,
-   "countries": 19,
-   "risk_score": 1.9,
+   "last_reported": "2026-12-14T20:04:17Z",
+   "outlets": 24,
+   "countries": 20,
+   "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 86,
    "status": "peaking"
@@ -1567,13 +1595,13 @@
    "title": "He entered the building after the explosion at the factory in Barič: \"Everything is half-eaten.",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-14T04:00:57Z",
-   "last_reported": "2026-12-14T07:38:00Z",
-   "outlets": 3,
+   "last_reported": "2026-12-14T20:19:53Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 4.1,
-   "risk_band": "elevated",
-   "confidence_pct": 66,
-   "status": "emerging"
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 69,
+   "status": "fading"
   },
   {
    "id": 555638,
@@ -1581,13 +1609,13 @@
    "title": "Iran FM holds talks with Niger counterpart in Niamey",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T03:47:38Z",
-   "last_reported": "2026-12-14T16:16:55Z",
+   "last_reported": "2026-12-14T19:21:20Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 67,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 555587,
@@ -1702,13 +1730,27 @@
    "status": "fading"
   },
   {
+   "id": 565069,
+   "url": "https://athenaglauxintelligence.news/fr/event/565069.html",
+   "title": "NASENI trains 260 Enugu youths in renewable energy",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-14T02:31:51Z",
+   "last_reported": "2026-12-14T19:31:22Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 50,
+   "status": "peaking"
+  },
+  {
    "id": 554730,
    "url": "https://athenaglauxintelligence.news/fr/event/554730.html",
-   "title": "Trump floats Ivanka as next UN ambassador, she declines",
+   "title": "Ivanka Trump swiftly rules out UN ambassador role after Trump floats her name",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T02:26:56Z",
-   "last_reported": "2026-12-14T15:32:36Z",
-   "outlets": 30,
+   "last_reported": "2026-12-14T20:02:03Z",
+   "outlets": 31,
    "countries": 18,
    "risk_score": 0.0,
    "risk_band": "none detected",
@@ -2318,6 +2360,20 @@
    "status": "spreading"
   },
   {
+   "id": 551580,
+   "url": "https://athenaglauxintelligence.news/fr/event/551580.html",
+   "title": "Russian forces attack transport infrastructure in Dnipro, one killed",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-13T19:52:00Z",
+   "last_reported": "2026-12-14T20:09:39Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 56,
+   "status": "peaking"
+  },
+  {
    "id": 551380,
    "url": "https://athenaglauxintelligence.news/fr/event/551380.html",
    "title": "Earthquake in Croatia, Citizens Calm, Many Report Strange Shaking",
@@ -2505,8 +2561,8 @@
    "title": "Rivers and birds on new euro banknotes",
    "section": "Économie et marchés",
    "first_reported": "2026-12-13T17:02:35Z",
-   "last_reported": "2026-12-14T19:41:46Z",
-   "outlets": 28,
+   "last_reported": "2026-12-14T20:20:38Z",
+   "outlets": 29,
    "countries": 21,
    "risk_score": 0.0,
    "risk_band": "none detected",
@@ -2575,13 +2631,13 @@
    "title": "Rescuers battle toxic gas to reach 57 feared trapped by India mine blast",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-13T16:40:51Z",
-   "last_reported": "2026-12-14T17:19:09Z",
-   "outlets": 57,
-   "countries": 34,
-   "risk_score": 8.3,
-   "risk_band": "critical",
+   "last_reported": "2026-12-14T19:49:10Z",
+   "outlets": 58,
+   "countries": 35,
+   "risk_score": 7.6,
+   "risk_band": "high",
    "confidence_pct": 86,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 553381,
@@ -2659,13 +2715,13 @@
    "title": "Kosovo President of State Visit to Albania, Meetings with Begaj, Rama and Pelesh",
    "section": "Géopolitique",
    "first_reported": "2026-12-13T16:11:33Z",
-   "last_reported": "2026-12-14T13:35:16Z",
+   "last_reported": "2026-12-14T20:11:14Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 0.7,
+   "risk_score": 0.6,
    "risk_band": "low",
-   "confidence_pct": 58,
-   "status": "spreading"
+   "confidence_pct": 56,
+   "status": "fading"
   },
   {
    "id": 549184,
@@ -3289,13 +3345,13 @@
    "title": "Tešić: More explosives stored in the factory in Barič...",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-13T11:01:22Z",
-   "last_reported": "2026-12-14T17:30:00Z",
-   "outlets": 4,
+   "last_reported": "2026-12-14T20:00:00Z",
+   "outlets": 5,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 74,
-   "status": "fading"
+   "confidence_pct": 77,
+   "status": "peaking"
   },
   {
    "id": 546677,
@@ -3345,7 +3401,7 @@
    "title": "Entire police force in US town resigns after 70-year-old woman is tasered",
    "section": "Géopolitique",
    "first_reported": "2026-12-13T10:48:40Z",
-   "last_reported": "2026-12-14T18:21:04Z",
+   "last_reported": "2026-12-14T20:25:08Z",
    "outlets": 8,
    "countries": 5,
    "risk_score": 1.4,
@@ -3930,13 +3986,13 @@
   {
    "id": 543610,
    "url": "https://athenaglauxintelligence.news/fr/event/543610.html",
-   "title": "Russia Attacked Ships Near Odessa, Targeting Ukrainian Energy Infrastructure",
+   "title": "In Odessa there was an explosion",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-13T06:21:00Z",
-   "last_reported": "2026-12-14T09:30:04Z",
+   "last_reported": "2026-12-14T19:50:57Z",
    "outlets": 6,
    "countries": 5,
-   "risk_score": 3.8,
+   "risk_score": 4.0,
    "risk_band": "moderate",
    "confidence_pct": 80,
    "status": "fading"
@@ -4178,6 +4234,20 @@
    "risk_band": "elevated",
    "confidence_pct": 57,
    "status": "spreading"
+  },
+  {
+   "id": 559411,
+   "url": "https://athenaglauxintelligence.news/fr/event/559411.html",
+   "title": "Lagos ranks first in 2026 subnational ease of doing business report",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-13T04:12:38Z",
+   "last_reported": "2026-12-14T20:22:59Z",
+   "outlets": 11,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 76,
+   "status": "fading"
   },
   {
    "id": 542060,
@@ -5319,13 +5389,13 @@
    "title": "Critical titles in Erdoğan-Trump interview: F-35, S-400 and CAATSA",
    "section": "Géopolitique",
    "first_reported": "2026-12-12T14:54:20Z",
-   "last_reported": "2026-12-14T18:51:21Z",
-   "outlets": 18,
-   "countries": 9,
-   "risk_score": 1.5,
+   "last_reported": "2026-12-14T20:00:00Z",
+   "outlets": 20,
+   "countries": 10,
+   "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 533193,
@@ -5550,6 +5620,20 @@
    "risk_band": "low",
    "confidence_pct": 89,
    "status": "fading"
+  },
+  {
+   "id": 570223,
+   "url": "https://athenaglauxintelligence.news/fr/event/570223.html",
+   "title": "Syria and Egypt sign aviation deal to expand passenger and cargo flights",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-12T13:00:17Z",
+   "last_reported": "2026-12-14T20:20:56Z",
+   "outlets": 19,
+   "countries": 13,
+   "risk_score": 1.2,
+   "risk_band": "low",
+   "confidence_pct": 91,
+   "status": "peaking"
   },
   {
    "id": 533235,
@@ -6173,13 +6257,13 @@
    "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
    "section": "Géopolitique",
    "first_reported": "2026-12-12T09:00:00Z",
-   "last_reported": "2026-12-14T19:12:00Z",
-   "outlets": 26,
-   "countries": 16,
-   "risk_score": 5.0,
+   "last_reported": "2026-12-14T19:23:00Z",
+   "outlets": 27,
+   "countries": 17,
+   "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 86,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 555308,
@@ -6887,8 +6971,8 @@
    "title": "G20 in Florida: Putin’s Video Link, European Pushback, and a Gilded Trump Statue at Miami Summit",
    "section": "Géopolitique",
    "first_reported": "2026-12-12T04:08:55Z",
-   "last_reported": "2026-12-14T19:41:46Z",
-   "outlets": 73,
+   "last_reported": "2026-12-14T20:07:37Z",
+   "outlets": 74,
    "countries": 38,
    "risk_score": 6.0,
    "risk_band": "high",
@@ -7069,9 +7153,9 @@
    "title": "Xi Jinping attended the twenty-first summit of G20 leaders and made important statements",
    "section": "Géopolitique",
    "first_reported": "2026-12-12T03:17:19Z",
-   "last_reported": "2026-12-14T19:18:08Z",
-   "outlets": 12,
-   "countries": 7,
+   "last_reported": "2026-12-14T20:07:50Z",
+   "outlets": 13,
+   "countries": 8,
    "risk_score": 1.2,
    "risk_band": "low",
    "confidence_pct": 87,
@@ -7262,12 +7346,12 @@
   {
    "id": 557875,
    "url": "https://athenaglauxintelligence.news/fr/event/557875.html",
-   "title": "Trump expects world leaders to be respectful if Putin joins G20 summit remotely",
+   "title": "Burnham met AI leaders in Miami ahead of G20 summit, No 10 says",
    "section": "Géopolitique",
    "first_reported": "2026-12-12T01:30:00Z",
-   "last_reported": "2026-12-14T19:37:09Z",
-   "outlets": 139,
-   "countries": 58,
+   "last_reported": "2026-12-14T20:27:14Z",
+   "outlets": 143,
+   "countries": 59,
    "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 89,
@@ -7280,9 +7364,9 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-12T01:05:45Z",
    "last_reported": "2026-12-14T19:34:01Z",
-   "outlets": 53,
+   "outlets": 52,
    "countries": 33,
-   "risk_score": 7.2,
+   "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "fading"
@@ -7349,10 +7433,10 @@
    "title": "New Israeli foreign minister vows government will change",
    "section": "Géopolitique",
    "first_reported": "2026-12-12T00:17:54Z",
-   "last_reported": "2026-12-14T19:24:08Z",
+   "last_reported": "2026-12-14T20:02:27Z",
    "outlets": 69,
    "countries": 36,
-   "risk_score": 5.7,
+   "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 89,
    "status": "fading"
@@ -8565,15 +8649,15 @@
    "id": 567694,
    "url": "https://athenaglauxintelligence.news/fr/event/567694.html",
    "title": "Tinubu seeks U.S. security ties, investment in Nigeria’s $700 billion mining sector at G20",
-   "section": "Économie et marchés",
+   "section": "Géopolitique",
    "first_reported": "2026-12-11T13:31:21Z",
    "last_reported": "2026-12-14T16:34:38Z",
-   "outlets": 6,
-   "countries": 1,
-   "risk_score": 2.6,
+   "outlets": 7,
+   "countries": 2,
+   "risk_score": 2.5,
    "risk_band": "moderate",
-   "confidence_pct": 64,
-   "status": "peaking"
+   "confidence_pct": 72,
+   "status": "fading"
   },
   {
    "id": 512358,
@@ -8606,12 +8690,12 @@
   {
    "id": 554441,
    "url": "https://athenaglauxintelligence.news/fr/event/554441.html",
-   "title": "Vietnam dropping tariffs on US industrial goods",
+   "title": "Trump says G20 summit is focusing on 'mostly peace' as he announces new Ukraine ceasefire",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T13:17:14Z",
-   "last_reported": "2026-12-14T20:06:38Z",
-   "outlets": 144,
-   "countries": 65,
+   "last_reported": "2026-12-14T21:10:11Z",
+   "outlets": 145,
+   "countries": 67,
    "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 89,
@@ -9016,11 +9100,11 @@
    "section": "Commerce et industrie",
    "first_reported": "2026-12-11T10:55:55Z",
    "last_reported": "2026-12-14T17:30:00Z",
-   "outlets": 13,
-   "countries": 9,
+   "outlets": 8,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 87,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -10429,10 +10513,10 @@
    "title": "What Uzbekistan Brings to the G20 Summit",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T03:23:06Z",
-   "last_reported": "2026-12-14T19:36:47Z",
+   "last_reported": "2026-12-14T20:02:00Z",
    "outlets": 156,
-   "countries": 63,
-   "risk_score": 4.6,
+   "countries": 62,
+   "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "spreading"
@@ -18720,10 +18804,10 @@
    "last_reported": "2026-12-10T09:58:31Z",
    "outlets": 4,
    "countries": 1,
-   "risk_score": 0.8,
+   "risk_score": 0.7,
    "risk_band": "low",
    "confidence_pct": 58,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 470158,
@@ -18751,7 +18835,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 59,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 470334,
@@ -18804,10 +18888,10 @@
    "last_reported": "2026-12-10T11:56:20Z",
    "outlets": 7,
    "countries": 1,
-   "risk_score": 1.3,
+   "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 71,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 469644,
@@ -18821,21 +18905,21 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 59,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 469591,
    "url": "https://athenaglauxintelligence.news/fr/event/469591.html",
-   "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+   "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
    "section": "Économie et marchés",
    "first_reported": "2026-12-09T08:19:37Z",
    "last_reported": "2026-12-09T13:40:05Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 1.2,
+   "risk_score": 0.9,
    "risk_band": "low",
-   "confidence_pct": 65,
-   "status": "emerging"
+   "confidence_pct": 62,
+   "status": "dormant"
   },
   {
    "id": 469425,
@@ -18860,10 +18944,10 @@
    "last_reported": "2026-12-09T10:15:00Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 1.2,
+   "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 65,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 468493,
@@ -18874,10 +18958,10 @@
    "last_reported": "2026-12-10T01:57:28Z",
    "outlets": 7,
    "countries": 1,
-   "risk_score": 4.6,
+   "risk_score": 4.3,
    "risk_band": "elevated",
    "confidence_pct": 69,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 469424,
@@ -18888,10 +18972,10 @@
    "last_reported": "2026-12-09T11:04:40Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 3.8,
+   "risk_score": 3.2,
    "risk_band": "moderate",
-   "confidence_pct": 60,
-   "status": "peaking"
+   "confidence_pct": 58,
+   "status": "dormant"
   },
   {
    "id": 469331,
@@ -18905,7 +18989,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 65,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 524569,
@@ -18933,7 +19017,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 75,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 469219,
@@ -18944,10 +19028,10 @@
    "last_reported": "2026-12-10T04:17:01Z",
    "outlets": 4,
    "countries": 1,
-   "risk_score": 1.6,
+   "risk_score": 1.3,
    "risk_band": "low",
    "confidence_pct": 60,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 469796,
@@ -18958,10 +19042,10 @@
    "last_reported": "2026-12-10T11:05:57Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.1,
+   "risk_score": 1.0,
    "risk_band": "low",
    "confidence_pct": 54,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 482784,
@@ -18976,6 +19060,20 @@
    "risk_band": "none detected",
    "confidence_pct": 64,
    "status": "fading"
+  },
+  {
+   "id": 468898,
+   "url": "https://athenaglauxintelligence.news/fr/event/468898.html",
+   "title": "Serbia’s Student Movement Picks Little-Known Doctor as Prime Minister Candidate",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-09T07:44:36Z",
+   "last_reported": "2026-12-10T10:38:00Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 73,
+   "status": "dormant"
   },
   {
    "id": 472999,
@@ -19000,10 +19098,10 @@
    "last_reported": "2026-12-10T23:42:03Z",
    "outlets": 27,
    "countries": 18,
-   "risk_score": 2.7,
+   "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 89,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 469722,
@@ -19017,7 +19115,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 75,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 468762,
@@ -19028,10 +19126,10 @@
    "last_reported": "2026-12-10T06:47:23Z",
    "outlets": 10,
    "countries": 5,
-   "risk_score": 4.5,
+   "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 81,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 469007,
@@ -19044,8 +19142,8 @@
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 56,
-   "status": "spreading"
+   "confidence_pct": 53,
+   "status": "dormant"
   },
   {
    "id": 469650,
@@ -19056,10 +19154,10 @@
    "last_reported": "2026-12-10T16:50:08Z",
    "outlets": 6,
    "countries": 6,
-   "risk_score": 6.6,
-   "risk_band": "high",
-   "confidence_pct": 84,
-   "status": "peaking"
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 83,
+   "status": "dormant"
   },
   {
    "id": 468710,
@@ -19073,7 +19171,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 66,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 468610,
@@ -19084,10 +19182,10 @@
    "last_reported": "2026-12-10T06:00:01Z",
    "outlets": 5,
    "countries": 4,
-   "risk_score": 3.9,
+   "risk_score": 3.7,
    "risk_band": "moderate",
    "confidence_pct": 76,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 468500,
@@ -19098,10 +19196,10 @@
    "last_reported": "2026-12-10T15:31:00Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 0.9,
+   "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 61,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 469153,
@@ -19126,10 +19224,10 @@
    "last_reported": "2026-12-09T15:33:00Z",
    "outlets": 4,
    "countries": 3,
-   "risk_score": 4.3,
-   "risk_band": "elevated",
+   "risk_score": 3.8,
+   "risk_band": "moderate",
    "confidence_pct": 71,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 468222,
@@ -19143,7 +19241,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 71,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 468312,
@@ -19157,7 +19255,7 @@
    "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 84,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 468059,
@@ -19168,24 +19266,24 @@
    "last_reported": "2026-12-11T03:43:02Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 1.1,
+   "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 67,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 467925,
    "url": "https://athenaglauxintelligence.news/fr/event/467925.html",
-   "title": "NAB outage hits thousands of customers as internet banking goes down",
+   "title": "NAB experiences nationwide outage",
    "section": "Économie et marchés",
    "first_reported": "2026-12-09T06:44:35Z",
    "last_reported": "2026-12-09T08:10:49Z",
    "outlets": 5,
    "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 70,
-   "status": "spreading"
+   "risk_score": 4.1,
+   "risk_band": "elevated",
+   "confidence_pct": 60,
+   "status": "dormant"
   },
   {
    "id": 468447,
@@ -19213,7 +19311,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 62,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 467723,
@@ -19224,24 +19322,24 @@
    "last_reported": "2026-12-10T06:12:21Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.0,
+   "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 64,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 467776,
    "url": "https://athenaglauxintelligence.news/fr/event/467776.html",
-   "title": "Seoul stocks rise nearly 2% higher on eased uncertainties over AI trade, Fed",
+   "title": "Seoul shares dip over 1 pct ahead of Fed decision, Nvidia earnings",
    "section": "Économie et marchés",
    "first_reported": "2026-12-09T06:33:34Z",
    "last_reported": "2026-12-10T07:07:03Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.2,
+   "risk_score": 0.9,
    "risk_band": "low",
-   "confidence_pct": 52,
-   "status": "spreading"
+   "confidence_pct": 50,
+   "status": "dormant"
   },
   {
    "id": 468668,
@@ -19252,10 +19350,10 @@
    "last_reported": "2026-12-09T11:23:05Z",
    "outlets": 6,
    "countries": 4,
-   "risk_score": 0.9,
+   "risk_score": 0.7,
    "risk_band": "low",
    "confidence_pct": 81,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 497898,
@@ -19280,10 +19378,10 @@
    "last_reported": "2026-12-10T16:52:30Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 1.1,
+   "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 53,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 467687,
@@ -19297,7 +19395,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 58,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 467590,
@@ -19308,10 +19406,10 @@
    "last_reported": "2026-12-10T07:00:17Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 0.9,
+   "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 66,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 467407,
@@ -19325,7 +19423,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 52,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 467376,
@@ -19339,7 +19437,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 79,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 467366,
@@ -19350,10 +19448,10 @@
    "last_reported": "2026-12-10T07:27:03Z",
    "outlets": 4,
    "countries": 2,
-   "risk_score": 1.0,
+   "risk_score": 0.7,
    "risk_band": "low",
    "confidence_pct": 69,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 467290,
@@ -19364,10 +19462,10 @@
    "last_reported": "2026-12-10T10:48:51Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 0.8,
+   "risk_score": 0.7,
    "risk_band": "low",
    "confidence_pct": 70,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 467505,
@@ -19378,10 +19476,10 @@
    "last_reported": "2026-12-09T16:40:14Z",
    "outlets": 5,
    "countries": 3,
-   "risk_score": 1.7,
+   "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 76,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 491532,
@@ -19408,8 +19506,8 @@
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 58,
-   "status": "spreading"
+   "confidence_pct": 59,
+   "status": "dormant"
   },
   {
    "id": 467830,
@@ -19420,10 +19518,10 @@
    "last_reported": "2026-12-10T07:18:15Z",
    "outlets": 4,
    "countries": 3,
-   "risk_score": 2.9,
+   "risk_score": 2.7,
    "risk_band": "moderate",
    "confidence_pct": 68,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 467125,
@@ -19437,7 +19535,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 74,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 468740,
@@ -19451,7 +19549,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 64,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 468379,
@@ -19465,7 +19563,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 60,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 468380,
@@ -19479,7 +19577,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 64,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 466994,
@@ -19490,10 +19588,10 @@
    "last_reported": "2026-12-09T13:52:26Z",
    "outlets": 20,
    "countries": 14,
-   "risk_score": 5.3,
+   "risk_score": 4.3,
    "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 467036,
@@ -19507,7 +19605,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 66,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 466990,
@@ -19518,10 +19616,10 @@
    "last_reported": "2026-12-09T15:42:32Z",
    "outlets": 5,
    "countries": 2,
-   "risk_score": 1.0,
+   "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 70,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 472542,
@@ -19560,10 +19658,10 @@
    "last_reported": "2026-12-09T18:33:00Z",
    "outlets": 4,
    "countries": 1,
-   "risk_score": 4.9,
+   "risk_score": 4.6,
    "risk_band": "elevated",
    "confidence_pct": 61,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 469139,
@@ -19574,10 +19672,10 @@
    "last_reported": "2026-12-10T12:42:22Z",
    "outlets": 35,
    "countries": 20,
-   "risk_score": 2.6,
+   "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 467091,
@@ -19588,10 +19686,10 @@
    "last_reported": "2026-12-10T11:20:59Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 0.8,
+   "risk_score": 0.6,
    "risk_band": "low",
    "confidence_pct": 59,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 467041,
@@ -19602,10 +19700,10 @@
    "last_reported": "2026-12-10T09:00:14Z",
    "outlets": 6,
    "countries": 3,
-   "risk_score": 3.7,
+   "risk_score": 3.1,
    "risk_band": "moderate",
-   "confidence_pct": 80,
-   "status": "spreading"
+   "confidence_pct": 78,
+   "status": "dormant"
   },
   {
    "id": 466942,
@@ -19616,10 +19714,10 @@
    "last_reported": "2026-12-11T09:14:52Z",
    "outlets": 6,
    "countries": 2,
-   "risk_score": 2.6,
+   "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 76,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 467598,
@@ -19630,10 +19728,10 @@
    "last_reported": "2026-12-09T15:58:54Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 1.5,
+   "risk_score": 1.2,
    "risk_band": "low",
    "confidence_pct": 69,
-   "status": "emerging"
+   "status": "dormant"
   },
   {
    "id": 484110,
@@ -19672,10 +19770,10 @@
    "last_reported": "2026-12-09T15:00:00Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 4.8,
+   "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 65,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 469439,
@@ -19686,10 +19784,10 @@
    "last_reported": "2026-12-10T07:05:33Z",
    "outlets": 5,
    "countries": 3,
-   "risk_score": 5.3,
+   "risk_score": 5.0,
    "risk_band": "elevated",
    "confidence_pct": 71,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 466568,
@@ -19703,7 +19801,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 68,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 467375,
@@ -19714,10 +19812,10 @@
    "last_reported": "2026-12-09T12:45:30Z",
    "outlets": 5,
    "countries": 3,
-   "risk_score": 1.1,
+   "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 78,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 466435,
@@ -19731,7 +19829,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 52,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 498880,
@@ -19756,10 +19854,10 @@
    "last_reported": "2026-12-09T19:10:39Z",
    "outlets": 7,
    "countries": 2,
-   "risk_score": 1.1,
+   "risk_score": 1.0,
    "risk_band": "low",
    "confidence_pct": 77,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 468334,
@@ -19770,10 +19868,10 @@
    "last_reported": "2026-12-09T07:17:00Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 1.2,
+   "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 70,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 468072,
@@ -19784,10 +19882,10 @@
    "last_reported": "2026-12-10T13:55:13Z",
    "outlets": 8,
    "countries": 6,
-   "risk_score": 1.9,
+   "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 77,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 466186,
@@ -19801,7 +19899,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 62,
-   "status": "emerging"
+   "status": "dormant"
   },
   {
    "id": 466144,
@@ -19815,7 +19913,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 66,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 502951,
@@ -19857,7 +19955,7 @@
    "risk_score": 0.6,
    "risk_band": "low",
    "confidence_pct": 75,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 465278,
@@ -19910,10 +20008,10 @@
    "last_reported": "2026-12-10T12:04:12Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 1.6,
+   "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 63,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 465537,
@@ -20039,7 +20137,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 59,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 464944,
@@ -20330,10 +20428,10 @@
    "last_reported": "2026-12-09T16:38:57Z",
    "outlets": 10,
    "countries": 7,
-   "risk_score": 5.2,
+   "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 463365,
@@ -20470,10 +20568,10 @@
    "last_reported": "2026-12-10T17:30:05Z",
    "outlets": 4,
    "countries": 2,
-   "risk_score": 2.2,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 62,
-   "status": "fading"
+   "confidence_pct": 63,
+   "status": "dormant"
   },
   {
    "id": 462949,
@@ -20512,10 +20610,10 @@
    "last_reported": "2026-12-09T15:52:25Z",
    "outlets": 5,
    "countries": 2,
-   "risk_score": 4.8,
+   "risk_score": 4.3,
    "risk_band": "elevated",
    "confidence_pct": 74,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 462545,
@@ -20974,10 +21072,10 @@
    "last_reported": "2026-12-09T16:59:06Z",
    "outlets": 8,
    "countries": 4,
-   "risk_score": 5.4,
+   "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 78,
-   "status": "spreading"
+   "status": "dormant"
   },
   {
    "id": 470953,
@@ -21184,10 +21282,10 @@
    "last_reported": "2026-12-10T04:46:09Z",
    "outlets": 24,
    "countries": 13,
-   "risk_score": 2.8,
+   "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 82,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 459046,
@@ -21321,8 +21419,8 @@
    "title": "CORPWATCH: Russia's Putin spares Coca-Cola bottler Multon at Trump's request",
    "section": "Géopolitique",
    "first_reported": "2026-12-08T16:52:06Z",
-   "last_reported": "2026-12-14T19:41:46Z",
-   "outlets": 92,
+   "last_reported": "2026-12-14T19:43:38Z",
+   "outlets": 93,
    "countries": 46,
    "risk_score": 5.2,
    "risk_band": "elevated",
@@ -22402,10 +22500,10 @@
    "last_reported": "2026-12-09T11:39:55Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 2.3,
-   "risk_band": "moderate",
-   "confidence_pct": 64,
-   "status": "peaking"
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 63,
+   "status": "dormant"
   },
   {
    "id": 454440,
@@ -22951,7 +23049,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 61,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 453810,
@@ -22992,8 +23090,8 @@
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 59,
-   "status": "fading"
+   "confidence_pct": 60,
+   "status": "dormant"
   },
   {
    "id": 457671,
@@ -23788,10 +23886,10 @@
    "last_reported": "2026-12-09T14:56:53Z",
    "outlets": 19,
    "countries": 14,
-   "risk_score": 5.6,
+   "risk_score": 5.4,
    "risk_band": "elevated",
-   "confidence_pct": 89,
-   "status": "fading"
+   "confidence_pct": 88,
+   "status": "dormant"
   },
   {
    "id": 450205,
@@ -25300,10 +25398,10 @@
    "last_reported": "2026-12-11T04:29:14Z",
    "outlets": 11,
    "countries": 9,
-   "risk_score": 5.5,
+   "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "fading"
+   "status": "dormant"
   },
   {
    "id": 443120,
@@ -25538,10 +25636,10 @@
    "last_reported": "2026-12-09T08:05:24Z",
    "outlets": 3,
    "countries": 4,
-   "risk_score": 1.4,
+   "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 72,
-   "status": "peaking"
+   "status": "dormant"
   },
   {
    "id": 442001,
@@ -25583,48 +25681,6 @@
    "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 77,
-   "status": "dormant"
-  },
-  {
-   "id": 441775,
-   "url": "https://athenaglauxintelligence.news/fr/event/441775.html",
-   "title": "Serbia Charges 7 Over Smuggling Russian Explosives, FPV Drones to EU",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-07T20:19:06Z",
-   "last_reported": "2026-12-08T14:04:51Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 70,
-   "status": "dormant"
-  },
-  {
-   "id": 441670,
-   "url": "https://athenaglauxintelligence.news/fr/event/441670.html",
-   "title": "UN Security Council adopts resolution on medical protection in conflicts",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-07T20:17:06Z",
-   "last_reported": "2026-12-08T20:45:50Z",
-   "outlets": 12,
-   "countries": 11,
-   "risk_score": 6.8,
-   "risk_band": "high",
-   "confidence_pct": 85,
-   "status": "dormant"
-  },
-  {
-   "id": 442071,
-   "url": "https://athenaglauxintelligence.news/fr/event/442071.html",
-   "title": "Two lawmakers from Eisenkot's party and UTJ to vote against new gov't",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-07T20:08:53Z",
-   "last_reported": "2026-12-09T18:40:58Z",
-   "outlets": 6,
-   "countries": 2,
-   "risk_score": 0.9,
-   "risk_band": "low",
-   "confidence_pct": 72,
    "status": "dormant"
   }
  ]
