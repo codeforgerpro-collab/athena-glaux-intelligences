@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-15T06:54:21Z",
+ "generated": "2026-12-15T07:08:59Z",
  "window_days": 7,
  "language": "en",
- "count": 1833,
+ "count": 1832,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -75,6 +75,20 @@
    "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 75,
+   "status": "spreading"
+  },
+  {
+   "id": 578235,
+   "url": "https://athenaglauxintelligence.news/event/578235.html",
+   "title": "KPIL secures new orders worth ₹2,534 crore across T&D, B&F businesses",
+   "section": "Business",
+   "first_reported": "2026-12-15T04:10:09Z",
+   "last_reported": "2026-12-15T06:34:45Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 51,
    "status": "spreading"
   },
   {
@@ -176,6 +190,20 @@
    "status": "spreading"
   },
   {
+   "id": 574735,
+   "url": "https://athenaglauxintelligence.news/event/574735.html",
+   "title": "Jaishankar calls US-India trade deal 'momentous'",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-15T01:34:40Z",
+   "last_reported": "2026-12-15T06:56:16Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 67,
+   "status": "peaking"
+  },
+  {
    "id": 575100,
    "url": "https://athenaglauxintelligence.news/event/575100.html",
    "title": "WP: trump called Zelensky an obstacle to the settlement in Ukraine",
@@ -212,10 +240,10 @@
    "last_reported": "2026-12-15T06:52:21Z",
    "outlets": 7,
    "countries": 1,
-   "risk_score": 1.4,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 64,
-   "status": "fading"
+   "confidence_pct": 65,
+   "status": "peaking"
   },
   {
    "id": 573654,
@@ -363,13 +391,13 @@
    "title": "RBA sells about 36 tonnes of Gold, nearly half of its reserves",
    "section": "Economy & Markets",
    "first_reported": "2026-12-14T22:40:36Z",
-   "last_reported": "2026-12-15T02:56:58Z",
-   "outlets": 6,
-   "countries": 3,
+   "last_reported": "2026-12-15T05:39:48Z",
+   "outlets": 7,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 78,
-   "status": "spreading"
+   "confidence_pct": 81,
+   "status": "fading"
   },
   {
    "id": 572554,
@@ -391,13 +419,13 @@
    "title": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
    "section": "Energy & Environment",
    "first_reported": "2026-12-14T22:20:07Z",
-   "last_reported": "2026-12-15T06:40:09Z",
-   "outlets": 5,
-   "countries": 4,
+   "last_reported": "2026-12-15T06:57:26Z",
+   "outlets": 4,
+   "countries": 5,
    "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 74,
-   "status": "peaking"
+   "confidence_pct": 80,
+   "status": "spreading"
   },
   {
    "id": 576680,
@@ -462,12 +490,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-14T21:52:24Z",
    "last_reported": "2026-12-15T06:24:21Z",
-   "outlets": 15,
-   "countries": 8,
-   "risk_score": 4.9,
-   "risk_band": "elevated",
-   "confidence_pct": 90,
-   "status": "spreading"
+   "outlets": 16,
+   "countries": 9,
+   "risk_score": 3.9,
+   "risk_band": "moderate",
+   "confidence_pct": 89,
+   "status": "peaking"
   },
   {
    "id": 571405,
@@ -629,9 +657,9 @@
    "title": "OpenAI Unveils 'Skydive', Lets ChatGPT Control Computers With Voice Commands",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-14T19:00:00Z",
-   "last_reported": "2026-12-15T05:49:46Z",
-   "outlets": 19,
-   "countries": 9,
+   "last_reported": "2026-12-15T06:54:47Z",
+   "outlets": 20,
+   "countries": 10,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 91,
@@ -797,12 +825,12 @@
    "title": "Putin: Legitimacy of Ukraine’s Constitutional Court must be confirmed to conclude peace treaty",
    "section": "Geopolitics",
    "first_reported": "2026-12-14T17:21:02Z",
-   "last_reported": "2026-12-14T21:02:01Z",
-   "outlets": 6,
-   "countries": 4,
+   "last_reported": "2026-12-15T06:23:00Z",
+   "outlets": 7,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 80,
+   "confidence_pct": 84,
    "status": "fading"
   },
   {
@@ -1749,7 +1777,7 @@
    "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
    "section": "Geopolitics",
    "first_reported": "2026-12-14T09:49:00Z",
-   "last_reported": "2026-12-15T02:39:10Z",
+   "last_reported": "2026-12-15T07:06:45Z",
    "outlets": 43,
    "countries": 26,
    "risk_score": 2.8,
@@ -2001,7 +2029,7 @@
    "title": "FSSAI finds India Gate basmati rice sample ‘unsafe’, orders KRBL to recall batch",
    "section": "Business",
    "first_reported": "2026-12-14T08:08:40Z",
-   "last_reported": "2026-12-14T09:28:27Z",
+   "last_reported": "2026-12-15T07:01:54Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 4.5,
@@ -2393,12 +2421,12 @@
    "title": "Sara Duterte ready for Ombudsman probe regardless of impeachment verdict — spox",
    "section": "Geopolitics",
    "first_reported": "2026-12-14T05:52:15Z",
-   "last_reported": "2026-12-15T00:47:00Z",
+   "last_reported": "2026-12-15T06:59:12Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 3.8,
+   "risk_score": 3.5,
    "risk_band": "moderate",
-   "confidence_pct": 54,
+   "confidence_pct": 55,
    "status": "fading"
   },
   {
@@ -2712,16 +2740,16 @@
   {
    "id": 556053,
    "url": "https://athenaglauxintelligence.news/event/556053.html",
-   "title": "Chinese electric vehicle stocks rise on bets for more subsidies",
+   "title": "Electric vehicles account for nearly 1 in 4 new cars in Seoul",
    "section": "Economy & Markets",
    "first_reported": "2026-12-14T04:05:06Z",
-   "last_reported": "2026-12-15T05:17:03Z",
+   "last_reported": "2026-12-15T06:57:02Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "fading"
+   "confidence_pct": 64,
+   "status": "peaking"
   },
   {
    "id": 555762,
@@ -2883,7 +2911,7 @@
    "title": "Japan enacts 2-year food tax cut, cash aid amid rising prices",
    "section": "Economy & Markets",
    "first_reported": "2026-12-14T02:42:47Z",
-   "last_reported": "2026-12-15T00:34:46Z",
+   "last_reported": "2026-12-15T07:05:49Z",
    "outlets": 5,
    "countries": 2,
    "risk_score": 0.0,
@@ -3093,12 +3121,12 @@
    "title": "State Bank of Pakistan keeps policy rate unchanged at 12pc",
    "section": "Economy & Markets",
    "first_reported": "2026-12-14T01:33:10Z",
-   "last_reported": "2026-12-15T01:03:01Z",
+   "last_reported": "2026-12-15T06:55:11Z",
    "outlets": 7,
    "countries": 3,
    "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 82,
+   "confidence_pct": 81,
    "status": "fading"
   },
   {
@@ -7486,13 +7514,13 @@
   {
    "id": 529767,
    "url": "https://athenaglauxintelligence.news/event/529767.html",
-   "title": "Iran gas consumption eases from recent peak but shortages threaten winter supply",
+   "title": "Iran gas output jumps to 781 mcm as winter demand puts pressure on supplies",
    "section": "Business",
    "first_reported": "2026-12-12T10:37:24Z",
-   "last_reported": "2026-12-14T09:14:44Z",
+   "last_reported": "2026-12-15T06:54:21Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.4,
+   "risk_score": 1.3,
    "risk_band": "low",
    "confidence_pct": 57,
    "status": "fading"
@@ -8805,12 +8833,12 @@
    "title": "Air defenses intercept 36 Ukrainian drones over Russian regions",
    "section": "Geopolitics",
    "first_reported": "2026-12-12T03:01:31Z",
-   "last_reported": "2026-12-15T04:07:03Z",
+   "last_reported": "2026-12-15T06:57:00Z",
    "outlets": 19,
    "countries": 11,
    "risk_score": 3.8,
    "risk_band": "moderate",
-   "confidence_pct": 92,
+   "confidence_pct": 91,
    "status": "peaking"
   },
   {
@@ -8959,7 +8987,7 @@
    "title": "Burnham met AI leaders in Miami ahead of G20 summit, No 10 says",
    "section": "Geopolitics",
    "first_reported": "2026-12-12T01:30:00Z",
-   "last_reported": "2026-12-15T06:28:48Z",
+   "last_reported": "2026-12-15T06:54:51Z",
    "outlets": 153,
    "countries": 64,
    "risk_score": 5.3,
@@ -9049,7 +9077,7 @@
    "risk_score": 6.1,
    "risk_band": "high",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 520736,
@@ -9142,7 +9170,7 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-11T23:05:07Z",
    "last_reported": "2026-12-15T03:00:00Z",
-   "outlets": 22,
+   "outlets": 23,
    "countries": 13,
    "risk_score": 3.1,
    "risk_band": "moderate",
@@ -9766,14 +9794,28 @@
    "status": "fading"
   },
   {
+   "id": 514568,
+   "url": "https://athenaglauxintelligence.news/event/514568.html",
+   "title": "Relevance Of TETFUND In Our Educational Sector",
+   "section": "Business",
+   "first_reported": "2026-12-11T16:39:15Z",
+   "last_reported": "2026-12-15T06:35:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 55,
+   "status": "fading"
+  },
+  {
    "id": 572082,
    "url": "https://athenaglauxintelligence.news/event/572082.html",
    "title": "Trump appears to doze off at G20 summit",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T16:38:49Z",
-   "last_reported": "2026-12-15T06:50:25Z",
-   "outlets": 198,
-   "countries": 75,
+   "last_reported": "2026-12-15T06:54:12Z",
+   "outlets": 199,
+   "countries": 76,
    "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 89,
@@ -10317,10 +10359,10 @@
    "title": "India, US sign interim trade deal at Miami G20 Summit",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T13:17:14Z",
-   "last_reported": "2026-12-15T05:49:30Z",
-   "outlets": 170,
+   "last_reported": "2026-12-15T06:56:46Z",
+   "outlets": 171,
    "countries": 72,
-   "risk_score": 5.3,
+   "risk_score": 5.4,
    "risk_band": "elevated",
    "confidence_pct": 88,
    "status": "spreading"
@@ -10975,13 +11017,13 @@
    "title": "Syria and Egypt sign aviation deal to expand passenger and cargo flights",
    "section": "Trade & Industry",
    "first_reported": "2026-12-11T09:13:37Z",
-   "last_reported": "2026-12-15T06:16:48Z",
-   "outlets": 24,
-   "countries": 17,
-   "risk_score": 1.7,
+   "last_reported": "2026-12-15T06:55:35Z",
+   "outlets": 25,
+   "countries": 18,
+   "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 508190,
@@ -12137,10 +12179,10 @@
    "title": "What Uzbekistan Brings to the G20 Summit",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T03:23:06Z",
-   "last_reported": "2026-12-15T06:40:59Z",
-   "outlets": 149,
-   "countries": 59,
-   "risk_score": 4.4,
+   "last_reported": "2026-12-15T07:02:27Z",
+   "outlets": 150,
+   "countries": 60,
+   "risk_score": 4.5,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "spreading"
@@ -13327,13 +13369,13 @@
    "title": "Pashinyan: Peace has been established between Armenia and Azerbaijan after more than three decades of conflict",
    "section": "Geopolitics",
    "first_reported": "2026-12-10T18:12:30Z",
-   "last_reported": "2026-12-15T06:48:00Z",
+   "last_reported": "2026-12-15T07:02:27Z",
    "outlets": 23,
    "countries": 14,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
+   "risk_score": 4.3,
+   "risk_band": "elevated",
    "confidence_pct": 84,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 544316,
@@ -13347,7 +13389,7 @@
    "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 496820,
@@ -17821,7 +17863,7 @@
    "title": "Rangers have work to do to follow up Premier Sports Cup win – Derek McInnes",
    "section": "Energy & Environment",
    "first_reported": "2026-12-09T20:22:27Z",
-   "last_reported": "2026-12-14T03:35:50Z",
+   "last_reported": "2026-12-15T07:00:04Z",
    "outlets": 6,
    "countries": 2,
    "risk_score": 1.8,
@@ -18647,12 +18689,12 @@
    "title": "BiH offers help to Serbia after terrifying explosions",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-09T15:33:55Z",
-   "last_reported": "2026-12-14T10:13:00Z",
+   "last_reported": "2026-12-15T05:55:00Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 3.6,
    "risk_band": "moderate",
-   "confidence_pct": 65,
+   "confidence_pct": 66,
    "status": "fading"
   },
   {
@@ -25612,62 +25654,6 @@
    "risk_band": "moderate",
    "confidence_pct": 61,
    "status": "dormant"
-  },
-  {
-   "id": 449645,
-   "url": "https://athenaglauxintelligence.news/event/449645.html",
-   "title": "Putin backs central bank chief staying on to handle war-hit economy",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-08T07:02:51Z",
-   "last_reported": "2026-12-13T17:28:27Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.8,
-   "risk_band": "low",
-   "confidence_pct": 69,
-   "status": "fading"
-  },
-  {
-   "id": 449626,
-   "url": "https://athenaglauxintelligence.news/event/449626.html",
-   "title": "PM Anwar: Malaysia and Thailand agree to step up border security, rail links",
-   "section": "Trade & Industry",
-   "first_reported": "2026-12-08T07:01:02Z",
-   "last_reported": "2026-12-08T10:14:53Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.6,
-   "risk_band": "low",
-   "confidence_pct": 61,
-   "status": "dormant"
-  },
-  {
-   "id": 449582,
-   "url": "https://athenaglauxintelligence.news/event/449582.html",
-   "title": "(LEAD) S. Korea reviews U.S. request for 2nd payment for Texas energy project",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-08T07:00:50Z",
-   "last_reported": "2026-12-08T09:27:02Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 67,
-   "status": "dormant"
-  },
-  {
-   "id": 487550,
-   "url": "https://athenaglauxintelligence.news/event/487550.html",
-   "title": "Maldives: ADAM - Tropical Cyclone Kaani: Wind Dashboard (11 December 2026)",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-08T06:59:51Z",
-   "last_reported": "2026-12-14T10:34:33Z",
-   "outlets": 44,
-   "countries": 20,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 90,
-   "status": "fading"
   }
  ]
 }
