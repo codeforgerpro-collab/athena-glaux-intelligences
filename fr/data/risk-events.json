@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-15T01:20:12Z",
+ "generated": "2026-12-15T01:50:51Z",
  "window_days": 7,
  "language": "fr",
- "count": 1824,
+ "count": 1821,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 573386,
+   "url": "https://athenaglauxintelligence.news/fr/event/573386.html",
+   "title": "Oracle Cloud Revenue Surges 38% Amid China Deal Replacement",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-15T00:44:52Z",
+   "last_reported": "2026-12-15T01:31:59Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 63,
+   "status": "spreading"
+  },
   {
    "id": 572643,
    "url": "https://athenaglauxintelligence.news/fr/event/572643.html",
@@ -55,12 +69,12 @@
    "title": "N/Korea’s Kim visits nuclear base, eyes weapons push",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T21:53:30Z",
-   "last_reported": "2026-12-14T23:23:57Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.9,
+   "last_reported": "2026-12-15T01:00:39Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 75,
+   "confidence_pct": 79,
    "status": "spreading"
   },
   {
@@ -97,13 +111,13 @@
    "title": "UN chief says leaving with ‘heavy heart’ as ‘conflicts multiplying’",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T21:21:12Z",
-   "last_reported": "2026-12-14T22:02:55Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 69,
-   "status": "spreading"
+   "last_reported": "2026-12-15T01:08:24Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 80,
+   "status": "peaking"
   },
   {
    "id": 571627,
@@ -170,10 +184,10 @@
    "last_reported": "2026-12-14T21:02:38Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.0,
+   "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 51,
-   "status": "spreading"
+   "status": "emerging"
   },
   {
    "id": 569656,
@@ -254,10 +268,10 @@
    "last_reported": "2026-12-14T20:55:55Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 4.6,
+   "risk_score": 4.5,
    "risk_band": "elevated",
    "confidence_pct": 61,
-   "status": "spreading"
+   "status": "emerging"
   },
   {
    "id": 567884,
@@ -758,9 +772,9 @@
    "last_reported": "2026-12-15T00:46:29Z",
    "outlets": 6,
    "countries": 4,
-   "risk_score": 2.8,
+   "risk_score": 2.7,
    "risk_band": "moderate",
-   "confidence_pct": 78,
+   "confidence_pct": 76,
    "status": "spreading"
   },
   {
@@ -853,7 +867,7 @@
    "title": "India-US interim trade deal: An explainer",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-14T11:21:03Z",
-   "last_reported": "2026-12-15T00:33:37Z",
+   "last_reported": "2026-12-15T01:28:33Z",
    "outlets": 8,
    "countries": 1,
    "risk_score": 1.8,
@@ -867,13 +881,13 @@
    "title": "QatarEnergy Cuts LNG Supplies to India's Petronet by One-Third for 2027",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-14T11:15:00Z",
-   "last_reported": "2026-12-14T17:46:00Z",
-   "outlets": 7,
+   "last_reported": "2026-12-15T01:42:16Z",
+   "outlets": 8,
    "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 85,
-   "status": "spreading"
+   "confidence_pct": 87,
+   "status": "fading"
   },
   {
    "id": 562118,
@@ -937,10 +951,10 @@
    "title": "EU adopts sanctions against Iran over French supermarket cyber attack",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T10:34:02Z",
-   "last_reported": "2026-12-14T15:50:46Z",
-   "outlets": 22,
-   "countries": 20,
-   "risk_score": 5.5,
+   "last_reported": "2026-12-15T01:40:38Z",
+   "outlets": 23,
+   "countries": 21,
+   "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "fading"
@@ -965,12 +979,12 @@
    "title": "Midwest Energy inaugurates ₹250 crore rare earth magnet plant in Hyderabad",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-14T10:09:55Z",
-   "last_reported": "2026-12-14T17:30:00Z",
-   "outlets": 6,
+   "last_reported": "2026-12-15T01:30:34Z",
+   "outlets": 7,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 79,
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -1049,7 +1063,7 @@
    "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T09:49:00Z",
-   "last_reported": "2026-12-14T23:14:00Z",
+   "last_reported": "2026-12-15T01:17:25Z",
    "outlets": 42,
    "countries": 25,
    "risk_score": 3.0,
@@ -1497,13 +1511,13 @@
    "title": "India’s wholesale inflation eases to 11.92% in November",
    "section": "Économie et marchés",
    "first_reported": "2026-12-14T06:45:13Z",
-   "last_reported": "2026-12-14T08:52:06Z",
-   "outlets": 5,
+   "last_reported": "2026-12-15T01:40:34Z",
+   "outlets": 6,
    "countries": 3,
-   "risk_score": 1.1,
+   "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 73,
-   "status": "spreading"
+   "confidence_pct": 76,
+   "status": "fading"
   },
   {
    "id": 557829,
@@ -1690,16 +1704,16 @@
   {
    "id": 557369,
    "url": "https://athenaglauxintelligence.news/fr/event/557369.html",
-   "title": "Ecuador declares 90-day national emergency over El Nino",
+   "title": "Ecuador, Peru declare 90-day emergencies over El Niño",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-14T05:37:45Z",
-   "last_reported": "2026-12-14T23:31:00Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 5.2,
-   "risk_band": "elevated",
+   "last_reported": "2026-12-15T00:43:13Z",
+   "outlets": 11,
+   "countries": 9,
+   "risk_score": 6.0,
+   "risk_band": "high",
    "confidence_pct": 87,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 556863,
@@ -2043,13 +2057,13 @@
    "title": "‘Don’t know if he is alive’: Race against time as 57 workers remain trapped in Bengal mine",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-14T02:46:14Z",
-   "last_reported": "2026-12-14T23:50:01Z",
+   "last_reported": "2026-12-15T01:14:42Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 0.5,
+   "risk_score": 0.6,
    "risk_band": "low",
-   "confidence_pct": 53,
-   "status": "fading"
+   "confidence_pct": 52,
+   "status": "peaking"
   },
   {
    "id": 554899,
@@ -2274,20 +2288,6 @@
    "risk_band": "low",
    "confidence_pct": 44,
    "status": "peaking"
-  },
-  {
-   "id": 556064,
-   "url": "https://athenaglauxintelligence.news/fr/event/556064.html",
-   "title": "The State Department's Earthquake Command, Emergency Management Department upgraded the national earthquake emergency response to level two.",
-   "section": "Énergie et environnement",
-   "first_reported": "2026-12-14T01:10:11Z",
-   "last_reported": "2026-12-14T10:50:46Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 5.4,
-   "risk_band": "elevated",
-   "confidence_pct": 72,
-   "status": "spreading"
   },
   {
    "id": 553906,
@@ -2564,10 +2564,10 @@
    "last_reported": "2026-12-14T23:29:05Z",
    "outlets": 9,
    "countries": 5,
-   "risk_score": 6.3,
+   "risk_score": 6.0,
    "risk_band": "high",
-   "confidence_pct": 78,
-   "status": "spreading"
+   "confidence_pct": 77,
+   "status": "fading"
   },
   {
    "id": 552603,
@@ -2911,13 +2911,13 @@
    "title": "Gunmen Kill 2 Polio Workers in Pakistan, Police Protests Disrupt Vaccinations",
    "section": "Géopolitique",
    "first_reported": "2026-12-13T18:10:15Z",
-   "last_reported": "2026-12-14T15:08:55Z",
-   "outlets": 11,
+   "last_reported": "2026-12-15T01:44:02Z",
+   "outlets": 12,
    "countries": 9,
-   "risk_score": 6.5,
+   "risk_score": 6.0,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 550324,
@@ -3149,13 +3149,13 @@
    "title": "Serbia, still smoke two days after the factory explosion",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-13T16:31:41Z",
-   "last_reported": "2026-12-14T22:03:15Z",
-   "outlets": 16,
+   "last_reported": "2026-12-15T01:32:51Z",
+   "outlets": 17,
    "countries": 13,
-   "risk_score": 6.3,
-   "risk_band": "high",
+   "risk_score": 5.9,
+   "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 549411,
@@ -4611,6 +4611,20 @@
    "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 72,
+   "status": "fading"
+  },
+  {
+   "id": 556064,
+   "url": "https://athenaglauxintelligence.news/fr/event/556064.html",
+   "title": "The State Department's Earthquake Command, Emergency Management Department upgraded the national earthquake emergency response to level two.",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-13T05:06:04Z",
+   "last_reported": "2026-12-14T10:50:46Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 4.9,
+   "risk_band": "elevated",
+   "confidence_pct": 78,
    "status": "fading"
   },
   {
@@ -6495,12 +6509,12 @@
    "title": "Warren Buffett's will leaves $100,000 to each Berkshire Hathaway HQ employee",
    "section": "Économie et marchés",
    "first_reported": "2026-12-12T10:28:00Z",
-   "last_reported": "2026-12-15T00:34:43Z",
-   "outlets": 20,
-   "countries": 10,
-   "risk_score": 2.3,
+   "last_reported": "2026-12-15T01:40:23Z",
+   "outlets": 22,
+   "countries": 12,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "peaking"
   },
   {
@@ -7920,10 +7934,10 @@
   {
    "id": 556096,
    "url": "https://athenaglauxintelligence.news/fr/event/556096.html",
-   "title": "Trump says he may veto any defense spending bill with Iran restrictions",
+   "title": "Burnham acknowledges Trump’s war in Iran has affected UK living standards",
    "section": "Géopolitique",
    "first_reported": "2026-12-12T01:05:45Z",
-   "last_reported": "2026-12-15T01:03:42Z",
+   "last_reported": "2026-12-15T01:35:36Z",
    "outlets": 55,
    "countries": 33,
    "risk_score": 7.5,
@@ -8343,13 +8357,13 @@
    "title": "'Thank you, PM Modi': Canada's Carney highlights India trade pact at G20 Summit",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T19:33:21Z",
-   "last_reported": "2026-12-14T22:41:27Z",
+   "last_reported": "2026-12-15T00:59:48Z",
    "outlets": 79,
    "countries": 35,
-   "risk_score": 4.7,
+   "risk_score": 4.6,
    "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 516411,
@@ -8707,9 +8721,9 @@
    "title": "Trump appears to doze off at G20 summit",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T16:38:49Z",
-   "last_reported": "2026-12-15T01:19:19Z",
-   "outlets": 129,
-   "countries": 54,
+   "last_reported": "2026-12-15T01:44:43Z",
+   "outlets": 135,
+   "countries": 56,
    "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 88,
@@ -9911,13 +9925,13 @@
    "title": "Syria and Egypt sign aviation deal to expand passenger and cargo flights",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-11T09:13:37Z",
-   "last_reported": "2026-12-15T00:55:53Z",
-   "outlets": 21,
-   "countries": 15,
-   "risk_score": 1.7,
+   "last_reported": "2026-12-15T01:23:21Z",
+   "outlets": 23,
+   "countries": 16,
+   "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 508190,
@@ -11087,10 +11101,10 @@
    "title": "What Uzbekistan Brings to the G20 Summit",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T03:23:06Z",
-   "last_reported": "2026-12-14T22:05:26Z",
-   "outlets": 154,
+   "last_reported": "2026-12-15T01:11:58Z",
+   "outlets": 153,
    "countries": 62,
-   "risk_score": 4.2,
+   "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "fading"
@@ -12263,13 +12277,13 @@
    "title": "Pashinyan: Peace has been established between Armenia and Azerbaijan after more than three decades of conflict",
    "section": "Géopolitique",
    "first_reported": "2026-12-10T18:12:30Z",
-   "last_reported": "2026-12-14T19:51:36Z",
+   "last_reported": "2026-12-14T21:37:35Z",
    "outlets": 23,
    "countries": 14,
-   "risk_score": 4.6,
-   "risk_band": "elevated",
+   "risk_score": 3.9,
+   "risk_band": "moderate",
    "confidence_pct": 84,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 544316,
@@ -14769,13 +14783,13 @@
    "title": "China to send representative to operation ceremony of Malaysia's East Coast Rail Link",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-10T08:18:21Z",
-   "last_reported": "2026-12-12T10:50:50Z",
-   "outlets": 3,
+   "last_reported": "2026-12-15T01:27:01Z",
+   "outlets": 4,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 54,
-   "status": "peaking"
+   "confidence_pct": 63,
+   "status": "fading"
   },
   {
    "id": 488788,
@@ -25485,62 +25499,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 81,
-   "status": "dormant"
-  },
-  {
-   "id": 482117,
-   "url": "https://athenaglauxintelligence.news/fr/event/482117.html",
-   "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-08T01:50:00Z",
-   "last_reported": "2026-12-11T01:39:54Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "dormant"
-  },
-  {
-   "id": 445236,
-   "url": "https://athenaglauxintelligence.news/fr/event/445236.html",
-   "title": "TCS selected as first systems integrator for Mistral's Crash Dynamics model",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-08T01:39:18Z",
-   "last_reported": "2026-12-08T07:05:44Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 56,
-   "status": "dormant"
-  },
-  {
-   "id": 445386,
-   "url": "https://athenaglauxintelligence.news/fr/event/445386.html",
-   "title": "Central Tokyo logs record annual rainfall: Japan weather agency",
-   "section": "Énergie et environnement",
-   "first_reported": "2026-12-08T01:39:12Z",
-   "last_reported": "2026-12-09T00:58:42Z",
-   "outlets": 8,
-   "countries": 8,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 80,
-   "status": "dormant"
-  },
-  {
-   "id": 449576,
-   "url": "https://athenaglauxintelligence.news/fr/event/449576.html",
-   "title": "Apple Pay launches in Pakistan",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-08T01:28:23Z",
-   "last_reported": "2026-12-09T10:25:29Z",
-   "outlets": 9,
-   "countries": 6,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 84,
    "status": "dormant"
   }
  ]
