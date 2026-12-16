@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-16T19:07:29Z",
+ "generated": "2026-12-16T19:28:30Z",
  "window_days": 7,
  "language": "en",
- "count": 1854,
+ "count": 1855,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -56,11 +56,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-16T16:44:00Z",
    "last_reported": "2026-12-16T18:27:27Z",
-   "outlets": 6,
+   "outlets": 7,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 82,
+   "confidence_pct": 84,
    "status": "spreading"
   },
   {
@@ -70,25 +70,25 @@
    "section": "Economy & Markets",
    "first_reported": "2026-12-16T16:19:38Z",
    "last_reported": "2026-12-16T18:54:20Z",
-   "outlets": 7,
+   "outlets": 8,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 74,
+   "confidence_pct": 76,
    "status": "spreading"
   },
   {
    "id": 607923,
    "url": "https://athenaglauxintelligence.news/event/607923.html",
-   "title": "Mother of all deals",
+   "title": "EU, India formally sign ‘mother of all’ trade deals",
    "section": "Trade & Industry",
    "first_reported": "2026-12-16T16:19:13Z",
    "last_reported": "2026-12-16T19:00:41Z",
-   "outlets": 5,
-   "countries": 5,
+   "outlets": 9,
+   "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -97,12 +97,12 @@
    "title": "Call to resume dialogue on Gaza and West Bank in pope-Herzog phone call",
    "section": "Economy & Markets",
    "first_reported": "2026-12-16T16:06:48Z",
-   "last_reported": "2026-12-16T17:46:28Z",
-   "outlets": 4,
+   "last_reported": "2026-12-16T19:23:18Z",
+   "outlets": 5,
    "countries": 4,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 78,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 81,
    "status": "spreading"
   },
   {
@@ -218,6 +218,20 @@
    "status": "spreading"
   },
   {
+   "id": 606011,
+   "url": "https://athenaglauxintelligence.news/event/606011.html",
+   "title": "Ukraine, US, Russian delegations discuss mechanisms for responding to ceasefire violations – Budanov",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-16T14:46:01Z",
+   "last_reported": "2026-12-16T18:31:40Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 69,
+   "status": "peaking"
+  },
+  {
    "id": 605751,
    "url": "https://athenaglauxintelligence.news/event/605751.html",
    "title": "Heritage series: GH¢5 note spelling error occurred after design stage – Asiama tells Parliament",
@@ -243,6 +257,20 @@
    "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 67,
+   "status": "peaking"
+  },
+  {
+   "id": 605921,
+   "url": "https://athenaglauxintelligence.news/event/605921.html",
+   "title": "Macron Vows Interceptors for Ukraine, Jabs at Trump Over Peace Talks",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-16T13:39:00Z",
+   "last_reported": "2026-12-16T19:18:14Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 89,
    "status": "peaking"
   },
   {
@@ -391,13 +419,13 @@
    "title": "Cyera hits $20 billion valuation as investors bet on AI security",
    "section": "Business",
    "first_reported": "2026-12-16T12:14:04Z",
-   "last_reported": "2026-12-16T18:59:54Z",
-   "outlets": 4,
+   "last_reported": "2026-12-16T19:13:34Z",
+   "outlets": 5,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 69,
-   "status": "emerging"
+   "confidence_pct": 73,
+   "status": "peaking"
   },
   {
    "id": 603993,
@@ -428,18 +456,32 @@
    "status": "peaking"
   },
   {
+   "id": 604458,
+   "url": "https://athenaglauxintelligence.news/event/604458.html",
+   "title": "Former Prime Minister of Bosnia and Herzegovina is released from prison. He is preparing for a grand welcome.",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-16T12:00:00Z",
+   "last_reported": "2026-12-16T19:10:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 68,
+   "status": "emerging"
+  },
+  {
    "id": 603504,
    "url": "https://athenaglauxintelligence.news/event/603504.html",
    "title": "Rescuers continue searching site of Serbian arms factory blast as EU sends help",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-16T11:52:24Z",
-   "last_reported": "2026-12-16T15:31:21Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 66,
-   "status": "peaking"
+   "last_reported": "2026-12-16T19:09:31Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 6.0,
+   "risk_band": "high",
+   "confidence_pct": 74,
+   "status": "emerging"
   },
   {
    "id": 603836,
@@ -482,6 +524,20 @@
    "risk_band": "low",
    "confidence_pct": 81,
    "status": "spreading"
+  },
+  {
+   "id": 603909,
+   "url": "https://athenaglauxintelligence.news/event/603909.html",
+   "title": "Survivor of Oct 7 Hamas massacre wins lottery in Israel, vows to ‘do good’",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-16T11:40:44Z",
+   "last_reported": "2026-12-16T18:37:51Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 6.8,
+   "risk_band": "high",
+   "confidence_pct": 65,
+   "status": "emerging"
   },
   {
    "id": 602804,
@@ -722,6 +778,20 @@
    "status": "spreading"
   },
   {
+   "id": 600605,
+   "url": "https://athenaglauxintelligence.news/event/600605.html",
+   "title": "Portuguese fishermen will be able to fish another 8,400 tonnes in 2027: reinforcement worth 19 million euros",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-16T08:55:21Z",
+   "last_reported": "2026-12-16T19:03:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 54,
+   "status": "emerging"
+  },
+  {
    "id": 601089,
    "url": "https://athenaglauxintelligence.news/event/601089.html",
    "title": "Driver injured in car explosion in Odesa's Kyivskyi district",
@@ -920,12 +990,12 @@
   {
    "id": 599101,
    "url": "https://athenaglauxintelligence.news/event/599101.html",
-   "title": "Israeli shelling kills 2 UN peacekeepers in Syria, wounds 15",
+   "title": "Two Killed, 15 Injured in Israeli Shelling of UN Facility in Southern Syria",
    "section": "Geopolitics",
    "first_reported": "2026-12-16T07:33:00Z",
-   "last_reported": "2026-12-16T19:01:25Z",
-   "outlets": 47,
-   "countries": 33,
+   "last_reported": "2026-12-16T19:16:58Z",
+   "outlets": 48,
+   "countries": 34,
    "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 89,
@@ -1134,12 +1204,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-16T06:16:43Z",
    "last_reported": "2026-12-16T17:51:00Z",
-   "outlets": 3,
-   "countries": 1,
+   "outlets": 4,
+   "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 45,
-   "status": "emerging"
+   "confidence_pct": 61,
+   "status": "fading"
   },
   {
    "id": 597221,
@@ -1344,11 +1414,11 @@
    "section": "Energy & Environment",
    "first_reported": "2026-12-16T04:30:00Z",
    "last_reported": "2026-12-16T17:47:04Z",
-   "outlets": 7,
+   "outlets": 8,
    "countries": 1,
-   "risk_score": 5.0,
+   "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 69,
+   "confidence_pct": 70,
    "status": "spreading"
   },
   {
@@ -1864,7 +1934,7 @@
    "last_reported": "2026-12-16T18:53:22Z",
    "outlets": 35,
    "countries": 18,
-   "risk_score": 6.3,
+   "risk_score": 6.4,
    "risk_band": "high",
    "confidence_pct": 91,
    "status": "peaking"
@@ -1882,20 +1952,6 @@
    "risk_band": "low",
    "confidence_pct": 86,
    "status": "fading"
-  },
-  {
-   "id": 597917,
-   "url": "https://athenaglauxintelligence.news/event/597917.html",
-   "title": "Brussels gives Portugal two months to end wage discrimination in the public sector",
-   "section": "Business",
-   "first_reported": "2026-12-15T19:33:00Z",
-   "last_reported": "2026-12-16T14:31:30Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 47,
-   "status": "peaking"
   },
   {
    "id": 593793,
@@ -1938,6 +1994,20 @@
    "risk_band": "high",
    "confidence_pct": 91,
    "status": "fading"
+  },
+  {
+   "id": 593931,
+   "url": "https://athenaglauxintelligence.news/event/593931.html",
+   "title": "US consulate shooting suspects charged over attacks on Jewish-owned bakeries in Toronto",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-15T19:19:33Z",
+   "last_reported": "2026-12-16T19:17:03Z",
+   "outlets": 7,
+   "countries": 3,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 75,
+   "status": "spreading"
   },
   {
    "id": 593763,
@@ -2085,13 +2155,13 @@
    "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
    "section": "Geopolitics",
    "first_reported": "2026-12-15T17:30:11Z",
-   "last_reported": "2026-12-16T17:45:29Z",
+   "last_reported": "2026-12-16T19:04:18Z",
    "outlets": 9,
    "countries": 8,
-   "risk_score": 6.4,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 592933,
@@ -2114,12 +2184,12 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-15T17:29:18Z",
    "last_reported": "2026-12-16T19:05:54Z",
-   "outlets": 10,
+   "outlets": 12,
    "countries": 8,
-   "risk_score": 5.2,
+   "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "fading"
+   "confidence_pct": 87,
+   "status": "spreading"
   },
   {
    "id": 592671,
@@ -2340,10 +2410,10 @@
    "last_reported": "2026-12-16T18:57:05Z",
    "outlets": 5,
    "countries": 2,
-   "risk_score": 0.8,
+   "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 65,
-   "status": "fading"
+   "confidence_pct": 66,
+   "status": "peaking"
   },
   {
    "id": 590358,
@@ -2654,6 +2724,20 @@
    "status": "fading"
   },
   {
+   "id": 588431,
+   "url": "https://athenaglauxintelligence.news/event/588431.html",
+   "title": "UK seeks to block Hamas challenge against terrorist designation",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-15T13:49:49Z",
+   "last_reported": "2026-12-16T18:13:10Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 71,
+   "status": "peaking"
+  },
+  {
    "id": 588290,
    "url": "https://athenaglauxintelligence.news/event/588290.html",
    "title": "Dollar and euro were cheaper: NBU course on 16th December and influence on currency market",
@@ -2838,16 +2922,16 @@
   {
    "id": 587946,
    "url": "https://athenaglauxintelligence.news/event/587946.html",
-   "title": "Croatia’s ruling coalition breaks apart as political crisis deepens",
+   "title": "Croatia's ruling coalition collapses as Homeland Movement withdraws from government",
    "section": "Geopolitics",
    "first_reported": "2026-12-15T13:01:00Z",
-   "last_reported": "2026-12-16T17:29:23Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 3.5,
+   "last_reported": "2026-12-16T19:11:27Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 3.6,
    "risk_band": "moderate",
-   "confidence_pct": 83,
-   "status": "peaking"
+   "confidence_pct": 85,
+   "status": "spreading"
   },
   {
    "id": 586473,
@@ -2855,13 +2939,13 @@
    "title": "Conjoined Palestinian twins die in Gaza after Israeli restrictions prevent medical evacuation",
    "section": "Health & Science",
    "first_reported": "2026-12-15T12:57:31Z",
-   "last_reported": "2026-12-16T17:52:13Z",
+   "last_reported": "2026-12-16T18:53:17Z",
    "outlets": 9,
    "countries": 6,
-   "risk_score": 5.8,
+   "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 587251,
@@ -4213,12 +4297,12 @@
    "title": "He warned of gaps before the explosion in Prva Iskra: 'There was more explosive than allowed'",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-15T07:18:54Z",
-   "last_reported": "2026-12-16T14:38:03Z",
+   "last_reported": "2026-12-16T18:41:01Z",
    "outlets": 11,
    "countries": 5,
-   "risk_score": 4.8,
+   "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 86,
+   "confidence_pct": 85,
    "status": "peaking"
   },
   {
@@ -6890,7 +6974,7 @@
    "last_reported": "2026-12-16T18:54:04Z",
    "outlets": 16,
    "countries": 11,
-   "risk_score": 2.9,
+   "risk_score": 2.8,
    "risk_band": "moderate",
    "confidence_pct": 90,
    "status": "fading"
@@ -7584,15 +7668,15 @@
   {
    "id": 565235,
    "url": "https://athenaglauxintelligence.news/event/565235.html",
-   "title": "Vlajčić and officially replaced, revealed who will lead the Ministry of Agriculture",
+   "title": "Photo: David Vlajčić handed over to the Ministry of Agriculture",
    "section": "Geopolitics",
    "first_reported": "2026-12-14T13:19:00Z",
-   "last_reported": "2026-12-16T09:14:00Z",
+   "last_reported": "2026-12-16T17:53:24Z",
    "outlets": 4,
    "countries": 1,
-   "risk_score": 4.0,
-   "risk_band": "elevated",
-   "confidence_pct": 63,
+   "risk_score": 3.7,
+   "risk_band": "moderate",
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -8713,7 +8797,7 @@
    "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 83,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 561116,
@@ -11157,7 +11241,7 @@
    "title": "Qatar strongly condemns the repeated Iranian attacks on Kuwait.",
    "section": "Geopolitics",
    "first_reported": "2026-12-13T20:00:00Z",
-   "last_reported": "2026-12-14T18:40:00Z",
+   "last_reported": "2026-12-16T19:15:00Z",
    "outlets": 15,
    "countries": 11,
    "risk_score": 5.8,
@@ -13579,12 +13663,12 @@
    "title": "Weather forecast today, Wednesday, Morocco.",
    "section": "Economy & Markets",
    "first_reported": "2026-12-13T02:13:47Z",
-   "last_reported": "2026-12-16T07:12:13Z",
-   "outlets": 5,
-   "countries": 6,
+   "last_reported": "2026-12-16T15:03:00Z",
+   "outlets": 6,
+   "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
+   "confidence_pct": 84,
    "status": "fading"
   },
   {
@@ -14834,20 +14918,6 @@
    "status": "fading"
   },
   {
-   "id": 533448,
-   "url": "https://athenaglauxintelligence.news/event/533448.html",
-   "title": "The authorities have approved December 14 as a Day of Mourning for the tragedy in Serbia.",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-12T14:00:00Z",
-   "last_reported": "2026-12-13T15:39:01Z",
-   "outlets": 11,
-   "countries": 9,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 88,
-   "status": "fading"
-  },
-  {
    "id": 533229,
    "url": "https://athenaglauxintelligence.news/event/533229.html",
    "title": "Where to see River Plate - Central Rosary IN VIVO ONLINE at the end of the 2026 Closing Tournament? nnda nnrt",
@@ -14860,6 +14930,20 @@
    "risk_band": "none detected",
    "confidence_pct": 59,
    "status": "peaking"
+  },
+  {
+   "id": 533448,
+   "url": "https://athenaglauxintelligence.news/event/533448.html",
+   "title": "The authorities have approved December 14 as a Day of Mourning for the tragedy in Serbia.",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-12T14:00:00Z",
+   "last_reported": "2026-12-13T15:39:01Z",
+   "outlets": 11,
+   "countries": 9,
+   "risk_score": 3.9,
+   "risk_band": "moderate",
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 533606,
@@ -16782,13 +16866,13 @@
   {
    "id": 557875,
    "url": "https://athenaglauxintelligence.news/event/557875.html",
-   "title": "Andy Burnham to replace and rename BBC TV Licence fee with universal £150 charge",
+   "title": "Andy Burnham says some people will be exempt from new £150 TV licence charge",
    "section": "Geopolitics",
    "first_reported": "2026-12-12T01:30:00Z",
-   "last_reported": "2026-12-16T17:34:53Z",
+   "last_reported": "2026-12-16T18:59:30Z",
    "outlets": 164,
    "countries": 67,
-   "risk_score": 4.8,
+   "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 89,
    "status": "fading"
@@ -16799,13 +16883,13 @@
    "title": "Trump Threatens Iran Strike as Tehran Vows to Break US Blockade",
    "section": "Geopolitics",
    "first_reported": "2026-12-12T01:05:45Z",
-   "last_reported": "2026-12-16T11:00:00Z",
+   "last_reported": "2026-12-16T19:06:24Z",
    "outlets": 57,
    "countries": 34,
-   "risk_score": 7.0,
+   "risk_score": 7.4,
    "risk_band": "high",
    "confidence_pct": 89,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 520773,
@@ -17244,16 +17328,16 @@
   {
    "id": 553170,
    "url": "https://athenaglauxintelligence.news/event/553170.html",
-   "title": "Canada, Brazil, Mexico to Deepen Trade Ties After G20 Talks",
+   "title": "Carney: No progress on trade talks at G20",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T19:33:21Z",
-   "last_reported": "2026-12-16T17:06:30Z",
-   "outlets": 88,
+   "last_reported": "2026-12-16T18:42:56Z",
+   "outlets": 89,
    "countries": 37,
-   "risk_score": 4.2,
+   "risk_score": 4.5,
    "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 516411,
@@ -18213,7 +18297,7 @@
    "title": "Xi leaves Miami after G20 summit",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T13:17:14Z",
-   "last_reported": "2026-12-16T16:39:09Z",
+   "last_reported": "2026-12-16T19:11:51Z",
    "outlets": 178,
    "countries": 75,
    "risk_score": 5.2,
@@ -18924,16 +19008,16 @@
   {
    "id": 570223,
    "url": "https://athenaglauxintelligence.news/event/570223.html",
-   "title": "Egypt and Syria Sign Deal for More Flights",
+   "title": "Enugu Air resumes London flights under direct UK route assignment",
    "section": "Trade & Industry",
    "first_reported": "2026-12-11T09:13:37Z",
-   "last_reported": "2026-12-16T18:24:20Z",
+   "last_reported": "2026-12-16T19:22:11Z",
    "outlets": 33,
    "countries": 24,
-   "risk_score": 1.7,
+   "risk_score": 1.9,
    "risk_band": "low",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 508190,
@@ -19753,7 +19837,7 @@
    "title": "Kenya: Ruto, Trump Discuss Kenya-U.S. Relations During G20 Summit in Florida",
    "section": "Geopolitics",
    "first_reported": "2026-12-11T05:01:53Z",
-   "last_reported": "2026-12-16T09:36:25Z",
+   "last_reported": "2026-12-16T16:30:00Z",
    "outlets": 146,
    "countries": 60,
    "risk_score": 3.2,
@@ -23838,16 +23922,16 @@
   {
    "id": 552715,
    "url": "https://athenaglauxintelligence.news/event/552715.html",
-   "title": "Azerbaijan and Uzbekistan sign memorandum on Zangezur corridor",
+   "title": "Uzbekistan and China set partnership priorities for 2027",
    "section": "Business",
    "first_reported": "2026-12-10T08:11:13Z",
-   "last_reported": "2026-12-15T06:57:24Z",
+   "last_reported": "2026-12-16T17:00:00Z",
    "outlets": 11,
    "countries": 6,
-   "risk_score": 1.4,
+   "risk_score": 1.3,
    "risk_band": "low",
    "confidence_pct": 83,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 488590,
@@ -25028,15 +25112,15 @@
   {
    "id": 484037,
    "url": "https://athenaglauxintelligence.news/event/484037.html",
-   "title": "‘Nitish Kumar’s ideology will be the guiding force for us’: Sanjay Jha",
+   "title": "Nitish Kumar Never Played Caste Politics: Sanjay Jha On His \"Mandal Party\"",
    "section": "Geopolitics",
    "first_reported": "2026-12-10T01:27:15Z",
-   "last_reported": "2026-12-16T11:55:43Z",
+   "last_reported": "2026-12-16T18:57:39Z",
    "outlets": 8,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 65,
+   "confidence_pct": 66,
    "status": "fading"
   },
   {
@@ -25891,76 +25975,6 @@
    "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 63,
-   "status": "dormant"
-  },
-  {
-   "id": 480597,
-   "url": "https://athenaglauxintelligence.news/event/480597.html",
-   "title": "Missile defence coalition to meet in Paris on December 16, Macron says",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-09T19:27:44Z",
-   "last_reported": "2026-12-11T04:00:00Z",
-   "outlets": 10,
-   "countries": 6,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 91,
-   "status": "dormant"
-  },
-  {
-   "id": 480156,
-   "url": "https://athenaglauxintelligence.news/event/480156.html",
-   "title": "Over 80 crypto firms jointly commit to developing post-quantum security measures",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-09T19:27:10Z",
-   "last_reported": "2026-12-10T05:53:58Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.8,
-   "risk_band": "low",
-   "confidence_pct": 75,
-   "status": "dormant"
-  },
-  {
-   "id": 480220,
-   "url": "https://athenaglauxintelligence.news/event/480220.html",
-   "title": "US lawmakers urge Congress to block Israel funding",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-09T19:26:48Z",
-   "last_reported": "2026-12-10T16:08:07Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 2.2,
-   "risk_band": "moderate",
-   "confidence_pct": 59,
-   "status": "dormant"
-  },
-  {
-   "id": 479961,
-   "url": "https://athenaglauxintelligence.news/event/479961.html",
-   "title": "Gold falls from 3-week high as markets assess Fed decision",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-09T19:14:41Z",
-   "last_reported": "2026-12-11T06:28:53Z",
-   "outlets": 8,
-   "countries": 8,
-   "risk_score": 3.4,
-   "risk_band": "moderate",
-   "confidence_pct": 84,
-   "status": "fading"
-  },
-  {
-   "id": 479999,
-   "url": "https://athenaglauxintelligence.news/event/479999.html",
-   "title": "Military police release details of deadly fire at CFB Wainwright",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-09T19:12:26Z",
-   "last_reported": "2026-12-11T04:13:37Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 3.8,
-   "risk_band": "moderate",
-   "confidence_pct": 62,
    "status": "dormant"
   }
  ]
