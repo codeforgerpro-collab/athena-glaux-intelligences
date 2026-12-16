@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-16T20:40:25Z",
+ "generated": "2026-12-16T21:11:24Z",
  "window_days": 7,
  "language": "el",
- "count": 1852,
+ "count": 1851,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -80,11 +80,11 @@
   {
    "id": 607389,
    "url": "https://athenaglauxintelligence.news/el/event/607389.html",
-   "title": "FAAC: FG, states, LGs share N2.231trn November revenue ​",
+   "title": "FAAC: FG, states, LGs share N2.321trn November revenue ​",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-16T16:19:38Z",
-   "last_reported": "2026-12-16T18:54:20Z",
-   "outlets": 8,
+   "last_reported": "2026-12-16T20:45:34Z",
+   "outlets": 9,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
@@ -97,12 +97,12 @@
    "title": "EU, India formally sign ‘mother of all’ trade deals",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-16T16:19:13Z",
-   "last_reported": "2026-12-16T20:02:16Z",
-   "outlets": 10,
-   "countries": 9,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 91,
+   "last_reported": "2026-12-16T20:43:57Z",
+   "outlets": 11,
+   "countries": 10,
+   "risk_score": 1.3,
+   "risk_band": "low",
+   "confidence_pct": 92,
    "status": "spreading"
   },
   {
@@ -150,16 +150,16 @@
   {
    "id": 606844,
    "url": "https://athenaglauxintelligence.news/el/event/606844.html",
-   "title": "Israel approves new settlement expansion in occupied West Bank",
+   "title": "Israel approves the advancement of new settlement plans in occupied West Bank",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-16T15:42:37Z",
-   "last_reported": "2026-12-16T20:19:28Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-12-16T20:46:29Z",
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 60,
-   "status": "peaking"
+   "confidence_pct": 68,
+   "status": "spreading"
   },
   {
    "id": 607246,
@@ -272,6 +272,20 @@
    "risk_band": "low",
    "confidence_pct": 55,
    "status": "peaking"
+  },
+  {
+   "id": 605738,
+   "url": "https://athenaglauxintelligence.news/el/event/605738.html",
+   "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-16T14:22:28Z",
+   "last_reported": "2026-12-16T20:42:34Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.2,
+   "risk_band": "elevated",
+   "confidence_pct": 63,
+   "status": "emerging"
   },
   {
    "id": 605496,
@@ -808,16 +822,16 @@
   {
    "id": 599932,
    "url": "https://athenaglauxintelligence.news/el/event/599932.html",
-   "title": "CPJ raises alarm over 341 journalists imprisoned worldwide",
+   "title": "341 journalists imprisoned worldwide this year",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-16T09:00:00Z",
-   "last_reported": "2026-12-16T16:08:20Z",
+   "last_reported": "2026-12-16T21:05:06Z",
    "outlets": 8,
    "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 85,
-   "status": "spreading"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 600605,
@@ -1035,8 +1049,8 @@
    "title": "Two Killed, 15 Injured in Israeli Shelling of UN Facility in Southern Syria",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-16T07:33:00Z",
-   "last_reported": "2026-12-16T20:11:07Z",
-   "outlets": 58,
+   "last_reported": "2026-12-16T21:00:29Z",
+   "outlets": 60,
    "countries": 36,
    "risk_score": 7.1,
    "risk_band": "high",
@@ -1158,16 +1172,16 @@
   {
    "id": 599372,
    "url": "https://athenaglauxintelligence.news/el/event/599372.html",
-   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-16T07:00:00Z",
-   "last_reported": "2026-12-16T16:46:07Z",
-   "outlets": 3,
+   "last_reported": "2026-12-16T20:38:20Z",
+   "outlets": 4,
    "countries": 2,
-   "risk_score": 4.8,
+   "risk_score": 4.3,
    "risk_band": "elevated",
-   "confidence_pct": 62,
-   "status": "emerging"
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 597616,
@@ -1310,6 +1324,20 @@
    "status": "fading"
   },
   {
+   "id": 595896,
+   "url": "https://athenaglauxintelligence.news/el/event/595896.html",
+   "title": "Lee, Trump to hold fourth summit at Mar-a-Lago on Friday",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-16T05:47:03Z",
+   "last_reported": "2026-12-16T07:25:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 57,
+   "status": "fading"
+  },
+  {
    "id": 597986,
    "url": "https://athenaglauxintelligence.news/el/event/597986.html",
    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
@@ -1413,13 +1441,13 @@
    "title": "India, EU seal ‘mother of all trade deals’",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-16T05:00:00Z",
-   "last_reported": "2026-12-16T16:37:46Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-12-16T20:51:20Z",
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 62,
-   "status": "emerging"
+   "confidence_pct": 71,
+   "status": "fading"
   },
   {
    "id": 596022,
@@ -1534,18 +1562,32 @@
    "status": "fading"
   },
   {
+   "id": 596350,
+   "url": "https://athenaglauxintelligence.news/el/event/596350.html",
+   "title": "EU-India trade deal faces a threat Europe cannot afford – its own populists",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-16T03:00:52Z",
+   "last_reported": "2026-12-16T18:40:05Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 75,
+   "status": "fading"
+  },
+  {
    "id": 595920,
    "url": "https://athenaglauxintelligence.news/el/event/595920.html",
-   "title": "Two Indians arrested with Nvidia chips worth over $200 million in stolen trucks",
+   "title": "2 Indians Caught With $200 Million Worth Of Stolen Nvidia Chips In US",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-16T03:00:00Z",
    "last_reported": "2026-12-16T19:31:01Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 1.2,
+   "outlets": 8,
+   "countries": 5,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 83,
-   "status": "spreading"
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 595465,
@@ -1637,12 +1679,12 @@
    "title": "Zimbabwe: Two Million in Rural Zimbabwe Face Food Shortages in 2027, Govt Says",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-16T01:11:14Z",
-   "last_reported": "2026-12-16T16:31:42Z",
-   "outlets": 4,
+   "last_reported": "2026-12-16T20:38:40Z",
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 4.1,
+   "risk_score": 4.2,
    "risk_band": "elevated",
-   "confidence_pct": 74,
+   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -1814,6 +1856,20 @@
    "status": "spreading"
   },
   {
+   "id": 595018,
+   "url": "https://athenaglauxintelligence.news/el/event/595018.html",
+   "title": "Asiana Airlines ends 38-yr journey with final flight",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-15T22:02:03Z",
+   "last_reported": "2026-12-16T21:03:07Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 79,
+   "status": "spreading"
+  },
+  {
    "id": 595026,
    "url": "https://athenaglauxintelligence.news/el/event/595026.html",
    "title": "Suspect in attempted bombing at MacDill Air Force Base back in U.S.",
@@ -1903,12 +1959,12 @@
    "title": "Kentucky Judge Rules Texas Tech QB Thomas Castellanos, Louisville Basketball Star Seth Trimble Ineligible",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-15T21:08:20Z",
-   "last_reported": "2026-12-15T23:34:35Z",
-   "outlets": 3,
+   "last_reported": "2026-12-16T20:43:14Z",
+   "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 52,
+   "confidence_pct": 58,
    "status": "fading"
   },
   {
@@ -2071,12 +2127,12 @@
    "title": "US consulate shooting suspects charged over attacks on Jewish-owned bakeries in Toronto",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-15T19:19:33Z",
-   "last_reported": "2026-12-16T19:46:36Z",
-   "outlets": 8,
-   "countries": 4,
-   "risk_score": 5.1,
+   "last_reported": "2026-12-16T20:52:14Z",
+   "outlets": 10,
+   "countries": 6,
+   "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 80,
+   "confidence_pct": 83,
    "status": "spreading"
   },
   {
@@ -2701,13 +2757,13 @@
    "title": "Five things to know about NNPC’s Warri, Port Harcourt refineries deal with Chinese consortium",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-15T14:16:45Z",
-   "last_reported": "2026-12-16T12:44:25Z",
+   "last_reported": "2026-12-16T21:06:55Z",
    "outlets": 9,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 75,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 589607,
@@ -3541,13 +3597,13 @@
    "title": "Russian embassy in Serbia on explosions in Barič: We seek public accountability",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-15T10:38:18Z",
-   "last_reported": "2026-12-16T12:52:33Z",
-   "outlets": 11,
+   "last_reported": "2026-12-16T20:16:55Z",
+   "outlets": 10,
    "countries": 5,
-   "risk_score": 4.1,
+   "risk_score": 4.6,
    "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "peaking"
+   "confidence_pct": 85,
+   "status": "fading"
   },
   {
    "id": 583526,
@@ -3569,10 +3625,10 @@
    "title": "Badr urges restraint over dissolution of Kataib Hezbollah",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-15T10:37:57Z",
-   "last_reported": "2026-12-16T17:54:50Z",
+   "last_reported": "2026-12-16T20:56:26Z",
    "outlets": 15,
    "countries": 11,
-   "risk_score": 5.6,
+   "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 92,
    "status": "peaking"
@@ -4787,13 +4843,13 @@
    "title": "Russia, Ukraine complete large prisoner exchange, returning 1,002 people each",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-15T05:59:28Z",
-   "last_reported": "2026-12-16T20:08:22Z",
-   "outlets": 80,
+   "last_reported": "2026-12-16T20:34:13Z",
+   "outlets": 81,
    "countries": 40,
-   "risk_score": 7.3,
+   "risk_score": 7.9,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 578946,
@@ -5431,12 +5487,12 @@
    "title": "Florida subpoenas Meta over its Muse AI agent’s access to personal data",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-15T02:05:00Z",
-   "last_reported": "2026-12-15T21:14:19Z",
-   "outlets": 3,
+   "last_reported": "2026-12-16T21:06:05Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 1.6,
+   "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 70,
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -6857,15 +6913,15 @@
    "id": 567884,
    "url": "https://athenaglauxintelligence.news/el/event/567884.html",
    "title": "MUP: A fire at the Prva Iskra factory in Barić was extinguished",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-14T17:34:09Z",
-   "last_reported": "2026-12-16T17:46:22Z",
-   "outlets": 7,
-   "countries": 3,
-   "risk_score": 3.3,
+   "last_reported": "2026-12-16T20:56:03Z",
+   "outlets": 9,
+   "countries": 4,
+   "risk_score": 3.0,
    "risk_band": "moderate",
-   "confidence_pct": 78,
-   "status": "spreading"
+   "confidence_pct": 83,
+   "status": "fading"
   },
   {
    "id": 567499,
@@ -12053,13 +12109,13 @@
    "title": "Macron urges allies to rush missile interceptors to Ukraine",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-13T14:19:56Z",
-   "last_reported": "2026-12-16T17:52:50Z",
-   "outlets": 14,
+   "last_reported": "2026-12-16T21:00:00Z",
+   "outlets": 15,
    "countries": 10,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
+   "risk_score": 1.9,
+   "risk_band": "low",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 548008,
@@ -14825,7 +14881,7 @@
    "title": "Erdogan confirms Indonesia talks on S-400s as Türkiye seeks F-35 return",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T14:54:20Z",
-   "last_reported": "2026-12-16T16:40:34Z",
+   "last_reported": "2026-12-16T21:04:58Z",
    "outlets": 45,
    "countries": 20,
    "risk_score": 2.2,
@@ -15002,20 +15058,6 @@
    "status": "fading"
   },
   {
-   "id": 533229,
-   "url": "https://athenaglauxintelligence.news/el/event/533229.html",
-   "title": "Where to see River Plate - Central Rosary IN VIVO ONLINE at the end of the 2026 Closing Tournament? nnda nnrt",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-12-12T14:00:00Z",
-   "last_reported": "2026-12-13T00:16:29Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 59,
-   "status": "peaking"
-  },
-  {
    "id": 533448,
    "url": "https://athenaglauxintelligence.news/el/event/533448.html",
    "title": "The authorities have approved December 14 as a Day of Mourning for the tragedy in Serbia.",
@@ -15028,6 +15070,20 @@
    "risk_band": "moderate",
    "confidence_pct": 88,
    "status": "fading"
+  },
+  {
+   "id": 533229,
+   "url": "https://athenaglauxintelligence.news/el/event/533229.html",
+   "title": "Where to see River Plate - Central Rosary IN VIVO ONLINE at the end of the 2026 Closing Tournament? nnda nnrt",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-12T14:00:00Z",
+   "last_reported": "2026-12-13T00:16:29Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 59,
+   "status": "peaking"
   },
   {
    "id": 533606,
@@ -16547,7 +16603,7 @@
    "title": "G20 summit in Miami: Western leaders denounce Putin over Ukraine",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T04:08:55Z",
-   "last_reported": "2026-12-16T18:00:00Z",
+   "last_reported": "2026-12-16T21:05:06Z",
    "outlets": 79,
    "countries": 42,
    "risk_score": 5.5,
@@ -16659,13 +16715,13 @@
    "title": "Putin’s defence of war on Ukraine gets heavy pushback at G20",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T03:53:21Z",
-   "last_reported": "2026-12-16T05:59:31Z",
+   "last_reported": "2026-12-16T20:54:06Z",
    "outlets": 62,
    "countries": 39,
-   "risk_score": 7.5,
+   "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 523715,
@@ -17821,10 +17877,10 @@
    "title": "Trump-hosted G20 summit wraps up",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T16:38:49Z",
-   "last_reported": "2026-12-16T19:08:38Z",
-   "outlets": 265,
+   "last_reported": "2026-12-16T20:09:06Z",
+   "outlets": 266,
    "countries": 89,
-   "risk_score": 3.9,
+   "risk_score": 3.8,
    "risk_band": "moderate",
    "confidence_pct": 89,
    "status": "peaking"
@@ -21475,7 +21531,7 @@
    "title": "Tinubu returns to Nigeria after G20 summit in Miami",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-10T18:10:35Z",
-   "last_reported": "2026-12-16T19:47:38Z",
+   "last_reported": "2026-12-16T21:06:00Z",
    "outlets": 57,
    "countries": 29,
    "risk_score": 5.3,
@@ -25864,76 +25920,6 @@
    "risk_band": "low",
    "confidence_pct": 69,
    "status": "dormant"
-  },
-  {
-   "id": 481625,
-   "url": "https://athenaglauxintelligence.news/el/event/481625.html",
-   "title": "Trump says Warsh doesn’t want to take on Fed Board on rates",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-09T21:03:41Z",
-   "last_reported": "2026-12-10T19:16:02Z",
-   "outlets": 6,
-   "countries": 3,
-   "risk_score": 3.5,
-   "risk_band": "moderate",
-   "confidence_pct": 76,
-   "status": "dormant"
-  },
-  {
-   "id": 481294,
-   "url": "https://athenaglauxintelligence.news/el/event/481294.html",
-   "title": "OpenAI reveals extent of ChatGPT’s water, electricity consumption",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-09T21:00:00Z",
-   "last_reported": "2026-12-13T08:38:57Z",
-   "outlets": 21,
-   "countries": 13,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
-   "id": 481243,
-   "url": "https://athenaglauxintelligence.news/el/event/481243.html",
-   "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-09T20:54:53Z",
-   "last_reported": "2026-12-10T18:36:04Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 55,
-   "status": "dormant"
-  },
-  {
-   "id": 481102,
-   "url": "https://athenaglauxintelligence.news/el/event/481102.html",
-   "title": "Colombia Holds 4 Over Drone Attack on Leader",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-09T20:50:28Z",
-   "last_reported": "2026-12-11T19:29:58Z",
-   "outlets": 36,
-   "countries": 24,
-   "risk_score": 6.1,
-   "risk_band": "high",
-   "confidence_pct": 92,
-   "status": "dormant"
-  },
-  {
-   "id": 481071,
-   "url": "https://athenaglauxintelligence.news/el/event/481071.html",
-   "title": "Canada announces 35 partnerships, investments to unlock $15.7B in critical minerals projects",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-12-09T20:46:08Z",
-   "last_reported": "2026-12-12T13:37:23Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 82,
-   "status": "fading"
   }
  ]
 }
