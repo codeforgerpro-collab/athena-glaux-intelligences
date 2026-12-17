@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-17T22:45:34Z",
+ "generated": "2026-12-17T23:13:27Z",
  "window_days": 7,
  "language": "el",
- "count": 1846,
+ "count": 1848,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -19,6 +19,34 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 70,
+   "status": "spreading"
+  },
+  {
+   "id": 627731,
+   "url": "https://athenaglauxintelligence.news/el/event/627731.html",
+   "title": "Musk, SpaceX sued over claims Grok’s advice pushed a man into gambling debt, suicide",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-17T20:43:13Z",
+   "last_reported": "2026-12-17T22:41:47Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 1.3,
+   "risk_band": "low",
+   "confidence_pct": 77,
+   "status": "spreading"
+  },
+  {
+   "id": 627382,
+   "url": "https://athenaglauxintelligence.news/el/event/627382.html",
+   "title": "CMA CGM backs $1 billion expansion of Pier 300 terminal in Los Angeles",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-17T20:00:01Z",
+   "last_reported": "2026-12-17T21:52:14Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 63,
    "status": "spreading"
   },
   {
@@ -69,12 +97,12 @@
    "title": "Zelenskyy invites new Israeli prime minister to visit Ukraine during 1st phone call",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T18:31:52Z",
-   "last_reported": "2026-12-17T22:22:08Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 2.4,
-   "risk_band": "moderate",
-   "confidence_pct": 90,
+   "last_reported": "2026-12-17T22:52:58Z",
+   "outlets": 10,
+   "countries": 7,
+   "risk_score": 4.2,
+   "risk_band": "elevated",
+   "confidence_pct": 92,
    "status": "spreading"
   },
   {
@@ -167,13 +195,13 @@
    "title": "Trump dismisses Tammy Bruce as deputy US ambassador at the UN after turmoil",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T15:58:06Z",
-   "last_reported": "2026-12-17T19:50:07Z",
-   "outlets": 14,
-   "countries": 10,
-   "risk_score": 2.3,
-   "risk_band": "moderate",
-   "confidence_pct": 90,
-   "status": "spreading"
+   "last_reported": "2026-12-17T22:18:00Z",
+   "outlets": 15,
+   "countries": 11,
+   "risk_score": 2.0,
+   "risk_band": "low",
+   "confidence_pct": 91,
+   "status": "fading"
   },
   {
    "id": 624811,
@@ -573,13 +601,13 @@
    "title": "Brawl erupts in Kosovo parliament after lawmaker slaps colleague",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T11:29:20Z",
-   "last_reported": "2026-12-17T21:42:22Z",
+   "last_reported": "2026-12-17T22:49:25Z",
    "outlets": 12,
    "countries": 11,
-   "risk_score": 3.5,
+   "risk_score": 3.8,
    "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 623964,
@@ -1035,12 +1063,12 @@
    "title": "Liberia: Senate Committee Recommends Ratification Of US$5.7B Bea Mountain Mida",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-17T07:17:35Z",
-   "last_reported": "2026-12-17T19:57:36Z",
+   "last_reported": "2026-12-17T22:52:33Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 3.5,
+   "risk_score": 3.2,
    "risk_band": "moderate",
-   "confidence_pct": 65,
+   "confidence_pct": 64,
    "status": "fading"
   },
   {
@@ -1245,8 +1273,8 @@
    "title": "US House votes 415–5 to override Trump veto on Epstein files bill",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T05:05:00Z",
-   "last_reported": "2026-12-17T22:16:29Z",
-   "outlets": 69,
+   "last_reported": "2026-12-17T22:52:06Z",
+   "outlets": 70,
    "countries": 37,
    "risk_score": 3.2,
    "risk_band": "moderate",
@@ -2225,12 +2253,12 @@
    "title": "‘We’re forced to deploy troops where we face threats’: Putin says Russia’s army has grown because of NATO expansion",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-16T20:28:06Z",
-   "last_reported": "2026-12-17T20:13:50Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 6.4,
+   "last_reported": "2026-12-17T22:06:11Z",
+   "outlets": 8,
+   "countries": 5,
+   "risk_score": 6.3,
    "risk_band": "high",
-   "confidence_pct": 84,
+   "confidence_pct": 87,
    "status": "peaking"
   },
   {
@@ -2456,6 +2484,20 @@
    "risk_band": "low",
    "confidence_pct": 83,
    "status": "peaking"
+  },
+  {
+   "id": 609181,
+   "url": "https://athenaglauxintelligence.news/el/event/609181.html",
+   "title": "JPMorgan, Bank of America to help finance US chip plants, Nikkei reports",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-16T18:04:05Z",
+   "last_reported": "2026-12-17T22:38:53Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 64,
+   "status": "fading"
   },
   {
    "id": 609000,
@@ -2752,6 +2794,20 @@
    "status": "fading"
   },
   {
+   "id": 608251,
+   "url": "https://athenaglauxintelligence.news/el/event/608251.html",
+   "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-16T16:34:48Z",
+   "last_reported": "2026-12-17T22:49:09Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 69,
+   "status": "fading"
+  },
+  {
    "id": 607578,
    "url": "https://athenaglauxintelligence.news/el/event/607578.html",
    "title": "Lutnick, Seoul deny report of US demand for 15% Samsung stake",
@@ -2988,6 +3044,20 @@
    "risk_band": "low",
    "confidence_pct": 83,
    "status": "peaking"
+  },
+  {
+   "id": 606897,
+   "url": "https://athenaglauxintelligence.news/el/event/606897.html",
+   "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-16T15:45:00Z",
+   "last_reported": "2026-12-17T22:34:45Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 58,
+   "status": "fading"
   },
   {
    "id": 606844,
@@ -3401,12 +3471,12 @@
    "title": "Rubbish Piles up in Beirut as Hezbollah Supporters Restrict Access to Dump",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-16T13:50:05Z",
-   "last_reported": "2026-12-17T18:21:57Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 5.8,
+   "last_reported": "2026-12-17T22:20:00Z",
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 5.9,
    "risk_band": "elevated",
-   "confidence_pct": 84,
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -4535,13 +4605,13 @@
    "title": "We have confined expelled Mahamid Arabs to one location for profiling, Tunji-Ojo says",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-16T07:58:49Z",
-   "last_reported": "2026-12-17T18:43:32Z",
-   "outlets": 8,
-   "countries": 2,
-   "risk_score": 1.4,
+   "last_reported": "2026-12-17T22:38:38Z",
+   "outlets": 9,
+   "countries": 3,
+   "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 77,
-   "status": "peaking"
+   "confidence_pct": 81,
+   "status": "fading"
   },
   {
    "id": 598807,
@@ -11000,15 +11070,15 @@
   {
    "id": 570438,
    "url": "https://athenaglauxintelligence.news/el/event/570438.html",
-   "title": "Central Bank keeps key rate unchanged at 14% as inflation risks persist",
+   "title": "Bank of Russia to decide on key rate",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-14T20:35:56Z",
-   "last_reported": "2026-12-16T11:41:27Z",
+   "last_reported": "2026-12-17T22:52:08Z",
    "outlets": 3,
    "countries": 2,
    "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 69,
+   "confidence_pct": 70,
    "status": "fading"
   },
   {
@@ -12305,7 +12375,7 @@
    "title": "Tanker Sinks Off Djibouti After Attack",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-14T13:44:40Z",
-   "last_reported": "2026-12-17T22:13:12Z",
+   "last_reported": "2026-12-17T22:53:18Z",
    "outlets": 83,
    "countries": 36,
    "risk_score": 5.6,
@@ -14293,13 +14363,13 @@
    "title": "Firefighter saved who was injured in an explosion in Barić",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-14T07:26:17Z",
-   "last_reported": "2026-12-17T21:47:23Z",
+   "last_reported": "2026-12-17T22:03:46Z",
    "outlets": 11,
    "countries": 4,
-   "risk_score": 6.2,
+   "risk_score": 6.3,
    "risk_band": "high",
    "confidence_pct": 84,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 558294,
@@ -25807,48 +25877,6 @@
    "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 74,
-   "status": "dormant"
-  },
-  {
-   "id": 500715,
-   "url": "https://athenaglauxintelligence.news/el/event/500715.html",
-   "title": "US House backs resolution seeking to end Iran war",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-10T23:03:42Z",
-   "last_reported": "2026-12-11T09:29:03Z",
-   "outlets": 22,
-   "countries": 16,
-   "risk_score": 6.0,
-   "risk_band": "high",
-   "confidence_pct": 93,
-   "status": "dormant"
-  },
-  {
-   "id": 500665,
-   "url": "https://athenaglauxintelligence.news/el/event/500665.html",
-   "title": "World oil market to see smaller surplus in 2027, IEA says",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-12-10T23:00:00Z",
-   "last_reported": "2026-12-11T17:05:21Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "dormant"
-  },
-  {
-   "id": 514748,
-   "url": "https://athenaglauxintelligence.news/el/event/514748.html",
-   "title": "Parliament passes Excise Duty (Amendment) Bill, 2026, introducing 42% duty on imported wines",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-10T22:51:17Z",
-   "last_reported": "2026-12-11T16:54:52Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 57,
    "status": "dormant"
   }
  ]
