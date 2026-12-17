@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-17T20:45:54Z",
+ "generated": "2026-12-17T21:18:17Z",
  "window_days": 7,
  "language": "el",
- "count": 1840,
+ "count": 1842,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -27,12 +27,26 @@
    "title": "Romania accuses Russia of fresh sabotage attempts",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T18:59:55Z",
-   "last_reported": "2026-12-17T20:08:01Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
+   "last_reported": "2026-12-17T21:01:00Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 1.4,
+   "risk_band": "low",
+   "confidence_pct": 79,
+   "status": "spreading"
+  },
+  {
+   "id": 625524,
+   "url": "https://athenaglauxintelligence.news/el/event/625524.html",
+   "title": "Republicans chastise Trump's commerce secretary over Nvidia scandal",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-17T16:53:14Z",
+   "last_reported": "2026-12-17T20:21:47Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 77,
    "status": "spreading"
   },
   {
@@ -64,6 +78,20 @@
    "status": "spreading"
   },
   {
+   "id": 624907,
+   "url": "https://athenaglauxintelligence.news/el/event/624907.html",
+   "title": "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-17T16:14:33Z",
+   "last_reported": "2026-12-17T19:18:18Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 68,
+   "status": "peaking"
+  },
+  {
    "id": 624690,
    "url": "https://athenaglauxintelligence.news/el/event/624690.html",
    "title": "Trump dismisses Tammy Bruce as deputy US ambassador at the UN after turmoil",
@@ -83,13 +111,13 @@
    "title": "Sicily to offer €500 a month to stop young people leaving",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-17T15:54:00Z",
-   "last_reported": "2026-12-17T17:25:53Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-12-17T20:47:45Z",
+   "outlets": 5,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "spreading"
+   "confidence_pct": 78,
+   "status": "peaking"
   },
   {
    "id": 624324,
@@ -461,12 +489,12 @@
    "title": "Brawl erupts in Kosovo parliament after lawmaker slaps colleague",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T11:29:20Z",
-   "last_reported": "2026-12-17T19:45:43Z",
-   "outlets": 10,
-   "countries": 9,
-   "risk_score": 2.6,
+   "last_reported": "2026-12-17T20:05:59Z",
+   "outlets": 11,
+   "countries": 10,
+   "risk_score": 2.7,
    "risk_band": "moderate",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "peaking"
   },
   {
@@ -498,20 +526,6 @@
    "status": "spreading"
   },
   {
-   "id": 620338,
-   "url": "https://athenaglauxintelligence.news/el/event/620338.html",
-   "title": "European Prosecutors Search Offices of Spain’s Far-Right Vox Party as Part of Fraud Investigation",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-17T10:51:03Z",
-   "last_reported": "2026-12-17T19:58:02Z",
-   "outlets": 15,
-   "countries": 10,
-   "risk_score": 1.9,
-   "risk_band": "low",
-   "confidence_pct": 90,
-   "status": "peaking"
-  },
-  {
    "id": 620551,
    "url": "https://athenaglauxintelligence.news/el/event/620551.html",
    "title": "Fire in Krušik: Six fire trucks on the scene",
@@ -531,13 +545,13 @@
    "title": "Ebonyi Assembly impeaches Speaker Odunwa, elects Kingsley Ikoro as successor",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T10:46:22Z",
-   "last_reported": "2026-12-17T16:31:55Z",
-   "outlets": 9,
+   "last_reported": "2026-12-17T20:33:28Z",
+   "outlets": 10,
    "countries": 1,
-   "risk_score": 2.1,
+   "risk_score": 2.2,
    "risk_band": "moderate",
-   "confidence_pct": 67,
-   "status": "fading"
+   "confidence_pct": 68,
+   "status": "emerging"
   },
   {
    "id": 619974,
@@ -722,20 +736,6 @@
    "status": "peaking"
   },
   {
-   "id": 618774,
-   "url": "https://athenaglauxintelligence.news/el/event/618774.html",
-   "title": "The EU investigates Spanish high-level repairs in case of possible fraud",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-17T08:57:44Z",
-   "last_reported": "2026-12-17T10:27:30Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 64,
-   "status": "spreading"
-  },
-  {
    "id": 619064,
    "url": "https://athenaglauxintelligence.news/el/event/619064.html",
    "title": "Dutch watchdog warns AI driving ‘500 data breaches per week’",
@@ -783,9 +783,9 @@
    "title": "UK PM moves to scrap 700-year-old House of Lords, replace it with elected Senate",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T08:35:03Z",
-   "last_reported": "2026-12-17T20:35:37Z",
-   "outlets": 58,
-   "countries": 25,
+   "last_reported": "2026-12-17T20:51:33Z",
+   "outlets": 61,
+   "countries": 26,
    "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 89,
@@ -1161,9 +1161,9 @@
    "title": "US House votes 415–5 to override Trump veto on Epstein files bill",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T05:05:00Z",
-   "last_reported": "2026-12-17T20:37:35Z",
-   "outlets": 56,
-   "countries": 30,
+   "last_reported": "2026-12-17T21:11:53Z",
+   "outlets": 60,
+   "countries": 33,
    "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 86,
@@ -1287,13 +1287,13 @@
    "title": "US Senate bans import of Chinese cars for 15 years",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-17T03:36:36Z",
-   "last_reported": "2026-12-17T19:02:36Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 2.0,
+   "last_reported": "2026-12-17T20:19:00Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 76,
-   "status": "spreading"
+   "confidence_pct": 77,
+   "status": "peaking"
   },
   {
    "id": 614924,
@@ -1385,12 +1385,12 @@
    "title": "Egypt signs agreement to train new Palestinian police force for Gaza",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T03:00:00Z",
-   "last_reported": "2026-12-17T20:21:07Z",
-   "outlets": 9,
+   "last_reported": "2026-12-17T21:12:40Z",
+   "outlets": 10,
    "countries": 7,
-   "risk_score": 2.7,
+   "risk_score": 2.3,
    "risk_band": "moderate",
-   "confidence_pct": 85,
+   "confidence_pct": 83,
    "status": "spreading"
   },
   {
@@ -1399,12 +1399,12 @@
    "title": "Howard Lutnick in the Hot Seat",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-17T02:55:00Z",
-   "last_reported": "2026-12-17T17:42:04Z",
-   "outlets": 4,
+   "last_reported": "2026-12-17T20:50:46Z",
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 1.1,
+   "risk_score": 0.8,
    "risk_band": "low",
-   "confidence_pct": 69,
+   "confidence_pct": 74,
    "status": "fading"
   },
   {
@@ -1475,20 +1475,6 @@
    "risk_score": 3.8,
    "risk_band": "moderate",
    "confidence_pct": 77,
-   "status": "fading"
-  },
-  {
-   "id": 614253,
-   "url": "https://athenaglauxintelligence.news/el/event/614253.html",
-   "title": "Summit: Ready for talks with Russia EU, strengthens Ukraine and escalates sanctions",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-17T01:59:41Z",
-   "last_reported": "2026-12-17T16:03:34Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 3.5,
-   "risk_band": "moderate",
-   "confidence_pct": 70,
    "status": "fading"
   },
   {
@@ -1629,6 +1615,34 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 83,
+   "status": "fading"
+  },
+  {
+   "id": 612868,
+   "url": "https://athenaglauxintelligence.news/el/event/612868.html",
+   "title": "Blair told to say he 'turned blind eye' to IRA violence",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-17T00:01:00Z",
+   "last_reported": "2026-12-17T10:00:10Z",
+   "outlets": 8,
+   "countries": 3,
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 81,
+   "status": "fading"
+  },
+  {
+   "id": 612870,
+   "url": "https://athenaglauxintelligence.news/el/event/612870.html",
+   "title": "Blair wanted strong relationship with Putin despite Foreign Office fears",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-17T00:01:00Z",
+   "last_reported": "2026-12-17T14:21:36Z",
+   "outlets": 8,
+   "countries": 2,
+   "risk_score": 4.7,
+   "risk_band": "elevated",
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -2430,6 +2444,20 @@
    "status": "peaking"
   },
   {
+   "id": 608180,
+   "url": "https://athenaglauxintelligence.news/el/event/608180.html",
+   "title": "US moves to end temporary protection for Sudanese nationals",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-16T17:16:48Z",
+   "last_reported": "2026-12-17T15:30:29Z",
+   "outlets": 15,
+   "countries": 10,
+   "risk_score": 5.8,
+   "risk_band": "elevated",
+   "confidence_pct": 90,
+   "status": "fading"
+  },
+  {
    "id": 609824,
    "url": "https://athenaglauxintelligence.news/el/event/609824.html",
    "title": "Italy Considers Shipyards, Ports to Host Nuclear Reactors",
@@ -2911,12 +2939,12 @@
    "title": "Colombia–US Trade Framework Would Lift Tariff on $2.1B in Exports",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-16T15:10:05Z",
-   "last_reported": "2026-12-17T19:44:17Z",
-   "outlets": 10,
+   "last_reported": "2026-12-17T20:50:36Z",
+   "outlets": 11,
    "countries": 5,
    "risk_score": 3.9,
    "risk_band": "moderate",
-   "confidence_pct": 89,
+   "confidence_pct": 91,
    "status": "spreading"
   },
   {
@@ -3284,20 +3312,6 @@
    "status": "fading"
   },
   {
-   "id": 604977,
-   "url": "https://athenaglauxintelligence.news/el/event/604977.html",
-   "title": "Nepali Congress Joint General Secretary Ramhari Khatiwada arrested on fraud charges",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-16T13:32:19Z",
-   "last_reported": "2026-12-17T11:38:36Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 4.1,
-   "risk_band": "elevated",
-   "confidence_pct": 57,
-   "status": "spreading"
-  },
-  {
    "id": 604769,
    "url": "https://athenaglauxintelligence.news/el/event/604769.html",
    "title": "U.S. Mediation opens the paths of communication between Russia and Ukraine.",
@@ -3309,6 +3323,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 69,
+   "status": "fading"
+  },
+  {
+   "id": 604741,
+   "url": "https://athenaglauxintelligence.news/el/event/604741.html",
+   "title": "Pezeshkian says Iran ready for talks with US, but will not bow to pressure",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-16T13:14:38Z",
+   "last_reported": "2026-12-17T19:24:18Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 84,
    "status": "fading"
   },
   {
@@ -3541,13 +3569,13 @@
    "title": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-16T12:13:43Z",
-   "last_reported": "2026-12-17T14:00:00Z",
-   "outlets": 9,
-   "countries": 7,
-   "risk_score": 3.7,
-   "risk_band": "moderate",
-   "confidence_pct": 86,
-   "status": "peaking"
+   "last_reported": "2026-12-17T21:00:00Z",
+   "outlets": 10,
+   "countries": 8,
+   "risk_score": 1.4,
+   "risk_band": "low",
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 608135,
@@ -3620,6 +3648,20 @@
    "status": "fading"
   },
   {
+   "id": 603443,
+   "url": "https://athenaglauxintelligence.news/el/event/603443.html",
+   "title": "Ryanair and easyJet travel warning as strike action could hit flights",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-16T11:49:03Z",
+   "last_reported": "2026-12-17T11:01:35Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 49,
+   "status": "peaking"
+  },
+  {
    "id": 603836,
    "url": "https://athenaglauxintelligence.news/el/event/603836.html",
    "title": "EU allows scrap metal exports to India, Egypt after review",
@@ -3673,20 +3715,6 @@
    "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 73,
-   "status": "fading"
-  },
-  {
-   "id": 603219,
-   "url": "https://athenaglauxintelligence.news/el/event/603219.html",
-   "title": "UK street artist Banksy claims latest mural in Wales",
-   "section": "Πολιτισμός & Πρόσωπα",
-   "first_reported": "2026-12-16T11:40:37Z",
-   "last_reported": "2026-12-17T20:34:10Z",
-   "outlets": 17,
-   "countries": 7,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 85,
    "status": "fading"
   },
   {
@@ -3968,6 +3996,20 @@
    "risk_band": "elevated",
    "confidence_pct": 81,
    "status": "spreading"
+  },
+  {
+   "id": 601158,
+   "url": "https://athenaglauxintelligence.news/el/event/601158.html",
+   "title": "Union in ‘exploratory talks’ at WRC as Aer Lingus strikes loom",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-16T09:55:42Z",
+   "last_reported": "2026-12-17T17:19:05Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 64,
+   "status": "fading"
   },
   {
    "id": 601410,
@@ -4653,20 +4695,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 81,
-   "status": "peaking"
-  },
-  {
-   "id": 596957,
-   "url": "https://athenaglauxintelligence.news/el/event/596957.html",
-   "title": "‘Doomsday’ is the worst-reviewed ‘Avengers’ film ever",
-   "section": "Πολιτισμός & Πρόσωπα",
-   "first_reported": "2026-12-16T06:08:10Z",
-   "last_reported": "2026-12-17T17:46:29Z",
-   "outlets": 11,
-   "countries": 7,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 87,
    "status": "peaking"
   },
   {
@@ -6165,6 +6193,20 @@
    "risk_score": 3.5,
    "risk_band": "moderate",
    "confidence_pct": 80,
+   "status": "fading"
+  },
+  {
+   "id": 609920,
+   "url": "https://athenaglauxintelligence.news/el/event/609920.html",
+   "title": "What did Neanderthals do with the dead 57,000 years ago? Scientists uncover evidence that doesn't point to cannibalism.",
+   "section": "Υγεία & Επιστήμη",
+   "first_reported": "2026-12-15T17:03:32Z",
+   "last_reported": "2026-12-17T16:21:59Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 75,
    "status": "fading"
   },
   {
@@ -8189,13 +8231,13 @@
    "title": "Death toll in Israeli strike on UN Peacekeepers in Syria rises to four",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-15T08:35:16Z",
-   "last_reported": "2026-12-17T20:35:11Z",
+   "last_reported": "2026-12-17T20:39:15Z",
    "outlets": 110,
    "countries": 51,
-   "risk_score": 7.2,
+   "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 581512,
@@ -9049,6 +9091,20 @@
    "risk_score": 6.1,
    "risk_band": "high",
    "confidence_pct": 93,
+   "status": "fading"
+  },
+  {
+   "id": 578798,
+   "url": "https://athenaglauxintelligence.news/el/event/578798.html",
+   "title": "Support for Fidesz plunges to 19-year low as Tisza lead widens to 53pp",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-15T05:34:00Z",
+   "last_reported": "2026-12-17T20:49:38Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 2.5,
+   "risk_band": "moderate",
+   "confidence_pct": 63,
    "status": "fading"
   },
   {
@@ -11339,13 +11395,13 @@
    "title": "The Latest: Commerce Secretary Lutnick will testify to a hostile Senate seeking answers on Nvidia",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-14T16:30:00Z",
-   "last_reported": "2026-12-17T18:25:13Z",
+   "last_reported": "2026-12-17T20:49:56Z",
    "outlets": 26,
    "countries": 12,
-   "risk_score": 1.8,
+   "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 85,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 566804,
@@ -12025,7 +12081,7 @@
    "title": "Seven missing after Saudi-linked tanker sinks off Djibouti",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-14T13:44:40Z",
-   "last_reported": "2026-12-17T20:34:53Z",
+   "last_reported": "2026-12-17T20:57:12Z",
    "outlets": 82,
    "countries": 36,
    "risk_score": 5.6,
@@ -12986,6 +13042,20 @@
    "status": "peaking"
   },
   {
+   "id": 627762,
+   "url": "https://athenaglauxintelligence.news/el/event/627762.html",
+   "title": "UAE condemns Israel’s attack on UN facility in Syria",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-14T10:41:43Z",
+   "last_reported": "2026-12-17T18:01:24Z",
+   "outlets": 29,
+   "countries": 18,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 89,
+   "status": "fading"
+  },
+  {
    "id": 600062,
    "url": "https://athenaglauxintelligence.news/el/event/600062.html",
    "title": "Lithuanian FM visits Zaporizhzhia, debunks Russian claims of advance toward city",
@@ -13180,6 +13250,20 @@
    "risk_band": "none detected",
    "confidence_pct": 63,
    "status": "peaking"
+  },
+  {
+   "id": 624877,
+   "url": "https://athenaglauxintelligence.news/el/event/624877.html",
+   "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-14T10:07:09Z",
+   "last_reported": "2026-12-17T12:20:00Z",
+   "outlets": 10,
+   "countries": 9,
+   "risk_score": 4.6,
+   "risk_band": "elevated",
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 561165,
@@ -13831,7 +13915,7 @@
    "title": "Philippines hikes rate for fifth meeting to tackle inflation",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-14T07:45:34Z",
-   "last_reported": "2026-12-17T16:59:47Z",
+   "last_reported": "2026-12-17T21:17:04Z",
    "outlets": 18,
    "countries": 15,
    "risk_score": 3.1,
@@ -16309,13 +16393,13 @@
    "title": "West Bengal mine blast: Death toll rises to 36",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-13T16:27:09Z",
-   "last_reported": "2026-12-17T19:38:15Z",
+   "last_reported": "2026-12-17T20:47:59Z",
    "outlets": 140,
    "countries": 72,
-   "risk_score": 7.9,
+   "risk_score": 7.2,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 549229,
@@ -20268,7 +20352,7 @@
   {
    "id": 559518,
    "url": "https://athenaglauxintelligence.news/el/event/559518.html",
-   "title": "Cambodia, Britain sign air services agreement to boost connectivity",
+   "title": "EU and India sign trade agreement",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-12T09:16:11Z",
    "last_reported": "2026-12-17T20:26:51Z",
@@ -20495,12 +20579,12 @@
    "title": "Google suspends work with $20bn data startup Mercor, Forbes reports",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-12T08:08:06Z",
-   "last_reported": "2026-12-17T03:08:09Z",
+   "last_reported": "2026-12-17T20:58:38Z",
    "outlets": 6,
    "countries": 5,
-   "risk_score": 2.0,
-   "risk_band": "moderate",
-   "confidence_pct": 78,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -21517,13 +21601,13 @@
    "title": "'I will veto again and again': Trump defies Congress over Epstein files bill",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T01:05:45Z",
-   "last_reported": "2026-12-17T20:19:00Z",
-   "outlets": 73,
+   "last_reported": "2026-12-17T20:55:45Z",
+   "outlets": 74,
    "countries": 43,
-   "risk_score": 6.9,
+   "risk_score": 7.3,
    "risk_band": "high",
-   "confidence_pct": 89,
-   "status": "fading"
+   "confidence_pct": 88,
+   "status": "peaking"
   },
   {
    "id": 520773,
@@ -22357,7 +22441,7 @@
    "title": "China hails US ties after G20 talks, despite tensions",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-11T16:38:49Z",
-   "last_reported": "2026-12-17T19:47:32Z",
+   "last_reported": "2026-12-17T21:05:42Z",
    "outlets": 270,
    "countries": 91,
    "risk_score": 3.3,
@@ -22934,7 +23018,7 @@
    "last_reported": "2026-12-17T18:18:44Z",
    "outlets": 178,
    "countries": 76,
-   "risk_score": 4.9,
+   "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 88,
    "status": "fading"
@@ -23575,7 +23659,7 @@
    "title": "Ruth Langsford arrives at Eamonn Holmes' funeral in Belfast today",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-11T09:33:22Z",
-   "last_reported": "2026-12-16T08:10:12Z",
+   "last_reported": "2026-12-17T20:45:30Z",
    "outlets": 9,
    "countries": 2,
    "risk_score": 5.3,
@@ -25710,62 +25794,6 @@
    "risk_band": "moderate",
    "confidence_pct": 90,
    "status": "fading"
-  },
-  {
-   "id": 499436,
-   "url": "https://athenaglauxintelligence.news/el/event/499436.html",
-   "title": "Black Sea transit deal \"not rocket science\", needs political will, UN says",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-10T21:15:28Z",
-   "last_reported": "2026-12-10T21:46:29Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 57,
-   "status": "dormant"
-  },
-  {
-   "id": 505471,
-   "url": "https://athenaglauxintelligence.news/el/event/505471.html",
-   "title": "AI safety concerns prompt Google engineer to step down",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-10T21:14:59Z",
-   "last_reported": "2026-12-11T18:30:00Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 73,
-   "status": "dormant"
-  },
-  {
-   "id": 499616,
-   "url": "https://athenaglauxintelligence.news/el/event/499616.html",
-   "title": "Sheinbaum forcefully rejects Rubio’s claim that cartels control parts of Mexico: Thursday’s mañanera recapped",
-   "section": "Επιχειρήσεις",
-   "first_reported": "2026-12-10T21:10:34Z",
-   "last_reported": "2026-12-11T17:47:01Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 61,
-   "status": "dormant"
-  },
-  {
-   "id": 505018,
-   "url": "https://athenaglauxintelligence.news/el/event/505018.html",
-   "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-10T20:54:51Z",
-   "last_reported": "2026-12-13T13:54:56Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 7.0,
-   "risk_band": "high",
-   "confidence_pct": 87,
-   "status": "spreading"
   }
  ]
 }
