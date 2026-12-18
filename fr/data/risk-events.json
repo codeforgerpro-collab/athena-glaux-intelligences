@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-18T19:23:31Z",
+ "generated": "2026-12-18T19:56:08Z",
  "window_days": 7,
  "language": "fr",
- "count": 1883,
+ "count": 1885,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -97,12 +97,12 @@
    "title": "US designates Maniac Murder Cult as foreign terrorist organization",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T15:33:38Z",
-   "last_reported": "2026-12-18T18:38:00Z",
-   "outlets": 6,
-   "countries": 6,
-   "risk_score": 2.7,
-   "risk_band": "moderate",
-   "confidence_pct": 82,
+   "last_reported": "2026-12-18T19:15:12Z",
+   "outlets": 7,
+   "countries": 7,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 84,
    "status": "spreading"
   },
   {
@@ -145,6 +145,48 @@
    "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 87,
+   "status": "spreading"
+  },
+  {
+   "id": 641310,
+   "url": "https://athenaglauxintelligence.news/fr/event/641310.html",
+   "title": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit",
+   "section": "Entreprises",
+   "first_reported": "2026-12-18T14:40:59Z",
+   "last_reported": "2026-12-18T19:18:44Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 64,
+   "status": "peaking"
+  },
+  {
+   "id": 640724,
+   "url": "https://athenaglauxintelligence.news/fr/event/640724.html",
+   "title": "Trump to review White House report on Fed’s Cook ‘soon’, says Hassett",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-18T14:32:33Z",
+   "last_reported": "2026-12-18T19:32:32Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
+   "status": "emerging"
+  },
+  {
+   "id": 642481,
+   "url": "https://athenaglauxintelligence.news/fr/event/642481.html",
+   "title": "Carnival evacuated in Glasgow after people injured on ride",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-18T14:20:19Z",
+   "last_reported": "2026-12-18T19:32:43Z",
+   "outlets": 8,
+   "countries": 2,
+   "risk_score": 5.6,
+   "risk_band": "elevated",
+   "confidence_pct": 75,
    "status": "spreading"
   },
   {
@@ -319,15 +361,15 @@
    "id": 640476,
    "url": "https://athenaglauxintelligence.news/fr/event/640476.html",
    "title": "Global forces are preparing for a long-term crisis! Authorities warn the nation of potential shortages of food, fuel, and medicine",
-   "section": "Commerce et industrie",
+   "section": "Géopolitique",
    "first_reported": "2026-12-18T12:20:00Z",
-   "last_reported": "2026-12-18T17:15:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 5.6,
-   "risk_band": "elevated",
-   "confidence_pct": 65,
-   "status": "emerging"
+   "last_reported": "2026-12-18T19:31:47Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 6.8,
+   "risk_band": "high",
+   "confidence_pct": 72,
+   "status": "peaking"
   },
   {
    "id": 639081,
@@ -433,12 +475,12 @@
    "title": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
    "section": "Entreprises",
    "first_reported": "2026-12-18T10:53:13Z",
-   "last_reported": "2026-12-18T14:08:08Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.5,
+   "last_reported": "2026-12-18T18:00:00Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 64,
+   "confidence_pct": 71,
    "status": "emerging"
   },
   {
@@ -594,6 +636,20 @@
    "risk_band": "none detected",
    "confidence_pct": 70,
    "status": "spreading"
+  },
+  {
+   "id": 636490,
+   "url": "https://athenaglauxintelligence.news/fr/event/636490.html",
+   "title": "Kyiv links Russia’s strikes on Ukraine’s grid to Russian energy workers, keeps pushing to sanction the nuclear corporation Rosatom",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-18T09:15:27Z",
+   "last_reported": "2026-12-18T18:26:38Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.7,
+   "risk_band": "moderate",
+   "confidence_pct": 70,
+   "status": "emerging"
   },
   {
    "id": 636533,
@@ -783,13 +839,13 @@
    "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-18T07:12:40Z",
-   "last_reported": "2026-12-18T17:24:36Z",
-   "outlets": 6,
-   "countries": 4,
+   "last_reported": "2026-12-18T19:00:07Z",
+   "outlets": 7,
+   "countries": 5,
    "risk_score": 4.3,
    "risk_band": "elevated",
-   "confidence_pct": 80,
-   "status": "emerging"
+   "confidence_pct": 84,
+   "status": "peaking"
   },
   {
    "id": 635132,
@@ -1231,13 +1287,13 @@
    "title": "Elizabeth Holmes Files to Vacate Fraud Conviction Over Suppressed Theranos Lab Records",
    "section": "Entreprises",
    "first_reported": "2026-12-18T02:02:22Z",
-   "last_reported": "2026-12-18T19:01:56Z",
-   "outlets": 26,
+   "last_reported": "2026-12-18T19:45:46Z",
+   "outlets": 27,
    "countries": 12,
-   "risk_score": 4.6,
+   "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 630661,
@@ -2094,6 +2150,20 @@
    "status": "peaking"
   },
   {
+   "id": 625918,
+   "url": "https://athenaglauxintelligence.news/fr/event/625918.html",
+   "title": "Over 30,000 Ukrainian Troops Trained in Germany Since 2022",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-17T17:42:00Z",
+   "last_reported": "2026-12-18T19:03:00Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 77,
+   "status": "fading"
+  },
+  {
    "id": 625811,
    "url": "https://athenaglauxintelligence.news/fr/event/625811.html",
    "title": "Greece Gets €700 Million More in EU SAFE Defence Loans",
@@ -2309,13 +2379,13 @@
    "title": "US President Trump fires UN Deputy Ambassador Bruce",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T15:58:06Z",
-   "last_reported": "2026-12-18T06:59:40Z",
-   "outlets": 18,
+   "last_reported": "2026-12-18T19:43:06Z",
+   "outlets": 19,
    "countries": 12,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
+   "risk_score": 1.9,
+   "risk_band": "low",
    "confidence_pct": 89,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 624811,
@@ -2486,6 +2556,20 @@
    "status": "peaking"
   },
   {
+   "id": 623190,
+   "url": "https://athenaglauxintelligence.news/fr/event/623190.html",
+   "title": "Iraqi Prime Minister Visits Jurf al-Sakhar for First Time in 14 Years",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-17T14:11:06Z",
+   "last_reported": "2026-12-18T19:14:03Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 4.5,
+   "risk_band": "elevated",
+   "confidence_pct": 81,
+   "status": "peaking"
+  },
+  {
    "id": 623065,
    "url": "https://athenaglauxintelligence.news/fr/event/623065.html",
    "title": "US Officials Found Forever Chemicals From Sewage Sludge in Milk and Beef. They Downplayed the Risk",
@@ -2618,11 +2702,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-17T13:43:31Z",
    "last_reported": "2026-12-18T19:23:28Z",
-   "outlets": 12,
+   "outlets": 13,
    "countries": 10,
    "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 91,
+   "confidence_pct": 92,
    "status": "spreading"
   },
   {
@@ -2715,11 +2799,11 @@
    "title": "UN to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T13:22:12Z",
-   "last_reported": "2026-12-18T18:46:30Z",
-   "outlets": 17,
-   "countries": 11,
-   "risk_score": 2.0,
-   "risk_band": "low",
+   "last_reported": "2026-12-18T19:34:50Z",
+   "outlets": 18,
+   "countries": 12,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
    "confidence_pct": 92,
    "status": "spreading"
   },
@@ -2743,13 +2827,13 @@
    "title": "Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says",
    "section": "Économie et marchés",
    "first_reported": "2026-12-17T13:13:17Z",
-   "last_reported": "2026-12-18T09:31:58Z",
-   "outlets": 3,
+   "last_reported": "2026-12-18T19:23:54Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 69,
-   "status": "peaking"
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 72,
+   "status": "fading"
   },
   {
    "id": 622825,
@@ -2771,7 +2855,7 @@
    "title": "Crypto thefts hit record US$10b in 2026 after Binance heist, researchers say",
    "section": "Économie et marchés",
    "first_reported": "2026-12-17T13:03:51Z",
-   "last_reported": "2026-12-18T10:52:55Z",
+   "last_reported": "2026-12-18T19:36:04Z",
    "outlets": 10,
    "countries": 7,
    "risk_score": 1.6,
@@ -3230,7 +3314,7 @@
   {
    "id": 620045,
    "url": "https://athenaglauxintelligence.news/fr/event/620045.html",
-   "title": "Ebonyi Assembly impeaches Speaker Odunwa, elects Kingsley Ikoro as successor",
+   "title": "Ebonyi Assembly reinstates Speaker a day after impeachment",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T10:46:22Z",
    "last_reported": "2026-12-18T19:55:14Z",
@@ -3238,7 +3322,7 @@
    "countries": 1,
    "risk_score": 3.1,
    "risk_band": "moderate",
-   "confidence_pct": 70,
+   "confidence_pct": 71,
    "status": "spreading"
   },
   {
@@ -3611,13 +3695,13 @@
    "title": "Zelenskyy says Ukraine-US-Russia talks in Abu Dhabi possible after winter holidays",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T08:43:00Z",
-   "last_reported": "2026-12-18T17:39:28Z",
-   "outlets": 4,
-   "countries": 4,
+   "last_reported": "2026-12-18T18:05:51Z",
+   "outlets": 5,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 76,
-   "status": "peaking"
+   "confidence_pct": 82,
+   "status": "spreading"
   },
   {
    "id": 618331,
@@ -3933,12 +4017,12 @@
    "title": "CAATSA, F-35 hurdles to be tackled once S-400 handover ends: Türkiye",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T07:17:13Z",
-   "last_reported": "2026-12-18T17:48:00Z",
-   "outlets": 6,
-   "countries": 5,
+   "last_reported": "2026-12-18T18:40:40Z",
+   "outlets": 7,
+   "countries": 6,
    "risk_score": 2.2,
    "risk_band": "moderate",
-   "confidence_pct": 83,
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -4186,11 +4270,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-17T05:26:31Z",
    "last_reported": "2026-12-18T19:17:00Z",
-   "outlets": 116,
-   "countries": 59,
+   "outlets": 117,
+   "countries": 60,
    "risk_score": 2.7,
    "risk_band": "moderate",
-   "confidence_pct": 87,
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -26311,62 +26395,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 516840,
-   "url": "https://athenaglauxintelligence.news/fr/event/516840.html",
-   "title": "Report: Trump to condition Saudi nuclear deal on normalization with Israel",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-11T19:55:26Z",
-   "last_reported": "2026-12-12T08:44:51Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 64,
-   "status": "peaking"
-  },
-  {
-   "id": 516729,
-   "url": "https://athenaglauxintelligence.news/fr/event/516729.html",
-   "title": "Maryland declares State of Emergency over cyberattacks",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-11T19:53:47Z",
-   "last_reported": "2026-12-14T00:27:44Z",
-   "outlets": 17,
-   "countries": 9,
-   "risk_score": 6.4,
-   "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "fading"
-  },
-  {
-   "id": 516518,
-   "url": "https://athenaglauxintelligence.news/fr/event/516518.html",
-   "title": "Vandalur Zoo tiger recaptured alive after 8 days",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-11T19:33:53Z",
-   "last_reported": "2026-12-13T07:09:04Z",
-   "outlets": 9,
-   "countries": 4,
-   "risk_score": 4.7,
-   "risk_band": "elevated",
-   "confidence_pct": 82,
-   "status": "spreading"
-  },
-  {
-   "id": 553170,
-   "url": "https://athenaglauxintelligence.news/fr/event/553170.html",
-   "title": "Back from G20, Carney jokes about how Trump's name was everywhere",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-11T19:33:21Z",
-   "last_reported": "2026-12-18T19:13:54Z",
-   "outlets": 90,
-   "countries": 38,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 87,
    "status": "fading"
   }
  ]
