@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-18T00:55:32Z",
+ "generated": "2026-12-18T01:26:02Z",
  "window_days": 7,
  "language": "fr",
- "count": 1852,
+ "count": 1846,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 629199,
+   "url": "https://athenaglauxintelligence.news/fr/event/629199.html",
+   "title": "Japan's core consumer inflation jumps in November",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-17T23:18:22Z",
+   "last_reported": "2026-12-18T00:04:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 62,
+   "status": "spreading"
+  },
   {
    "id": 627833,
    "url": "https://athenaglauxintelligence.news/fr/event/627833.html",
@@ -108,16 +122,16 @@
   {
    "id": 626835,
    "url": "https://athenaglauxintelligence.news/fr/event/626835.html",
-   "title": "US State Department takes systems offline after security incident",
+   "title": "US State Department takes some systems offline following ‘potential security incident,’ internal memo shows",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-17T19:13:23Z",
-   "last_reported": "2026-12-18T00:01:21Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 4.5,
+   "last_reported": "2026-12-18T00:54:03Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 4.7,
    "risk_band": "elevated",
-   "confidence_pct": 74,
-   "status": "peaking"
+   "confidence_pct": 79,
+   "status": "spreading"
   },
   {
    "id": 626608,
@@ -700,9 +714,9 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-17T11:29:20Z",
    "last_reported": "2026-12-18T00:22:33Z",
-   "outlets": 14,
-   "countries": 13,
-   "risk_score": 5.1,
+   "outlets": 15,
+   "countries": 14,
+   "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 89,
    "status": "peaking"
@@ -713,13 +727,13 @@
    "title": "UN chief 'strongly condemns' killing of peacekeepers in Syria",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T11:23:29Z",
-   "last_reported": "2026-12-18T00:37:37Z",
+   "last_reported": "2026-12-18T01:01:55Z",
    "outlets": 12,
    "countries": 8,
-   "risk_score": 5.3,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 90,
-   "status": "fading"
+   "confidence_pct": 91,
+   "status": "peaking"
   },
   {
    "id": 628063,
@@ -938,12 +952,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-17T09:24:54Z",
    "last_reported": "2026-12-18T00:39:05Z",
-   "outlets": 11,
+   "outlets": 12,
    "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 87,
-   "status": "peaking"
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 619493,
@@ -1021,13 +1035,13 @@
    "title": "PM Modi’s Detour at Brussels, Meets President Zelenskyy to Discuss 3 Part Russia-Ukraine Peace Deal",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T08:45:39Z",
-   "last_reported": "2026-12-17T21:33:51Z",
+   "last_reported": "2026-12-18T01:04:55Z",
    "outlets": 11,
    "countries": 4,
-   "risk_score": 4.9,
+   "risk_score": 4.5,
    "risk_band": "elevated",
    "confidence_pct": 83,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 618331,
@@ -1036,26 +1050,26 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-17T08:37:35Z",
    "last_reported": "2026-12-18T01:25:42Z",
-   "outlets": 16,
-   "countries": 9,
-   "risk_score": 1.1,
+   "outlets": 17,
+   "countries": 10,
+   "risk_score": 1.3,
    "risk_band": "low",
    "confidence_pct": 93,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 621301,
    "url": "https://athenaglauxintelligence.news/fr/event/621301.html",
-   "title": "UK PM moves to scrap 700-year-old House of Lords, replace it with elected Senate",
+   "title": "UK to abolish 700-year-old House of Lords, replace it with elected Senate",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T08:35:03Z",
    "last_reported": "2026-12-18T00:47:40Z",
    "outlets": 61,
    "countries": 26,
-   "risk_score": 1.7,
+   "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 89,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 618248,
@@ -1172,16 +1186,16 @@
   {
    "id": 618119,
    "url": "https://athenaglauxintelligence.news/fr/event/618119.html",
-   "title": "Zelensky Meets EU Chiefs After Saying Trump Is ‘Taking Russia’s Side’",
+   "title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T07:40:48Z",
-   "last_reported": "2026-12-17T21:29:28Z",
+   "last_reported": "2026-12-18T01:12:50Z",
    "outlets": 9,
    "countries": 8,
-   "risk_score": 5.3,
+   "risk_score": 5.0,
    "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 617451,
@@ -1428,8 +1442,8 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-17T05:05:00Z",
    "last_reported": "2026-12-18T01:19:12Z",
-   "outlets": 76,
-   "countries": 39,
+   "outlets": 78,
+   "countries": 41,
    "risk_score": 3.2,
    "risk_band": "moderate",
    "confidence_pct": 86,
@@ -1554,12 +1568,12 @@
    "section": "Commerce et industrie",
    "first_reported": "2026-12-17T03:36:36Z",
    "last_reported": "2026-12-17T23:40:05Z",
-   "outlets": 9,
-   "countries": 7,
-   "risk_score": 1.2,
+   "outlets": 10,
+   "countries": 8,
+   "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 79,
-   "status": "fading"
+   "confidence_pct": 81,
+   "status": "peaking"
   },
   {
    "id": 614924,
@@ -2284,7 +2298,7 @@
    "last_reported": "2026-12-17T23:59:52Z",
    "outlets": 8,
    "countries": 7,
-   "risk_score": 1.8,
+   "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 87,
    "status": "peaking"
@@ -2519,12 +2533,12 @@
    "title": "Nigeria: Nigeria - AfDB Approves U.S.$400 Million to Expand Reliable Electricity Access to 7.5 Million Additional Nigerians",
    "section": "Économie et marchés",
    "first_reported": "2026-12-16T20:11:46Z",
-   "last_reported": "2026-12-17T18:24:46Z",
-   "outlets": 7,
+   "last_reported": "2026-12-17T23:45:16Z",
+   "outlets": 8,
    "countries": 3,
-   "risk_score": 1.6,
+   "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 81,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -2654,6 +2668,20 @@
    "status": "emerging"
   },
   {
+   "id": 610164,
+   "url": "https://athenaglauxintelligence.news/fr/event/610164.html",
+   "title": "EU leaders join PM Modi in Brussels after historic India-EU trade deal",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-16T18:34:55Z",
+   "last_reported": "2026-12-18T00:44:09Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.5,
+   "risk_band": "low",
+   "confidence_pct": 56,
+   "status": "fading"
+  },
+  {
    "id": 609375,
    "url": "https://athenaglauxintelligence.news/fr/event/609375.html",
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -2673,13 +2701,13 @@
    "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-16T18:06:22Z",
-   "last_reported": "2026-12-18T00:18:53Z",
-   "outlets": 7,
+   "last_reported": "2026-12-18T00:52:13Z",
+   "outlets": 8,
    "countries": 6,
-   "risk_score": 2.0,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 83,
-   "status": "fading"
+   "confidence_pct": 85,
+   "status": "peaking"
   },
   {
    "id": 609181,
@@ -2768,10 +2796,10 @@
   {
    "id": 608677,
    "url": "https://athenaglauxintelligence.news/fr/event/608677.html",
-   "title": "India-European Union free trade agreement: How imported luxury cars could become cheaper",
+   "title": "150% to 20%! European wines could get cheaper in India, but there's a catch",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-16T17:37:36Z",
-   "last_reported": "2026-12-17T13:44:51Z",
+   "last_reported": "2026-12-18T00:30:35Z",
    "outlets": 5,
    "countries": 1,
    "risk_score": 1.3,
@@ -2982,12 +3010,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-16T16:34:48Z",
    "last_reported": "2026-12-18T00:48:34Z",
-   "outlets": 3,
+   "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 69,
-   "status": "fading"
+   "confidence_pct": 75,
+   "status": "peaking"
   },
   {
    "id": 607578,
@@ -3149,13 +3177,13 @@
    "title": "Google unveils Gemini Titanium cybersecurity AI model",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-16T16:00:01Z",
-   "last_reported": "2026-12-17T13:39:27Z",
-   "outlets": 11,
-   "countries": 6,
-   "risk_score": 5.3,
+   "last_reported": "2026-12-18T00:31:50Z",
+   "outlets": 12,
+   "countries": 7,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "peaking"
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 607066,
@@ -6828,16 +6856,16 @@
   {
    "id": 617294,
    "url": "https://athenaglauxintelligence.news/fr/event/617294.html",
-   "title": "IEA forecasts record global coal consumption in 2026",
+   "title": "ME war driving coal consumption to new high: IEA",
    "section": "Géopolitique",
    "first_reported": "2026-12-15T16:03:16Z",
    "last_reported": "2026-12-18T00:41:56Z",
-   "outlets": 14,
-   "countries": 10,
-   "risk_score": 6.1,
+   "outlets": 15,
+   "countries": 11,
+   "risk_score": 6.3,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 591349,
@@ -9799,13 +9827,13 @@
    "title": "Bank of Japan to raise rates to 31-year high, signal more hikes",
    "section": "Économie et marchés",
    "first_reported": "2026-12-15T04:43:29Z",
-   "last_reported": "2026-12-17T22:10:26Z",
+   "last_reported": "2026-12-18T01:16:32Z",
    "outlets": 20,
    "countries": 14,
-   "risk_score": 3.0,
+   "risk_score": 2.8,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 583056,
@@ -12600,12 +12628,12 @@
    "section": "Commerce et industrie",
    "first_reported": "2026-12-14T13:44:40Z",
    "last_reported": "2026-12-17T23:33:46Z",
-   "outlets": 83,
-   "countries": 36,
-   "risk_score": 5.6,
+   "outlets": 85,
+   "countries": 37,
+   "risk_score": 5.0,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 564425,
@@ -13873,7 +13901,7 @@
    "title": "Australia: Problems with National Australia Bank Electronic Services",
    "section": "Économie et marchés",
    "first_reported": "2026-12-14T09:57:42Z",
-   "last_reported": "2026-12-17T23:22:00Z",
+   "last_reported": "2026-12-18T01:12:10Z",
    "outlets": 18,
    "countries": 13,
    "risk_score": 5.0,
@@ -14702,9 +14730,9 @@
    "last_reported": "2026-12-17T15:06:52Z",
    "outlets": 11,
    "countries": 11,
-   "risk_score": 4.4,
+   "risk_score": 4.3,
    "risk_band": "elevated",
-   "confidence_pct": 84,
+   "confidence_pct": 83,
    "status": "fading"
   },
   {
@@ -16928,10 +16956,10 @@
    "last_reported": "2026-12-17T22:23:15Z",
    "outlets": 141,
    "countries": 72,
-   "risk_score": 7.4,
+   "risk_score": 7.0,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 549229,
@@ -17513,13 +17541,13 @@
    "title": "Drone attack in southwestern Colombia injures at least 60",
    "section": "Géopolitique",
    "first_reported": "2026-12-13T12:04:39Z",
-   "last_reported": "2026-12-15T21:17:27Z",
+   "last_reported": "2026-12-18T01:21:46Z",
    "outlets": 34,
    "countries": 24,
-   "risk_score": 7.1,
+   "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 546886,
@@ -25101,13 +25129,13 @@
    "title": "Saidov assesses outcome of Uzbekistan's first G20 summit",
    "section": "Géopolitique",
    "first_reported": "2026-12-11T05:01:53Z",
-   "last_reported": "2026-12-17T14:41:40Z",
+   "last_reported": "2026-12-17T23:57:18Z",
    "outlets": 147,
    "countries": 60,
-   "risk_score": 3.4,
+   "risk_score": 3.2,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 504728,
@@ -25822,118 +25850,6 @@
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "peaking"
-  },
-  {
-   "id": 503758,
-   "url": "https://athenaglauxintelligence.news/fr/event/503758.html",
-   "title": "Netanyahu’s return to opposition to curtail his intelligence access, strip him of authority: Report",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-11T01:19:48Z",
-   "last_reported": "2026-12-11T05:22:34Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "dormant"
-  },
-  {
-   "id": 512313,
-   "url": "https://athenaglauxintelligence.news/fr/event/512313.html",
-   "title": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-11T01:16:04Z",
-   "last_reported": "2026-12-14T23:48:32Z",
-   "outlets": 12,
-   "countries": 11,
-   "risk_score": 3.6,
-   "risk_band": "moderate",
-   "confidence_pct": 91,
-   "status": "fading"
-  },
-  {
-   "id": 502179,
-   "url": "https://athenaglauxintelligence.news/fr/event/502179.html",
-   "title": "Brent oil prices drop to the lowest monthly level.",
-   "section": "Énergie et environnement",
-   "first_reported": "2026-12-11T01:12:02Z",
-   "last_reported": "2026-12-12T06:55:05Z",
-   "outlets": 14,
-   "countries": 7,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 89,
-   "status": "fading"
-  },
-  {
-   "id": 502142,
-   "url": "https://athenaglauxintelligence.news/fr/event/502142.html",
-   "title": "Canada Sanctions Five Iranian Officials and Two Entities Over Human Rights Abuses",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-11T01:11:00Z",
-   "last_reported": "2026-12-11T10:30:56Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 3.5,
-   "risk_band": "moderate",
-   "confidence_pct": 63,
-   "status": "dormant"
-  },
-  {
-   "id": 502174,
-   "url": "https://athenaglauxintelligence.news/fr/event/502174.html",
-   "title": "Anthropic CEO Dario Amodei says tech leaders misunderstand AI risks",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-11T01:09:52Z",
-   "last_reported": "2026-12-13T15:46:31Z",
-   "outlets": 13,
-   "countries": 8,
-   "risk_score": 1.9,
-   "risk_band": "low",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
-   "id": 502699,
-   "url": "https://athenaglauxintelligence.news/fr/event/502699.html",
-   "title": "Anthropic raises assessment of catastrophic AI risk",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-11T01:09:52Z",
-   "last_reported": "2026-12-14T09:54:00Z",
-   "outlets": 18,
-   "countries": 13,
-   "risk_score": 7.0,
-   "risk_band": "high",
-   "confidence_pct": 90,
-   "status": "fading"
-  },
-  {
-   "id": 502025,
-   "url": "https://athenaglauxintelligence.news/fr/event/502025.html",
-   "title": "Japan's next 5-year defense spending to rise by 50% to 66.3 trillion yen",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-11T01:00:09Z",
-   "last_reported": "2026-12-12T10:43:45Z",
-   "outlets": 13,
-   "countries": 10,
-   "risk_score": 1.5,
-   "risk_band": "low",
-   "confidence_pct": 85,
-   "status": "peaking"
-  },
-  {
-   "id": 535324,
-   "url": "https://athenaglauxintelligence.news/fr/event/535324.html",
-   "title": "Tongaat Hulett rescue deal moves closer to saving thousands of jobs",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-11T01:00:00Z",
-   "last_reported": "2026-12-16T21:53:03Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 2.9,
-   "risk_band": "moderate",
-   "confidence_pct": 68,
-   "status": "fading"
   }
  ]
 }
