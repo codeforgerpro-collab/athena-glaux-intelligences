@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-18T20:44:04Z",
+ "generated": "2026-12-18T21:04:57Z",
  "window_days": 7,
  "language": "el",
- "count": 1891,
+ "count": 1896,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -24,15 +24,15 @@
   {
    "id": 643041,
    "url": "https://athenaglauxintelligence.news/el/event/643041.html",
-   "title": "USA: On the blacklist 47 companies for risk of channelling advanced chips to China -between them and Megaspeed",
+   "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T17:58:55Z",
-   "last_reported": "2026-12-18T20:13:00Z",
-   "outlets": 4,
-   "countries": 4,
+   "last_reported": "2026-12-18T20:53:31Z",
+   "outlets": 5,
+   "countries": 5,
    "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 74,
+   "confidence_pct": 79,
    "status": "spreading"
   },
   {
@@ -41,12 +41,12 @@
    "title": "US issues new Iran-related sanctions targeting petroleum and petrochemical products trade",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T17:41:01Z",
-   "last_reported": "2026-12-18T20:03:36Z",
-   "outlets": 4,
+   "last_reported": "2026-12-18T20:54:35Z",
+   "outlets": 5,
    "countries": 3,
    "risk_score": 3.7,
    "risk_band": "moderate",
-   "confidence_pct": 76,
+   "confidence_pct": 79,
    "status": "spreading"
   },
   {
@@ -55,12 +55,12 @@
    "title": "Valerii Zaluzhnyi submits resignation as Ukraine's ambassador to UK - UPDATED",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T17:17:00Z",
-   "last_reported": "2026-12-18T20:23:27Z",
-   "outlets": 8,
+   "last_reported": "2026-12-18T20:57:40Z",
+   "outlets": 10,
    "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 87,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -234,7 +234,7 @@
   {
    "id": 642481,
    "url": "https://athenaglauxintelligence.news/el/event/642481.html",
-   "title": "Carnival evacuated in Glasgow after people injured on ride",
+   "title": "Christmas Irn Bru Carnival: Woman fights for life and two injured, including 9-year-old girl",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-18T14:20:19Z",
    "last_reported": "2026-12-18T19:32:43Z",
@@ -242,7 +242,7 @@
    "countries": 2,
    "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 75,
+   "confidence_pct": 73,
    "status": "spreading"
   },
   {
@@ -258,6 +258,20 @@
    "risk_band": "none detected",
    "confidence_pct": 74,
    "status": "peaking"
+  },
+  {
+   "id": 640047,
+   "url": "https://athenaglauxintelligence.news/el/event/640047.html",
+   "title": "Germany's AfD party says Ukraine doesn't belong in EU",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-18T13:44:53Z",
+   "last_reported": "2026-12-18T20:09:54Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 62,
+   "status": "emerging"
   },
   {
    "id": 640406,
@@ -302,6 +316,20 @@
    "status": "spreading"
   },
   {
+   "id": 639862,
+   "url": "https://athenaglauxintelligence.news/el/event/639862.html",
+   "title": "Estonia completes defensive infrastructure project on its border with Russia",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-18T13:27:38Z",
+   "last_reported": "2026-12-18T21:00:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
+   "status": "emerging"
+  },
+  {
    "id": 639825,
    "url": "https://athenaglauxintelligence.news/el/event/639825.html",
    "title": "Up to 6,500 artworks seized in Belgium over suspected Picasso, Monet forgeries",
@@ -338,7 +366,7 @@
    "last_reported": "2026-12-18T18:42:03Z",
    "outlets": 26,
    "countries": 19,
-   "risk_score": 6.8,
+   "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "fading"
@@ -414,6 +442,20 @@
    "status": "spreading"
   },
   {
+   "id": 639084,
+   "url": "https://athenaglauxintelligence.news/el/event/639084.html",
+   "title": "At 80.2% coverage of Natura 2000 network area with approved Special Environmental Studies",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-18T12:20:00Z",
+   "last_reported": "2026-12-18T19:40:09Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 50,
+   "status": "emerging"
+  },
+  {
    "id": 640476,
    "url": "https://athenaglauxintelligence.news/el/event/640476.html",
    "title": "Global forces are preparing for a long-term crisis! Authorities warn the nation of potential shortages of food, fuel, and medicine",
@@ -466,8 +508,8 @@
    "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 92,
-   "status": "spreading"
+   "confidence_pct": 90,
+   "status": "peaking"
   },
   {
    "id": 638822,
@@ -524,6 +566,20 @@
    "risk_band": "moderate",
    "confidence_pct": 70,
    "status": "spreading"
+  },
+  {
+   "id": 638010,
+   "url": "https://athenaglauxintelligence.news/el/event/638010.html",
+   "title": "Iraqi security forces deploy at militia bastion ahead of deadline for fighters to disarm",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-18T11:07:46Z",
+   "last_reported": "2026-12-18T20:23:45Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 80,
+   "status": "emerging"
   },
   {
    "id": 639307,
@@ -811,27 +867,27 @@
    "title": "UK PM Burnham wants consensus on new Senate after rare intervention by King",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T08:50:00Z",
-   "last_reported": "2026-12-18T12:11:16Z",
-   "outlets": 6,
-   "countries": 6,
+   "last_reported": "2026-12-18T20:45:00Z",
+   "outlets": 7,
+   "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 80,
-   "status": "fading"
+   "confidence_pct": 83,
+   "status": "emerging"
   },
   {
    "id": 635762,
    "url": "https://athenaglauxintelligence.news/el/event/635762.html",
-   "title": "33-day-old Palestinian baby dies from extreme cold in Gaza",
+   "title": "1-month-old baby dies from extreme cold in Gaza",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T08:16:24Z",
    "last_reported": "2026-12-18T20:36:16Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 5.5,
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 84,
-   "status": "peaking"
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 636771,
@@ -1702,6 +1758,20 @@
    "status": "spreading"
   },
   {
+   "id": 628806,
+   "url": "https://athenaglauxintelligence.news/el/event/628806.html",
+   "title": "Police search for American fugitive after missing plane lands at Quebec airport",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-17T22:37:04Z",
+   "last_reported": "2026-12-18T20:56:27Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
+   "status": "peaking"
+  },
+  {
    "id": 629017,
    "url": "https://athenaglauxintelligence.news/el/event/629017.html",
    "title": "Traffic suspended following Ukrainian attack on Crimean Bridge",
@@ -1987,10 +2057,10 @@
    "title": "US State Department takes some systems offline following ‘potential security incident,’ internal memo shows",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-17T19:13:23Z",
-   "last_reported": "2026-12-18T11:44:24Z",
-   "outlets": 13,
+   "last_reported": "2026-12-18T20:48:59Z",
+   "outlets": 14,
    "countries": 12,
-   "risk_score": 5.7,
+   "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 92,
    "status": "fading"
@@ -2155,12 +2225,12 @@
    "title": "Putin outlines military modernisation plans and vows to achieve goals in Ukraine",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T18:08:01Z",
-   "last_reported": "2026-12-18T07:29:04Z",
-   "outlets": 4,
+   "last_reported": "2026-12-18T20:46:31Z",
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 2.5,
+   "risk_score": 2.3,
    "risk_band": "moderate",
-   "confidence_pct": 73,
+   "confidence_pct": 76,
    "status": "fading"
   },
   {
@@ -2455,6 +2525,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 85,
+   "status": "fading"
+  },
+  {
+   "id": 625246,
+   "url": "https://athenaglauxintelligence.news/el/event/625246.html",
+   "title": "SEDC begins Anambra industrial layout road rehabilitation Dec. 18",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-17T16:24:14Z",
+   "last_reported": "2026-12-18T18:43:34Z",
+   "outlets": 5,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 63,
    "status": "fading"
   },
   {
@@ -2841,13 +2925,13 @@
    "title": "2027: Lagos NURTW pledges one million votes for Tinubu, Hamzat",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T13:43:37Z",
-   "last_reported": "2026-12-18T20:36:09Z",
+   "last_reported": "2026-12-18T21:53:52Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 5.0,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 53,
-   "status": "fading"
+   "confidence_pct": 54,
+   "status": "peaking"
   },
   {
    "id": 622860,
@@ -3023,13 +3107,13 @@
    "title": "GNFS promotes three officers injured in Jema gas tanker explosion",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-17T12:57:00Z",
-   "last_reported": "2026-12-18T12:36:37Z",
+   "last_reported": "2026-12-18T20:54:42Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 4.9,
+   "risk_score": 5.0,
    "risk_band": "elevated",
    "confidence_pct": 56,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 623419,
@@ -3226,6 +3310,20 @@
    "risk_band": "elevated",
    "confidence_pct": 76,
    "status": "peaking"
+  },
+  {
+   "id": 628144,
+   "url": "https://athenaglauxintelligence.news/el/event/628144.html",
+   "title": "Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-17T12:00:00Z",
+   "last_reported": "2026-12-18T18:59:29Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 628142,
@@ -3832,16 +3930,16 @@
   {
    "id": 618450,
    "url": "https://athenaglauxintelligence.news/el/event/618450.html",
-   "title": "Zelenskyy says Ukraine-US-Russia talks in Abu Dhabi possible after winter holidays",
+   "title": "Zelensky: A new round of peace talks on Ukraine in Abu Dhabi possible after New Year",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T08:43:00Z",
    "last_reported": "2026-12-18T20:28:38Z",
-   "outlets": 6,
-   "countries": 5,
+   "outlets": 8,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 85,
-   "status": "peaking"
+   "confidence_pct": 89,
+   "status": "spreading"
   },
   {
    "id": 618331,
@@ -4154,15 +4252,15 @@
   {
    "id": 617491,
    "url": "https://athenaglauxintelligence.news/el/event/617491.html",
-   "title": "CAATSA, F-35 hurdles to be tackled once S-400 handover ends: Türkiye",
+   "title": "Turkey wants to dispose of Russian S-400s",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T07:17:13Z",
-   "last_reported": "2026-12-18T18:40:40Z",
-   "outlets": 7,
-   "countries": 6,
+   "last_reported": "2026-12-18T20:50:19Z",
+   "outlets": 10,
+   "countries": 8,
    "risk_score": 2.2,
    "risk_band": "moderate",
-   "confidence_pct": 86,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -4412,10 +4510,10 @@
    "last_reported": "2026-12-18T19:17:00Z",
    "outlets": 117,
    "countries": 60,
-   "risk_score": 2.7,
+   "risk_score": 2.9,
    "risk_band": "moderate",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 616078,
@@ -9183,13 +9281,13 @@
    "title": "Luigi Mangione to be sentenced today in UnitedHealthcare CEO's killing",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-16T03:59:13Z",
-   "last_reported": "2026-12-18T18:11:19Z",
-   "outlets": 23,
+   "last_reported": "2026-12-18T20:51:48Z",
+   "outlets": 24,
    "countries": 14,
-   "risk_score": 6.8,
+   "risk_score": 6.2,
    "risk_band": "high",
-   "confidence_pct": 85,
-   "status": "peaking"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 596485,
@@ -9855,13 +9953,13 @@
    "title": "5 injured in attack on Russia's Perm, gunpowder factory reportedly on fire",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-15T20:53:49Z",
-   "last_reported": "2026-12-17T06:32:00Z",
-   "outlets": 9,
+   "last_reported": "2026-12-18T20:48:02Z",
+   "outlets": 10,
    "countries": 5,
-   "risk_score": 6.3,
-   "risk_band": "high",
+   "risk_score": 5.9,
+   "risk_band": "elevated",
    "confidence_pct": 83,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 594980,
@@ -10762,16 +10860,16 @@
   {
    "id": 590806,
    "url": "https://athenaglauxintelligence.news/el/event/590806.html",
-   "title": "Putin's aide says more than 1,000 Russian soldiers returning from Ukrainian captivity",
+   "title": "One year in Russian captivity: Photos of a Ukrainian soldier before and after the devastated land.",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-15T15:40:33Z",
-   "last_reported": "2026-12-18T11:20:28Z",
-   "outlets": 9,
-   "countries": 6,
-   "risk_score": 1.9,
-   "risk_band": "low",
-   "confidence_pct": 89,
-   "status": "fading"
+   "last_reported": "2026-12-18T19:49:31Z",
+   "outlets": 11,
+   "countries": 7,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 91,
+   "status": "peaking"
   },
   {
    "id": 590942,
@@ -13734,11 +13832,11 @@
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-15T04:46:58Z",
    "last_reported": "2026-12-18T20:18:50Z",
-   "outlets": 6,
+   "outlets": 7,
    "countries": 3,
    "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 77,
+   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -16614,16 +16712,16 @@
   {
    "id": 620491,
    "url": "https://athenaglauxintelligence.news/el/event/620491.html",
-   "title": "Two Indians missing as tanker sinks after attack off Djibouti coast",
+   "title": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti’s coast",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-14T13:44:40Z",
-   "last_reported": "2026-12-18T19:56:45Z",
-   "outlets": 111,
+   "last_reported": "2026-12-18T20:56:00Z",
+   "outlets": 110,
    "countries": 44,
-   "risk_score": 5.6,
+   "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 564425,
@@ -17597,13 +17695,13 @@
    "title": "Russia condemns Israeli attack that killed 4 UN peacekeepers in Syria",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-14T10:41:43Z",
-   "last_reported": "2026-12-18T18:33:20Z",
-   "outlets": 42,
+   "last_reported": "2026-12-18T20:50:19Z",
+   "outlets": 43,
    "countries": 25,
-   "risk_score": 5.9,
-   "risk_band": "elevated",
+   "risk_score": 6.2,
+   "risk_band": "high",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 600062,
@@ -18630,16 +18728,16 @@
   {
    "id": 611230,
    "url": "https://athenaglauxintelligence.news/el/event/611230.html",
-   "title": "Russia announces an explosion in Barič: \"It's not just unacceptable, it's also repulsive",
+   "title": "Increasing number of explosion victims in Barič! 16 people died: These are the latest updates on the tragedy",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-14T07:26:17Z",
-   "last_reported": "2026-12-18T19:52:23Z",
+   "last_reported": "2026-12-18T20:17:45Z",
    "outlets": 11,
    "countries": 4,
-   "risk_score": 6.7,
+   "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 85,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 558294,
@@ -20960,7 +21058,7 @@
    "last_reported": "2026-12-18T17:53:27Z",
    "outlets": 147,
    "countries": 72,
-   "risk_score": 7.1,
+   "risk_score": 7.0,
    "risk_band": "high",
    "confidence_pct": 86,
    "status": "fading"
@@ -21201,20 +21299,6 @@
    "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 61,
-   "status": "fading"
-  },
-  {
-   "id": 547991,
-   "url": "https://athenaglauxintelligence.news/el/event/547991.html",
-   "title": "Greek businessman Kontonis and wife charged in Vasilikos case, released on conditions",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-13T14:16:48Z",
-   "last_reported": "2026-12-18T06:22:42Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 3.0,
-   "risk_band": "moderate",
-   "confidence_pct": 63,
    "status": "fading"
   },
   {
@@ -25367,13 +25451,13 @@
    "title": "Japan overhauls its defense strategy: 5 things to know",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-12T07:12:04Z",
-   "last_reported": "2026-12-18T16:39:32Z",
+   "last_reported": "2026-12-18T20:47:45Z",
    "outlets": 25,
    "countries": 14,
-   "risk_score": 4.0,
+   "risk_score": 3.8,
    "risk_band": "moderate",
    "confidence_pct": 84,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 526501,
@@ -26466,20 +26550,6 @@
    "risk_band": "none detected",
    "confidence_pct": 91,
    "status": "peaking"
-  },
-  {
-   "id": 516805,
-   "url": "https://athenaglauxintelligence.news/el/event/516805.html",
-   "title": "NUPRC reduces field development plans to 90 days",
-   "section": "Επιχειρήσεις",
-   "first_reported": "2026-12-11T20:58:40Z",
-   "last_reported": "2026-12-14T08:11:46Z",
-   "outlets": 6,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 71,
-   "status": "fading"
   }
  ]
 }
