@@ -1,6 +1,6 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-19T00:32:56Z",
+ "generated": "2026-12-19T01:03:50Z",
  "window_days": 7,
  "language": "fr",
  "count": 1893,
@@ -62,20 +62,6 @@
    "risk_band": "low",
    "confidence_pct": 55,
    "status": "peaking"
-  },
-  {
-   "id": 642989,
-   "url": "https://athenaglauxintelligence.news/fr/event/642989.html",
-   "title": "Portugal to withdraw protection from hacker behind Man City-linked leaks",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-18T18:07:05Z",
-   "last_reported": "2026-12-18T18:57:52Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 5.1,
-   "risk_band": "elevated",
-   "confidence_pct": 59,
-   "status": "spreading"
   },
   {
    "id": 643041,
@@ -316,6 +302,20 @@
    "status": "spreading"
   },
   {
+   "id": 640787,
+   "url": "https://athenaglauxintelligence.news/fr/event/640787.html",
+   "title": "Sun PhuQuoc Airways opens ticket sales for direct Narita–Ho Chi Minh City flights, with fares starting from JPY 28,840 one-way",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-18T14:41:59Z",
+   "last_reported": "2026-12-19T00:33:36Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 61,
+   "status": "emerging"
+  },
+  {
    "id": 641310,
    "url": "https://athenaglauxintelligence.news/fr/event/641310.html",
    "title": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit",
@@ -492,10 +492,10 @@
    "last_reported": "2026-12-18T18:42:03Z",
    "outlets": 26,
    "countries": 19,
-   "risk_score": 7.0,
+   "risk_score": 6.6,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "emerging"
+   "status": "fading"
   },
   {
    "id": 639679,
@@ -850,7 +850,7 @@
   {
    "id": 636804,
    "url": "https://athenaglauxintelligence.news/fr/event/636804.html",
-   "title": "Supreme Court upholds NDC registration, dismisses appeal",
+   "title": "Supreme Court dismisses appeal against NDC’s registration",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-18T09:42:14Z",
    "last_reported": "2026-12-19T00:10:51Z",
@@ -1014,6 +1014,20 @@
    "risk_band": "elevated",
    "confidence_pct": 86,
    "status": "fading"
+  },
+  {
+   "id": 635767,
+   "url": "https://athenaglauxintelligence.news/fr/event/635767.html",
+   "title": "Burnham locked in dispute with the King over abolishing House of Lords",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-18T08:13:03Z",
+   "last_reported": "2026-12-19T00:48:33Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 56,
+   "status": "peaking"
   },
   {
    "id": 636771,
@@ -2430,6 +2444,20 @@
    "status": "fading"
   },
   {
+   "id": 626191,
+   "url": "https://athenaglauxintelligence.news/fr/event/626191.html",
+   "title": "Russia accuses Ukraine of Black Sea escalation",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-17T18:00:00Z",
+   "last_reported": "2026-12-19T00:36:41Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 58,
+   "status": "peaking"
+  },
+  {
    "id": 626087,
    "url": "https://athenaglauxintelligence.news/fr/event/626087.html",
    "title": "Nigeria: Security - Obi, ADC, ACF, SMBLF, Leaders Fault Ribadu's 70% Victory Claim",
@@ -2449,12 +2477,12 @@
    "title": "Hyderabad Kingsmen owner Fawad Sarwar confirms Mitchell Marsh’s $8.4m deal, says contract paid in full",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T17:57:46Z",
-   "last_reported": "2026-12-18T13:56:17Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 1.0,
+   "last_reported": "2026-12-19T00:25:00Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 50,
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -2659,8 +2687,8 @@
    "title": "2 Iranian spies jailed in the UK for targeting London-based journalists",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-17T16:48:51Z",
-   "last_reported": "2026-12-18T14:00:38Z",
-   "outlets": 10,
+   "last_reported": "2026-12-19T00:40:34Z",
+   "outlets": 11,
    "countries": 9,
    "risk_score": 0.0,
    "risk_band": "none detected",
@@ -3494,20 +3522,6 @@
    "status": "fading"
   },
   {
-   "id": 628142,
-   "url": "https://athenaglauxintelligence.news/fr/event/628142.html",
-   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-   "section": "Entreprises",
-   "first_reported": "2026-12-17T12:00:00Z",
-   "last_reported": "2026-12-18T22:37:33Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 64,
-   "status": "fading"
-  },
-  {
    "id": 627462,
    "url": "https://athenaglauxintelligence.news/fr/event/627462.html",
    "title": "Pakistan condemns Israeli strike on UN peacekeepers in Golan, calls for accountability",
@@ -3520,6 +3534,20 @@
    "risk_band": "elevated",
    "confidence_pct": 82,
    "status": "spreading"
+  },
+  {
+   "id": 628142,
+   "url": "https://athenaglauxintelligence.news/fr/event/628142.html",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "section": "Entreprises",
+   "first_reported": "2026-12-17T12:00:00Z",
+   "last_reported": "2026-12-18T22:37:33Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 64,
+   "status": "fading"
   },
   {
    "id": 620827,
@@ -3961,12 +3989,12 @@
    "title": "Ukraine broadens EU negotiations in major symbolic step towards membership",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T09:35:00Z",
-   "last_reported": "2026-12-18T16:52:28Z",
+   "last_reported": "2026-12-19T00:56:19Z",
    "outlets": 7,
    "countries": 5,
-   "risk_score": 2.1,
+   "risk_score": 2.0,
    "risk_band": "moderate",
-   "confidence_pct": 84,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -4695,7 +4723,7 @@
    "risk_score": 3.0,
    "risk_band": "moderate",
    "confidence_pct": 86,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 616078,
@@ -9477,13 +9505,13 @@
    "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
    "section": "Entreprises",
    "first_reported": "2026-12-16T03:59:13Z",
-   "last_reported": "2026-12-19T00:05:56Z",
-   "outlets": 50,
+   "last_reported": "2026-12-19T00:52:35Z",
+   "outlets": 52,
    "countries": 24,
    "risk_score": 7.2,
    "risk_band": "high",
-   "confidence_pct": 83,
-   "status": "spreading"
+   "confidence_pct": 84,
+   "status": "peaking"
   },
   {
    "id": 596485,
@@ -15007,8 +15035,8 @@
    "title": "US soldier involved in Maduro capture convicted of wire fraud over Polymarket bets: Reports",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T22:49:08Z",
-   "last_reported": "2026-12-18T23:55:56Z",
-   "outlets": 12,
+   "last_reported": "2026-12-19T00:35:41Z",
+   "outlets": 13,
    "countries": 9,
    "risk_score": 0.0,
    "risk_band": "none detected",
@@ -16911,7 +16939,7 @@
    "title": "Photos: Tanker is Drifting off Djibouti as Firefight Continues",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-14T13:44:40Z",
-   "last_reported": "2026-12-18T23:24:58Z",
+   "last_reported": "2026-12-19T00:47:14Z",
    "outlets": 111,
    "countries": 45,
    "risk_score": 5.5,
@@ -21262,10 +21290,10 @@
   {
    "id": 597805,
    "url": "https://athenaglauxintelligence.news/fr/event/597805.html",
-   "title": "Death toll in India coal mine blast rises to 42",
+   "title": "Bengal coal mine explosion: Death toll rises to 42, several workers still trapped underground",
    "section": "Géopolitique",
    "first_reported": "2026-12-13T16:27:09Z",
-   "last_reported": "2026-12-18T17:53:27Z",
+   "last_reported": "2026-12-19T00:30:46Z",
    "outlets": 147,
    "countries": 72,
    "risk_score": 6.9,
@@ -26480,34 +26508,6 @@
    "risk_band": "high",
    "confidence_pct": 89,
    "status": "spreading"
-  },
-  {
-   "id": 520773,
-   "url": "https://athenaglauxintelligence.news/fr/event/520773.html",
-   "title": "Heirs Insurance Group advances financial inclusion for 100 women traders in Nigeria through sustainability initiative",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-12T00:49:54Z",
-   "last_reported": "2026-12-13T07:39:30Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 59,
-   "status": "fading"
-  },
-  {
-   "id": 521022,
-   "url": "https://athenaglauxintelligence.news/fr/event/521022.html",
-   "title": "Holiday ceasefire between Ukraine and Russia could pave way for broader deal – Whitaker",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-12T00:34:00Z",
-   "last_reported": "2026-12-12T13:15:00Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 61,
-   "status": "peaking"
   }
  ]
 }
