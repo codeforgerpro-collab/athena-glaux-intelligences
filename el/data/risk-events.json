@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-19T05:45:05Z",
+ "generated": "2026-12-19T06:16:03Z",
  "window_days": 7,
  "language": "el",
- "count": 1869,
+ "count": 1867,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -13,13 +13,13 @@
    "title": "All flights grounded at Los Angeles airport after radar glitch",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-19T02:46:59Z",
-   "last_reported": "2026-12-19T04:12:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 2.4,
+   "last_reported": "2026-12-19T06:01:26Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 2.6,
    "risk_band": "moderate",
-   "confidence_pct": 69,
-   "status": "spreading"
+   "confidence_pct": 77,
+   "status": "peaking"
   },
   {
    "id": 647868,
@@ -28,11 +28,11 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-19T02:33:04Z",
    "last_reported": "2026-12-19T05:39:43Z",
-   "outlets": 11,
+   "outlets": 12,
    "countries": 8,
-   "risk_score": 6.6,
+   "risk_score": 6.2,
    "risk_band": "high",
-   "confidence_pct": 88,
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -64,6 +64,20 @@
    "status": "spreading"
   },
   {
+   "id": 647074,
+   "url": "https://athenaglauxintelligence.news/el/event/647074.html",
+   "title": "Drought-hit Fiji extends state of disaster by 30 days",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-19T00:07:31Z",
+   "last_reported": "2026-12-19T05:55:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.3,
+   "risk_band": "moderate",
+   "confidence_pct": 69,
+   "status": "peaking"
+  },
+  {
    "id": 647388,
    "url": "https://athenaglauxintelligence.news/el/event/647388.html",
    "title": "Trump says Bessent, Lutnick ‘straightened out’ their China chip export dispute",
@@ -84,8 +98,8 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T22:51:21Z",
    "last_reported": "2026-12-19T05:44:00Z",
-   "outlets": 18,
-   "countries": 15,
+   "outlets": 19,
+   "countries": 16,
    "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 90,
@@ -333,15 +347,15 @@
    "id": 643393,
    "url": "https://athenaglauxintelligence.news/el/event/643393.html",
    "title": "Rotherham grooming gang victims had petrol poured over them and forced to dig their own graves, inquiry hears",
-   "section": "Ενέργεια & Περιβάλλον",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-18T15:58:16Z",
-   "last_reported": "2026-12-18T19:49:39Z",
+   "last_reported": "2026-12-19T06:00:30Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 1.1,
+   "risk_score": 0.9,
    "risk_band": "low",
-   "confidence_pct": 59,
-   "status": "peaking"
+   "confidence_pct": 61,
+   "status": "fading"
   },
   {
    "id": 641553,
@@ -685,13 +699,13 @@
    "title": "Japan warns of risk of further quakes after magnitude 7.2 tremor",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-18T13:11:59Z",
-   "last_reported": "2026-12-19T05:10:00Z",
-   "outlets": 32,
+   "last_reported": "2026-12-19T05:57:10Z",
+   "outlets": 33,
    "countries": 22,
-   "risk_score": 7.5,
+   "risk_score": 7.6,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 639679,
@@ -727,12 +741,12 @@
    "title": "Eisenkot vows to dismantle Hamas in 18 months",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T12:31:08Z",
-   "last_reported": "2026-12-19T04:44:33Z",
+   "last_reported": "2026-12-18T18:25:00Z",
    "outlets": 6,
    "countries": 4,
-   "risk_score": 1.8,
+   "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 81,
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -1868,6 +1882,20 @@
    "risk_band": "none detected",
    "confidence_pct": 66,
    "status": "fading"
+  },
+  {
+   "id": 631458,
+   "url": "https://athenaglauxintelligence.news/el/event/631458.html",
+   "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-18T02:48:55Z",
+   "last_reported": "2026-12-19T06:00:32Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 72,
+   "status": "spreading"
   },
   {
    "id": 631142,
@@ -3060,20 +3088,6 @@
    "status": "fading"
   },
   {
-   "id": 624811,
-   "url": "https://athenaglauxintelligence.news/el/event/624811.html",
-   "title": "Sicily to offer €500 a month to stop young people leaving",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-17T15:54:00Z",
-   "last_reported": "2026-12-19T03:36:38Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
    "id": 624481,
    "url": "https://athenaglauxintelligence.news/el/event/624481.html",
    "title": "Jerusalem's Latin Patriarch visits Gaza ahead of Christmas",
@@ -4040,6 +4054,20 @@
    "status": "peaking"
   },
   {
+   "id": 624811,
+   "url": "https://athenaglauxintelligence.news/el/event/624811.html",
+   "title": "Sicily to offer €500 a month to stop young people leaving",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-17T10:56:35Z",
+   "last_reported": "2026-12-19T05:56:30Z",
+   "outlets": 12,
+   "countries": 10,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 90,
+   "status": "peaking"
+  },
+  {
    "id": 620551,
    "url": "https://athenaglauxintelligence.news/el/event/620551.html",
    "title": "Fire in Krušik: Six fire trucks on the scene",
@@ -4712,20 +4740,6 @@
    "status": "peaking"
   },
   {
-   "id": 618119,
-   "url": "https://athenaglauxintelligence.news/el/event/618119.html",
-   "title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-17T07:40:48Z",
-   "last_reported": "2026-12-18T16:38:00Z",
-   "outlets": 9,
-   "countries": 8,
-   "risk_score": 5.2,
-   "risk_band": "elevated",
-   "confidence_pct": 89,
-   "status": "peaking"
-  },
-  {
    "id": 617451,
    "url": "https://athenaglauxintelligence.news/el/event/617451.html",
    "title": "President appoints ambassadors to four countries",
@@ -5028,10 +5042,10 @@
    "last_reported": "2026-12-19T04:21:43Z",
    "outlets": 122,
    "countries": 62,
-   "risk_score": 2.8,
+   "risk_score": 2.6,
    "risk_band": "moderate",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 616078,
@@ -5669,12 +5683,12 @@
    "title": "Zelensky - The Movie: Avengers actor who played Trump to star in Ukrainian leader biopic",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T01:28:40Z",
-   "last_reported": "2026-12-18T04:29:41Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 4.7,
+   "last_reported": "2026-12-18T16:38:00Z",
+   "outlets": 11,
+   "countries": 10,
+   "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 67,
+   "confidence_pct": 90,
    "status": "fading"
   },
   {
@@ -8539,10 +8553,10 @@
    "title": "Hopes fade for survivors of India coal mine blast with 42 dead",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-16T10:55:23Z",
-   "last_reported": "2026-12-19T04:41:52Z",
-   "outlets": 27,
-   "countries": 13,
-   "risk_score": 6.6,
+   "last_reported": "2026-12-19T05:50:53Z",
+   "outlets": 28,
+   "countries": 14,
+   "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 86,
    "status": "spreading"
@@ -12748,6 +12762,20 @@
    "status": "fading"
   },
   {
+   "id": 615756,
+   "url": "https://athenaglauxintelligence.news/el/event/615756.html",
+   "title": "1 Dead, 6 Rescued In Major Fire At Kolkata Building Housing Bengal Poll Body Office",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-15T10:43:15Z",
+   "last_reported": "2026-12-17T15:05:49Z",
+   "outlets": 8,
+   "countries": 2,
+   "risk_score": 5.3,
+   "risk_band": "elevated",
+   "confidence_pct": 74,
+   "status": "spreading"
+  },
+  {
    "id": 584367,
    "url": "https://athenaglauxintelligence.news/el/event/584367.html",
    "title": "Tesla gets EU approval for assisted driving",
@@ -12872,6 +12900,20 @@
    "risk_band": "high",
    "confidence_pct": 83,
    "status": "peaking"
+  },
+  {
+   "id": 627762,
+   "url": "https://athenaglauxintelligence.news/el/event/627762.html",
+   "title": "Russia condemns Israeli attack that killed 4 UN peacekeepers in Syria",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-15T10:15:02Z",
+   "last_reported": "2026-12-19T05:25:13Z",
+   "outlets": 43,
+   "countries": 25,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 582928,
@@ -18208,20 +18250,6 @@
    "status": "peaking"
   },
   {
-   "id": 627762,
-   "url": "https://athenaglauxintelligence.news/el/event/627762.html",
-   "title": "Russia condemns Israeli attack that killed 4 UN peacekeepers in Syria",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-14T10:41:43Z",
-   "last_reported": "2026-12-19T05:25:13Z",
-   "outlets": 45,
-   "countries": 26,
-   "risk_score": 5.9,
-   "risk_band": "elevated",
-   "confidence_pct": 88,
-   "status": "fading"
-  },
-  {
    "id": 600062,
    "url": "https://athenaglauxintelligence.news/el/event/600062.html",
    "title": "Lithuanian FM visits Zaporizhzhia, debunks Russian claims of advance toward city",
@@ -21602,7 +21630,7 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-13T16:27:09Z",
    "last_reported": "2026-12-19T05:39:49Z",
-   "outlets": 148,
+   "outlets": 149,
    "countries": 73,
    "risk_score": 7.6,
    "risk_band": "high",
@@ -26115,62 +26143,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 71,
-   "status": "peaking"
-  },
-  {
-   "id": 524931,
-   "url": "https://athenaglauxintelligence.news/el/event/524931.html",
-   "title": "Eisenkot orders continuation of Netanyahu’s ‘assassination policy’ in Gaza: Report",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-12T06:00:30Z",
-   "last_reported": "2026-12-13T18:00:24Z",
-   "outlets": 11,
-   "countries": 8,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 92,
-   "status": "fading"
-  },
-  {
-   "id": 528435,
-   "url": "https://athenaglauxintelligence.news/el/event/528435.html",
-   "title": "Serbia begins three days of mourning as explosives factory blast death toll climbs to 14",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-12T06:00:00Z",
-   "last_reported": "2026-12-14T07:46:00Z",
-   "outlets": 36,
-   "countries": 25,
-   "risk_score": 7.1,
-   "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "peaking"
-  },
-  {
-   "id": 526998,
-   "url": "https://athenaglauxintelligence.news/el/event/526998.html",
-   "title": "Türkiye condemns Israeli violations in southern Syria",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-12T05:51:15Z",
-   "last_reported": "2026-12-12T17:57:27Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 4.9,
-   "risk_band": "elevated",
-   "confidence_pct": 80,
-   "status": "fading"
-  },
-  {
-   "id": 525144,
-   "url": "https://athenaglauxintelligence.news/el/event/525144.html",
-   "title": "Anwar congratulates Abang Johari on GPS rout as MA63 awaits",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-12T05:50:17Z",
-   "last_reported": "2026-12-13T07:59:34Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 64,
    "status": "peaking"
   }
  ]
