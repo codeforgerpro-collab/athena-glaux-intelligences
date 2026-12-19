@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-19T20:11:23Z",
+ "generated": "2026-12-19T20:42:08Z",
  "window_days": 7,
  "language": "en",
- "count": 1823,
+ "count": 1826,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -19,20 +19,6 @@
    "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 66,
-   "status": "spreading"
-  },
-  {
-   "id": 655742,
-   "url": "https://athenaglauxintelligence.news/event/655742.html",
-   "title": "US intelligence blames Russian spies for deadly Serbian factory blasts: Report",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-19T17:12:56Z",
-   "last_reported": "2026-12-19T19:21:01Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 6.8,
-   "risk_band": "high",
-   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -181,13 +167,13 @@
    "title": "2 killed when high-speed train hits car at railway crossing in Germany",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-19T09:37:10Z",
-   "last_reported": "2026-12-19T18:51:53Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 4.8,
+   "last_reported": "2026-12-19T19:43:25Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 5.9,
    "risk_band": "elevated",
-   "confidence_pct": 75,
-   "status": "peaking"
+   "confidence_pct": 80,
+   "status": "spreading"
   },
   {
    "id": 651668,
@@ -258,6 +244,20 @@
    "risk_band": "moderate",
    "confidence_pct": 78,
    "status": "peaking"
+  },
+  {
+   "id": 651078,
+   "url": "https://athenaglauxintelligence.news/event/651078.html",
+   "title": "Israel's Army Reinforces Troops in West Bank",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-19T08:07:10Z",
+   "last_reported": "2026-12-19T10:36:23Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.6,
+   "risk_band": "moderate",
+   "confidence_pct": 67,
+   "status": "fading"
   },
   {
    "id": 650956,
@@ -515,14 +515,14 @@
    "id": 647839,
    "url": "https://athenaglauxintelligence.news/event/647839.html",
    "title": "Second Google engineer resigns publicly amid AI concerns",
-   "section": "Geopolitics",
+   "section": "Technology & Cyber",
    "first_reported": "2026-12-19T01:57:39Z",
-   "last_reported": "2026-12-19T17:04:40Z",
-   "outlets": 10,
-   "countries": 9,
-   "risk_score": 1.8,
+   "last_reported": "2026-12-19T20:32:00Z",
+   "outlets": 12,
+   "countries": 11,
+   "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 85,
+   "confidence_pct": 86,
    "status": "peaking"
   },
   {
@@ -546,11 +546,11 @@
    "section": "Energy & Environment",
    "first_reported": "2026-12-19T00:07:31Z",
    "last_reported": "2026-12-19T20:08:48Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 4.5,
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 4.2,
    "risk_band": "elevated",
-   "confidence_pct": 72,
+   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -820,6 +820,20 @@
    "status": "peaking"
   },
   {
+   "id": 643436,
+   "url": "https://athenaglauxintelligence.news/event/643436.html",
+   "title": "Rochester, Monroe County Sue Trump Administration Over Lake Ontario Renaming",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-18T18:22:32Z",
+   "last_reported": "2026-12-19T20:11:33Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 47,
+   "status": "fading"
+  },
+  {
    "id": 643236,
    "url": "https://athenaglauxintelligence.news/event/643236.html",
    "title": "Spain’s rail operator Renfe hit by cyberattack",
@@ -937,12 +951,12 @@
    "title": "Suspicion of sabotage: American intelligence services revealed who stands behind the explosion at a factory in Serbia",
    "section": "Geopolitics",
    "first_reported": "2026-12-18T17:24:00Z",
-   "last_reported": "2026-12-19T19:58:33Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 3.7,
-   "risk_band": "moderate",
-   "confidence_pct": 80,
+   "last_reported": "2026-12-19T20:36:00Z",
+   "outlets": 20,
+   "countries": 12,
+   "risk_score": 7.2,
+   "risk_band": "high",
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -1265,20 +1279,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 70,
-   "status": "fading"
-  },
-  {
-   "id": 641168,
-   "url": "https://athenaglauxintelligence.news/event/641168.html",
-   "title": "Greece’s demographic imbalance deepens as elderly population nearly doubles that of children",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-18T14:40:17Z",
-   "last_reported": "2026-12-19T04:01:04Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 5.1,
-   "risk_band": "elevated",
-   "confidence_pct": 74,
    "status": "fading"
   },
   {
@@ -1926,6 +1926,20 @@
    "status": "fading"
   },
   {
+   "id": 637323,
+   "url": "https://athenaglauxintelligence.news/event/637323.html",
+   "title": "Lebanon's prime minister says ending Israeli occupation a priority",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-18T10:22:15Z",
+   "last_reported": "2026-12-19T18:07:35Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 64,
+   "status": "fading"
+  },
+  {
    "id": 637270,
    "url": "https://athenaglauxintelligence.news/event/637270.html",
    "title": "Avenir LNG signs shipbuilding contract for two LNG bunker and supply vessels",
@@ -2150,20 +2164,6 @@
    "status": "fading"
   },
   {
-   "id": 636309,
-   "url": "https://athenaglauxintelligence.news/event/636309.html",
-   "title": "Canada’s top court bans random traffic stops over racial profiling",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-18T09:00:00Z",
-   "last_reported": "2026-12-19T09:00:00Z",
-   "outlets": 10,
-   "countries": 6,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
    "id": 636241,
    "url": "https://athenaglauxintelligence.news/event/636241.html",
    "title": "RBI warns public against fake ₹10 plastic currency note circulating on social media",
@@ -2225,12 +2225,12 @@
    "title": "1-month-old baby dies from extreme cold in Gaza",
    "section": "Geopolitics",
    "first_reported": "2026-12-18T08:16:24Z",
-   "last_reported": "2026-12-19T20:06:56Z",
-   "outlets": 11,
-   "countries": 9,
+   "last_reported": "2026-12-19T20:09:00Z",
+   "outlets": 12,
+   "countries": 10,
    "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "spreading"
   },
   {
@@ -2525,6 +2525,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 60,
+   "status": "spreading"
+  },
+  {
+   "id": 634882,
+   "url": "https://athenaglauxintelligence.news/event/634882.html",
+   "title": "Syria, Nepal seek UN-led probe into Israeli strike that killed four Nepali peacekeepers",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-18T06:32:04Z",
+   "last_reported": "2026-12-19T18:15:31Z",
+   "outlets": 13,
+   "countries": 10,
+   "risk_score": 6.6,
+   "risk_band": "high",
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -4348,6 +4362,20 @@
    "status": "fading"
   },
   {
+   "id": 625733,
+   "url": "https://athenaglauxintelligence.news/event/625733.html",
+   "title": "Israeli artillery fire kills four in Syria",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-17T15:49:13Z",
+   "last_reported": "2026-12-19T17:23:23Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 5.2,
+   "risk_band": "elevated",
+   "confidence_pct": 69,
+   "status": "fading"
+  },
+  {
    "id": 654018,
    "url": "https://athenaglauxintelligence.news/event/654018.html",
    "title": "Iran temporarily closes Strait of Hormuz to maritime traffic over severe weather",
@@ -4416,6 +4444,20 @@
    "risk_band": "elevated",
    "confidence_pct": 61,
    "status": "fading"
+  },
+  {
+   "id": 624006,
+   "url": "https://athenaglauxintelligence.news/event/624006.html",
+   "title": "UN Security Council condemns Israeli strike that killed 4 Nepali peacekeepers in Syria's Golan Heights",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-17T15:14:38Z",
+   "last_reported": "2026-12-19T14:05:37Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 5.6,
+   "risk_band": "elevated",
+   "confidence_pct": 83,
+   "status": "spreading"
   },
   {
    "id": 624032,
@@ -7089,6 +7131,20 @@
    "risk_score": 2.9,
    "risk_band": "moderate",
    "confidence_pct": 76,
+   "status": "peaking"
+  },
+  {
+   "id": 644131,
+   "url": "https://athenaglauxintelligence.news/event/644131.html",
+   "title": "American intelligence suspects Russia: GRU allegedly behind explosive incidents at \"Prva Iskra\" factory",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-17T01:10:16Z",
+   "last_reported": "2026-12-19T20:05:23Z",
+   "outlets": 6,
+   "countries": 2,
+   "risk_score": 4.0,
+   "risk_band": "elevated",
+   "confidence_pct": 78,
    "status": "peaking"
   },
   {
@@ -20832,9 +20888,9 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-14T07:26:17Z",
    "last_reported": "2026-12-19T20:05:23Z",
-   "outlets": 15,
+   "outlets": 16,
    "countries": 7,
-   "risk_score": 6.1,
+   "risk_score": 6.6,
    "risk_band": "high",
    "confidence_pct": 89,
    "status": "spreading"
@@ -25514,20 +25570,6 @@
    "risk_band": "none detected",
    "confidence_pct": 71,
    "status": "peaking"
-  },
-  {
-   "id": 537911,
-   "url": "https://athenaglauxintelligence.news/event/537911.html",
-   "title": "Night in Belgrade: Two Elderly Women Injured in a Fire in New Belgrade",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-12T20:28:17Z",
-   "last_reported": "2026-12-18T06:07:09Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 4.6,
-   "risk_band": "elevated",
-   "confidence_pct": 66,
-   "status": "fading"
   }
  ]
 }
