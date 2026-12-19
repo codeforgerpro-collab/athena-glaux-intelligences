@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-19T09:12:48Z",
+ "generated": "2026-12-19T09:42:45Z",
  "window_days": 7,
  "language": "fr",
- "count": 1852,
+ "count": 1845,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 649729,
+   "url": "https://athenaglauxintelligence.news/fr/event/649729.html",
+   "title": "Banks cap selected digital payments at RM10,000 per transaction",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-19T05:53:00Z",
+   "last_reported": "2026-12-19T09:19:16Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 2.3,
+   "risk_band": "moderate",
+   "confidence_pct": 65,
+   "status": "spreading"
+  },
   {
    "id": 649177,
    "url": "https://athenaglauxintelligence.news/fr/event/649177.html",
@@ -97,7 +111,7 @@
    "title": "Second Google engineer resigns publicly amid AI concerns",
    "section": "Géopolitique",
    "first_reported": "2026-12-19T01:57:39Z",
-   "last_reported": "2026-12-19T08:38:22Z",
+   "last_reported": "2026-12-19T09:36:40Z",
    "outlets": 7,
    "countries": 7,
    "risk_score": 1.4,
@@ -132,20 +146,6 @@
    "risk_band": "low",
    "confidence_pct": 70,
    "status": "emerging"
-  },
-  {
-   "id": 646533,
-   "url": "https://athenaglauxintelligence.news/fr/event/646533.html",
-   "title": "USA: Trump announces meeting with Kim Jong-un \"Next year\"",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-18T23:20:00Z",
-   "last_reported": "2026-12-19T08:00:10Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 78,
-   "status": "peaking"
   },
   {
    "id": 646075,
@@ -188,20 +188,6 @@
    "risk_band": "none detected",
    "confidence_pct": 66,
    "status": "fading"
-  },
-  {
-   "id": 645477,
-   "url": "https://athenaglauxintelligence.news/fr/event/645477.html",
-   "title": "Trump threatens to pull troops from South Korea",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-18T22:01:08Z",
-   "last_reported": "2026-12-19T08:57:22Z",
-   "outlets": 26,
-   "countries": 19,
-   "risk_score": 4.8,
-   "risk_band": "elevated",
-   "confidence_pct": 90,
-   "status": "peaking"
   },
   {
    "id": 646743,
@@ -290,15 +276,15 @@
   {
    "id": 643708,
    "url": "https://athenaglauxintelligence.news/fr/event/643708.html",
-   "title": "Zaluzhny resigns as Ukrainian ambassador to UK — media",
+   "title": "FT: the foreign Ministry of Ukraine learned from the media about the decision Zaluzhny to resign from the post of Ambassador",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T19:01:51Z",
-   "last_reported": "2026-12-19T04:32:08Z",
-   "outlets": 3,
-   "countries": 2,
+   "last_reported": "2026-12-19T08:50:45Z",
+   "outlets": 4,
+   "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 66,
+   "confidence_pct": 75,
    "status": "fading"
   },
   {
@@ -444,7 +430,7 @@
   {
    "id": 642229,
    "url": "https://athenaglauxintelligence.news/fr/event/642229.html",
-   "title": "Pakistan, Egypt, Saudi Arabia, Türkiye & four European nations for maritime security, ceasefire efforts at Berlin talks",
+   "title": "Pakistan, Saudi Arabia reaffirm commitment to further strengthening strategic partnership",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T16:09:45Z",
    "last_reported": "2026-12-19T08:12:33Z",
@@ -452,7 +438,7 @@
    "countries": 2,
    "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 69,
+   "confidence_pct": 70,
    "status": "spreading"
   },
   {
@@ -472,16 +458,16 @@
   {
    "id": 641791,
    "url": "https://athenaglauxintelligence.news/fr/event/641791.html",
-   "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
-   "section": "Énergie et environnement",
+   "title": "Google replaces Gemini 4 Hydrogen with Helium after five weeks",
+   "section": "Technologie et cyber",
    "first_reported": "2026-12-18T16:00:00Z",
-   "last_reported": "2026-12-18T16:40:35Z",
-   "outlets": 3,
-   "countries": 2,
+   "last_reported": "2026-12-19T09:10:28Z",
+   "outlets": 4,
+   "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 61,
-   "status": "spreading"
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 641553,
@@ -708,20 +694,6 @@
    "status": "peaking"
   },
   {
-   "id": 640184,
-   "url": "https://athenaglauxintelligence.news/fr/event/640184.html",
-   "title": "Large number of Israeli soldiers deployed across West Bank, Israeli media reports",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-18T13:56:30Z",
-   "last_reported": "2026-12-19T08:48:51Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 75,
-   "status": "spreading"
-  },
-  {
    "id": 640170,
    "url": "https://athenaglauxintelligence.news/fr/event/640170.html",
    "title": "Rheinmetall Eyes Tampa Frigate Shipyard, Contingent on U.S. Navy Selection",
@@ -783,7 +755,7 @@
    "title": "Estonia completes defensive infrastructure project on its border with Russia",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T13:27:38Z",
-   "last_reported": "2026-12-19T08:52:07Z",
+   "last_reported": "2026-12-19T09:39:00Z",
    "outlets": 5,
    "countries": 5,
    "risk_score": 2.5,
@@ -1189,7 +1161,7 @@
    "title": "In Lebanon, Hezbollah unrest casts shadow over festive season",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T10:02:05Z",
-   "last_reported": "2026-12-18T18:00:24Z",
+   "last_reported": "2026-12-19T09:40:17Z",
    "outlets": 6,
    "countries": 5,
    "risk_score": 3.9,
@@ -2057,13 +2029,13 @@
    "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-18T02:48:55Z",
-   "last_reported": "2026-12-19T06:00:32Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 72,
-   "status": "spreading"
+   "last_reported": "2026-12-19T09:17:40Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 76,
+   "status": "fading"
   },
   {
    "id": 631235,
@@ -2147,6 +2119,20 @@
    "risk_score": 6.1,
    "risk_band": "high",
    "confidence_pct": 87,
+   "status": "fading"
+  },
+  {
+   "id": 635508,
+   "url": "https://athenaglauxintelligence.news/fr/event/635508.html",
+   "title": "Former French PM Attal arrives in Ukraine",
+   "section": "Entreprises",
+   "first_reported": "2026-12-18T01:56:00Z",
+   "last_reported": "2026-12-19T08:15:46Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -3998,6 +3984,20 @@
    "status": "fading"
   },
   {
+   "id": 645477,
+   "url": "https://athenaglauxintelligence.news/fr/event/645477.html",
+   "title": "Trump threatens to pull troops from South Korea",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-17T12:14:09Z",
+   "last_reported": "2026-12-19T09:22:00Z",
+   "outlets": 34,
+   "countries": 25,
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 89,
+   "status": "spreading"
+  },
+  {
    "id": 621530,
    "url": "https://athenaglauxintelligence.news/fr/event/621530.html",
    "title": "‘No armed factions’ says Iraqi PM in former Kataib Hezbollah stronghold",
@@ -4070,16 +4070,16 @@
   {
    "id": 627462,
    "url": "https://athenaglauxintelligence.news/fr/event/627462.html",
-   "title": "Pakistan condemns Israeli strike on UN peacekeepers in Golan, calls for accountability",
+   "title": "UN Security Council condemns killing of peacekeepers in Golan Heights",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T12:00:00Z",
-   "last_reported": "2026-12-18T17:31:01Z",
-   "outlets": 6,
-   "countries": 3,
-   "risk_score": 5.4,
+   "last_reported": "2026-12-19T09:15:09Z",
+   "outlets": 7,
+   "countries": 4,
+   "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 82,
-   "status": "spreading"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 628921,
@@ -4183,14 +4183,14 @@
    "id": 651065,
    "url": "https://athenaglauxintelligence.news/fr/event/651065.html",
    "title": "Russian coal industry to sustain $3.1-3.6 bln losses as of year-end — Energy Ministry",
-   "section": "Économie et marchés",
+   "section": "Énergie et environnement",
    "first_reported": "2026-12-17T11:24:08Z",
-   "last_reported": "2026-12-18T20:11:25Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 2.4,
-   "risk_band": "moderate",
-   "confidence_pct": 73,
+   "last_reported": "2026-12-19T08:16:25Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 77,
    "status": "fading"
   },
   {
@@ -5034,6 +5034,20 @@
    "status": "fading"
   },
   {
+   "id": 617313,
+   "url": "https://athenaglauxintelligence.news/fr/event/617313.html",
+   "title": "African billionaire behind BlackRock’s $12.5 billion deal reveals his parents thought he went to Harvard to become a bank teller",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-17T07:26:58Z",
+   "last_reported": "2026-12-19T07:36:16Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
+   "status": "spreading"
+  },
+  {
    "id": 617225,
    "url": "https://athenaglauxintelligence.news/fr/event/617225.html",
    "title": "Liberia: Senate Passes US$5.7B Bea Mountain Deal 28-0 After Late-Night Session",
@@ -5101,6 +5115,20 @@
    "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 53,
+   "status": "fading"
+  },
+  {
+   "id": 620712,
+   "url": "https://athenaglauxintelligence.news/fr/event/620712.html",
+   "title": "Japan’s LNG imports up 4.7 percent in November",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-17T07:00:44Z",
+   "last_reported": "2026-12-18T08:32:51Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 78,
    "status": "fading"
   },
   {
@@ -5753,13 +5781,13 @@
    "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T03:00:00Z",
-   "last_reported": "2026-12-18T14:32:11Z",
+   "last_reported": "2026-12-19T09:15:09Z",
    "outlets": 31,
    "countries": 17,
-   "risk_score": 2.6,
+   "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 614309,
@@ -6324,16 +6352,16 @@
   {
    "id": 612503,
    "url": "https://athenaglauxintelligence.news/fr/event/612503.html",
-   "title": "Trump says he will meet Kim Jong Un next year",
+   "title": "Trump says to meet North Korea’s Kim ‘sometime next year’",
    "section": "Géopolitique",
    "first_reported": "2026-12-16T22:56:45Z",
-   "last_reported": "2026-12-19T02:51:30Z",
-   "outlets": 17,
-   "countries": 14,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 90,
-   "status": "peaking"
+   "last_reported": "2026-12-19T09:33:45Z",
+   "outlets": 31,
+   "countries": 24,
+   "risk_score": 3.0,
+   "risk_band": "moderate",
+   "confidence_pct": 89,
+   "status": "spreading"
   },
   {
    "id": 612294,
@@ -7724,16 +7752,16 @@
   {
    "id": 606844,
    "url": "https://athenaglauxintelligence.news/fr/event/606844.html",
-   "title": "US Democrats slam Eisenkot government for advancing over 3,000 West Bank settlement homes",
+   "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
    "section": "Économie et marchés",
    "first_reported": "2026-12-16T15:42:37Z",
-   "last_reported": "2026-12-19T08:12:16Z",
-   "outlets": 30,
-   "countries": 18,
-   "risk_score": 2.5,
+   "last_reported": "2026-12-19T08:48:51Z",
+   "outlets": 31,
+   "countries": 19,
+   "risk_score": 2.7,
    "risk_band": "moderate",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 643186,
@@ -8382,16 +8410,16 @@
   {
    "id": 604613,
    "url": "https://athenaglauxintelligence.news/fr/event/604613.html",
-   "title": "China adds 20 countries to visa-free program for Hainan",
+   "title": "China adds 20 countries to Hainan visa-free list in six new measures",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-16T13:03:39Z",
-   "last_reported": "2026-12-19T07:53:20Z",
-   "outlets": 8,
-   "countries": 5,
+   "last_reported": "2026-12-19T09:24:16Z",
+   "outlets": 9,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 80,
-   "status": "fading"
+   "confidence_pct": 81,
+   "status": "peaking"
   },
   {
    "id": 604660,
@@ -9477,13 +9505,13 @@
    "title": "Ghana: NDC Tightens Voting Rules Ahead of Tomorrow's Congress · 9,000 Delegates to Vote At 36 Centres",
    "section": "Géopolitique",
    "first_reported": "2026-12-16T07:39:40Z",
-   "last_reported": "2026-12-19T07:49:23Z",
-   "outlets": 6,
+   "last_reported": "2026-12-19T09:28:33Z",
+   "outlets": 7,
    "countries": 3,
-   "risk_score": 2.9,
+   "risk_score": 3.0,
    "risk_band": "moderate",
-   "confidence_pct": 83,
-   "status": "fading"
+   "confidence_pct": 85,
+   "status": "peaking"
   },
   {
    "id": 599202,
@@ -15693,12 +15721,12 @@
    "title": "Macron earned almost €1m in second term as French president",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T22:45:41Z",
-   "last_reported": "2026-12-19T09:03:00Z",
-   "outlets": 11,
-   "countries": 9,
+   "last_reported": "2026-12-19T09:12:20Z",
+   "outlets": 12,
+   "countries": 10,
    "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -17149,7 +17177,7 @@
    "title": "BELGRADE CITY COUNCIL MEETING: On Sunday, December 20, about the budget balance for 2026 and the budget for 2027",
    "section": "Économie et marchés",
    "first_reported": "2026-12-14T15:17:00Z",
-   "last_reported": "2026-12-18T10:54:26Z",
+   "last_reported": "2026-12-19T09:04:59Z",
    "outlets": 3,
    "countries": 2,
    "risk_score": 0.0,
@@ -17569,13 +17597,13 @@
    "title": "Photos: Tanker is Drifting off Djibouti as Firefight Continues",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-14T13:44:40Z",
-   "last_reported": "2026-12-19T08:13:36Z",
+   "last_reported": "2026-12-19T09:27:09Z",
    "outlets": 115,
    "countries": 45,
    "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 564425,
@@ -19571,13 +19599,13 @@
    "title": "Increasing number of explosion victims in Barič! 16 people died: These are the latest updates on the tragedy",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-14T07:26:17Z",
-   "last_reported": "2026-12-18T21:08:02Z",
+   "last_reported": "2026-12-19T08:59:31Z",
    "outlets": 12,
    "countries": 5,
-   "risk_score": 6.4,
-   "risk_band": "high",
+   "risk_score": 5.9,
+   "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 558294,
@@ -22942,15 +22970,15 @@
   {
    "id": 545343,
    "url": "https://athenaglauxintelligence.news/fr/event/545343.html",
-   "title": "Israeli army kills Palestinian, arrests 130 in occupied West Bank",
+   "title": "Israel detains over 75 Palestinians in West Bank raids",
    "section": "Économie et marchés",
    "first_reported": "2026-12-13T09:24:35Z",
-   "last_reported": "2026-12-16T11:35:30Z",
-   "outlets": 10,
+   "last_reported": "2026-12-19T09:26:35Z",
+   "outlets": 11,
    "countries": 8,
-   "risk_score": 4.4,
+   "risk_score": 4.3,
    "risk_band": "elevated",
-   "confidence_pct": 85,
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -24398,15 +24426,15 @@
   {
    "id": 536682,
    "url": "https://athenaglauxintelligence.news/fr/event/536682.html",
-   "title": "Annual inflation in Russia reached 7.29% in November — statistics",
+   "title": "2.5% inflation rate in during November 2026",
    "section": "Économie et marchés",
    "first_reported": "2026-12-12T18:54:20Z",
    "last_reported": "2026-12-19T05:05:02Z",
-   "outlets": 4,
-   "countries": 3,
+   "outlets": 5,
+   "countries": 4,
    "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 72,
+   "confidence_pct": 77,
    "status": "fading"
   },
   {
@@ -25808,132 +25836,6 @@
    "risk_band": "low",
    "confidence_pct": 64,
    "status": "emerging"
-  },
-  {
-   "id": 528489,
-   "url": "https://athenaglauxintelligence.news/fr/event/528489.html",
-   "title": "IIT placements: Accenture withdraws job offers to more than 80 students over ‘suspected malpractice’",
-   "section": "Entreprises",
-   "first_reported": "2026-12-12T09:35:41Z",
-   "last_reported": "2026-12-14T10:54:28Z",
-   "outlets": 6,
-   "countries": 1,
-   "risk_score": 1.2,
-   "risk_band": "low",
-   "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
-   "id": 528122,
-   "url": "https://athenaglauxintelligence.news/fr/event/528122.html",
-   "title": "BBC star Mike Bushell quits after nearly 40 years in blow to corporation",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-12T09:32:45Z",
-   "last_reported": "2026-12-12T15:14:28Z",
-   "outlets": 7,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 69,
-   "status": "fading"
-  },
-  {
-   "id": 531544,
-   "url": "https://athenaglauxintelligence.news/fr/event/531544.html",
-   "title": "ADC Alleges Assassination Attempt on Atiku During Rivers Campaign Rally, Says Two Supporters Killed",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-12T09:30:27Z",
-   "last_reported": "2026-12-13T18:31:08Z",
-   "outlets": 8,
-   "countries": 1,
-   "risk_score": 5.0,
-   "risk_band": "elevated",
-   "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 529655,
-   "url": "https://athenaglauxintelligence.news/fr/event/529655.html",
-   "title": "Sarawak polls: Alice Lau concedes defeat in Bawang Assan [WATCH]",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-12T09:30:00Z",
-   "last_reported": "2026-12-12T12:45:00Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 64,
-   "status": "spreading"
-  },
-  {
-   "id": 527750,
-   "url": "https://athenaglauxintelligence.news/fr/event/527750.html",
-   "title": "The British Intelligence Service Warns of Russian Sabotage: At the Site of a Named Factory in the European Industry",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-12T09:25:00Z",
-   "last_reported": "2026-12-12T21:15:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 532686,
-   "url": "https://athenaglauxintelligence.news/fr/event/532686.html",
-   "title": "11 martyrs in Gaza and Eisencot order the army to continue the assassination policy in the sector.",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-12T09:22:51Z",
-   "last_reported": "2026-12-14T11:05:40Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 4.0,
-   "risk_band": "moderate",
-   "confidence_pct": 76,
-   "status": "fading"
-  },
-  {
-   "id": 567156,
-   "url": "https://athenaglauxintelligence.news/fr/event/567156.html",
-   "title": "UN Establishes New Group to Protect Seafarers Caught in Armed Conflicts",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-12T09:21:58Z",
-   "last_reported": "2026-12-15T12:42:45Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 74,
-   "status": "fading"
-  },
-  {
-   "id": 559518,
-   "url": "https://athenaglauxintelligence.news/fr/event/559518.html",
-   "title": "EU and India sign trade agreement",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-12T09:16:11Z",
-   "last_reported": "2026-12-17T20:26:51Z",
-   "outlets": 28,
-   "countries": 17,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 88,
-   "status": "fading"
-  },
-  {
-   "id": 529170,
-   "url": "https://athenaglauxintelligence.news/fr/event/529170.html",
-   "title": "A fire also broke out at the Zastava TERVO factory in Kragujevac",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-12T09:13:36Z",
-   "last_reported": "2026-12-12T18:44:26Z",
-   "outlets": 11,
-   "countries": 5,
-   "risk_score": 1.9,
-   "risk_band": "low",
-   "confidence_pct": 86,
-   "status": "peaking"
   }
  ]
 }
