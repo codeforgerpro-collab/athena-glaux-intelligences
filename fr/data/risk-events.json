@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-19T05:15:14Z",
+ "generated": "2026-12-19T05:45:05Z",
  "window_days": 7,
  "language": "fr",
- "count": 1870,
+ "count": 1869,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -27,10 +27,10 @@
    "title": "Trump administration moved to send US$7bil in arms to Israel, NY Times reports",
    "section": "Géopolitique",
    "first_reported": "2026-12-19T02:33:04Z",
-   "last_reported": "2026-12-19T04:04:13Z",
-   "outlets": 9,
-   "countries": 7,
-   "risk_score": 6.4,
+   "last_reported": "2026-12-19T05:39:43Z",
+   "outlets": 11,
+   "countries": 8,
+   "risk_score": 6.6,
    "risk_band": "high",
    "confidence_pct": 88,
    "status": "spreading"
@@ -83,7 +83,7 @@
    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T22:51:21Z",
-   "last_reported": "2026-12-19T03:00:00Z",
+   "last_reported": "2026-12-19T05:44:00Z",
    "outlets": 18,
    "countries": 15,
    "risk_score": 2.3,
@@ -111,10 +111,10 @@
    "title": "Trump threatens to pull troops from South Korea",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T22:01:08Z",
-   "last_reported": "2026-12-19T04:56:30Z",
-   "outlets": 21,
+   "last_reported": "2026-12-19T05:16:23Z",
+   "outlets": 22,
    "countries": 17,
-   "risk_score": 4.8,
+   "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "spreading"
@@ -209,13 +209,13 @@
    "title": "US issues new Iran-related sanctions targeting petroleum and petrochemical products trade",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T17:41:01Z",
-   "last_reported": "2026-12-19T04:50:04Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 3.6,
+   "last_reported": "2026-12-19T05:24:41Z",
+   "outlets": 9,
+   "countries": 5,
+   "risk_score": 3.8,
    "risk_band": "moderate",
-   "confidence_pct": 80,
-   "status": "emerging"
+   "confidence_pct": 83,
+   "status": "peaking"
   },
   {
    "id": 643555,
@@ -411,6 +411,20 @@
    "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 68,
+   "status": "peaking"
+  },
+  {
+   "id": 640881,
+   "url": "https://athenaglauxintelligence.news/fr/event/640881.html",
+   "title": "Call of Duty: Modern Warfare 4 plummets from £63 below £26 in PS5 and Xbox Christmas deal",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-18T14:49:22Z",
+   "last_reported": "2026-12-19T05:31:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 52,
    "status": "peaking"
   },
   {
@@ -671,7 +685,7 @@
    "title": "Japan warns of risk of further quakes after magnitude 7.2 tremor",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-18T13:11:59Z",
-   "last_reported": "2026-12-19T04:35:00Z",
+   "last_reported": "2026-12-19T05:10:00Z",
    "outlets": 32,
    "countries": 22,
    "risk_score": 7.5,
@@ -806,6 +820,20 @@
    "status": "peaking"
   },
   {
+   "id": 638925,
+   "url": "https://athenaglauxintelligence.news/fr/event/638925.html",
+   "title": "Two major semiconductor material manufacturers commit to manufacturing in India: Vaishnaw",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-18T12:13:10Z",
+   "last_reported": "2026-12-19T04:52:41Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
+   "status": "peaking"
+  },
+  {
    "id": 638822,
    "url": "https://athenaglauxintelligence.news/fr/event/638822.html",
    "title": "Can't afford two billion? That's fine, just take a loan\" Bajatović reveals whether gas will be cut off from Belgrade's power plants.",
@@ -840,11 +868,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-18T11:38:00Z",
    "last_reported": "2026-12-19T04:57:47Z",
-   "outlets": 4,
-   "countries": 3,
+   "outlets": 5,
+   "countries": 4,
    "risk_score": 3.4,
    "risk_band": "moderate",
-   "confidence_pct": 74,
+   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -1623,13 +1651,13 @@
    "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-18T05:06:08Z",
-   "last_reported": "2026-12-18T19:58:58Z",
-   "outlets": 8,
+   "last_reported": "2026-12-19T05:39:34Z",
+   "outlets": 9,
    "countries": 6,
-   "risk_score": 2.0,
+   "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 86,
-   "status": "spreading"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 636881,
@@ -1665,13 +1693,13 @@
    "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-18T04:44:13Z",
-   "last_reported": "2026-12-18T13:32:33Z",
+   "last_reported": "2026-12-19T05:30:00Z",
    "outlets": 4,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 67,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 632834,
@@ -1903,12 +1931,12 @@
    "title": "Nepal’s minister to visit Syria, Israel amid protests over peacekeeper deaths",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T01:59:30Z",
-   "last_reported": "2026-12-19T00:25:07Z",
-   "outlets": 10,
-   "countries": 7,
-   "risk_score": 5.9,
-   "risk_band": "elevated",
-   "confidence_pct": 86,
+   "last_reported": "2026-12-19T05:31:52Z",
+   "outlets": 11,
+   "countries": 8,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -2735,20 +2763,6 @@
    "risk_score": 1.9,
    "risk_band": "low",
    "confidence_pct": 69,
-   "status": "fading"
-  },
-  {
-   "id": 626098,
-   "url": "https://athenaglauxintelligence.news/fr/event/626098.html",
-   "title": "Hyderabad Kingsmen owner Fawad Sarwar confirms Mitchell Marsh’s $8.4m deal, says contract paid in full",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-17T17:57:46Z",
-   "last_reported": "2026-12-19T00:25:00Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -4952,16 +4966,16 @@
   {
    "id": 616257,
    "url": "https://athenaglauxintelligence.news/fr/event/616257.html",
-   "title": "Firefighters still battling blaze at Kayu Madang landfill",
+   "title": "Firefighters still battling blaze at Kayu Madang landfill [WATCH]",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-17T05:56:00Z",
-   "last_reported": "2026-12-19T04:27:45Z",
-   "outlets": 3,
+   "last_reported": "2026-12-19T05:18:19Z",
+   "outlets": 4,
    "countries": 2,
-   "risk_score": 1.6,
+   "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 59,
-   "status": "fading"
+   "confidence_pct": 65,
+   "status": "peaking"
   },
   {
    "id": 616167,
@@ -7741,12 +7755,12 @@
    "title": "The Times: A factory in Barič exploded two days before the scheduled delivery of 16 tons of explosives to a Czech company.",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-16T14:33:27Z",
-   "last_reported": "2026-12-17T15:41:18Z",
-   "outlets": 8,
+   "last_reported": "2026-12-19T05:20:00Z",
+   "outlets": 9,
    "countries": 4,
-   "risk_score": 3.8,
+   "risk_score": 3.0,
    "risk_band": "moderate",
-   "confidence_pct": 83,
+   "confidence_pct": 85,
    "status": "fading"
   },
   {
@@ -10821,13 +10835,13 @@
    "title": "8th Pay Commission: Pay Hike Delay Could Bring A Surprise Salary Boost",
    "section": "Économie et marchés",
    "first_reported": "2026-12-15T19:02:03Z",
-   "last_reported": "2026-12-17T14:30:15Z",
-   "outlets": 3,
+   "last_reported": "2026-12-19T04:45:19Z",
+   "outlets": 4,
    "countries": 2,
-   "risk_score": 1.7,
+   "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 61,
-   "status": "peaking"
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 593603,
@@ -15315,13 +15329,13 @@
    "title": "US soldier involved in Maduro capture convicted of wire fraud over Polymarket bets: Reports",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T22:49:08Z",
-   "last_reported": "2026-12-19T04:10:44Z",
-   "outlets": 18,
-   "countries": 12,
+   "last_reported": "2026-12-19T05:36:51Z",
+   "outlets": 19,
+   "countries": 13,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 89,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 584740,
@@ -17177,13 +17191,13 @@
    "title": "Aer Lingus strike: All you need to know as Christmas flight chaos averted",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-14T14:00:04Z",
-   "last_reported": "2026-12-19T05:00:00Z",
+   "last_reported": "2026-12-19T05:30:00Z",
    "outlets": 13,
    "countries": 4,
-   "risk_score": 2.8,
+   "risk_score": 3.0,
    "risk_band": "moderate",
    "confidence_pct": 81,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 564525,
@@ -18196,12 +18210,12 @@
   {
    "id": 627762,
    "url": "https://athenaglauxintelligence.news/fr/event/627762.html",
-   "title": "The EU initiated the 22nd round of sanctions against Russia.",
+   "title": "Russia condemns Israeli attack that killed 4 UN peacekeepers in Syria",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T10:41:43Z",
-   "last_reported": "2026-12-19T01:58:23Z",
-   "outlets": 44,
-   "countries": 25,
+   "last_reported": "2026-12-19T05:25:13Z",
+   "outlets": 45,
+   "countries": 26,
    "risk_score": 5.9,
    "risk_band": "elevated",
    "confidence_pct": 88,
@@ -21587,13 +21601,13 @@
    "title": "Bengal coal mine blast: Rescue teams reach areas where 19 workers feared trapped; 34 of 42 bodies recovered",
    "section": "Géopolitique",
    "first_reported": "2026-12-13T16:27:09Z",
-   "last_reported": "2026-12-19T04:13:59Z",
+   "last_reported": "2026-12-19T05:39:49Z",
    "outlets": 148,
    "countries": 73,
-   "risk_score": 7.0,
+   "risk_score": 7.6,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 549229,
@@ -26157,34 +26171,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 64,
-   "status": "peaking"
-  },
-  {
-   "id": 528815,
-   "url": "https://athenaglauxintelligence.news/fr/event/528815.html",
-   "title": "Fiji says passport portal fixed after hacker ‘test’",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-12T05:43:43Z",
-   "last_reported": "2026-12-14T12:51:23Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 4.9,
-   "risk_band": "elevated",
-   "confidence_pct": 74,
-   "status": "fading"
-  },
-  {
-   "id": 528012,
-   "url": "https://athenaglauxintelligence.news/fr/event/528012.html",
-   "title": "Senate avoids government shutdown with last-minute bill, pending Trump’s signature",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-12T05:19:50Z",
-   "last_reported": "2026-12-12T19:21:06Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 72,
    "status": "peaking"
   }
  ]
