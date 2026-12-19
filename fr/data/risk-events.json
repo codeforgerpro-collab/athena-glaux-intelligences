@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-19T23:07:17Z",
+ "generated": "2026-12-19T23:26:45Z",
  "window_days": 7,
  "language": "fr",
- "count": 1842,
+ "count": 1843,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -27,13 +27,13 @@
    "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-19T18:37:00Z",
-   "last_reported": "2026-12-19T20:28:15Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 4.5,
+   "last_reported": "2026-12-19T22:31:42Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 4.7,
    "risk_band": "elevated",
-   "confidence_pct": 77,
-   "status": "spreading"
+   "confidence_pct": 81,
+   "status": "peaking"
   },
   {
    "id": 655812,
@@ -83,12 +83,12 @@
    "title": "Cuba leader vows ‘hell on Earth’ if attacked, after Trump comments",
    "section": "Géopolitique",
    "first_reported": "2026-12-19T13:59:11Z",
-   "last_reported": "2026-12-19T22:50:05Z",
-   "outlets": 13,
-   "countries": 12,
+   "last_reported": "2026-12-19T23:12:50Z",
+   "outlets": 14,
+   "countries": 13,
    "risk_score": 3.2,
    "risk_band": "moderate",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "spreading"
   },
   {
@@ -260,6 +260,20 @@
    "status": "spreading"
   },
   {
+   "id": 652611,
+   "url": "https://athenaglauxintelligence.news/fr/event/652611.html",
+   "title": "Vance tests 2028 message with young conservatives after Republican losses",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-19T11:06:30Z",
+   "last_reported": "2026-12-19T23:20:59Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 77,
+   "status": "spreading"
+  },
+  {
    "id": 652565,
    "url": "https://athenaglauxintelligence.news/fr/event/652565.html",
    "title": "Fidan: Ukraine War, Talks With Iran and Developments in Gaza Discussed at Berlin Meeting",
@@ -328,6 +342,20 @@
    "risk_band": "high",
    "confidence_pct": 86,
    "status": "spreading"
+  },
+  {
+   "id": 651713,
+   "url": "https://athenaglauxintelligence.news/fr/event/651713.html",
+   "title": "Kiev claims to have attacked one of the largest refineries in southern Russia",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-19T09:21:00Z",
+   "last_reported": "2026-12-19T22:50:17Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 67,
+   "status": "fading"
   },
   {
    "id": 651668,
@@ -976,15 +1004,15 @@
   {
    "id": 643708,
    "url": "https://athenaglauxintelligence.news/fr/event/643708.html",
-   "title": "FT: the foreign Ministry of Ukraine learned from the media about the decision Zaluzhny to resign from the post of Ambassador",
+   "title": "Zaluzhny resigns as Ukrainian ambassador to UK — media",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T19:01:51Z",
-   "last_reported": "2026-12-19T16:30:35Z",
-   "outlets": 4,
-   "countries": 3,
+   "last_reported": "2026-12-19T22:11:00Z",
+   "outlets": 5,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 75,
+   "confidence_pct": 81,
    "status": "fading"
   },
   {
@@ -1147,13 +1175,13 @@
    "title": "Suspicion of sabotage: American intelligence services revealed who stands behind the explosion at a factory in Serbia",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T17:24:00Z",
-   "last_reported": "2026-12-19T22:20:05Z",
-   "outlets": 24,
-   "countries": 16,
-   "risk_score": 7.2,
+   "last_reported": "2026-12-19T23:00:30Z",
+   "outlets": 25,
+   "countries": 17,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 642682,
@@ -12529,12 +12557,12 @@
    "title": "US House Passes Eastern Mediterranean Gateway Act Backing Greece and Cyprus",
    "section": "Géopolitique",
    "first_reported": "2026-12-15T19:44:06Z",
-   "last_reported": "2026-12-17T13:25:47Z",
-   "outlets": 5,
+   "last_reported": "2026-12-19T23:10:00Z",
+   "outlets": 6,
    "countries": 4,
-   "risk_score": 1.0,
+   "risk_score": 0.9,
    "risk_band": "low",
-   "confidence_pct": 78,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -25779,20 +25807,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 73,
-   "status": "fading"
-  },
-  {
-   "id": 539476,
-   "url": "https://athenaglauxintelligence.news/fr/event/539476.html",
-   "title": "India Pavilion wins award at China International Travel Mart",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-12T23:26:07Z",
-   "last_reported": "2026-12-15T18:46:59Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 58,
    "status": "fading"
   }
  ]
