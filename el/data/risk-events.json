@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-19T20:42:08Z",
+ "generated": "2026-12-19T21:13:02Z",
  "window_days": 7,
  "language": "el",
- "count": 1826,
+ "count": 1828,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 656741,
+   "url": "https://athenaglauxintelligence.news/el/event/656741.html",
+   "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-19T18:37:00Z",
+   "last_reported": "2026-12-19T20:28:15Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 4.5,
+   "risk_band": "elevated",
+   "confidence_pct": 77,
+   "status": "spreading"
+  },
   {
    "id": 655812,
    "url": "https://athenaglauxintelligence.news/el/event/655812.html",
@@ -34,6 +48,20 @@
    "risk_band": "low",
    "confidence_pct": 60,
    "status": "spreading"
+  },
+  {
+   "id": 654115,
+   "url": "https://athenaglauxintelligence.news/el/event/654115.html",
+   "title": "Aldi falls victim to security breach",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-19T13:00:52Z",
+   "last_reported": "2026-12-19T20:35:57Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 2.9,
+   "risk_band": "moderate",
+   "confidence_pct": 65,
+   "status": "peaking"
   },
   {
    "id": 653380,
@@ -167,12 +195,12 @@
    "title": "2 killed when high-speed train hits car at railway crossing in Germany",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-19T09:37:10Z",
-   "last_reported": "2026-12-19T19:43:25Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 5.9,
-   "risk_band": "elevated",
-   "confidence_pct": 80,
+   "last_reported": "2026-12-19T20:36:52Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 6.0,
+   "risk_band": "high",
+   "confidence_pct": 83,
    "status": "spreading"
   },
   {
@@ -839,13 +867,13 @@
    "title": "Spain’s rail operator Renfe hit by cyberattack",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-18T18:06:43Z",
-   "last_reported": "2026-12-19T19:00:00Z",
-   "outlets": 8,
-   "countries": 7,
+   "last_reported": "2026-12-19T20:24:59Z",
+   "outlets": 9,
+   "countries": 8,
    "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "spreading"
+   "confidence_pct": 88,
+   "status": "peaking"
   },
   {
    "id": 643237,
@@ -952,8 +980,8 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T17:24:00Z",
    "last_reported": "2026-12-19T20:36:00Z",
-   "outlets": 20,
-   "countries": 12,
+   "outlets": 21,
+   "countries": 13,
    "risk_score": 7.2,
    "risk_band": "high",
    "confidence_pct": 88,
@@ -1133,13 +1161,13 @@
    "title": "Was Maradona killed by negligent doctors? Argentina court set to rule",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-18T15:08:25Z",
-   "last_reported": "2026-12-19T07:18:51Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 6.1,
-   "risk_band": "high",
-   "confidence_pct": 81,
-   "status": "peaking"
+   "last_reported": "2026-12-19T20:39:25Z",
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 5.6,
+   "risk_band": "elevated",
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 641018,
@@ -1455,13 +1483,13 @@
    "title": "Man killed in hit-and-run near Silverburn as police search for driver",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-18T13:28:06Z",
-   "last_reported": "2026-12-19T10:12:26Z",
+   "last_reported": "2026-12-19T20:57:39Z",
    "outlets": 4,
    "countries": 3,
-   "risk_score": 4.3,
+   "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 69,
-   "status": "peaking"
+   "confidence_pct": 73,
+   "status": "fading"
   },
   {
    "id": 639862,
@@ -2127,13 +2155,13 @@
    "title": "Death toll from Serbia's explosives factory blasts rises to 16",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-18T09:08:03Z",
-   "last_reported": "2026-12-19T19:20:39Z",
-   "outlets": 10,
-   "countries": 9,
-   "risk_score": 6.3,
+   "last_reported": "2026-12-19T20:58:16Z",
+   "outlets": 11,
+   "countries": 10,
+   "risk_score": 6.7,
    "risk_band": "high",
-   "confidence_pct": 89,
-   "status": "fading"
+   "confidence_pct": 90,
+   "status": "peaking"
   },
   {
    "id": 636578,
@@ -2813,7 +2841,7 @@
    "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T04:40:25Z",
-   "last_reported": "2026-12-19T18:57:00Z",
+   "last_reported": "2026-12-19T21:05:00Z",
    "outlets": 14,
    "countries": 11,
    "risk_score": 6.1,
@@ -5289,15 +5317,15 @@
    "id": 651065,
    "url": "https://athenaglauxintelligence.news/el/event/651065.html",
    "title": "Russian coal industry to sustain $3.1-3.6 bln losses as of year-end — Energy Ministry",
-   "section": "Επιχειρήσεις",
+   "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-17T11:24:08Z",
    "last_reported": "2026-12-19T17:26:06Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 2.6,
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 79,
-   "status": "peaking"
+   "confidence_pct": 81,
+   "status": "fading"
   },
   {
    "id": 620607,
@@ -10912,6 +10940,20 @@
    "risk_band": "elevated",
    "confidence_pct": 84,
    "status": "fading"
+  },
+  {
+   "id": 597406,
+   "url": "https://athenaglauxintelligence.news/el/event/597406.html",
+   "title": "Chinese firms challenged to expand youth jobs and skills transfer in Kenya",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-16T06:34:34Z",
+   "last_reported": "2026-12-17T10:16:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 53,
+   "status": "peaking"
   },
   {
    "id": 597472,
@@ -18868,16 +18910,16 @@
   {
    "id": 620491,
    "url": "https://athenaglauxintelligence.news/el/event/620491.html",
-   "title": "Three dead and three missing as boat sinks off Türkiye",
+   "title": "Turkish tanker captain missing after drone strike off Romania",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-14T13:44:40Z",
-   "last_reported": "2026-12-19T18:39:35Z",
-   "outlets": 117,
-   "countries": 47,
-   "risk_score": 5.0,
+   "last_reported": "2026-12-19T20:46:35Z",
+   "outlets": 119,
+   "countries": 48,
+   "risk_score": 5.4,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 564425,
@@ -20884,13 +20926,13 @@
   {
    "id": 611230,
    "url": "https://athenaglauxintelligence.news/el/event/611230.html",
-   "title": "Data: Russia behind the explosion in Serbia",
+   "title": "Investigation into the explosion at the \"First Spark\" factory in Barič:...",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-14T07:26:17Z",
    "last_reported": "2026-12-19T20:05:23Z",
-   "outlets": 16,
-   "countries": 7,
-   "risk_score": 6.6,
+   "outlets": 17,
+   "countries": 8,
+   "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 89,
    "status": "spreading"
@@ -25556,20 +25598,6 @@
    "risk_band": "none detected",
    "confidence_pct": 67,
    "status": "fading"
-  },
-  {
-   "id": 538332,
-   "url": "https://athenaglauxintelligence.news/el/event/538332.html",
-   "title": "Turkish Saudi discussions to develop military industries and strengthen defence capabilities",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-12T20:57:07Z",
-   "last_reported": "2026-12-13T00:54:55Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 71,
-   "status": "peaking"
   }
  ]
 }
