@@ -1,12 +1,40 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-19T01:03:50Z",
+ "generated": "2026-12-19T01:27:24Z",
  "window_days": 7,
  "language": "fr",
- "count": 1893,
+ "count": 1894,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 646075,
+   "url": "https://athenaglauxintelligence.news/fr/event/646075.html",
+   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-18T22:51:21Z",
+   "last_reported": "2026-12-19T01:51:40Z",
+   "outlets": 11,
+   "countries": 11,
+   "risk_score": 2.4,
+   "risk_band": "moderate",
+   "confidence_pct": 89,
+   "status": "spreading"
+  },
+  {
+   "id": 645477,
+   "url": "https://athenaglauxintelligence.news/fr/event/645477.html",
+   "title": "Trump threatens to pull troops from South Korea unless trade deal agreed",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-18T22:01:08Z",
+   "last_reported": "2026-12-19T00:58:34Z",
+   "outlets": 12,
+   "countries": 10,
+   "risk_score": 4.8,
+   "risk_band": "elevated",
+   "confidence_pct": 88,
+   "status": "spreading"
+  },
   {
    "id": 645103,
    "url": "https://athenaglauxintelligence.news/fr/event/645103.html",
@@ -69,12 +97,12 @@
    "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T17:58:55Z",
-   "last_reported": "2026-12-18T23:48:00Z",
-   "outlets": 8,
+   "last_reported": "2026-12-19T01:07:31Z",
+   "outlets": 9,
    "countries": 7,
-   "risk_score": 2.8,
+   "risk_score": 2.7,
    "risk_band": "moderate",
-   "confidence_pct": 85,
+   "confidence_pct": 86,
    "status": "peaking"
   },
   {
@@ -83,13 +111,13 @@
    "title": "US issues new Iran-related sanctions targeting petroleum and petrochemical products trade",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T17:41:01Z",
-   "last_reported": "2026-12-18T20:54:35Z",
-   "outlets": 5,
-   "countries": 3,
+   "last_reported": "2026-12-19T01:06:58Z",
+   "outlets": 6,
+   "countries": 4,
    "risk_score": 3.7,
    "risk_band": "moderate",
-   "confidence_pct": 79,
-   "status": "spreading"
+   "confidence_pct": 80,
+   "status": "emerging"
   },
   {
    "id": 643555,
@@ -125,13 +153,13 @@
    "title": "Man (65) dies near Leposavić, woman injured: A brutal collision between a truck and a car with Belgrade plates",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-18T16:45:18Z",
-   "last_reported": "2026-12-18T21:05:48Z",
-   "outlets": 3,
+   "last_reported": "2026-12-19T00:58:32Z",
+   "outlets": 4,
    "countries": 1,
    "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 60,
-   "status": "peaking"
+   "confidence_pct": 65,
+   "status": "emerging"
   },
   {
    "id": 642099,
@@ -279,13 +307,13 @@
    "title": "Presidents De la Espriella and Zelensky Discuss Anti-Drone Shield for Colombia",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T14:45:17Z",
-   "last_reported": "2026-12-18T22:49:00Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.9,
+   "last_reported": "2026-12-19T00:15:13Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 61,
-   "status": "spreading"
+   "confidence_pct": 71,
+   "status": "peaking"
   },
   {
    "id": 640922,
@@ -797,13 +825,13 @@
    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-18T10:02:05Z",
-   "last_reported": "2026-12-18T22:27:07Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 6.9,
+   "last_reported": "2026-12-19T00:43:17Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 6.6,
    "risk_band": "high",
-   "confidence_pct": 72,
-   "status": "spreading"
+   "confidence_pct": 76,
+   "status": "peaking"
   },
   {
    "id": 637118,
@@ -1077,13 +1105,13 @@
    "title": "15 women and children drown as migrant boat hits rocks off Lampedusa",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-18T07:59:24Z",
-   "last_reported": "2026-12-19T00:10:07Z",
-   "outlets": 27,
-   "countries": 20,
-   "risk_score": 6.2,
+   "last_reported": "2026-12-19T01:22:08Z",
+   "outlets": 28,
+   "countries": 21,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 635275,
@@ -3135,13 +3163,13 @@
    "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T13:43:31Z",
-   "last_reported": "2026-12-18T23:04:11Z",
+   "last_reported": "2026-12-19T01:22:08Z",
    "outlets": 16,
    "countries": 11,
-   "risk_score": 5.0,
+   "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 622714,
@@ -4720,7 +4748,7 @@
    "last_reported": "2026-12-19T00:00:34Z",
    "outlets": 121,
    "countries": 61,
-   "risk_score": 3.0,
+   "risk_score": 2.9,
    "risk_band": "moderate",
    "confidence_pct": 86,
    "status": "peaking"
@@ -5538,20 +5566,6 @@
    "status": "spreading"
   },
   {
-   "id": 612839,
-   "url": "https://athenaglauxintelligence.news/fr/event/612839.html",
-   "title": "US likely violated laws of war by stationing troops in Gulf hotels",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-17T00:01:00Z",
-   "last_reported": "2026-12-18T13:35:08Z",
-   "outlets": 18,
-   "countries": 11,
-   "risk_score": 7.5,
-   "risk_band": "high",
-   "confidence_pct": 91,
-   "status": "peaking"
-  },
-  {
    "id": 612875,
    "url": "https://athenaglauxintelligence.news/fr/event/612875.html",
    "title": "2026 will be UK’s warmest year on record, beating last year’s high – Met Office",
@@ -5564,6 +5578,20 @@
    "risk_band": "none detected",
    "confidence_pct": 83,
    "status": "fading"
+  },
+  {
+   "id": 612839,
+   "url": "https://athenaglauxintelligence.news/fr/event/612839.html",
+   "title": "US likely violated laws of war by stationing troops in Gulf hotels",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-17T00:01:00Z",
+   "last_reported": "2026-12-18T13:35:08Z",
+   "outlets": 18,
+   "countries": 11,
+   "risk_score": 7.5,
+   "risk_band": "high",
+   "confidence_pct": 91,
+   "status": "peaking"
   },
   {
    "id": 612868,
@@ -8301,12 +8329,12 @@
    "title": "Senate scrambles to save NDAA after House's triple flop",
    "section": "Géopolitique",
    "first_reported": "2026-12-16T10:30:12Z",
-   "last_reported": "2026-12-18T00:50:12Z",
-   "outlets": 5,
+   "last_reported": "2026-12-19T00:46:49Z",
+   "outlets": 7,
    "countries": 2,
-   "risk_score": 4.1,
+   "risk_score": 4.2,
    "risk_band": "elevated",
-   "confidence_pct": 71,
+   "confidence_pct": 74,
    "status": "fading"
   },
   {
@@ -9505,13 +9533,13 @@
    "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
    "section": "Entreprises",
    "first_reported": "2026-12-16T03:59:13Z",
-   "last_reported": "2026-12-19T00:52:35Z",
-   "outlets": 52,
+   "last_reported": "2026-12-19T01:06:33Z",
+   "outlets": 53,
    "countries": 24,
-   "risk_score": 7.2,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 84,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 596485,
@@ -10916,16 +10944,16 @@
   {
    "id": 623242,
    "url": "https://athenaglauxintelligence.news/fr/event/623242.html",
-   "title": "Mudslide kills at least 19 in Peruvian Andes",
+   "title": "Peruvian Andes mudslide death toll rises to 21",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-15T16:34:32Z",
-   "last_reported": "2026-12-18T22:59:30Z",
-   "outlets": 16,
-   "countries": 11,
-   "risk_score": 6.1,
-   "risk_band": "high",
-   "confidence_pct": 89,
-   "status": "fading"
+   "last_reported": "2026-12-19T01:08:07Z",
+   "outlets": 17,
+   "countries": 12,
+   "risk_score": 6.0,
+   "risk_band": "elevated",
+   "confidence_pct": 90,
+   "status": "peaking"
   },
   {
    "id": 591942,
@@ -15035,7 +15063,7 @@
    "title": "US soldier involved in Maduro capture convicted of wire fraud over Polymarket bets: Reports",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T22:49:08Z",
-   "last_reported": "2026-12-19T00:35:41Z",
+   "last_reported": "2026-12-19T01:21:35Z",
    "outlets": 13,
    "countries": 9,
    "risk_score": 0.0,
@@ -21293,13 +21321,13 @@
    "title": "Bengal coal mine explosion: Death toll rises to 42, several workers still trapped underground",
    "section": "Géopolitique",
    "first_reported": "2026-12-13T16:27:09Z",
-   "last_reported": "2026-12-19T00:30:46Z",
-   "outlets": 147,
-   "countries": 72,
-   "risk_score": 6.9,
+   "last_reported": "2026-12-19T00:56:05Z",
+   "outlets": 148,
+   "countries": 73,
+   "risk_score": 7.2,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 549229,
@@ -26494,20 +26522,6 @@
    "risk_band": "elevated",
    "confidence_pct": 89,
    "status": "fading"
-  },
-  {
-   "id": 556096,
-   "url": "https://athenaglauxintelligence.news/fr/event/556096.html",
-   "title": "US-Iran War Live Updates: Trump says US needs defense bill to ‘finish the job’ with Iran",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-12T01:05:45Z",
-   "last_reported": "2026-12-19T00:16:55Z",
-   "outlets": 76,
-   "countries": 43,
-   "risk_score": 7.1,
-   "risk_band": "high",
-   "confidence_pct": 89,
-   "status": "spreading"
   }
  ]
 }
