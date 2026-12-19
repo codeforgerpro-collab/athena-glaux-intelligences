@@ -1,24 +1,24 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-19T07:17:42Z",
+ "generated": "2026-12-19T07:39:27Z",
  "window_days": 7,
  "language": "el",
- "count": 1865,
+ "count": 1867,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
   {
    "id": 648614,
    "url": "https://athenaglauxintelligence.news/el/event/648614.html",
-   "title": "Several dead and many missing after floods in Ecuador",
+   "title": "El Nino: Powerful floods leave 11 dead, 12 missing in Ecuador",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-19T03:26:42Z",
-   "last_reported": "2026-12-19T06:32:30Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 6.0,
+   "last_reported": "2026-12-19T07:21:07Z",
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 6.4,
    "risk_band": "high",
-   "confidence_pct": 78,
+   "confidence_pct": 85,
    "status": "spreading"
   },
   {
@@ -81,15 +81,15 @@
    "id": 647839,
    "url": "https://athenaglauxintelligence.news/el/event/647839.html",
    "title": "Second Google engineer resigns publicly amid AI concerns",
-   "section": "Γεωπολιτική",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-19T01:57:39Z",
-   "last_reported": "2026-12-19T04:35:32Z",
-   "outlets": 5,
-   "countries": 5,
+   "last_reported": "2026-12-19T07:32:03Z",
+   "outlets": 6,
+   "countries": 6,
    "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 75,
-   "status": "spreading"
+   "confidence_pct": 78,
+   "status": "peaking"
   },
   {
    "id": 647074,
@@ -139,13 +139,13 @@
    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T22:51:21Z",
-   "last_reported": "2026-12-19T07:03:30Z",
-   "outlets": 21,
-   "countries": 18,
-   "risk_score": 2.4,
+   "last_reported": "2026-12-19T07:07:04Z",
+   "outlets": 24,
+   "countries": 20,
+   "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 646037,
@@ -167,13 +167,13 @@
    "title": "Trump threatens to pull troops from South Korea",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T22:01:08Z",
-   "last_reported": "2026-12-19T05:16:23Z",
-   "outlets": 22,
-   "countries": 17,
+   "last_reported": "2026-12-19T07:16:24Z",
+   "outlets": 24,
+   "countries": 19,
    "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 645103,
@@ -276,16 +276,16 @@
   {
    "id": 643010,
    "url": "https://athenaglauxintelligence.news/el/event/643010.html",
-   "title": "US issues new Iran-related sanctions targeting petroleum and petrochemical products trade",
+   "title": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T17:41:01Z",
-   "last_reported": "2026-12-19T05:24:41Z",
-   "outlets": 9,
+   "last_reported": "2026-12-19T07:27:52Z",
+   "outlets": 10,
    "countries": 5,
    "risk_score": 3.8,
    "risk_band": "moderate",
-   "confidence_pct": 83,
-   "status": "peaking"
+   "confidence_pct": 84,
+   "status": "spreading"
   },
   {
    "id": 642946,
@@ -377,7 +377,7 @@
    "title": "Pakistan, Egypt, Saudi Arabia, Türkiye & four European nations for maritime security, ceasefire efforts at Berlin talks",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T16:09:45Z",
-   "last_reported": "2026-12-18T22:55:42Z",
+   "last_reported": "2026-12-19T07:35:00Z",
    "outlets": 4,
    "countries": 2,
    "risk_score": 1.5,
@@ -1310,6 +1310,20 @@
    "status": "emerging"
   },
   {
+   "id": 635906,
+   "url": "https://athenaglauxintelligence.news/el/event/635906.html",
+   "title": "Hungary Named Country of the Year After Orbán Ousted",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-18T08:34:00Z",
+   "last_reported": "2026-12-19T07:24:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.8,
+   "risk_band": "moderate",
+   "confidence_pct": 68,
+   "status": "peaking"
+  },
+  {
    "id": 635963,
    "url": "https://athenaglauxintelligence.news/el/event/635963.html",
    "title": "Captive, commercial mines to drive India’s coal output growth through 2031",
@@ -1560,6 +1574,20 @@
    "risk_band": "none detected",
    "confidence_pct": 76,
    "status": "spreading"
+  },
+  {
+   "id": 634469,
+   "url": "https://athenaglauxintelligence.news/el/event/634469.html",
+   "title": "Govt halts applications for PM Surya Ghar",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-18T06:42:01Z",
+   "last_reported": "2026-12-19T07:05:00Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 67,
+   "status": "fading"
   },
   {
    "id": 635601,
@@ -2351,9 +2379,9 @@
    "title": "Ukrainian forces attack Crimean Bridge, traffic suspended",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-17T22:30:00Z",
-   "last_reported": "2026-12-18T22:20:00Z",
-   "outlets": 25,
-   "countries": 14,
+   "last_reported": "2026-12-19T06:15:00Z",
+   "outlets": 26,
+   "countries": 15,
    "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 88,
@@ -2869,12 +2897,12 @@
    "title": "Russia accuses Ukraine of Black Sea escalation",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-17T18:00:00Z",
-   "last_reported": "2026-12-19T04:16:27Z",
-   "outlets": 5,
-   "countries": 4,
+   "last_reported": "2026-12-19T07:29:33Z",
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 4.2,
    "risk_band": "elevated",
-   "confidence_pct": 71,
+   "confidence_pct": 74,
    "status": "fading"
   },
   {
@@ -4584,6 +4612,20 @@
    "risk_band": "elevated",
    "confidence_pct": 85,
    "status": "fading"
+  },
+  {
+   "id": 618506,
+   "url": "https://athenaglauxintelligence.news/el/event/618506.html",
+   "title": "Rada Manojlović: Mother and sister of Milan Stanković say they were thrown off the bed by the explosion",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-17T08:43:56Z",
+   "last_reported": "2026-12-17T11:00:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 63,
+   "status": "spreading"
   },
   {
    "id": 618450,
@@ -8665,7 +8707,7 @@
    "title": "Hopes fade for survivors of India coal mine blast with 42 dead",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-16T10:55:23Z",
-   "last_reported": "2026-12-19T05:50:53Z",
+   "last_reported": "2026-12-19T07:29:48Z",
    "outlets": 28,
    "countries": 14,
    "risk_score": 6.7,
@@ -8755,6 +8797,20 @@
    "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 74,
+   "status": "fading"
+  },
+  {
+   "id": 621518,
+   "url": "https://athenaglauxintelligence.news/el/event/621518.html",
+   "title": "PHOTO Seven days after the explosion in Barič: Residents walk past damaged homes.",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-16T10:25:03Z",
+   "last_reported": "2026-12-18T08:57:00Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 3.5,
+   "risk_band": "moderate",
+   "confidence_pct": 63,
    "status": "fading"
   },
   {
@@ -9953,7 +10009,7 @@
    "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-16T03:59:13Z",
-   "last_reported": "2026-12-19T06:45:39Z",
+   "last_reported": "2026-12-19T07:36:42Z",
    "outlets": 62,
    "countries": 29,
    "risk_score": 6.9,
@@ -10476,7 +10532,7 @@
    "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 85,
+   "confidence_pct": 84,
    "status": "fading"
   },
   {
@@ -17387,7 +17443,7 @@
    "title": "Photos: Tanker is Drifting off Djibouti as Firefight Continues",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-14T13:44:40Z",
-   "last_reported": "2026-12-19T07:04:59Z",
+   "last_reported": "2026-12-19T07:28:49Z",
    "outlets": 114,
    "countries": 45,
    "risk_score": 5.3,
@@ -21744,7 +21800,7 @@
    "last_reported": "2026-12-19T06:42:03Z",
    "outlets": 149,
    "countries": 73,
-   "risk_score": 7.6,
+   "risk_score": 7.5,
    "risk_band": "high",
    "confidence_pct": 86,
    "status": "peaking"
@@ -23687,7 +23743,7 @@
    "title": "Weather forecast for Friday 18 December",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-13T02:13:47Z",
-   "last_reported": "2026-12-18T11:32:41Z",
+   "last_reported": "2026-12-19T07:10:16Z",
    "outlets": 7,
    "countries": 9,
    "risk_score": 0.0,
@@ -26087,34 +26143,6 @@
    "risk_score": 3.6,
    "risk_band": "moderate",
    "confidence_pct": 60,
-   "status": "fading"
-  },
-  {
-   "id": 557930,
-   "url": "https://athenaglauxintelligence.news/el/event/557930.html",
-   "title": "Instagram, WhatsApp and Facebook outage hits thousands amid wave of cyberattacks",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-12T07:27:09Z",
-   "last_reported": "2026-12-19T03:06:58Z",
-   "outlets": 34,
-   "countries": 20,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
-   "id": 529160,
-   "url": "https://athenaglauxintelligence.news/el/event/529160.html",
-   "title": "00:45 Budva sends 500,000 euros in aid after explosion in Barić: \"Solidarity is not forgotten",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-12T07:18:14Z",
-   "last_reported": "2026-12-13T09:37:15Z",
-   "outlets": 19,
-   "countries": 7,
-   "risk_score": 5.6,
-   "risk_band": "elevated",
-   "confidence_pct": 91,
    "status": "fading"
   }
  ]
