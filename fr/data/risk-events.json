@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-19T11:02:12Z",
+ "generated": "2026-12-19T11:33:02Z",
  "window_days": 7,
  "language": "fr",
- "count": 1838,
+ "count": 1839,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 652734,
+   "url": "https://athenaglauxintelligence.news/fr/event/652734.html",
+   "title": "Ofcom urged to launch ‘full and independent’ Married At First Sight UK probe",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-19T11:11:48Z",
+   "last_reported": "2026-12-19T11:11:48Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 46,
+   "status": "spreading"
+  },
   {
    "id": 651668,
    "url": "https://athenaglauxintelligence.news/fr/event/651668.html",
@@ -19,6 +33,20 @@
    "risk_score": 3.6,
    "risk_band": "moderate",
    "confidence_pct": 64,
+   "status": "spreading"
+  },
+  {
+   "id": 651523,
+   "url": "https://athenaglauxintelligence.news/fr/event/651523.html",
+   "title": "Hopes for India coal-mine blast survivors fade as flooding hampers rescue",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-19T09:06:34Z",
+   "last_reported": "2026-12-19T11:28:58Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 4.9,
+   "risk_band": "elevated",
+   "confidence_pct": 65,
    "status": "spreading"
   },
   {
@@ -58,7 +86,7 @@
    "last_reported": "2026-12-19T10:34:22Z",
    "outlets": 6,
    "countries": 5,
-   "risk_score": 4.5,
+   "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 75,
    "status": "spreading"
@@ -234,16 +262,16 @@
   {
    "id": 645027,
    "url": "https://athenaglauxintelligence.news/fr/event/645027.html",
-   "title": "Libya's ability to finance imports under strain after US Fed suspended transactions with the Central Bank of Libya",
+   "title": "Libya faces import-financing squeeze after US suspends central bank transfers",
    "section": "Économie et marchés",
    "first_reported": "2026-12-18T21:07:36Z",
-   "last_reported": "2026-12-19T10:38:00Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-12-19T11:20:34Z",
+   "outlets": 6,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 69,
-   "status": "fading"
+   "confidence_pct": 84,
+   "status": "spreading"
   },
   {
    "id": 645103,
@@ -391,13 +419,13 @@
    "title": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T17:41:01Z",
-   "last_reported": "2026-12-19T07:27:52Z",
-   "outlets": 10,
-   "countries": 5,
-   "risk_score": 3.8,
+   "last_reported": "2026-12-19T11:06:57Z",
+   "outlets": 11,
+   "countries": 6,
+   "risk_score": 3.5,
    "risk_band": "moderate",
-   "confidence_pct": 84,
-   "status": "spreading"
+   "confidence_pct": 85,
+   "status": "fading"
   },
   {
    "id": 642946,
@@ -433,8 +461,8 @@
    "title": "Japan to Provide Ukraine With $3.5B in Additional Budget Support",
    "section": "Économie et marchés",
    "first_reported": "2026-12-18T17:21:57Z",
-   "last_reported": "2026-12-19T10:37:11Z",
-   "outlets": 5,
+   "last_reported": "2026-12-19T11:07:49Z",
+   "outlets": 6,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
@@ -1091,7 +1119,7 @@
    "title": "Iraqi security forces deploy at militia bastion ahead of deadline for fighters to disarm",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T11:07:46Z",
-   "last_reported": "2026-12-18T23:43:29Z",
+   "last_reported": "2026-12-19T11:17:13Z",
    "outlets": 6,
    "countries": 4,
    "risk_score": 0.0,
@@ -1147,13 +1175,13 @@
    "title": "North Hill investment could keep Mimosa mine running for 20 more years",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-18T10:30:29Z",
-   "last_reported": "2026-12-18T14:47:54Z",
-   "outlets": 4,
+   "last_reported": "2026-12-19T11:16:55Z",
+   "outlets": 5,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 70,
-   "status": "spreading"
+   "confidence_pct": 73,
+   "status": "fading"
   },
   {
    "id": 637431,
@@ -1560,6 +1588,20 @@
    "risk_band": "low",
    "confidence_pct": 76,
    "status": "fading"
+  },
+  {
+   "id": 635031,
+   "url": "https://athenaglauxintelligence.news/fr/event/635031.html",
+   "title": "Man (20s) seriously injured after being hit by car at Cork roundabout",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-18T07:21:36Z",
+   "last_reported": "2026-12-19T10:59:59Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 72,
+   "status": "spreading"
   },
   {
    "id": 634895,
@@ -1996,6 +2038,20 @@
    "status": "fading"
   },
   {
+   "id": 632403,
+   "url": "https://athenaglauxintelligence.news/fr/event/632403.html",
+   "title": "China unveils standards roadmap for humanoid robot industry",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-18T03:37:23Z",
+   "last_reported": "2026-12-19T11:10:00Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
    "id": 632250,
    "url": "https://athenaglauxintelligence.news/fr/event/632250.html",
    "title": "'Calm through storm': FIDE shares Gukesh's viral post, offers glimpse into his life",
@@ -2421,7 +2477,7 @@
    "title": "Trump's Administration to Israel Sends Weapons Worth 7 Billion Dollars",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T23:28:00Z",
-   "last_reported": "2026-12-19T10:38:32Z",
+   "last_reported": "2026-12-19T11:03:33Z",
    "outlets": 41,
    "countries": 24,
    "risk_score": 5.5,
@@ -4073,13 +4129,13 @@
    "title": "Trump threatens to pull troops from South Korea",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T12:14:09Z",
-   "last_reported": "2026-12-19T09:22:00Z",
-   "outlets": 34,
+   "last_reported": "2026-12-19T11:00:30Z",
+   "outlets": 35,
    "countries": 25,
    "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 621530,
@@ -6898,16 +6954,16 @@
   {
    "id": 610925,
    "url": "https://athenaglauxintelligence.news/fr/event/610925.html",
-   "title": "EU ambassadors agree to open remaining accession clusters for Ukraine",
+   "title": "All EU accession negotiation clusters for Ukraine now open – Zelensky",
    "section": "Géopolitique",
    "first_reported": "2026-12-16T20:16:53Z",
-   "last_reported": "2026-12-18T13:26:42Z",
+   "last_reported": "2026-12-19T11:15:00Z",
    "outlets": 15,
    "countries": 10,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 93,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 611893,
@@ -10276,12 +10332,12 @@
    "section": "Entreprises",
    "first_reported": "2026-12-16T03:59:13Z",
    "last_reported": "2026-12-19T10:07:45Z",
-   "outlets": 67,
+   "outlets": 68,
    "countries": 33,
-   "risk_score": 7.0,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 84,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 596485,
@@ -13994,20 +14050,6 @@
    "status": "spreading"
   },
   {
-   "id": 587723,
-   "url": "https://athenaglauxintelligence.news/fr/event/587723.html",
-   "title": "From Sankara to Traoré: Weaving the Economic Fabric of Burkina Faso",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-15T08:00:00Z",
-   "last_reported": "2026-12-16T11:13:23Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "peaking"
-  },
-  {
    "id": 581003,
    "url": "https://athenaglauxintelligence.news/fr/event/581003.html",
    "title": "Gunfight erupts again between BGB and KNF at Hatichhara border",
@@ -14020,6 +14062,20 @@
    "risk_band": "elevated",
    "confidence_pct": 49,
    "status": "fading"
+  },
+  {
+   "id": 587723,
+   "url": "https://athenaglauxintelligence.news/fr/event/587723.html",
+   "title": "From Sankara to Traoré: Weaving the Economic Fabric of Burkina Faso",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-15T08:00:00Z",
+   "last_reported": "2026-12-16T11:13:23Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
+   "status": "peaking"
   },
   {
    "id": 581149,
@@ -18059,13 +18115,13 @@
    "title": "Revolut ordered to install ATMs in 104 Hungarian settlements",
    "section": "Économie et marchés",
    "first_reported": "2026-12-14T12:34:00Z",
-   "last_reported": "2026-12-19T09:00:29Z",
+   "last_reported": "2026-12-19T11:02:02Z",
    "outlets": 9,
    "countries": 7,
-   "risk_score": 2.1,
+   "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 82,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 563536,
@@ -22080,10 +22136,10 @@
    "last_reported": "2026-12-19T10:06:48Z",
    "outlets": 148,
    "countries": 73,
-   "risk_score": 7.5,
+   "risk_score": 7.4,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 549229,
@@ -25696,48 +25752,6 @@
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "fading"
-  },
-  {
-   "id": 530338,
-   "url": "https://athenaglauxintelligence.news/fr/event/530338.html",
-   "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-12T11:30:00Z",
-   "last_reported": "2026-12-15T15:33:28Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.9,
-   "risk_band": "low",
-   "confidence_pct": 60,
-   "status": "fading"
-  },
-  {
-   "id": 572552,
-   "url": "https://athenaglauxintelligence.news/fr/event/572552.html",
-   "title": "For many of us with a disability, online shopping is the only supermarket door that opens – Ayolabi Martins",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-12T11:27:33Z",
-   "last_reported": "2026-12-16T03:06:18Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 69,
-   "status": "fading"
-  },
-  {
-   "id": 556795,
-   "url": "https://athenaglauxintelligence.news/fr/event/556795.html",
-   "title": "Delay of four meetings of the ABA League due to explosions at the military factory in Barich",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-12T11:10:58Z",
-   "last_reported": "2026-12-14T07:53:57Z",
-   "outlets": 9,
-   "countries": 4,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 84,
-   "status": "peaking"
   }
  ]
 }
