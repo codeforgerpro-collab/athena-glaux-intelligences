@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-19T18:15:51Z",
+ "generated": "2026-12-19T18:47:04Z",
  "window_days": 7,
  "language": "el",
- "count": 1836,
+ "count": 1832,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 655812,
+   "url": "https://athenaglauxintelligence.news/el/event/655812.html",
+   "title": "Seven killed, at least 75 injured in clashes in Bangladesh",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-19T17:27:00Z",
+   "last_reported": "2026-12-19T17:46:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 66,
+   "status": "spreading"
+  },
   {
    "id": 654961,
    "url": "https://athenaglauxintelligence.news/el/event/654961.html",
@@ -24,16 +38,16 @@
   {
    "id": 653380,
    "url": "https://athenaglauxintelligence.news/el/event/653380.html",
-   "title": "Israeli Strike Kills Two in Southern Lebanon",
+   "title": "Bodies of 2 people recovered after Israeli strike in southern Lebanon",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-19T12:36:33Z",
-   "last_reported": "2026-12-19T15:59:27Z",
-   "outlets": 8,
-   "countries": 5,
-   "risk_score": 5.7,
+   "last_reported": "2026-12-19T18:28:56Z",
+   "outlets": 9,
+   "countries": 6,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 91,
-   "status": "spreading"
+   "confidence_pct": 92,
+   "status": "peaking"
   },
   {
    "id": 653304,
@@ -83,9 +97,9 @@
    "title": "7 killed in hospital fire in Russia's Volgograd",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-19T11:11:00Z",
-   "last_reported": "2026-12-19T17:20:44Z",
-   "outlets": 10,
-   "countries": 8,
+   "last_reported": "2026-12-19T17:45:00Z",
+   "outlets": 11,
+   "countries": 9,
    "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 87,
@@ -416,16 +430,16 @@
   {
    "id": 648614,
    "url": "https://athenaglauxintelligence.news/el/event/648614.html",
-   "title": "El Nino: Powerful floods leave 11 dead, 12 missing in Ecuador",
+   "title": "11 dead, 12 missing as floods devastate Ecuador towns",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-19T03:26:42Z",
-   "last_reported": "2026-12-19T18:01:54Z",
-   "outlets": 16,
-   "countries": 14,
-   "risk_score": 6.0,
+   "last_reported": "2026-12-19T18:33:08Z",
+   "outlets": 19,
+   "countries": 17,
+   "risk_score": 6.5,
    "risk_band": "high",
-   "confidence_pct": 91,
-   "status": "fading"
+   "confidence_pct": 92,
+   "status": "spreading"
   },
   {
    "id": 648261,
@@ -538,20 +552,6 @@
    "risk_band": "elevated",
    "confidence_pct": 72,
    "status": "fading"
-  },
-  {
-   "id": 647388,
-   "url": "https://athenaglauxintelligence.news/el/event/647388.html",
-   "title": "Trump says Bessent, Lutnick ‘straightened out’ their China chip export dispute",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-18T23:46:30Z",
-   "last_reported": "2026-12-19T05:20:01Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 70,
-   "status": "emerging"
   },
   {
    "id": 646425,
@@ -853,12 +853,12 @@
    "title": "Ukraine charges suspect in Kyiv car bombing that killed military commander",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T18:00:14Z",
-   "last_reported": "2026-12-19T15:59:59Z",
-   "outlets": 10,
+   "last_reported": "2026-12-19T18:33:48Z",
+   "outlets": 11,
    "countries": 6,
-   "risk_score": 6.0,
-   "risk_band": "high",
-   "confidence_pct": 90,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 91,
    "status": "peaking"
   },
   {
@@ -930,6 +930,20 @@
    "risk_band": "none detected",
    "confidence_pct": 61,
    "status": "peaking"
+  },
+  {
+   "id": 642843,
+   "url": "https://athenaglauxintelligence.news/el/event/642843.html",
+   "title": "American banks hit by sophisticated hacking attacks: Suspicion falls on Chinese involvement, using artificial intelligence",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-18T17:24:00Z",
+   "last_reported": "2026-12-19T18:20:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.5,
+   "risk_band": "moderate",
+   "confidence_pct": 62,
+   "status": "fading"
   },
   {
    "id": 642682,
@@ -1112,6 +1126,20 @@
    "risk_band": "high",
    "confidence_pct": 81,
    "status": "peaking"
+  },
+  {
+   "id": 641018,
+   "url": "https://athenaglauxintelligence.news/el/event/641018.html",
+   "title": "James Bond game '007 First Light' to get sequel",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-18T15:02:15Z",
+   "last_reported": "2026-12-19T10:57:56Z",
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 78,
+   "status": "fading"
   },
   {
    "id": 641059,
@@ -1301,13 +1329,13 @@
    "title": "Woman fighting for life and child, 9, hurt as three hospitalised after incident on Glasgow carnival ride",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-18T14:20:19Z",
-   "last_reported": "2026-12-19T17:20:58Z",
+   "last_reported": "2026-12-19T18:11:37Z",
    "outlets": 15,
    "countries": 4,
-   "risk_score": 5.7,
+   "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 83,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 640456,
@@ -1448,6 +1476,20 @@
    "risk_band": "moderate",
    "confidence_pct": 80,
    "status": "peaking"
+  },
+  {
+   "id": 639959,
+   "url": "https://athenaglauxintelligence.news/el/event/639959.html",
+   "title": "Nvidia asks AI clouds to vet their customers’ customers, CNBC reports",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-18T13:21:41Z",
+   "last_reported": "2026-12-19T02:25:47Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 75,
+   "status": "fading"
   },
   {
    "id": 639918,
@@ -1791,12 +1833,12 @@
    "title": "Romanian F-16s shoot down drone over Black Sea",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T10:50:57Z",
-   "last_reported": "2026-12-19T17:56:54Z",
-   "outlets": 8,
-   "countries": 5,
+   "last_reported": "2026-12-19T18:16:47Z",
+   "outlets": 9,
+   "countries": 6,
    "risk_score": 2.2,
    "risk_band": "moderate",
-   "confidence_pct": 89,
+   "confidence_pct": 91,
    "status": "spreading"
   },
   {
@@ -2911,12 +2953,12 @@
    "title": "Anthropic expands Claude safeguards on AI research",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-18T03:03:18Z",
-   "last_reported": "2026-12-19T15:13:54Z",
-   "outlets": 9,
-   "countries": 6,
+   "last_reported": "2026-12-19T18:36:25Z",
+   "outlets": 10,
+   "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "fading"
   },
   {
@@ -3813,20 +3855,6 @@
    "risk_score": 3.9,
    "risk_band": "moderate",
    "confidence_pct": 93,
-   "status": "fading"
-  },
-  {
-   "id": 626596,
-   "url": "https://athenaglauxintelligence.news/el/event/626596.html",
-   "title": "Lutnick hearing reveals deepening rifts in Trump’s Cabinet",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-17T18:31:39Z",
-   "last_reported": "2026-12-18T21:37:30Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -6814,16 +6842,16 @@
   {
    "id": 614309,
    "url": "https://athenaglauxintelligence.news/el/event/614309.html",
-   "title": "Who’s to blame for the Nvidia scandal? According to Howard Lutnick, it’s not Howard Lutnick",
+   "title": "‘It wasn’t me’: Lutnick’s finger-pointing over Nvidia scandal ignites fresh feud in Trump’s team",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-17T02:55:00Z",
-   "last_reported": "2026-12-18T08:52:31Z",
-   "outlets": 19,
-   "countries": 12,
-   "risk_score": 1.6,
+   "last_reported": "2026-12-19T18:18:39Z",
+   "outlets": 25,
+   "countries": 14,
+   "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 88,
-   "status": "peaking"
+   "confidence_pct": 89,
+   "status": "fading"
   },
   {
    "id": 614264,
@@ -18745,7 +18773,7 @@
    "title": "Three dead and three missing as boat sinks off Türkiye",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-14T13:44:40Z",
-   "last_reported": "2026-12-19T16:04:09Z",
+   "last_reported": "2026-12-19T18:39:35Z",
    "outlets": 117,
    "countries": 47,
    "risk_score": 5.4,
@@ -20420,6 +20448,20 @@
    "status": "peaking"
   },
   {
+   "id": 559747,
+   "url": "https://athenaglauxintelligence.news/el/event/559747.html",
+   "title": "Broadcom, Toppan plan Singapore glass substrate pilot line for 2027",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-14T08:57:20Z",
+   "last_reported": "2026-12-17T16:35:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 62,
+   "status": "fading"
+  },
+  {
    "id": 559590,
    "url": "https://athenaglauxintelligence.news/el/event/559590.html",
    "title": "OPEC Secretary General does not expect global oil market surplus in 2027",
@@ -20744,16 +20786,16 @@
   {
    "id": 611230,
    "url": "https://athenaglauxintelligence.news/el/event/611230.html",
-   "title": "Increasing number of explosion victims in Barič! 16 people died: These are the latest updates on the tragedy",
+   "title": "Data: Russia behind the explosion in Serbia",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-14T07:26:17Z",
-   "last_reported": "2026-12-19T17:48:28Z",
-   "outlets": 14,
-   "countries": 6,
-   "risk_score": 5.8,
+   "last_reported": "2026-12-19T18:10:20Z",
+   "outlets": 15,
+   "countries": 7,
+   "risk_score": 5.9,
    "risk_band": "elevated",
-   "confidence_pct": 88,
-   "status": "peaking"
+   "confidence_pct": 89,
+   "status": "spreading"
   },
   {
    "id": 558294,
@@ -23099,13 +23141,13 @@
    "title": "Bengal coal mine death toll rises to 50",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-13T16:27:09Z",
-   "last_reported": "2026-12-19T17:22:58Z",
+   "last_reported": "2026-12-19T18:26:28Z",
    "outlets": 147,
    "countries": 73,
    "risk_score": 7.7,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 549229,
@@ -25612,104 +25654,6 @@
    "risk_band": "low",
    "confidence_pct": 68,
    "status": "peaking"
-  },
-  {
-   "id": 536465,
-   "url": "https://athenaglauxintelligence.news/el/event/536465.html",
-   "title": "BP US Shale Unite Sells Natural Gas Assets to SOCAR",
-   "section": "Επιχειρήσεις",
-   "first_reported": "2026-12-12T18:46:00Z",
-   "last_reported": "2026-12-14T19:53:28Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 70,
-   "status": "peaking"
-  },
-  {
-   "id": 536650,
-   "url": "https://athenaglauxintelligence.news/el/event/536650.html",
-   "title": "After bloody explosions... Serbia raises preparedness around its military installations",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-12T18:41:12Z",
-   "last_reported": "2026-12-13T19:23:01Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 3.8,
-   "risk_band": "moderate",
-   "confidence_pct": 63,
-   "status": "peaking"
-  },
-  {
-   "id": 570606,
-   "url": "https://athenaglauxintelligence.news/el/event/570606.html",
-   "title": "Indonesia fights corruption, drugs to lure investment: Prabowo",
-   "section": "Επιχειρήσεις",
-   "first_reported": "2026-12-12T18:39:49Z",
-   "last_reported": "2026-12-15T08:30:22Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 2.2,
-   "risk_band": "moderate",
-   "confidence_pct": 61,
-   "status": "fading"
-  },
-  {
-   "id": 537198,
-   "url": "https://athenaglauxintelligence.news/el/event/537198.html",
-   "title": "Gaza doctors save baby from womb of mother killed in Israeli strike",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-12T18:39:35Z",
-   "last_reported": "2026-12-13T21:08:10Z",
-   "outlets": 8,
-   "countries": 8,
-   "risk_score": 5.2,
-   "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
-   "id": 564205,
-   "url": "https://athenaglauxintelligence.news/el/event/564205.html",
-   "title": "UAE-flagged dhow attacked near Oman; 2 Indian sailors missing, 3 injured",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-12T18:25:11Z",
-   "last_reported": "2026-12-15T06:46:27Z",
-   "outlets": 21,
-   "countries": 13,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "fading"
-  },
-  {
-   "id": 535411,
-   "url": "https://athenaglauxintelligence.news/el/event/535411.html",
-   "title": "Milwaukee mosque leaders hail sacrifice of man killed by gunman",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-12T18:24:28Z",
-   "last_reported": "2026-12-14T04:28:23Z",
-   "outlets": 16,
-   "countries": 13,
-   "risk_score": 5.1,
-   "risk_band": "elevated",
-   "confidence_pct": 88,
-   "status": "fading"
-  },
-  {
-   "id": 536243,
-   "url": "https://athenaglauxintelligence.news/el/event/536243.html",
-   "title": "Eight soldiers, civilian killed in BLA terror attack in southwest Pakistan",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-12T18:21:35Z",
-   "last_reported": "2026-12-14T03:00:00Z",
-   "outlets": 3,
-   "countries": 4,
-   "risk_score": 5.2,
-   "risk_band": "elevated",
-   "confidence_pct": 74,
-   "status": "fading"
   }
  ]
 }
