@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-20T15:52:06Z",
+ "generated": "2026-12-20T16:13:33Z",
  "window_days": 7,
  "language": "en",
- "count": 1848,
+ "count": 1847,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -26,13 +26,13 @@
    "url": "https://athenaglauxintelligence.news/event/663432.html",
    "title": "Two teenagers arrested in France: Planning terrorist attacks",
    "section": "Geopolitics",
-   "first_reported": "2026-12-20T14:05:16Z",
-   "last_reported": "2026-12-20T15:35:27Z",
-   "outlets": 5,
+   "first_reported": "2026-12-20T13:48:47Z",
+   "last_reported": "2026-12-20T16:01:33Z",
+   "outlets": 8,
    "countries": 4,
-   "risk_score": 6.2,
+   "risk_score": 6.5,
    "risk_band": "high",
-   "confidence_pct": 72,
+   "confidence_pct": 82,
    "status": "spreading"
   },
   {
@@ -111,12 +111,12 @@
    "title": "Iran to shut government on Tuesday to conserve fuel: state TV",
    "section": "Trade & Industry",
    "first_reported": "2026-12-20T12:08:06Z",
-   "last_reported": "2026-12-20T15:49:40Z",
-   "outlets": 7,
+   "last_reported": "2026-12-20T15:52:45Z",
+   "outlets": 9,
    "countries": 6,
-   "risk_score": 3.4,
+   "risk_score": 3.2,
    "risk_band": "moderate",
-   "confidence_pct": 85,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -132,6 +132,20 @@
    "risk_band": "elevated",
    "confidence_pct": 58,
    "status": "spreading"
+  },
+  {
+   "id": 662188,
+   "url": "https://athenaglauxintelligence.news/event/662188.html",
+   "title": "Santas Take Over Central Athens for Holiday Charity Run",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-20T11:31:51Z",
+   "last_reported": "2026-12-20T15:00:11Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 2.9,
+   "risk_band": "moderate",
+   "confidence_pct": 56,
+   "status": "emerging"
   },
   {
    "id": 662142,
@@ -195,13 +209,13 @@
    "title": "Ukraine frontline mayor calls on families to flee during Christmas ceasefire",
    "section": "Geopolitics",
    "first_reported": "2026-12-20T09:59:01Z",
-   "last_reported": "2026-12-20T14:12:40Z",
-   "outlets": 13,
-   "countries": 9,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 91,
-   "status": "spreading"
+   "last_reported": "2026-12-20T15:43:06Z",
+   "outlets": 18,
+   "countries": 14,
+   "risk_score": 2.5,
+   "risk_band": "moderate",
+   "confidence_pct": 93,
+   "status": "peaking"
   },
   {
    "id": 661642,
@@ -349,13 +363,27 @@
    "title": "2 cars explode west of Iran's capital, 2 people assassinated",
    "section": "Geopolitics",
    "first_reported": "2026-12-20T08:39:48Z",
-   "last_reported": "2026-12-20T14:58:40Z",
-   "outlets": 19,
-   "countries": 11,
-   "risk_score": 7.0,
+   "last_reported": "2026-12-20T16:01:09Z",
+   "outlets": 21,
+   "countries": 12,
+   "risk_score": 6.9,
    "risk_band": "high",
    "confidence_pct": 85,
    "status": "spreading"
+  },
+  {
+   "id": 661052,
+   "url": "https://athenaglauxintelligence.news/event/661052.html",
+   "title": "The Brčko District government will propose a plan to repair the bridge connecting Bosnia and Herzegovina and Croatia tomorrow.",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-20T08:27:12Z",
+   "last_reported": "2026-12-20T14:59:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 61,
+   "status": "emerging"
   },
   {
    "id": 660750,
@@ -377,13 +405,13 @@
    "title": "Sleet and snow could hit travel across northern UK as ice warning issued",
    "section": "Economy & Markets",
    "first_reported": "2026-12-20T07:28:07Z",
-   "last_reported": "2026-12-20T12:17:45Z",
-   "outlets": 6,
+   "last_reported": "2026-12-20T15:59:23Z",
+   "outlets": 7,
    "countries": 2,
-   "risk_score": 1.5,
+   "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 71,
-   "status": "spreading"
+   "confidence_pct": 73,
+   "status": "fading"
   },
   {
    "id": 660574,
@@ -405,13 +433,13 @@
    "title": "Peter Magyar is arriving in Sarajevo today, to meet with Hungarian soldiers in EUFOR.",
    "section": "Geopolitics",
    "first_reported": "2026-12-20T06:52:00Z",
-   "last_reported": "2026-12-20T08:49:05Z",
+   "last_reported": "2026-12-20T15:38:00Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
+   "risk_score": 2.3,
+   "risk_band": "moderate",
    "confidence_pct": 66,
-   "status": "spreading"
+   "status": "emerging"
   },
   {
    "id": 660274,
@@ -1030,6 +1058,20 @@
    "status": "fading"
   },
   {
+   "id": 654653,
+   "url": "https://athenaglauxintelligence.news/event/654653.html",
+   "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-19T15:05:46Z",
+   "last_reported": "2026-12-20T15:55:49Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.7,
+   "risk_band": "low",
+   "confidence_pct": 65,
+   "status": "fading"
+  },
+  {
    "id": 654604,
    "url": "https://athenaglauxintelligence.news/event/654604.html",
    "title": "Rubio signals potential for Israel–Syria peace ahead of Trump–Eisenkot meeting",
@@ -1231,12 +1273,12 @@
    "title": "Israeli army arrests 63 Palestinians as occupiers escalate attacks across West Bank",
    "section": "Economy & Markets",
    "first_reported": "2026-12-19T12:21:18Z",
-   "last_reported": "2026-12-20T09:28:24Z",
-   "outlets": 5,
+   "last_reported": "2026-12-20T15:42:53Z",
+   "outlets": 6,
    "countries": 4,
-   "risk_score": 3.6,
+   "risk_score": 3.4,
    "risk_band": "moderate",
-   "confidence_pct": 78,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -1595,13 +1637,13 @@
    "title": "Israel's Army Reinforces Troops in West Bank",
    "section": "Economy & Markets",
    "first_reported": "2026-12-19T08:07:10Z",
-   "last_reported": "2026-12-19T20:52:16Z",
-   "outlets": 4,
-   "countries": 4,
+   "last_reported": "2026-12-20T15:48:44Z",
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 2.5,
    "risk_band": "moderate",
-   "confidence_pct": 75,
-   "status": "fading"
+   "confidence_pct": 83,
+   "status": "peaking"
   },
   {
    "id": 650956,
@@ -2323,13 +2365,13 @@
    "title": "SpaceX aims again for double catch on Starship rocket launch",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-18T20:51:42Z",
-   "last_reported": "2026-12-20T14:24:25Z",
+   "last_reported": "2026-12-20T16:12:35Z",
    "outlets": 12,
    "countries": 10,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 88,
-   "status": "fading"
+   "confidence_pct": 87,
+   "status": "peaking"
   },
   {
    "id": 645195,
@@ -2687,13 +2729,13 @@
    "title": "The beginning of the City Assembly's session: A daily agenda for rebalancing and the budget for 2027",
    "section": "Economy & Markets",
    "first_reported": "2026-12-18T17:31:40Z",
-   "last_reported": "2026-12-20T11:18:44Z",
+   "last_reported": "2026-12-20T13:54:21Z",
    "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 66,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 643555,
@@ -4888,10 +4930,10 @@
    "last_reported": "2026-12-20T13:57:22Z",
    "outlets": 23,
    "countries": 15,
-   "risk_score": 6.4,
-   "risk_band": "high",
+   "risk_score": 6.0,
+   "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 632834,
@@ -17387,9 +17429,9 @@
    "title": "Oil tanker targeted by unidentified drone in Iraqi territorial waters",
    "section": "Geopolitics",
    "first_reported": "2026-12-15T09:20:50Z",
-   "last_reported": "2026-12-20T15:24:00Z",
-   "outlets": 32,
-   "countries": 18,
+   "last_reported": "2026-12-20T16:03:56Z",
+   "outlets": 33,
+   "countries": 19,
    "risk_score": 5.4,
    "risk_band": "elevated",
    "confidence_pct": 86,
@@ -17454,16 +17496,16 @@
   {
    "id": 581645,
    "url": "https://athenaglauxintelligence.news/event/581645.html",
-   "title": "Kanye West Asked a Giant Robot Bianca Censori to Name His Next Album — and It Had Notes",
+   "title": "Kanye West unveils 10-foot robot version of wife Bianca Censori that makes visitors kneel",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-15T09:02:30Z",
-   "last_reported": "2026-12-18T22:55:03Z",
-   "outlets": 5,
-   "countries": 4,
+   "last_reported": "2026-12-20T15:59:23Z",
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 77,
-   "status": "fading"
+   "confidence_pct": 80,
+   "status": "peaking"
   },
   {
    "id": 581649,
@@ -21447,7 +21489,7 @@
    "title": "British maritime agency reports attack on tanker off Iraq",
    "section": "Trade & Industry",
    "first_reported": "2026-12-14T13:44:40Z",
-   "last_reported": "2026-12-20T14:45:16Z",
+   "last_reported": "2026-12-20T16:06:00Z",
    "outlets": 123,
    "countries": 49,
    "risk_score": 5.2,
@@ -23460,10 +23502,10 @@
   {
    "id": 611230,
    "url": "https://athenaglauxintelligence.news/event/611230.html",
-   "title": "The New York Times: U.S. intelligence says Russian authorities are behind Baric explosions",
+   "title": "Devastating scenes in Barič a week after the explosions",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-14T07:26:17Z",
-   "last_reported": "2026-12-20T13:42:38Z",
+   "last_reported": "2026-12-20T16:10:30Z",
    "outlets": 21,
    "countries": 10,
    "risk_score": 7.0,
@@ -25822,62 +25864,6 @@
    "risk_band": "high",
    "confidence_pct": 86,
    "status": "spreading"
-  },
-  {
-   "id": 549229,
-   "url": "https://athenaglauxintelligence.news/event/549229.html",
-   "title": "Kosovo President of State Visit to Albania, Meetings with Begaj, Rama and Pelesh",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-13T16:11:33Z",
-   "last_reported": "2026-12-14T20:11:14Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.6,
-   "risk_band": "low",
-   "confidence_pct": 56,
-   "status": "fading"
-  },
-  {
-   "id": 549184,
-   "url": "https://athenaglauxintelligence.news/event/549184.html",
-   "title": "Brydon Carse returns to England squad for South Africa Tests",
-   "section": "Business",
-   "first_reported": "2026-12-13T16:09:02Z",
-   "last_reported": "2026-12-14T16:00:00Z",
-   "outlets": 9,
-   "countries": 7,
-   "risk_score": 4.9,
-   "risk_band": "elevated",
-   "confidence_pct": 88,
-   "status": "peaking"
-  },
-  {
-   "id": 550331,
-   "url": "https://athenaglauxintelligence.news/event/550331.html",
-   "title": "Australia marks anniversary of Bondi shooting",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-13T16:05:24Z",
-   "last_reported": "2026-12-14T17:25:24Z",
-   "outlets": 23,
-   "countries": 16,
-   "risk_score": 7.0,
-   "risk_band": "high",
-   "confidence_pct": 84,
-   "status": "spreading"
-  },
-  {
-   "id": 549653,
-   "url": "https://athenaglauxintelligence.news/event/549653.html",
-   "title": "91-year-old woman evicted in Athens when Patriarchate of Jerusalem sells the property",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-13T16:00:32Z",
-   "last_reported": "2026-12-15T04:26:05Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 72,
-   "status": "fading"
   }
  ]
 }
