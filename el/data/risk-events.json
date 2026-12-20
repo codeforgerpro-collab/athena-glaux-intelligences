@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-20T00:11:03Z",
+ "generated": "2026-12-20T00:41:40Z",
  "window_days": 7,
  "language": "el",
- "count": 1845,
+ "count": 1844,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -33,6 +33,20 @@
    "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 52,
+   "status": "spreading"
+  },
+  {
+   "id": 657023,
+   "url": "https://athenaglauxintelligence.news/el/event/657023.html",
+   "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-19T20:30:23Z",
+   "last_reported": "2026-12-19T23:55:28Z",
+   "outlets": 15,
+   "countries": 12,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -98,9 +112,9 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-19T13:59:11Z",
    "last_reported": "2026-12-20T00:09:04Z",
-   "outlets": 16,
-   "countries": 15,
-   "risk_score": 4.4,
+   "outlets": 18,
+   "countries": 16,
+   "risk_score": 4.3,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "spreading"
@@ -111,12 +125,12 @@
    "title": "Jordan to execute three men over deadly church attack, state media says",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-19T13:44:41Z",
-   "last_reported": "2026-12-20T00:02:47Z",
-   "outlets": 11,
-   "countries": 9,
-   "risk_score": 6.2,
+   "last_reported": "2026-12-20T00:31:20Z",
+   "outlets": 12,
+   "countries": 10,
+   "risk_score": 6.3,
    "risk_band": "high",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "spreading"
   },
   {
@@ -489,7 +503,7 @@
    "title": "New Zealand build 46-run lead over Australia despite Head's 151",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-19T08:03:14Z",
-   "last_reported": "2026-12-19T23:34:29Z",
+   "last_reported": "2026-12-20T00:08:01Z",
    "outlets": 7,
    "countries": 5,
    "risk_score": 0.0,
@@ -918,6 +932,20 @@
    "status": "fading"
   },
   {
+   "id": 644863,
+   "url": "https://athenaglauxintelligence.news/el/event/644863.html",
+   "title": "Rival parties give mixed assessments of Lee-Trump summit",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-18T20:54:21Z",
+   "last_reported": "2026-12-20T00:33:53Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 45,
+   "status": "fading"
+  },
+  {
    "id": 645195,
    "url": "https://athenaglauxintelligence.news/el/event/645195.html",
    "title": "Russian Soldier Who Woke Up In Morgue Body Bag After Being Declared Dead Reveals He Was Sent Back To Frontline",
@@ -1035,13 +1063,13 @@
    "title": "Zaluzhny resigns as Ukrainian ambassador to UK — media",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T19:01:51Z",
-   "last_reported": "2026-12-19T22:11:00Z",
-   "outlets": 5,
-   "countries": 4,
+   "last_reported": "2026-12-19T23:58:05Z",
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
-   "status": "fading"
+   "confidence_pct": 85,
+   "status": "peaking"
   },
   {
    "id": 644170,
@@ -1161,7 +1189,7 @@
    "title": "Ukrainian Ambassador to the UK resigns Zelensky",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T17:38:20Z",
-   "last_reported": "2026-12-19T06:48:47Z",
+   "last_reported": "2026-12-19T23:49:48Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 0.0,
@@ -4910,16 +4938,16 @@
   {
    "id": 623575,
    "url": "https://athenaglauxintelligence.news/el/event/623575.html",
-   "title": "NDC Faults INEC’s Voter Purge, Says It Lost 853,000, APC 238,000 in Strongholds",
+   "title": "2027 polls: NDC raises alarm, alleges deletion of 853,000 voters from strongholds",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T14:47:44Z",
-   "last_reported": "2026-12-18T18:17:33Z",
-   "outlets": 5,
+   "last_reported": "2026-12-19T23:48:59Z",
+   "outlets": 6,
    "countries": 1,
-   "risk_score": 0.7,
+   "risk_score": 0.6,
    "risk_band": "low",
-   "confidence_pct": 68,
-   "status": "peaking"
+   "confidence_pct": 71,
+   "status": "fading"
   },
   {
    "id": 650724,
@@ -13826,20 +13854,6 @@
    "status": "fading"
   },
   {
-   "id": 588293,
-   "url": "https://athenaglauxintelligence.news/el/event/588293.html",
-   "title": "Beijing Yungqing will speed up the construction of the Great Wall of the Eight Delta.",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-15T14:00:00Z",
-   "last_reported": "2026-12-17T00:25:40Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 59,
-   "status": "fading"
-  },
-  {
    "id": 588056,
    "url": "https://athenaglauxintelligence.news/el/event/588056.html",
    "title": "Halter collars $470m in fresh capital as valuation hits $9.7b",
@@ -13851,6 +13865,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 79,
+   "status": "fading"
+  },
+  {
+   "id": 588293,
+   "url": "https://athenaglauxintelligence.news/el/event/588293.html",
+   "title": "Beijing Yungqing will speed up the construction of the Great Wall of the Eight Delta.",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-15T14:00:00Z",
+   "last_reported": "2026-12-17T00:25:40Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 59,
    "status": "fading"
   },
   {
@@ -25793,48 +25821,6 @@
    "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 93,
-   "status": "fading"
-  },
-  {
-   "id": 540435,
-   "url": "https://athenaglauxintelligence.news/el/event/540435.html",
-   "title": "Countries open path to biological weapons verification",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-13T00:35:01Z",
-   "last_reported": "2026-12-14T18:22:37Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 1.2,
-   "risk_band": "low",
-   "confidence_pct": 83,
-   "status": "fading"
-  },
-  {
-   "id": 540118,
-   "url": "https://athenaglauxintelligence.news/el/event/540118.html",
-   "title": "DPM Fadillah: MA63 push aims to restore existing Sarawak rights, not seek new ones",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-13T00:30:46Z",
-   "last_reported": "2026-12-13T07:55:47Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 59,
-   "status": "emerging"
-  },
-  {
-   "id": 540122,
-   "url": "https://athenaglauxintelligence.news/el/event/540122.html",
-   "title": "Iran's foreign minister in Libya for first visit in 15 years",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-13T00:21:00Z",
-   "last_reported": "2026-12-14T07:59:40Z",
-   "outlets": 14,
-   "countries": 9,
-   "risk_score": 2.7,
-   "risk_band": "moderate",
-   "confidence_pct": 92,
    "status": "fading"
   }
  ]
