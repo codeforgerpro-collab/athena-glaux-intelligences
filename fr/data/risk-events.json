@@ -1,12 +1,40 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-20T14:50:53Z",
+ "generated": "2026-12-20T15:21:16Z",
  "window_days": 7,
  "language": "fr",
  "count": 1836,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 663567,
+   "url": "https://athenaglauxintelligence.news/fr/event/663567.html",
+   "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+   "section": "Entreprises",
+   "first_reported": "2026-12-20T14:15:20Z",
+   "last_reported": "2026-12-20T15:04:15Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
+   "status": "spreading"
+  },
+  {
+   "id": 663432,
+   "url": "https://athenaglauxintelligence.news/fr/event/663432.html",
+   "title": "Two teenagers arrested in France: Planning terrorist attacks",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-20T14:05:16Z",
+   "last_reported": "2026-12-20T14:58:54Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 6.2,
+   "risk_band": "high",
+   "confidence_pct": 72,
+   "status": "spreading"
+  },
   {
    "id": 663153,
    "url": "https://athenaglauxintelligence.news/fr/event/663153.html",
@@ -28,9 +56,9 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-12-20T12:55:09Z",
    "last_reported": "2026-12-20T14:25:33Z",
-   "outlets": 6,
+   "outlets": 7,
    "countries": 5,
-   "risk_score": 6.0,
+   "risk_score": 6.1,
    "risk_band": "high",
    "confidence_pct": 82,
    "status": "spreading"
@@ -70,11 +98,11 @@
    "section": "Commerce et industrie",
    "first_reported": "2026-12-20T12:08:06Z",
    "last_reported": "2026-12-20T15:18:26Z",
-   "outlets": 6,
+   "outlets": 7,
    "countries": 6,
-   "risk_score": 3.6,
+   "risk_score": 3.4,
    "risk_band": "moderate",
-   "confidence_pct": 82,
+   "confidence_pct": 85,
    "status": "spreading"
   },
   {
@@ -89,20 +117,6 @@
    "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 58,
-   "status": "spreading"
-  },
-  {
-   "id": 662144,
-   "url": "https://athenaglauxintelligence.news/fr/event/662144.html",
-   "title": "2 cars explode west of Iran's capital, 2 people assassinated",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-20T11:19:20Z",
-   "last_reported": "2026-12-20T14:20:50Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 6.0,
-   "risk_band": "elevated",
-   "confidence_pct": 82,
    "status": "spreading"
   },
   {
@@ -168,7 +182,7 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-20T09:59:01Z",
    "last_reported": "2026-12-20T14:12:40Z",
-   "outlets": 12,
+   "outlets": 13,
    "countries": 9,
    "risk_score": 1.8,
    "risk_band": "low",
@@ -181,13 +195,27 @@
    "title": "Paris airport imposes passenger tax to help pay for express train",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-20T09:41:35Z",
-   "last_reported": "2026-12-20T13:18:12Z",
-   "outlets": 7,
-   "countries": 6,
+   "last_reported": "2026-12-20T14:53:58Z",
+   "outlets": 8,
+   "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 85,
-   "status": "peaking"
+   "confidence_pct": 87,
+   "status": "fading"
+  },
+  {
+   "id": 661410,
+   "url": "https://athenaglauxintelligence.news/fr/event/661410.html",
+   "title": "Probe attacks on Nigerian journalists, SERAP tells UN",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-20T09:40:12Z",
+   "last_reported": "2026-12-20T13:14:12Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 50,
+   "status": "emerging"
   },
   {
    "id": 661397,
@@ -252,11 +280,11 @@
    "section": "Accidents et urgences",
    "first_reported": "2026-12-20T08:50:17Z",
    "last_reported": "2026-12-20T14:40:19Z",
-   "outlets": 6,
-   "countries": 6,
+   "outlets": 7,
+   "countries": 7,
    "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 82,
+   "confidence_pct": 85,
    "status": "spreading"
   },
   {
@@ -274,17 +302,17 @@
    "status": "fading"
   },
   {
-   "id": 663016,
-   "url": "https://athenaglauxintelligence.news/fr/event/663016.html",
-   "title": "Car blast west of Tehran ‘targeted assassination,’ say Iranian media",
-   "section": "Géopolitique",
+   "id": 662144,
+   "url": "https://athenaglauxintelligence.news/fr/event/662144.html",
+   "title": "2 cars explode west of Iran's capital, 2 people assassinated",
+   "section": "Accidents et urgences",
    "first_reported": "2026-12-20T08:39:48Z",
-   "last_reported": "2026-12-20T14:40:43Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 81,
+   "last_reported": "2026-12-20T14:53:07Z",
+   "outlets": 17,
+   "countries": 10,
+   "risk_score": 7.1,
+   "risk_band": "high",
+   "confidence_pct": 85,
    "status": "spreading"
   },
   {
@@ -328,20 +356,6 @@
    "risk_band": "elevated",
    "confidence_pct": 59,
    "status": "spreading"
-  },
-  {
-   "id": 660930,
-   "url": "https://athenaglauxintelligence.news/fr/event/660930.html",
-   "title": "Strong Earthquake of Magnitude 5.7 Strikes Eastern Turkey: Due to 74 Aftershocks, Many Spent the Night Outdoors",
-   "section": "Énergie et environnement",
-   "first_reported": "2026-12-20T07:17:50Z",
-   "last_reported": "2026-12-20T13:10:35Z",
-   "outlets": 9,
-   "countries": 6,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "peaking"
   },
   {
    "id": 660477,
@@ -624,6 +638,20 @@
    "status": "spreading"
   },
   {
+   "id": 659734,
+   "url": "https://athenaglauxintelligence.news/fr/event/659734.html",
+   "title": "Cyber fraud siphons off Rs92 crore from India's state-run bank, BCCI among victims",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-20T01:32:46Z",
+   "last_reported": "2026-12-20T08:13:23Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 59,
+   "status": "fading"
+  },
+  {
    "id": 658382,
    "url": "https://athenaglauxintelligence.news/fr/event/658382.html",
    "title": "US House speaker-designate Jeffries opposes Trump administration’s arms sales to Israel",
@@ -657,13 +685,13 @@
    "title": "Crimean Bridge traffic suspended after attack by over 200 Ukrainian drones, missiles",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-20T00:14:35Z",
-   "last_reported": "2026-12-20T14:42:11Z",
-   "outlets": 22,
-   "countries": 16,
-   "risk_score": 5.6,
+   "last_reported": "2026-12-20T12:08:44Z",
+   "outlets": 19,
+   "countries": 13,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "spreading"
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 658282,
@@ -694,18 +722,18 @@
    "status": "spreading"
   },
   {
-   "id": 657453,
-   "url": "https://athenaglauxintelligence.news/fr/event/657453.html",
-   "title": "5.7 size earthquake in Van",
+   "id": 660930,
+   "url": "https://athenaglauxintelligence.news/fr/event/660930.html",
+   "title": "Strong Earthquake of Magnitude 5.7 Strikes Eastern Turkey: Due to 74 Aftershocks, Many Spent the Night Outdoors",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-19T22:02:47Z",
-   "last_reported": "2026-12-20T05:08:13Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 5.4,
-   "risk_band": "elevated",
-   "confidence_pct": 71,
-   "status": "emerging"
+   "last_reported": "2026-12-20T15:12:00Z",
+   "outlets": 15,
+   "countries": 8,
+   "risk_score": 6.0,
+   "risk_band": "high",
+   "confidence_pct": 90,
+   "status": "peaking"
   },
   {
    "id": 657288,
@@ -965,13 +993,13 @@
    "title": "Serbia seeks international help to investigate factory explosion",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-19T13:38:14Z",
-   "last_reported": "2026-12-20T11:39:29Z",
-   "outlets": 19,
-   "countries": 13,
-   "risk_score": 7.3,
+   "last_reported": "2026-12-20T13:20:58Z",
+   "outlets": 20,
+   "countries": 14,
+   "risk_score": 6.9,
    "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "spreading"
+   "confidence_pct": 89,
+   "status": "fading"
   },
   {
    "id": 653944,
@@ -1044,15 +1072,29 @@
    "status": "fading"
   },
   {
+   "id": 653470,
+   "url": "https://athenaglauxintelligence.news/fr/event/653470.html",
+   "title": "Delhi government creates dedicated GST cadre with 123 officers to strengthen tax administration",
+   "section": "Entreprises",
+   "first_reported": "2026-12-19T12:43:53Z",
+   "last_reported": "2026-12-20T14:45:14Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 2.4,
+   "risk_band": "moderate",
+   "confidence_pct": 54,
+   "status": "fading"
+  },
+  {
    "id": 653380,
    "url": "https://athenaglauxintelligence.news/fr/event/653380.html",
    "title": "Israeli strike kills two in southern Lebanon",
    "section": "Géopolitique",
    "first_reported": "2026-12-19T12:36:33Z",
-   "last_reported": "2026-12-20T09:13:03Z",
+   "last_reported": "2026-12-20T15:13:35Z",
    "outlets": 13,
    "countries": 10,
-   "risk_score": 5.8,
+   "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 93,
    "status": "fading"
@@ -1366,6 +1408,20 @@
    "status": "fading"
   },
   {
+   "id": 651227,
+   "url": "https://athenaglauxintelligence.news/fr/event/651227.html",
+   "title": "Wanga to Gachagua: I’m not your dear",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-19T08:40:56Z",
+   "last_reported": "2026-12-20T14:45:09Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 58,
+   "status": "fading"
+  },
+  {
    "id": 651307,
    "url": "https://athenaglauxintelligence.news/fr/event/651307.html",
    "title": "Melania Trump demands apology from Republican congressman over Epstein files claims",
@@ -1497,13 +1553,13 @@
    "title": "Lagos gas explosion destroys 42 cars",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-19T07:14:23Z",
-   "last_reported": "2026-12-20T03:59:49Z",
+   "last_reported": "2026-12-20T15:15:32Z",
    "outlets": 14,
    "countries": 3,
-   "risk_score": 5.3,
+   "risk_score": 5.0,
    "risk_band": "elevated",
    "confidence_pct": 82,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 651138,
@@ -3970,6 +4026,20 @@
    "status": "fading"
   },
   {
+   "id": 636321,
+   "url": "https://athenaglauxintelligence.news/fr/event/636321.html",
+   "title": "Canada has committed to $250 billion FDI in India over 15 years as part of trade deal: Goyal",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-18T08:44:10Z",
+   "last_reported": "2026-12-18T16:28:28Z",
+   "outlets": 9,
+   "countries": 1,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 69,
+   "status": "fading"
+  },
+  {
    "id": 635906,
    "url": "https://athenaglauxintelligence.news/fr/event/635906.html",
    "title": "Hungary Named Country of the Year After Orbán Ousted",
@@ -4490,13 +4560,13 @@
   {
    "id": 634235,
    "url": "https://athenaglauxintelligence.news/fr/event/634235.html",
-   "title": "Ukraine stages new attack on Crimea bridge: Russia",
+   "title": "Russia Kills 4 in Ukraine as Kyiv Attacks Crimea’s Kerch Bridge with 200 Drones and Missiles",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-18T05:26:00Z",
-   "last_reported": "2026-12-20T13:47:58Z",
-   "outlets": 48,
-   "countries": 29,
-   "risk_score": 5.1,
+   "last_reported": "2026-12-20T14:57:15Z",
+   "outlets": 64,
+   "countries": 36,
+   "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 88,
    "status": "peaking"
@@ -4784,10 +4854,10 @@
   {
    "id": 632149,
    "url": "https://athenaglauxintelligence.news/fr/event/632149.html",
-   "title": "US military strikes third suspected drug boat in 3 days, killing 4",
+   "title": "US Strike Kills 4 on Caribbean Drug Boat",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T03:28:03Z",
-   "last_reported": "2026-12-20T14:24:16Z",
+   "last_reported": "2026-12-20T15:08:09Z",
    "outlets": 24,
    "countries": 20,
    "risk_score": 7.8,
@@ -8147,13 +8217,13 @@
    "title": "Sifuna’s Eldoret rally: What Linda Mwananchi must prove beyond filling grounds",
    "section": "Économie et marchés",
    "first_reported": "2026-12-17T07:39:01Z",
-   "last_reported": "2026-12-20T13:58:52Z",
+   "last_reported": "2026-12-20T15:14:56Z",
    "outlets": 5,
    "countries": 1,
    "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 63,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 617451,
@@ -13859,13 +13929,13 @@
    "title": "Cuba pardons 709 prisoners ahead of Christmas",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-16T01:20:13Z",
-   "last_reported": "2026-12-20T13:01:41Z",
-   "outlets": 21,
-   "countries": 17,
-   "risk_score": 1.4,
+   "last_reported": "2026-12-20T15:01:52Z",
+   "outlets": 22,
+   "countries": 18,
+   "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 87,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 595927,
@@ -14472,16 +14542,16 @@
   {
    "id": 593736,
    "url": "https://athenaglauxintelligence.news/fr/event/593736.html",
-   "title": "US House Passes Eastern Mediterranean Gateway Act Backing Greece and Cyprus",
+   "title": "US Senate Passes Eastern Mediterranean Gateway Act, Sending It to Trump",
    "section": "Géopolitique",
    "first_reported": "2026-12-15T19:44:06Z",
-   "last_reported": "2026-12-20T14:32:39Z",
-   "outlets": 6,
+   "last_reported": "2026-12-20T14:44:03Z",
+   "outlets": 7,
    "countries": 4,
-   "risk_score": 0.9,
+   "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 83,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 593843,
@@ -17121,12 +17191,12 @@
    "title": "Oil tanker targeted by unidentified drone in Iraqi territorial waters",
    "section": "Géopolitique",
    "first_reported": "2026-12-15T09:20:50Z",
-   "last_reported": "2026-12-20T14:37:00Z",
-   "outlets": 33,
+   "last_reported": "2026-12-20T15:07:10Z",
+   "outlets": 32,
    "countries": 18,
    "risk_score": 5.4,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -22522,15 +22592,15 @@
   {
    "id": 600909,
    "url": "https://athenaglauxintelligence.news/fr/event/600909.html",
-   "title": "What about Orlen stations in Slovakia? The company explains",
+   "title": "A comprehensive look at Slovakia’s largest firms, revealing the war’s impact on a key sector",
    "section": "Entreprises",
    "first_reported": "2026-12-14T09:45:07Z",
-   "last_reported": "2026-12-18T17:00:00Z",
-   "outlets": 6,
-   "countries": 7,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 83,
+   "last_reported": "2026-12-20T14:20:00Z",
+   "outlets": 7,
+   "countries": 8,
+   "risk_score": 4.2,
+   "risk_band": "elevated",
+   "confidence_pct": 84,
    "status": "fading"
   },
   {
@@ -25639,76 +25709,6 @@
    "risk_score": 0.9,
    "risk_band": "low",
    "confidence_pct": 72,
-   "status": "fading"
-  },
-  {
-   "id": 548537,
-   "url": "https://athenaglauxintelligence.news/fr/event/548537.html",
-   "title": "New Israel govt to restore full ties with Ireland, Spain",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-13T15:15:00Z",
-   "last_reported": "2026-12-13T22:56:49Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 4.6,
-   "risk_band": "elevated",
-   "confidence_pct": 83,
-   "status": "fading"
-  },
-  {
-   "id": 548373,
-   "url": "https://athenaglauxintelligence.news/fr/event/548373.html",
-   "title": "Egypt Releases Two Of Six Detained Journalists, Postpones Terror Trial",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-13T15:01:37Z",
-   "last_reported": "2026-12-14T20:43:27Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 75,
-   "status": "fading"
-  },
-  {
-   "id": 548492,
-   "url": "https://athenaglauxintelligence.news/fr/event/548492.html",
-   "title": "In surprise decision, Bank of England opts to keep interest rates on hold",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-13T15:00:07Z",
-   "last_reported": "2026-12-17T17:34:25Z",
-   "outlets": 10,
-   "countries": 4,
-   "risk_score": 2.9,
-   "risk_band": "moderate",
-   "confidence_pct": 86,
-   "status": "peaking"
-  },
-  {
-   "id": 548462,
-   "url": "https://athenaglauxintelligence.news/fr/event/548462.html",
-   "title": "Zelensky: Ukraine's partners must not allow Russia's return to...",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-13T14:59:43Z",
-   "last_reported": "2026-12-13T16:54:55Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 77,
-   "status": "spreading"
-  },
-  {
-   "id": 548255,
-   "url": "https://athenaglauxintelligence.news/fr/event/548255.html",
-   "title": "Washington’s Lebanon framework has turned sovereignty on its head",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-13T14:50:55Z",
-   "last_reported": "2026-12-14T15:12:18Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 73,
    "status": "fading"
   }
  ]
