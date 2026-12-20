@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-19T23:26:45Z",
+ "generated": "2026-12-19T23:57:36Z",
  "window_days": 7,
  "language": "fr",
- "count": 1843,
+ "count": 1847,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 657558,
+   "url": "https://athenaglauxintelligence.news/fr/event/657558.html",
+   "title": "US Intelligence Links Russia’s GRU to Serbian Explosives Factory Blasts",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-19T22:13:11Z",
+   "last_reported": "2026-12-19T23:40:50Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 6.0,
+   "risk_band": "elevated",
+   "confidence_pct": 63,
+   "status": "spreading"
+  },
   {
    "id": 657170,
    "url": "https://athenaglauxintelligence.news/fr/event/657170.html",
@@ -97,12 +111,12 @@
    "title": "Jordan to execute three men over deadly church attack, state media says",
    "section": "Géopolitique",
    "first_reported": "2026-12-19T13:44:41Z",
-   "last_reported": "2026-12-19T22:46:27Z",
-   "outlets": 8,
-   "countries": 7,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 87,
+   "last_reported": "2026-12-19T23:45:07Z",
+   "outlets": 9,
+   "countries": 8,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -335,13 +349,13 @@
    "title": "In Germany caught fire train with 380 passengers",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-19T09:37:10Z",
-   "last_reported": "2026-12-19T21:56:00Z",
+   "last_reported": "2026-12-19T22:20:00Z",
    "outlets": 8,
    "countries": 7,
    "risk_score": 6.4,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 651713,
@@ -470,6 +484,20 @@
    "status": "emerging"
   },
   {
+   "id": 651006,
+   "url": "https://athenaglauxintelligence.news/fr/event/651006.html",
+   "title": "New Zealand build 46-run lead over Australia despite Head's 151",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-19T08:03:14Z",
+   "last_reported": "2026-12-19T23:34:29Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 83,
+   "status": "spreading"
+  },
+  {
    "id": 650817,
    "url": "https://athenaglauxintelligence.news/fr/event/650817.html",
    "title": "Greek Tax Authorities Probe €1.5 Million Cyprus Invoice in Predator Spyware Case",
@@ -514,16 +542,16 @@
   {
    "id": 650197,
    "url": "https://athenaglauxintelligence.news/fr/event/650197.html",
-   "title": "Romania accuses Russia of drone strikes on merchant ships",
+   "title": "Romania accuses Russia of attacking three ships in Nato country's waters",
    "section": "Géopolitique",
    "first_reported": "2026-12-19T06:17:08Z",
-   "last_reported": "2026-12-19T18:03:26Z",
+   "last_reported": "2026-12-19T22:43:00Z",
    "outlets": 9,
    "countries": 8,
-   "risk_score": 5.9,
+   "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "emerging"
+   "status": "fading"
   },
   {
    "id": 649729,
@@ -2057,13 +2085,13 @@
    "title": "Stevanović Disclosed After Meeting and Agreement with Čupić: The Student Criticized This Move, Here's What the President of the RS Parliament Says",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T11:18:26Z",
-   "last_reported": "2026-12-19T21:27:02Z",
-   "outlets": 3,
+   "last_reported": "2026-12-19T21:39:05Z",
+   "outlets": 4,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "fading"
+   "confidence_pct": 70,
+   "status": "peaking"
   },
   {
    "id": 638285,
@@ -6982,10 +7010,10 @@
   {
    "id": 615648,
    "url": "https://athenaglauxintelligence.news/fr/event/615648.html",
-   "title": "CMA CGM in $1 billion Pier 300 Expansion at Port of Los Angeles",
+   "title": "Port Of Los Angeles Crosses 10 Million TEUs In Just 11 Months For The First Time",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-17T04:54:00Z",
-   "last_reported": "2026-12-19T09:18:16Z",
+   "last_reported": "2026-12-19T23:45:08Z",
    "outlets": 12,
    "countries": 6,
    "risk_score": 1.3,
@@ -7426,6 +7454,20 @@
    "risk_band": "moderate",
    "confidence_pct": 88,
    "status": "peaking"
+  },
+  {
+   "id": 613829,
+   "url": "https://athenaglauxintelligence.news/fr/event/613829.html",
+   "title": "Hyundai Motor Group reshuffles executives with focus on stability, future growth",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-17T01:58:36Z",
+   "last_reported": "2026-12-18T00:29:02Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.7,
+   "risk_band": "low",
+   "confidence_pct": 58,
+   "status": "fading"
   },
   {
    "id": 613830,
@@ -11640,6 +11682,20 @@
    "risk_band": "none detected",
    "confidence_pct": 74,
    "status": "fading"
+  },
+  {
+   "id": 595428,
+   "url": "https://athenaglauxintelligence.news/fr/event/595428.html",
+   "title": "Vivo V80 FE: What to know about Vivo’s new smartphone",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-16T04:41:20Z",
+   "last_reported": "2026-12-17T16:27:06Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 74,
+   "status": "peaking"
   },
   {
    "id": 595652,
