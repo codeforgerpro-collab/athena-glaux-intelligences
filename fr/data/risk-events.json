@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-20T01:12:16Z",
+ "generated": "2026-12-20T01:44:32Z",
  "window_days": 7,
  "language": "fr",
- "count": 1848,
+ "count": 1843,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -19,6 +19,20 @@
    "risk_score": 6.0,
    "risk_band": "elevated",
    "confidence_pct": 63,
+   "status": "spreading"
+  },
+  {
+   "id": 657598,
+   "url": "https://athenaglauxintelligence.news/fr/event/657598.html",
+   "title": "A strong earthquake of 5.3 on the Richter scale struck Turkey at 23:31.",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-19T21:45:46Z",
+   "last_reported": "2026-12-20T01:03:39Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.4,
+   "risk_band": "elevated",
+   "confidence_pct": 76,
    "status": "spreading"
   },
   {
@@ -42,12 +56,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-19T20:30:23Z",
    "last_reported": "2026-12-20T00:26:00Z",
-   "outlets": 16,
+   "outlets": 17,
    "countries": 13,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 88,
-   "status": "spreading"
+   "confidence_pct": 89,
+   "status": "peaking"
   },
   {
    "id": 656741,
@@ -126,12 +140,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-19T13:59:11Z",
    "last_reported": "2026-12-20T00:09:04Z",
-   "outlets": 18,
-   "countries": 16,
-   "risk_score": 4.3,
-   "risk_band": "elevated",
+   "outlets": 19,
+   "countries": 17,
+   "risk_score": 3.8,
+   "risk_band": "moderate",
    "confidence_pct": 91,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 653979,
@@ -150,16 +164,16 @@
   {
    "id": 656740,
    "url": "https://athenaglauxintelligence.news/fr/event/656740.html",
-   "title": "Serbia seeks international help in investigating the explosion in Barič; Čupić revealed that they were listened to and individual carriers of power.",
+   "title": "Serbia issues call for assistance in explosion probe",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-19T13:38:14Z",
    "last_reported": "2026-12-19T21:53:00Z",
    "outlets": 10,
    "countries": 8,
-   "risk_score": 4.6,
+   "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 86,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 653944,
@@ -190,32 +204,18 @@
    "status": "peaking"
   },
   {
-   "id": 653852,
-   "url": "https://athenaglauxintelligence.news/fr/event/653852.html",
-   "title": "Merz marks attack anniversary with vow to protect Christmas markets",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-19T12:50:47Z",
-   "last_reported": "2026-12-19T21:41:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 65,
-   "status": "emerging"
-  },
-  {
    "id": 653380,
    "url": "https://athenaglauxintelligence.news/fr/event/653380.html",
    "title": "Bodies of 2 people recovered after Israeli strike in southern Lebanon",
    "section": "Géopolitique",
    "first_reported": "2026-12-19T12:36:33Z",
-   "last_reported": "2026-12-19T18:28:56Z",
-   "outlets": 9,
-   "countries": 6,
-   "risk_score": 5.8,
+   "last_reported": "2026-12-20T00:45:00Z",
+   "outlets": 10,
+   "countries": 7,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 92,
-   "status": "peaking"
+   "confidence_pct": 93,
+   "status": "fading"
   },
   {
    "id": 653304,
@@ -279,13 +279,13 @@
    "title": "9 injured in fire at Moscow restaurant",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-19T11:20:00Z",
-   "last_reported": "2026-12-19T18:50:00Z",
+   "last_reported": "2026-12-20T01:38:05Z",
    "outlets": 7,
    "countries": 4,
-   "risk_score": 6.0,
+   "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 79,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 652654,
@@ -304,16 +304,16 @@
   {
    "id": 652629,
    "url": "https://athenaglauxintelligence.news/fr/event/652629.html",
-   "title": "Major Fire Breaks Out at Safran Aerospace and Defense Plant in France",
+   "title": "Fire at Safran’s aerospace plant in eastern France brought under control",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-19T11:09:32Z",
-   "last_reported": "2026-12-19T15:05:46Z",
+   "last_reported": "2026-12-20T01:38:05Z",
    "outlets": 5,
    "countries": 4,
-   "risk_score": 1.3,
+   "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 76,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 652611,
@@ -447,13 +447,13 @@
    "title": "Flooding hampers rescue at India mine after deadly blast",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-19T09:06:34Z",
-   "last_reported": "2026-12-19T18:42:37Z",
+   "last_reported": "2026-12-20T01:40:34Z",
    "outlets": 7,
    "countries": 5,
-   "risk_score": 5.8,
+   "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 79,
-   "status": "emerging"
+   "status": "fading"
   },
   {
    "id": 651352,
@@ -1049,13 +1049,13 @@
    "title": "US agrees to extend Trump tariff refunds for smaller importers",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-18T20:21:26Z",
-   "last_reported": "2026-12-19T08:58:29Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 3.7,
+   "last_reported": "2026-12-20T01:39:39Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 3.5,
    "risk_band": "moderate",
-   "confidence_pct": 82,
-   "status": "peaking"
+   "confidence_pct": 83,
+   "status": "fading"
   },
   {
    "id": 644258,
@@ -1301,9 +1301,9 @@
    "title": "Suspicion of sabotage: American intelligence services revealed who stands behind the explosion at a factory in Serbia",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T17:24:00Z",
-   "last_reported": "2026-12-19T23:00:30Z",
-   "outlets": 25,
-   "countries": 17,
+   "last_reported": "2026-12-20T01:08:18Z",
+   "outlets": 26,
+   "countries": 18,
    "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 88,
@@ -1399,18 +1399,18 @@
    "title": "Russian attack sets high-rise building ablaze in Zaporizhzhia, causing casualties",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T16:17:39Z",
-   "last_reported": "2026-12-19T21:34:56Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 5.6,
+   "last_reported": "2026-12-20T01:21:20Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 66,
+   "confidence_pct": 74,
    "status": "fading"
   },
   {
    "id": 642229,
    "url": "https://athenaglauxintelligence.news/fr/event/642229.html",
-   "title": "Pakistan, Saudi Arabia reaffirm commitment to further strengthening strategic partnership",
+   "title": "Islamabad, Riyadh hail ‘special bond’ in Berlin meeting; Dar also meets foreign ministers of UK, France, Italy",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T16:09:45Z",
    "last_reported": "2026-12-19T21:19:18Z",
@@ -1690,16 +1690,16 @@
   {
    "id": 642481,
    "url": "https://athenaglauxintelligence.news/fr/event/642481.html",
-   "title": "Woman fighting for life and child, 9, hurt as three hospitalised after incident on Glasgow carnival ride",
+   "title": "Irn-Bru Carnival in Glasgow will not reopen this winter following ride accident",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-18T14:20:19Z",
-   "last_reported": "2026-12-19T18:11:37Z",
+   "last_reported": "2026-12-20T01:38:20Z",
    "outlets": 15,
    "countries": 4,
-   "risk_score": 5.6,
+   "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 83,
-   "status": "spreading"
+   "confidence_pct": 82,
+   "status": "fading"
   },
   {
    "id": 640541,
@@ -1802,15 +1802,15 @@
   {
    "id": 652721,
    "url": "https://athenaglauxintelligence.news/fr/event/652721.html",
-   "title": "NNPC, NMDPRA sign MoU to operationalise Nigeria’s strategic petroleum reserves",
+   "title": "NNPC, NMDPRA move to establish national petroleum reserves",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-18T13:38:42Z",
-   "last_reported": "2026-12-19T21:00:21Z",
+   "last_reported": "2026-12-20T01:08:42Z",
    "outlets": 7,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 76,
+   "confidence_pct": 75,
    "status": "fading"
   },
   {
@@ -2281,13 +2281,13 @@
    "title": "Romanian F-16s shoot down drone over Black Sea",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T10:50:57Z",
-   "last_reported": "2026-12-19T18:16:47Z",
-   "outlets": 9,
-   "countries": 6,
-   "risk_score": 2.2,
+   "last_reported": "2026-12-20T01:11:36Z",
+   "outlets": 11,
+   "countries": 7,
+   "risk_score": 3.5,
    "risk_band": "moderate",
-   "confidence_pct": 91,
-   "status": "spreading"
+   "confidence_pct": 92,
+   "status": "peaking"
   },
   {
    "id": 637766,
@@ -2631,7 +2631,7 @@
    "title": "US stocks: S&P 500, Nasdaq open subdued as Micron results halt AI rally",
    "section": "Économie et marchés",
    "first_reported": "2026-12-18T08:50:28Z",
-   "last_reported": "2026-12-18T21:53:00Z",
+   "last_reported": "2026-12-20T01:41:06Z",
    "outlets": 6,
    "countries": 5,
    "risk_score": 1.7,
@@ -4211,15 +4211,15 @@
    "id": 654577,
    "url": "https://athenaglauxintelligence.news/fr/event/654577.html",
    "title": "Yuletide: NSCDC deploys 2,066 personnel for security in Benue",
-   "section": "Entreprises",
+   "section": "Géopolitique",
    "first_reported": "2026-12-17T19:52:13Z",
-   "last_reported": "2026-12-19T18:00:58Z",
+   "last_reported": "2026-12-20T00:54:06Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 52,
-   "status": "peaking"
+   "confidence_pct": 53,
+   "status": "fading"
   },
   {
    "id": 628199,
@@ -4868,7 +4868,7 @@
   {
    "id": 625733,
    "url": "https://athenaglauxintelligence.news/fr/event/625733.html",
-   "title": "Israeli artillery fire kills four in Syria",
+   "title": "Syria and Nepal urge UN-led probe into IDF killing of peacekeepers",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-17T15:49:13Z",
    "last_reported": "2026-12-19T17:23:23Z",
@@ -5277,13 +5277,13 @@
    "title": "Chile suspends Anglo American copper mine after pollution spill",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-17T13:33:00Z",
-   "last_reported": "2026-12-19T21:30:00Z",
-   "outlets": 7,
-   "countries": 7,
-   "risk_score": 3.3,
+   "last_reported": "2026-12-20T01:23:10Z",
+   "outlets": 8,
+   "countries": 8,
+   "risk_score": 2.7,
    "risk_band": "moderate",
-   "confidence_pct": 84,
-   "status": "peaking"
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 622557,
@@ -5330,15 +5330,15 @@
   {
    "id": 611483,
    "url": "https://athenaglauxintelligence.news/fr/event/611483.html",
-   "title": "New climate fund approves first tranche of $84m for five countries",
+   "title": "Somalia Among First to Get UN Climate Loss and Damage Funds",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-17T13:22:03Z",
-   "last_reported": "2026-12-18T08:25:02Z",
-   "outlets": 11,
-   "countries": 9,
-   "risk_score": 1.4,
+   "last_reported": "2026-12-19T20:27:53Z",
+   "outlets": 15,
+   "countries": 11,
+   "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "fading"
   },
   {
@@ -10569,10 +10569,10 @@
    "title": "Hopes fade for survivors of India coal mine blast with 42 dead",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-16T10:55:23Z",
-   "last_reported": "2026-12-19T17:45:44Z",
+   "last_reported": "2026-12-20T01:01:38Z",
    "outlets": 39,
    "countries": 20,
-   "risk_score": 6.3,
+   "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 87,
    "status": "fading"
@@ -13292,20 +13292,6 @@
    "risk_band": "low",
    "confidence_pct": 66,
    "status": "fading"
-  },
-  {
-   "id": 653859,
-   "url": "https://athenaglauxintelligence.news/fr/event/653859.html",
-   "title": "Visa to establish data center in France",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-15T16:42:39Z",
-   "last_reported": "2026-12-17T07:45:40Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 63,
-   "status": "dormant"
   },
   {
    "id": 592275,
@@ -18770,11 +18756,11 @@
   {
    "id": 606355,
    "url": "https://athenaglauxintelligence.news/fr/event/606355.html",
-   "title": "Eurozone PMI disappoints as economic momentum loses traction in December",
+   "title": "There is no dynamism in the US labour market",
    "section": "Économie et marchés",
    "first_reported": "2026-12-14T16:17:03Z",
    "last_reported": "2026-12-17T10:44:06Z",
-   "outlets": 16,
+   "outlets": 17,
    "countries": 12,
    "risk_score": 2.5,
    "risk_band": "moderate",
@@ -19417,7 +19403,7 @@
    "title": "Turkish tanker captain missing after drone strike off Romania",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-14T13:44:40Z",
-   "last_reported": "2026-12-19T21:17:00Z",
+   "last_reported": "2026-12-20T01:41:06Z",
    "outlets": 120,
    "countries": 48,
    "risk_score": 5.2,
@@ -23785,7 +23771,7 @@
    "title": "Bengal coal mine death toll rises to 50",
    "section": "Géopolitique",
    "first_reported": "2026-12-13T16:27:09Z",
-   "last_reported": "2026-12-19T21:59:02Z",
+   "last_reported": "2026-12-20T01:05:47Z",
    "outlets": 147,
    "countries": 73,
    "risk_score": 7.0,
@@ -25822,62 +25808,6 @@
    "risk_band": "none detected",
    "confidence_pct": 60,
    "status": "peaking"
-  },
-  {
-   "id": 541308,
-   "url": "https://athenaglauxintelligence.news/fr/event/541308.html",
-   "title": "Trump downplays Cuba invasion reports",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-13T01:41:28Z",
-   "last_reported": "2026-12-14T12:50:09Z",
-   "outlets": 35,
-   "countries": 25,
-   "risk_score": 5.0,
-   "risk_band": "elevated",
-   "confidence_pct": 91,
-   "status": "fading"
-  },
-  {
-   "id": 540473,
-   "url": "https://athenaglauxintelligence.news/fr/event/540473.html",
-   "title": "Conte’s Ukraine rhetoric exposes a strategic vulnerability within Italy’s center-left",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-13T01:31:10Z",
-   "last_reported": "2026-12-14T10:32:10Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 4.7,
-   "risk_band": "elevated",
-   "confidence_pct": 76,
-   "status": "fading"
-  },
-  {
-   "id": 540439,
-   "url": "https://athenaglauxintelligence.news/fr/event/540439.html",
-   "title": "In Beirut theatre, survivors of Israel's Hezbollah device blasts tell their stories",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-13T01:30:33Z",
-   "last_reported": "2026-12-13T12:32:32Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 6.1,
-   "risk_band": "high",
-   "confidence_pct": 80,
-   "status": "peaking"
-  },
-  {
-   "id": 540544,
-   "url": "https://athenaglauxintelligence.news/fr/event/540544.html",
-   "title": "River Plate, champion of Argentina after beating Rosario Central",
-   "section": "Énergie et environnement",
-   "first_reported": "2026-12-13T01:13:05Z",
-   "last_reported": "2026-12-14T06:37:51Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 78,
-   "status": "fading"
   }
  ]
 }
