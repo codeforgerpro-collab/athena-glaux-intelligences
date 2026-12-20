@@ -1,12 +1,40 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-20T04:15:58Z",
+ "generated": "2026-12-20T04:46:21Z",
  "window_days": 7,
  "language": "el",
- "count": 1846,
+ "count": 1845,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 659104,
+   "url": "https://athenaglauxintelligence.news/el/event/659104.html",
+   "title": "Jordan hangs nine convicted of terrorism offences",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-20T03:39:35Z",
+   "last_reported": "2026-12-20T04:43:18Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 4.2,
+   "risk_band": "elevated",
+   "confidence_pct": 80,
+   "status": "spreading"
+  },
+  {
+   "id": 658785,
+   "url": "https://athenaglauxintelligence.news/el/event/658785.html",
+   "title": "Australia’s Home Affairs hit by cyberattack",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-20T01:52:00Z",
+   "last_reported": "2026-12-20T03:55:02Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.4,
+   "risk_band": "elevated",
+   "confidence_pct": 76,
+   "status": "spreading"
+  },
   {
    "id": 657453,
    "url": "https://athenaglauxintelligence.news/el/event/657453.html",
@@ -33,6 +61,20 @@
    "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 82,
+   "status": "peaking"
+  },
+  {
+   "id": 657288,
+   "url": "https://athenaglauxintelligence.news/el/event/657288.html",
+   "title": "NY Gov. Hochul vetoes balcony solar and surveillance pricing bills",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-19T21:26:42Z",
+   "last_reported": "2026-12-20T04:30:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.6,
+   "risk_band": "moderate",
+   "confidence_pct": 59,
    "status": "peaking"
   },
   {
@@ -76,20 +118,6 @@
    "risk_band": "high",
    "confidence_pct": 75,
    "status": "fading"
-  },
-  {
-   "id": 656404,
-   "url": "https://athenaglauxintelligence.news/el/event/656404.html",
-   "title": "₹92 crore allegedly siphoned from Bank of Maharashtra; BCCI account loses ₹3.5 crore",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-19T18:46:27Z",
-   "last_reported": "2026-12-20T03:04:01Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 57,
-   "status": "peaking"
   },
   {
    "id": 656741,
@@ -153,13 +181,13 @@
    "title": "Trump, Israel's new premier to discuss Iran, Gaza, regional conflicts: Report",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-19T14:57:27Z",
-   "last_reported": "2026-12-19T22:50:07Z",
-   "outlets": 3,
+   "last_reported": "2026-12-20T04:38:23Z",
+   "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 71,
-   "status": "emerging"
+   "confidence_pct": 79,
+   "status": "fading"
   },
   {
    "id": 654961,
@@ -196,12 +224,12 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-19T13:44:41Z",
    "last_reported": "2026-12-20T03:40:00Z",
-   "outlets": 16,
-   "countries": 13,
-   "risk_score": 6.3,
+   "outlets": 17,
+   "countries": 14,
+   "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 89,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 656740,
@@ -265,12 +293,12 @@
    "title": "Maharashtra Government Funds, Cricket Board's Bank Account Hit In Rs 92-Crore Cyber Fraud",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-19T12:22:45Z",
-   "last_reported": "2026-12-20T00:21:00Z",
-   "outlets": 5,
+   "last_reported": "2026-12-20T04:24:52Z",
+   "outlets": 8,
    "countries": 1,
-   "risk_score": 4.3,
-   "risk_band": "elevated",
-   "confidence_pct": 62,
+   "risk_score": 3.5,
+   "risk_band": "moderate",
+   "confidence_pct": 66,
    "status": "peaking"
   },
   {
@@ -377,13 +405,13 @@
    "title": "Vance tests 2028 message with young conservatives after Republican losses",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-19T11:06:30Z",
-   "last_reported": "2026-12-20T02:26:42Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 77,
-   "status": "fading"
+   "last_reported": "2026-12-20T03:47:48Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 4.5,
+   "risk_band": "elevated",
+   "confidence_pct": 81,
+   "status": "peaking"
   },
   {
    "id": 652565,
@@ -778,6 +806,20 @@
    "status": "peaking"
   },
   {
+   "id": 649067,
+   "url": "https://athenaglauxintelligence.news/el/event/649067.html",
+   "title": "Family trust loses bid to stop CABS from selling Mutare property over US$100,000 loan",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-19T04:54:55Z",
+   "last_reported": "2026-12-20T04:00:38Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 61,
+   "status": "fading"
+  },
+  {
    "id": 649074,
    "url": "https://athenaglauxintelligence.news/el/event/649074.html",
    "title": "'Ships in Hormuz hit by strikes, not mines'",
@@ -923,12 +965,12 @@
    "title": "Jordan condemns the continued attacks on Saudi Arabia by the Al-Houthi terrorist militia.",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-19T01:26:00Z",
-   "last_reported": "2026-12-19T19:02:00Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 2.1,
+   "last_reported": "2026-12-20T04:05:42Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 2.0,
    "risk_band": "moderate",
-   "confidence_pct": 77,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -1918,8 +1960,8 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T13:49:31Z",
    "last_reported": "2026-12-20T03:50:01Z",
-   "outlets": 11,
-   "countries": 9,
+   "outlets": 12,
+   "countries": 10,
    "risk_score": 4.4,
    "risk_band": "elevated",
    "confidence_pct": 92,
@@ -3704,6 +3746,20 @@
    "status": "fading"
   },
   {
+   "id": 631145,
+   "url": "https://athenaglauxintelligence.news/el/event/631145.html",
+   "title": "SNU student council to hold general assembly over chief justice's impeachment",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-18T02:28:08Z",
+   "last_reported": "2026-12-20T04:15:48Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 51,
+   "status": "spreading"
+  },
+  {
    "id": 631142,
    "url": "https://athenaglauxintelligence.news/el/event/631142.html",
    "title": "S. Korea approves 2nd payment of US$7.6 bln for Texas energy project",
@@ -3779,13 +3835,13 @@
    "title": "BOK workers protest government plan to relocate central bank out of Seoul",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-18T01:42:17Z",
-   "last_reported": "2026-12-18T12:20:43Z",
-   "outlets": 4,
-   "countries": 2,
+   "last_reported": "2026-12-20T04:41:16Z",
+   "outlets": 6,
+   "countries": 3,
    "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 64,
-   "status": "emerging"
+   "confidence_pct": 78,
+   "status": "fading"
   },
   {
    "id": 630842,
@@ -3944,16 +4000,16 @@
   {
    "id": 631235,
    "url": "https://athenaglauxintelligence.news/el/event/631235.html",
-   "title": "US military planning underway for potential operation in Cuba: sources",
+   "title": "CNN: US prepares for possible military operation in Cuba",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-18T00:07:46Z",
-   "last_reported": "2026-12-19T17:05:00Z",
-   "outlets": 25,
-   "countries": 18,
-   "risk_score": 3.5,
+   "last_reported": "2026-12-20T00:51:18Z",
+   "outlets": 26,
+   "countries": 19,
+   "risk_score": 3.2,
    "risk_band": "moderate",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 629667,
@@ -5130,6 +5186,20 @@
    "risk_band": "none detected",
    "confidence_pct": 79,
    "status": "peaking"
+  },
+  {
+   "id": 625063,
+   "url": "https://athenaglauxintelligence.news/el/event/625063.html",
+   "title": "Senate Banking panel seeks testimony from Nvidia executives, Commerce official",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-17T15:15:53Z",
+   "last_reported": "2026-12-17T17:41:16Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 1.2,
+   "risk_band": "low",
+   "confidence_pct": 53,
+   "status": "spreading"
   },
   {
    "id": 624450,
@@ -19683,7 +19753,7 @@
    "title": "Turkish tanker captain missing after drone strike off Romania",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-14T13:44:40Z",
-   "last_reported": "2026-12-20T03:54:00Z",
+   "last_reported": "2026-12-20T04:18:56Z",
    "outlets": 121,
    "countries": 48,
    "risk_score": 5.2,
@@ -25766,90 +25836,6 @@
    "risk_band": "none detected",
    "confidence_pct": 70,
    "status": "fading"
-  },
-  {
-   "id": 544421,
-   "url": "https://athenaglauxintelligence.news/el/event/544421.html",
-   "title": "Farmer loses RM698,000 to phone scam syndicate using cash-drop tactic",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-13T04:43:12Z",
-   "last_reported": "2026-12-13T09:38:00Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 55,
-   "status": "peaking"
-  },
-  {
-   "id": 542236,
-   "url": "https://athenaglauxintelligence.news/el/event/542236.html",
-   "title": "Bangkok air pollution exceeds safe limits in 10 districts, could worsen in coming week",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-12-13T04:40:00Z",
-   "last_reported": "2026-12-17T06:03:11Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 68,
-   "status": "peaking"
-  },
-  {
-   "id": 542380,
-   "url": "https://athenaglauxintelligence.news/el/event/542380.html",
-   "title": "Little ‘festive cheer’ for borrowers facing back-to-back interest rate hikes",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-13T04:35:13Z",
-   "last_reported": "2026-12-15T00:12:58Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 3.2,
-   "risk_band": "moderate",
-   "confidence_pct": 69,
-   "status": "fading"
-  },
-  {
-   "id": 542963,
-   "url": "https://athenaglauxintelligence.news/el/event/542963.html",
-   "title": "12 killed as matatu, bus collide at Mlima Kiu black spot along Nairobi-Mombasa Highway",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-13T04:34:32Z",
-   "last_reported": "2026-12-14T14:19:39Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 5.0,
-   "risk_band": "elevated",
-   "confidence_pct": 71,
-   "status": "fading"
-  },
-  {
-   "id": 548797,
-   "url": "https://athenaglauxintelligence.news/el/event/548797.html",
-   "title": "Increase in pensions by 2027: so get up with the new minimum wage",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-13T04:30:00Z",
-   "last_reported": "2026-12-16T13:33:36Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 82,
-   "status": "fading"
-  },
-  {
-   "id": 542018,
-   "url": "https://athenaglauxintelligence.news/el/event/542018.html",
-   "title": "Five killed as car on wrong side of highway collides with RTC bus near Anakapalli in A.P.",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-13T04:25:46Z",
-   "last_reported": "2026-12-13T05:30:59Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 4.9,
-   "risk_band": "elevated",
-   "confidence_pct": 57,
-   "status": "spreading"
   }
  ]
 }
