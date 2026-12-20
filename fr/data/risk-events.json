@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-20T19:14:52Z",
+ "generated": "2026-12-20T19:45:32Z",
  "window_days": 7,
  "language": "fr",
- "count": 1851,
+ "count": 1856,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 665663,
+   "url": "https://athenaglauxintelligence.news/fr/event/665663.html",
+   "title": "Serious accident on the Sarajevo-Rogatica road, one person killed",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-20T18:05:00Z",
+   "last_reported": "2026-12-20T18:55:00Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 2.4,
+   "risk_band": "moderate",
+   "confidence_pct": 59,
+   "status": "spreading"
+  },
   {
    "id": 664891,
    "url": "https://athenaglauxintelligence.news/fr/event/664891.html",
@@ -19,6 +33,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 50,
+   "status": "spreading"
+  },
+  {
+   "id": 664655,
+   "url": "https://athenaglauxintelligence.news/fr/event/664655.html",
+   "title": "Hezbollah chief thanks Iran for backing resistance",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-20T16:36:33Z",
+   "last_reported": "2026-12-20T17:30:24Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 69,
    "status": "spreading"
   },
   {
@@ -69,13 +97,13 @@
    "title": "Ukraine claims it has completely stopped traffic through the Crimea Bridge: Moscow has not yet announced",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-20T14:59:06Z",
-   "last_reported": "2026-12-20T18:04:00Z",
-   "outlets": 3,
+   "last_reported": "2026-12-20T19:00:22Z",
+   "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 68,
-   "status": "emerging"
+   "confidence_pct": 74,
+   "status": "peaking"
   },
   {
    "id": 664153,
@@ -89,6 +117,20 @@
    "risk_score": 1.9,
    "risk_band": "low",
    "confidence_pct": 68,
+   "status": "spreading"
+  },
+  {
+   "id": 663645,
+   "url": "https://athenaglauxintelligence.news/fr/event/663645.html",
+   "title": "Le Pen Says France Will Not Cut Off Aid to Ukraine",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-20T14:31:00Z",
+   "last_reported": "2026-12-20T17:37:15Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 67,
    "status": "spreading"
   },
   {
@@ -139,7 +181,7 @@
    "title": "Cyberattack steals thousands of data from civil servants in Swiss canton",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-20T12:55:09Z",
-   "last_reported": "2026-12-20T14:25:33Z",
+   "last_reported": "2026-12-20T19:45:23Z",
    "outlets": 7,
    "countries": 5,
    "risk_score": 6.1,
@@ -153,7 +195,7 @@
    "title": "Trump says report on election fraud, foreign interference submitted on time",
    "section": "Géopolitique",
    "first_reported": "2026-12-20T12:27:28Z",
-   "last_reported": "2026-12-20T18:10:59Z",
+   "last_reported": "2026-12-20T19:05:00Z",
    "outlets": 10,
    "countries": 10,
    "risk_score": 0.0,
@@ -384,6 +426,20 @@
    "risk_band": "moderate",
    "confidence_pct": 93,
    "status": "peaking"
+  },
+  {
+   "id": 661573,
+   "url": "https://athenaglauxintelligence.news/fr/event/661573.html",
+   "title": "Russia Launched 2,200 Drones, Over 25 Missiles in Past Week, Zelensky Says",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-20T09:49:00Z",
+   "last_reported": "2026-12-20T17:50:00Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 78,
+   "status": "spreading"
   },
   {
    "id": 661642,
@@ -671,7 +727,7 @@
    "title": "Hungarian Prime Minister Peter Magyar visited the EUFOR Command in Sarajevo",
    "section": "Géopolitique",
    "first_reported": "2026-12-20T06:52:00Z",
-   "last_reported": "2026-12-20T17:44:00Z",
+   "last_reported": "2026-12-20T19:24:49Z",
    "outlets": 7,
    "countries": 4,
    "risk_score": 2.1,
@@ -951,7 +1007,7 @@
    "title": "Russian attacks kill seven, injure at least 88 across Ukraine, with 65 wounded in Zaporizhzhia Oblast alone",
    "section": "Géopolitique",
    "first_reported": "2026-12-20T01:53:14Z",
-   "last_reported": "2026-12-20T17:48:35Z",
+   "last_reported": "2026-12-20T18:53:00Z",
    "outlets": 6,
    "countries": 3,
    "risk_score": 5.6,
@@ -1030,20 +1086,6 @@
    "status": "fading"
   },
   {
-   "id": 658078,
-   "url": "https://athenaglauxintelligence.news/fr/event/658078.html",
-   "title": "Crimean Bridge traffic suspended after attack by over 200 Ukrainian drones, missiles",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-20T00:14:35Z",
-   "last_reported": "2026-12-20T12:08:44Z",
-   "outlets": 19,
-   "countries": 13,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "fading"
-  },
-  {
    "id": 658282,
    "url": "https://athenaglauxintelligence.news/fr/event/658282.html",
    "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
@@ -1056,20 +1098,6 @@
    "risk_band": "elevated",
    "confidence_pct": 86,
    "status": "fading"
-  },
-  {
-   "id": 658196,
-   "url": "https://athenaglauxintelligence.news/fr/event/658196.html",
-   "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-19T23:26:33Z",
-   "last_reported": "2026-12-20T12:25:42Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 75,
-   "status": "spreading"
   },
   {
    "id": 660930,
@@ -1091,13 +1119,13 @@
    "title": "NY Gov. Hochul vetoes balcony solar and surveillance pricing bills",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-19T21:26:42Z",
-   "last_reported": "2026-12-20T04:30:00Z",
-   "outlets": 3,
+   "last_reported": "2026-12-20T19:14:23Z",
+   "outlets": 4,
    "countries": 2,
-   "risk_score": 3.6,
+   "risk_score": 3.2,
    "risk_band": "moderate",
-   "confidence_pct": 59,
-   "status": "peaking"
+   "confidence_pct": 64,
+   "status": "fading"
   },
   {
    "id": 657207,
@@ -1105,13 +1133,13 @@
    "title": "Walsh involved in servo scuffle",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-19T21:15:08Z",
-   "last_reported": "2026-12-20T02:10:27Z",
+   "last_reported": "2026-12-20T19:19:45Z",
    "outlets": 3,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 52,
-   "status": "spreading"
+   "confidence_pct": 60,
+   "status": "peaking"
   },
   {
    "id": 657206,
@@ -1140,6 +1168,20 @@
    "risk_band": "elevated",
    "confidence_pct": 52,
    "status": "spreading"
+  },
+  {
+   "id": 657129,
+   "url": "https://athenaglauxintelligence.news/fr/event/657129.html",
+   "title": "Colombia seeks Ukraine’s help in developing national anti-drone shield – media",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-19T20:51:43Z",
+   "last_reported": "2026-12-20T19:23:42Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 657030,
@@ -1282,6 +1324,20 @@
    "status": "spreading"
   },
   {
+   "id": 655946,
+   "url": "https://athenaglauxintelligence.news/fr/event/655946.html",
+   "title": "French Foreign Minister criticized Israel, Lapid: “You have earned the right we listen to you.”",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-19T17:43:53Z",
+   "last_reported": "2026-12-20T19:19:47Z",
+   "outlets": 8,
+   "countries": 4,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 83,
+   "status": "fading"
+  },
+  {
    "id": 655812,
    "url": "https://athenaglauxintelligence.news/fr/event/655812.html",
    "title": "Gopalganj-Madaripur clashes: Police take injured man into custody",
@@ -1329,13 +1385,13 @@
    "title": "Russia attacks the Chechen and Zaporizhzhia regions, there are dead and injured",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-19T16:03:00Z",
-   "last_reported": "2026-12-20T17:50:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 6.0,
-   "risk_band": "high",
-   "confidence_pct": 66,
-   "status": "fading"
+   "last_reported": "2026-12-20T18:32:04Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.6,
+   "risk_band": "elevated",
+   "confidence_pct": 71,
+   "status": "peaking"
   },
   {
    "id": 655144,
@@ -1581,12 +1637,12 @@
    "title": "Israeli army arrests 63 Palestinians as occupiers escalate attacks across West Bank",
    "section": "Économie et marchés",
    "first_reported": "2026-12-19T12:21:18Z",
-   "last_reported": "2026-12-20T15:42:53Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 3.4,
+   "last_reported": "2026-12-20T19:32:56Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 3.3,
    "risk_band": "moderate",
-   "confidence_pct": 82,
+   "confidence_pct": 84,
    "status": "fading"
   },
   {
@@ -1805,7 +1861,7 @@
    "title": "Medojević: Radunović initiated an unprecedented resignation from the position of minister and...",
    "section": "Entreprises",
    "first_reported": "2026-12-19T10:02:00Z",
-   "last_reported": "2026-12-20T17:24:07Z",
+   "last_reported": "2026-12-20T18:54:00Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 0.0,
@@ -1931,7 +1987,7 @@
    "title": "Melania Trump demands apology from Republican congressman over Epstein files claims",
    "section": "Géopolitique",
    "first_reported": "2026-12-19T08:40:01Z",
-   "last_reported": "2026-12-20T18:55:33Z",
+   "last_reported": "2026-12-20T19:21:50Z",
    "outlets": 49,
    "countries": 32,
    "risk_score": 2.1,
@@ -2162,6 +2218,20 @@
    "risk_band": "elevated",
    "confidence_pct": 83,
    "status": "fading"
+  },
+  {
+   "id": 650291,
+   "url": "https://athenaglauxintelligence.news/fr/event/650291.html",
+   "title": "Four months in front of Hamas. Israel is waving for the reoccupation of Gaza.",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-19T06:07:48Z",
+   "last_reported": "2026-12-20T17:13:31Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 70,
+   "status": "peaking"
   },
   {
    "id": 649729,
@@ -3074,6 +3144,20 @@
    "status": "fading"
   },
   {
+   "id": 663755,
+   "url": "https://athenaglauxintelligence.news/fr/event/663755.html",
+   "title": "Two more civilian ships hit by drones in Romanian territorial waters, one hit in EEZ",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-18T17:37:00Z",
+   "last_reported": "2026-12-20T17:47:31Z",
+   "outlets": 14,
+   "countries": 12,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 88,
+   "status": "spreading"
+  },
+  {
    "id": 642836,
    "url": "https://athenaglauxintelligence.news/fr/event/642836.html",
    "title": "Putin financed a film about Peter the Great: The Conquest aligns with the invasion of Ukraine",
@@ -3184,6 +3268,20 @@
    "risk_band": "elevated",
    "confidence_pct": 65,
    "status": "emerging"
+  },
+  {
+   "id": 663149,
+   "url": "https://athenaglauxintelligence.news/fr/event/663149.html",
+   "title": "Taiwan Strait stability vital to India's interests: Taiwan envoy",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-18T16:39:32Z",
+   "last_reported": "2026-12-20T16:42:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 56,
+   "status": "peaking"
   },
   {
    "id": 642152,
@@ -5498,16 +5596,16 @@
   {
    "id": 660027,
    "url": "https://athenaglauxintelligence.news/fr/event/660027.html",
-   "title": "Iran bans sale of GTA 6 over violence and nudity, gaming regulator says",
+   "title": "Iran bans sale of GTA 6 over violence and nudity",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-18T03:31:22Z",
-   "last_reported": "2026-12-20T16:47:27Z",
-   "outlets": 28,
-   "countries": 16,
+   "last_reported": "2026-12-20T19:18:13Z",
+   "outlets": 29,
+   "countries": 17,
    "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 632149,
@@ -6068,6 +6166,20 @@
    "risk_band": "elevated",
    "confidence_pct": 88,
    "status": "fading"
+  },
+  {
+   "id": 628786,
+   "url": "https://athenaglauxintelligence.news/fr/event/628786.html",
+   "title": "New Zealand fuel prices fall in November, food prices rise",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-17T22:24:01Z",
+   "last_reported": "2026-12-18T01:12:39Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 62,
+   "status": "spreading"
   },
   {
    "id": 628507,
@@ -6716,7 +6828,7 @@
   {
    "id": 626232,
    "url": "https://athenaglauxintelligence.news/fr/event/626232.html",
-   "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
+   "title": "Report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-17T17:49:15Z",
    "last_reported": "2026-12-20T11:50:00Z",
@@ -8077,13 +8189,13 @@
    "title": "Army divers join rescue at India coal mine after blast kills 42",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-17T11:24:08Z",
-   "last_reported": "2026-12-20T11:43:40Z",
-   "outlets": 18,
+   "last_reported": "2026-12-20T18:37:12Z",
+   "outlets": 19,
    "countries": 15,
-   "risk_score": 5.3,
+   "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 85,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 620607,
@@ -20103,7 +20215,7 @@
    "title": "French President Macron earns more than $1 million in second term",
    "section": "Géopolitique",
    "first_reported": "2026-12-14T22:45:41Z",
-   "last_reported": "2026-12-19T15:16:44Z",
+   "last_reported": "2026-12-20T19:33:23Z",
    "outlets": 22,
    "countries": 16,
    "risk_score": 1.1,
@@ -22315,7 +22427,7 @@
    "title": "Revolut ordered to install ATMs in 104 Hungarian settlements",
    "section": "Économie et marchés",
    "first_reported": "2026-12-14T12:34:00Z",
-   "last_reported": "2026-12-19T17:45:44Z",
+   "last_reported": "2026-12-20T19:34:00Z",
    "outlets": 9,
    "countries": 7,
    "risk_score": 2.1,
@@ -23995,10 +24107,10 @@
    "title": "Devastating scenes in Barič a week after the explosions",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-14T07:26:17Z",
-   "last_reported": "2026-12-20T17:24:29Z",
+   "last_reported": "2026-12-20T19:30:44Z",
    "outlets": 21,
    "countries": 10,
-   "risk_score": 7.1,
+   "risk_score": 6.9,
    "risk_band": "high",
    "confidence_pct": 89,
    "status": "peaking"
@@ -25875,48 +25987,6 @@
    "outlets": 3,
    "countries": 3,
    "risk_score": 1.5,
-   "risk_band": "low",
-   "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
-   "id": 551075,
-   "url": "https://athenaglauxintelligence.news/fr/event/551075.html",
-   "title": "KD 10 Is All You Can Pay in Cash - Here Are Kuwait's New Business Rules",
-   "section": "Entreprises",
-   "first_reported": "2026-12-13T19:34:00Z",
-   "last_reported": "2026-12-15T05:54:21Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 551029,
-   "url": "https://athenaglauxintelligence.news/fr/event/551029.html",
-   "title": "Iran bans entry of Azerbaijani nationals linked to anti-Iran activities",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-13T19:33:54Z",
-   "last_reported": "2026-12-14T19:12:49Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 2.0,
-   "risk_band": "low",
-   "confidence_pct": 83,
-   "status": "fading"
-  },
-  {
-   "id": 557081,
-   "url": "https://athenaglauxintelligence.news/fr/event/557081.html",
-   "title": "Civil servants warned office crackdown could leave them struggling to pay mortgages",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-13T19:16:38Z",
-   "last_reported": "2026-12-15T13:07:19Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 65,
    "status": "fading"
