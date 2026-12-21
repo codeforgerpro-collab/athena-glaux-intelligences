@@ -1,22 +1,38 @@
 {
  "name": "ATHENA Forecast Desk - public record",
- "generated": "2026-12-21T07:18:49Z",
+ "generated": "2026-12-21T07:37:18Z",
  "page": "https://athenaglauxintelligence.news/forecast-desk.html",
  "scorecard": "https://athenaglauxintelligence.news/forecast-scorecard.html",
  "desk": "https://forecast.athenaglauxintelligence.news/",
- "events": 82,
- "events_closed": 18,
- "questions": 264,
- "questions_resolved": 136,
- "scored": 136,
- "right_side": 102,
+ "events": 83,
+ "events_closed": 19,
+ "questions": 266,
+ "questions_resolved": 138,
+ "scored": 138,
+ "right_side": 103,
  "brier": {
-  "desk_day_one": 0.1658,
-  "desk_latest": 0.1729,
-  "base_rate": 0.1709,
+  "desk_day_one": 0.1671,
+  "desk_latest": 0.1751,
+  "base_rate": 0.1722,
   "coin_flip": 0.25
  },
  "latest_resolved": [
+  {
+   "question": "Will the Strait of Hormuz be back to Elevated or better on the Maritime desk by 20 December 2026?",
+   "event": "Gulf shipping: Hormuz and Jebel Ali - 21 days",
+   "resolved": "2026-12-21T07:18:52Z",
+   "sealed_p_yes": 0.125,
+   "outcome": "no",
+   "brier": 0.016
+  },
+  {
+   "question": "Will Jebel Ali be rated Watch or worse on the Maritime desk by 20 December 2026?",
+   "event": "Gulf shipping: Hormuz and Jebel Ali - 21 days",
+   "resolved": "2026-12-21T07:18:52Z",
+   "sealed_p_yes": 0.705,
+   "outcome": "no",
+   "brier": 0.496
+  },
   {
    "question": "Will Port Said be rated Watch or worse on the Maritime desk by 22 December 2026?",
    "event": "Eastern Mediterranean shipping: Suez, Port Said, Piraeus, Thessaloniki, Turkish Straits - 14 days",
@@ -64,22 +80,6 @@
    "sealed_p_yes": 0.706,
    "outcome": "yes",
    "brier": 0.086
-  },
-  {
-   "question": "Will the Taiwan Strait be rated Watch or worse on the Maritime desk by 22 December 2026?",
-   "event": "East Asia shipping: Taiwan Strait, Shanghai, Ningbo, Busan, Singapore, Malacca - 14 days",
-   "resolved": "2026-12-19T07:30:15Z",
-   "sealed_p_yes": 0.562,
-   "outcome": "yes",
-   "brier": 0.191
-  },
-  {
-   "question": "Will Thessaloniki be rated Watch or worse on the Maritime desk by 22 December 2026?",
-   "event": "Eastern Mediterranean shipping: Suez, Port Said, Piraeus, Thessaloniki, Turkish Straits - 14 days",
-   "resolved": "2026-12-19T07:30:15Z",
-   "sealed_p_yes": 0.562,
-   "outcome": "yes",
-   "brier": 0.191
   }
  ],
  "note": "Sealed day-one calls, scored after each question resolves. Few resolved questions are an early sign, not proof."
