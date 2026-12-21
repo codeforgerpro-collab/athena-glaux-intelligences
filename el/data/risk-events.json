@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-21T18:21:19Z",
+ "generated": "2026-12-21T18:52:30Z",
  "window_days": 7,
  "language": "el",
- "count": 886,
+ "count": 883,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -14,11 +14,25 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-21T15:53:17Z",
    "last_reported": "2026-12-21T18:16:01Z",
-   "outlets": 6,
+   "outlets": 7,
    "countries": 5,
-   "risk_score": 5.5,
+   "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 80,
+   "confidence_pct": 83,
+   "status": "spreading"
+  },
+  {
+   "id": 676209,
+   "url": "https://athenaglauxintelligence.news/el/event/676209.html",
+   "title": "Trump administration wants to pay some parents to stay at home with their children",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-21T15:25:12Z",
+   "last_reported": "2026-12-21T18:25:15Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 71,
    "status": "spreading"
   },
   {
@@ -153,13 +167,13 @@
    "title": "Azerbaijani journalist Natig Javadli dies, investigation underway - UPDATED",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-21T10:09:00Z",
-   "last_reported": "2026-12-21T17:58:42Z",
-   "outlets": 8,
+   "last_reported": "2026-12-21T18:30:39Z",
+   "outlets": 9,
    "countries": 6,
-   "risk_score": 4.4,
+   "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 671989,
@@ -223,12 +237,12 @@
    "title": "Saddam Haftar replaces father as eastern Libya's army chief",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-21T09:06:38Z",
-   "last_reported": "2026-12-21T17:01:00Z",
-   "outlets": 20,
-   "countries": 13,
+   "last_reported": "2026-12-21T18:42:34Z",
+   "outlets": 21,
+   "countries": 14,
    "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "fading"
   },
   {
@@ -237,13 +251,13 @@
    "title": "DTC electric bus runs over pedestrians in Delhi's Sangam Vihar; seven killed, 36 injured",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-21T08:49:14Z",
-   "last_reported": "2026-12-21T16:33:21Z",
-   "outlets": 8,
+   "last_reported": "2026-12-21T17:09:12Z",
+   "outlets": 9,
    "countries": 2,
-   "risk_score": 5.6,
+   "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 74,
-   "status": "peaking"
+   "confidence_pct": 75,
+   "status": "fading"
   },
   {
    "id": 670934,
@@ -391,13 +405,13 @@
    "title": "UK man gets life sentence for drugging, raping his wife",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-21T07:24:05Z",
-   "last_reported": "2026-12-21T16:48:31Z",
+   "last_reported": "2026-12-21T18:30:13Z",
    "outlets": 15,
    "countries": 11,
    "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 87,
-   "status": "spreading"
+   "confidence_pct": 86,
+   "status": "peaking"
   },
   {
    "id": 670153,
@@ -417,15 +431,15 @@
    "id": 670101,
    "url": "https://athenaglauxintelligence.news/el/event/670101.html",
    "title": "Urgent: 1 killed, 2 injured in attack on Jazan port in southwestern Saudi Arabia",
-   "section": "Γεωπολιτική",
+   "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-21T07:16:17Z",
-   "last_reported": "2026-12-21T18:12:10Z",
+   "last_reported": "2026-12-21T18:26:18Z",
    "outlets": 14,
    "countries": 10,
-   "risk_score": 6.2,
+   "risk_score": 6.1,
    "risk_band": "high",
    "confidence_pct": 85,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 671295,
@@ -607,7 +621,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 667912,
@@ -755,13 +769,13 @@
    "title": "OpenAI agents hold virtual wedding, create ‘daughter’ model",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-21T00:34:32Z",
-   "last_reported": "2026-12-21T16:24:29Z",
+   "last_reported": "2026-12-21T18:39:12Z",
    "outlets": 21,
    "countries": 13,
    "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 667323,
@@ -1413,13 +1427,13 @@
    "title": "Rail traffic resumes on Crimea’s Kerch Bridge day after Ukrainian attack",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-20T10:20:10Z",
-   "last_reported": "2026-12-21T15:43:38Z",
+   "last_reported": "2026-12-21T18:26:30Z",
    "outlets": 47,
    "countries": 28,
-   "risk_score": 4.9,
+   "risk_score": 4.3,
    "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 662005,
@@ -1469,13 +1483,13 @@
    "title": "Russia Launched 2,200 Drones, Over 25 Missiles in Past Week, Zelensky Says",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-20T09:49:00Z",
-   "last_reported": "2026-12-20T17:50:00Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 1.9,
+   "last_reported": "2026-12-21T18:27:01Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 78,
-   "status": "spreading"
+   "confidence_pct": 83,
+   "status": "fading"
   },
   {
    "id": 661559,
@@ -1497,11 +1511,11 @@
    "title": "US Senate fails to pass defence spending bill for first time in 65 years",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-20T09:24:16Z",
-   "last_reported": "2026-12-21T17:00:03Z",
+   "last_reported": "2026-12-21T18:26:21Z",
    "outlets": 23,
    "countries": 16,
-   "risk_score": 2.0,
-   "risk_band": "low",
+   "risk_score": 3.4,
+   "risk_band": "moderate",
    "confidence_pct": 87,
    "status": "spreading"
   },
@@ -5532,9 +5546,9 @@
    "last_reported": "2026-12-21T11:01:59Z",
    "outlets": 12,
    "countries": 10,
-   "risk_score": 2.7,
+   "risk_score": 2.6,
    "risk_band": "moderate",
-   "confidence_pct": 89,
+   "confidence_pct": 88,
    "status": "fading"
   },
   {
@@ -6551,7 +6565,7 @@
    "title": "Pakistan steps up diplomatic outreach after Reko Diq attack, secures international support: FO",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T04:30:37Z",
-   "last_reported": "2026-12-21T16:22:04Z",
+   "last_reported": "2026-12-21T18:32:13Z",
    "outlets": 5,
    "countries": 2,
    "risk_score": 1.8,
@@ -8735,10 +8749,10 @@
    "title": "US Lifts Sanctions on Colombia Perfume Mogul",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-16T06:00:38Z",
-   "last_reported": "2026-12-21T18:12:53Z",
+   "last_reported": "2026-12-21T18:18:31Z",
    "outlets": 44,
    "countries": 29,
-   "risk_score": 7.0,
+   "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "spreading"
@@ -9757,10 +9771,10 @@
    "title": "EU officials arrive in Serbia following Barič explosion.",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-15T16:21:30Z",
-   "last_reported": "2026-12-21T17:33:00Z",
-   "outlets": 51,
+   "last_reported": "2026-12-21T18:38:32Z",
+   "outlets": 53,
    "countries": 27,
-   "risk_score": 7.5,
+   "risk_score": 7.6,
    "risk_band": "high",
    "confidence_pct": 89,
    "status": "fading"
@@ -12352,62 +12366,6 @@
    "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 86,
-   "status": "fading"
-  },
-  {
-   "id": 568831,
-   "url": "https://athenaglauxintelligence.news/el/event/568831.html",
-   "title": "Iran, Sahel juntas launch 'strategic partnership'",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-14T18:50:06Z",
-   "last_reported": "2026-12-15T17:40:11Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 1.9,
-   "risk_band": "low",
-   "confidence_pct": 86,
-   "status": "fading"
-  },
-  {
-   "id": 568506,
-   "url": "https://athenaglauxintelligence.news/el/event/568506.html",
-   "title": "Crypto Hacks Jump 210% to Reach Record $9 Billion",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-14T18:28:23Z",
-   "last_reported": "2026-12-16T05:47:03Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 1.4,
-   "risk_band": "low",
-   "confidence_pct": 76,
-   "status": "fading"
-  },
-  {
-   "id": 568830,
-   "url": "https://athenaglauxintelligence.news/el/event/568830.html",
-   "title": "ixigo to acquire up to 62.66% stake in Yatra in ₹1,081 crore deal",
-   "section": "Επιχειρήσεις",
-   "first_reported": "2026-12-14T18:27:21Z",
-   "last_reported": "2026-12-15T10:29:17Z",
-   "outlets": 9,
-   "countries": 3,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 83,
-   "status": "fading"
-  },
-  {
-   "id": 569388,
-   "url": "https://athenaglauxintelligence.news/el/event/569388.html",
-   "title": "Italian opposition fail to agree on Ukraine, undermining challenge to Meloni",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-14T18:23:00Z",
-   "last_reported": "2026-12-15T18:49:46Z",
-   "outlets": 6,
-   "countries": 6,
-   "risk_score": 1.1,
-   "risk_band": "low",
    "confidence_pct": 86,
    "status": "fading"
   }
