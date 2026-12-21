@@ -1,6 +1,6 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-21T00:13:29Z",
+ "generated": "2026-12-21T00:41:33Z",
  "window_days": 7,
  "language": "el",
  "count": 1852,
@@ -19,6 +19,20 @@
    "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 53,
+   "status": "spreading"
+  },
+  {
+   "id": 666740,
+   "url": "https://athenaglauxintelligence.news/el/event/666740.html",
+   "title": "50 people were injured in a fire at a university in the centre of Syria.",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-20T22:42:10Z",
+   "last_reported": "2026-12-20T23:46:22Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 4.4,
+   "risk_band": "elevated",
+   "confidence_pct": 67,
    "status": "spreading"
   },
   {
@@ -41,13 +55,27 @@
    "title": "SpaceX postpones Starship test flight over launchpad glitch",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-20T21:06:45Z",
-   "last_reported": "2026-12-20T23:17:44Z",
-   "outlets": 10,
-   "countries": 7,
+   "last_reported": "2026-12-21T00:15:06Z",
+   "outlets": 11,
+   "countries": 8,
    "risk_score": 2.0,
    "risk_band": "moderate",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "spreading"
+  },
+  {
+   "id": 666163,
+   "url": "https://athenaglauxintelligence.news/el/event/666163.html",
+   "title": "Fire Engulfs A La Grecque Greek Restaurant in Aireys Inlet",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-20T20:53:33Z",
+   "last_reported": "2026-12-21T00:26:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.2,
+   "risk_band": "low",
+   "confidence_pct": 46,
+   "status": "emerging"
   },
   {
    "id": 666127,
@@ -265,12 +293,12 @@
    "title": "Colombia Massacre Kills 8 in Coffee Region",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-20T15:07:56Z",
-   "last_reported": "2026-12-20T23:47:24Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 5.2,
+   "last_reported": "2026-12-21T00:21:00Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 5.4,
    "risk_band": "elevated",
-   "confidence_pct": 72,
+   "confidence_pct": 79,
    "status": "spreading"
   },
   {
@@ -392,12 +420,12 @@
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-20T12:25:42Z",
    "last_reported": "2026-12-20T23:38:51Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 1.2,
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 1.3,
    "risk_band": "low",
    "confidence_pct": 67,
-   "status": "emerging"
+   "status": "peaking"
   },
   {
    "id": 662592,
@@ -478,24 +506,24 @@
    "last_reported": "2026-12-21T00:03:47Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 2.9,
+   "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 56,
-   "status": "emerging"
+   "status": "fading"
   },
   {
    "id": 663069,
    "url": "https://athenaglauxintelligence.news/el/event/663069.html",
    "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
-   "section": "Γεωπολιτική",
+   "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-20T11:31:00Z",
    "last_reported": "2026-12-21T00:04:08Z",
-   "outlets": 13,
-   "countries": 11,
-   "risk_score": 5.0,
-   "risk_band": "elevated",
+   "outlets": 14,
+   "countries": 12,
+   "risk_score": 3.7,
+   "risk_band": "moderate",
    "confidence_pct": 87,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 662445,
@@ -680,6 +708,20 @@
    "status": "peaking"
   },
   {
+   "id": 661647,
+   "url": "https://athenaglauxintelligence.news/el/event/661647.html",
+   "title": "Possible rise in water levels and flash floods along the Neretva river",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-20T09:51:00Z",
+   "last_reported": "2026-12-20T16:09:43Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 72,
+   "status": "emerging"
+  },
+  {
    "id": 661516,
    "url": "https://athenaglauxintelligence.news/el/event/661516.html",
    "title": "US defence bill fails to advance despite a six-decade streak of passage in Congress",
@@ -808,15 +850,15 @@
   {
    "id": 661326,
    "url": "https://athenaglauxintelligence.news/el/event/661326.html",
-   "title": "India and Pakistan Summon Diplomats Over Border Gunfire Incident",
+   "title": "India and Pakistan summon diplomats over border gunfire incident",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-20T09:13:40Z",
-   "last_reported": "2026-12-20T13:55:02Z",
-   "outlets": 13,
-   "countries": 7,
-   "risk_score": 5.9,
+   "last_reported": "2026-12-20T23:04:02Z",
+   "outlets": 14,
+   "countries": 8,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -996,10 +1038,24 @@
    "last_reported": "2026-12-21T00:01:54Z",
    "outlets": 7,
    "countries": 2,
-   "risk_score": 1.3,
+   "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 75,
-   "status": "fading"
+   "confidence_pct": 76,
+   "status": "spreading"
+  },
+  {
+   "id": 660578,
+   "url": "https://athenaglauxintelligence.news/el/event/660578.html",
+   "title": "‘Treaty is here and it is working’: Wilson faces protest on first day",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-20T07:26:36Z",
+   "last_reported": "2026-12-21T00:08:26Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 58,
+   "status": "spreading"
   },
   {
    "id": 660574,
@@ -1098,6 +1154,20 @@
    "risk_band": "none detected",
    "confidence_pct": 64,
    "status": "emerging"
+  },
+  {
+   "id": 664888,
+   "url": "https://athenaglauxintelligence.news/el/event/664888.html",
+   "title": "Christmas pudding sales up by a third on last year driven by smaller servings",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-20T06:01:15Z",
+   "last_reported": "2026-12-21T00:01:19Z",
+   "outlets": 6,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 68,
+   "status": "spreading"
   },
   {
    "id": 659967,
@@ -1680,11 +1750,11 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-19T17:43:53Z",
    "last_reported": "2026-12-21T00:05:58Z",
-   "outlets": 8,
-   "countries": 4,
+   "outlets": 9,
+   "countries": 5,
    "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 83,
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -4180,6 +4250,20 @@
    "status": "spreading"
   },
   {
+   "id": 639884,
+   "url": "https://athenaglauxintelligence.news/el/event/639884.html",
+   "title": "China, India refiners seek more flexibility in 2027 Gulf crude contracts",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-18T13:30:00Z",
+   "last_reported": "2026-12-21T00:25:28Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 68,
+   "status": "fading"
+  },
+  {
    "id": 645659,
    "url": "https://athenaglauxintelligence.news/el/event/645659.html",
    "title": "Man killed in hit-and-run near Silverburn as police search for driver",
@@ -4815,12 +4899,12 @@
    "title": "Avenir LNG signs shipbuilding contract for two LNG bunker and supply vessels",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-18T10:14:02Z",
-   "last_reported": "2026-12-19T19:39:00Z",
-   "outlets": 4,
-   "countries": 2,
+   "last_reported": "2026-12-21T00:12:43Z",
+   "outlets": 5,
+   "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 73,
+   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -19409,7 +19493,7 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 63,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 579240,
@@ -22595,10 +22679,10 @@
    "title": "British maritime agency reports attack on tanker off Iraq",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-14T13:44:40Z",
-   "last_reported": "2026-12-20T23:51:27Z",
+   "last_reported": "2026-12-21T00:13:25Z",
    "outlets": 125,
    "countries": 49,
-   "risk_score": 5.3,
+   "risk_score": 5.4,
    "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "spreading"
@@ -25849,90 +25933,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 89,
-   "status": "fading"
-  },
-  {
-   "id": 556294,
-   "url": "https://athenaglauxintelligence.news/el/event/556294.html",
-   "title": "Meta outage disrupts Facebook, Instagram and WhatsApp users worldwide",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-14T00:28:44Z",
-   "last_reported": "2026-12-15T01:30:07Z",
-   "outlets": 97,
-   "countries": 43,
-   "risk_score": 4.0,
-   "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
-   "id": 556165,
-   "url": "https://athenaglauxintelligence.news/el/event/556165.html",
-   "title": "CONTEXT OVER CARICATURE…closer look at Zambia’s democratic trajectory",
-   "section": "Επιχειρήσεις",
-   "first_reported": "2026-12-14T00:28:12Z",
-   "last_reported": "2026-12-15T09:03:12Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 69,
-   "status": "peaking"
-  },
-  {
-   "id": 553542,
-   "url": "https://athenaglauxintelligence.news/el/event/553542.html",
-   "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-14T00:22:57Z",
-   "last_reported": "2026-12-15T05:00:00Z",
-   "outlets": 14,
-   "countries": 10,
-   "risk_score": 6.6,
-   "risk_band": "high",
-   "confidence_pct": 92,
-   "status": "fading"
-  },
-  {
-   "id": 553509,
-   "url": "https://athenaglauxintelligence.news/el/event/553509.html",
-   "title": "Cyprus, France, Greece and Italy pledge deeper defence cooperation",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-14T00:19:49Z",
-   "last_reported": "2026-12-15T02:25:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 554528,
-   "url": "https://athenaglauxintelligence.news/el/event/554528.html",
-   "title": "It is hot in here",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-12-14T00:19:00Z",
-   "last_reported": "2026-12-15T16:35:47Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 62,
-   "status": "fading"
-  },
-  {
-   "id": 553501,
-   "url": "https://athenaglauxintelligence.news/el/event/553501.html",
-   "title": "The professions threatened by artificial intelligence",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-14T00:16:45Z",
-   "last_reported": "2026-12-16T07:07:17Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 66,
    "status": "fading"
   }
  ]
