@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-21T19:49:03Z",
+ "generated": "2026-12-21T20:20:43Z",
  "window_days": 7,
  "language": "en",
- "count": 884,
+ "count": 885,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -24,15 +24,15 @@
   {
    "id": 675834,
    "url": "https://athenaglauxintelligence.news/event/675834.html",
-   "title": "Power generation rebounds to nearly 5,000MW after grid disturbance – Minister",
+   "title": "Nigeria’s electricity generation recovers to nearly 5,000MW after grid disturbance – Minister",
    "section": "Energy & Environment",
    "first_reported": "2026-12-21T15:32:25Z",
-   "last_reported": "2026-12-21T17:47:11Z",
-   "outlets": 5,
+   "last_reported": "2026-12-21T20:01:27Z",
+   "outlets": 6,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 72,
+   "confidence_pct": 75,
    "status": "peaking"
   },
   {
@@ -41,12 +41,12 @@
    "title": "Trump administration wants to pay some parents to stay at home with their children",
    "section": "Business",
    "first_reported": "2026-12-21T15:25:12Z",
-   "last_reported": "2026-12-21T19:14:49Z",
-   "outlets": 7,
-   "countries": 6,
+   "last_reported": "2026-12-21T20:04:35Z",
+   "outlets": 9,
+   "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 79,
+   "confidence_pct": 84,
    "status": "spreading"
   },
   {
@@ -84,9 +84,9 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-21T13:47:07Z",
    "last_reported": "2026-12-21T19:46:39Z",
-   "outlets": 12,
-   "countries": 10,
-   "risk_score": 7.2,
+   "outlets": 13,
+   "countries": 11,
+   "risk_score": 7.3,
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "peaking"
@@ -167,13 +167,13 @@
    "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-21T11:17:50Z",
-   "last_reported": "2026-12-21T18:58:00Z",
-   "outlets": 10,
+   "last_reported": "2026-12-21T20:00:00Z",
+   "outlets": 11,
    "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 90,
-   "status": "fading"
+   "confidence_pct": 89,
+   "status": "peaking"
   },
   {
    "id": 672165,
@@ -195,13 +195,13 @@
    "title": "Egyptian Presidency: El-Sisi and Eisenkot discussed Gaza and the region by phone",
    "section": "Geopolitics",
    "first_reported": "2026-12-21T10:10:07Z",
-   "last_reported": "2026-12-21T17:36:56Z",
-   "outlets": 6,
-   "countries": 4,
+   "last_reported": "2026-12-21T19:17:46Z",
+   "outlets": 7,
+   "countries": 5,
    "risk_score": 2.0,
    "risk_band": "low",
-   "confidence_pct": 85,
-   "status": "spreading"
+   "confidence_pct": 88,
+   "status": "peaking"
   },
   {
    "id": 672036,
@@ -210,12 +210,12 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-21T10:09:00Z",
    "last_reported": "2026-12-21T19:38:30Z",
-   "outlets": 9,
-   "countries": 6,
+   "outlets": 10,
+   "countries": 7,
    "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "peaking"
+   "confidence_pct": 88,
+   "status": "spreading"
   },
   {
    "id": 671989,
@@ -447,7 +447,7 @@
    "title": "UK man gets life sentence for drugging, raping his wife",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-21T07:24:05Z",
-   "last_reported": "2026-12-21T19:32:35Z",
+   "last_reported": "2026-12-21T19:40:19Z",
    "outlets": 16,
    "countries": 12,
    "risk_score": 1.2,
@@ -546,12 +546,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-21T05:45:43Z",
    "last_reported": "2026-12-21T19:46:39Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 0.8,
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 0.7,
    "risk_band": "low",
-   "confidence_pct": 78,
-   "status": "spreading"
+   "confidence_pct": 79,
+   "status": "fading"
   },
   {
    "id": 670802,
@@ -741,10 +741,10 @@
    "title": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
    "section": "Geopolitics",
    "first_reported": "2026-12-21T01:20:11Z",
-   "last_reported": "2026-12-21T19:22:14Z",
+   "last_reported": "2026-12-21T19:50:46Z",
    "outlets": 13,
    "countries": 11,
-   "risk_score": 1.6,
+   "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 89,
    "status": "spreading"
@@ -825,9 +825,9 @@
    "title": "OpenAI agents hold virtual wedding, create ‘daughter’ model",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-21T00:34:32Z",
-   "last_reported": "2026-12-21T18:39:12Z",
-   "outlets": 21,
-   "countries": 13,
+   "last_reported": "2026-12-21T19:57:28Z",
+   "outlets": 22,
+   "countries": 14,
    "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 89,
@@ -839,7 +839,7 @@
    "title": "MERS cases reported in China after 11 years, one death: What Indians need to know",
    "section": "Health & Science",
    "first_reported": "2026-12-21T00:31:28Z",
-   "last_reported": "2026-12-21T16:54:35Z",
+   "last_reported": "2026-12-21T20:11:13Z",
    "outlets": 25,
    "countries": 19,
    "risk_score": 6.6,
@@ -896,11 +896,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-20T21:53:00Z",
    "last_reported": "2026-12-21T19:47:00Z",
-   "outlets": 7,
-   "countries": 5,
+   "outlets": 8,
+   "countries": 6,
    "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 84,
+   "confidence_pct": 86,
    "status": "peaking"
   },
   {
@@ -979,13 +979,13 @@
    "title": "Lebanon: Macron visits French peacekeepers",
    "section": "Geopolitics",
    "first_reported": "2026-12-20T20:05:02Z",
-   "last_reported": "2026-12-21T19:24:38Z",
-   "outlets": 17,
-   "countries": 12,
-   "risk_score": 2.6,
+   "last_reported": "2026-12-21T20:07:37Z",
+   "outlets": 18,
+   "countries": 13,
+   "risk_score": 3.1,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 668858,
@@ -1000,6 +1000,20 @@
    "risk_band": "high",
    "confidence_pct": 87,
    "status": "peaking"
+  },
+  {
+   "id": 665641,
+   "url": "https://athenaglauxintelligence.news/event/665641.html",
+   "title": "Heatwave smashes Adelaide, Melbourne",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-20T19:08:23Z",
+   "last_reported": "2026-12-21T19:47:48Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 4.5,
+   "risk_band": "elevated",
+   "confidence_pct": 60,
+   "status": "fading"
   },
   {
    "id": 665621,
@@ -1273,12 +1287,12 @@
    "title": "Le Pen Says France Will Not Cut Off Aid to Ukraine",
    "section": "Geopolitics",
    "first_reported": "2026-12-20T14:31:00Z",
-   "last_reported": "2026-12-21T09:52:55Z",
-   "outlets": 7,
+   "last_reported": "2026-12-21T19:52:25Z",
+   "outlets": 8,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
+   "confidence_pct": 83,
    "status": "fading"
   },
   {
@@ -1287,13 +1301,13 @@
    "title": "2 Polar Bears Shot Dead In Iceland In Major Operation: Report",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-20T14:26:37Z",
-   "last_reported": "2026-12-21T17:30:13Z",
-   "outlets": 13,
-   "countries": 8,
-   "risk_score": 5.9,
+   "last_reported": "2026-12-21T19:53:52Z",
+   "outlets": 15,
+   "countries": 10,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 89,
-   "status": "fading"
+   "confidence_pct": 90,
+   "status": "spreading"
   },
   {
    "id": 663536,
@@ -1382,16 +1396,16 @@
   {
    "id": 662605,
    "url": "https://athenaglauxintelligence.news/event/662605.html",
-   "title": "IPC warns of famine in three South Sudan counties",
+   "title": "Famine Projected in 3 South Sudan Counties",
    "section": "Trade & Industry",
    "first_reported": "2026-12-20T12:25:42Z",
-   "last_reported": "2026-12-21T17:22:31Z",
-   "outlets": 13,
-   "countries": 7,
+   "last_reported": "2026-12-21T19:56:59Z",
+   "outlets": 14,
+   "countries": 8,
    "risk_score": 2.6,
    "risk_band": "moderate",
-   "confidence_pct": 88,
-   "status": "spreading"
+   "confidence_pct": 89,
+   "status": "peaking"
   },
   {
    "id": 662667,
@@ -1441,13 +1455,13 @@
    "title": "Israeli shells hit UN warehouse in Gaza killing 3, authorities say",
    "section": "Geopolitics",
    "first_reported": "2026-12-20T12:02:36Z",
-   "last_reported": "2026-12-21T18:55:11Z",
-   "outlets": 12,
+   "last_reported": "2026-12-21T20:09:32Z",
+   "outlets": 14,
    "countries": 11,
    "risk_score": 6.0,
    "risk_band": "high",
    "confidence_pct": 89,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 663567,
@@ -1480,16 +1494,16 @@
   {
    "id": 664370,
    "url": "https://athenaglauxintelligence.news/event/664370.html",
-   "title": "Four Pakistanis killed in attack in Iran's southeast: Foreign ministry",
+   "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-20T10:38:02Z",
-   "last_reported": "2026-12-21T04:55:43Z",
-   "outlets": 12,
-   "countries": 7,
-   "risk_score": 5.5,
+   "last_reported": "2026-12-21T19:59:55Z",
+   "outlets": 13,
+   "countries": 8,
+   "risk_score": 6.0,
    "risk_band": "elevated",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 661648,
@@ -1511,7 +1525,7 @@
    "title": "Rail traffic resumes on Crimea’s Kerch Bridge day after Ukrainian attack",
    "section": "Trade & Industry",
    "first_reported": "2026-12-20T10:20:10Z",
-   "last_reported": "2026-12-21T18:26:30Z",
+   "last_reported": "2026-12-21T19:56:33Z",
    "outlets": 47,
    "countries": 28,
    "risk_score": 4.3,
@@ -1567,13 +1581,13 @@
    "title": "Russia Launched 2,200 Drones, Over 25 Missiles in Past Week, Zelensky Says",
    "section": "Geopolitics",
    "first_reported": "2026-12-20T09:49:00Z",
-   "last_reported": "2026-12-21T18:27:01Z",
+   "last_reported": "2026-12-21T19:43:47Z",
    "outlets": 6,
    "countries": 4,
-   "risk_score": 1.7,
+   "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 83,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 661559,
@@ -2148,6 +2162,20 @@
    "risk_band": "none detected",
    "confidence_pct": 93,
    "status": "peaking"
+  },
+  {
+   "id": 657030,
+   "url": "https://athenaglauxintelligence.news/event/657030.html",
+   "title": "Netherlands to Take Over Maintenance of Ukrainian F-16s Amid Delays in Belgium",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-19T20:40:00Z",
+   "last_reported": "2026-12-21T19:49:14Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 0.7,
+   "risk_band": "low",
+   "confidence_pct": 79,
+   "status": "fading"
   },
   {
    "id": 657291,
@@ -4661,13 +4689,13 @@
    "title": "India Coal Mine Blast Death Toll Rises to 50",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-18T02:43:02Z",
-   "last_reported": "2026-12-21T15:59:14Z",
-   "outlets": 33,
+   "last_reported": "2026-12-21T19:52:11Z",
+   "outlets": 34,
    "countries": 24,
-   "risk_score": 6.9,
+   "risk_score": 6.4,
    "risk_band": "high",
-   "confidence_pct": 86,
-   "status": "peaking"
+   "confidence_pct": 85,
+   "status": "fading"
   },
   {
    "id": 631142,
@@ -5417,12 +5445,12 @@
    "title": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader",
    "section": "Geopolitics",
    "first_reported": "2026-12-17T16:01:23Z",
-   "last_reported": "2026-12-21T15:56:27Z",
-   "outlets": 52,
+   "last_reported": "2026-12-21T19:49:01Z",
+   "outlets": 53,
    "countries": 32,
    "risk_score": 2.0,
-   "risk_band": "moderate",
-   "confidence_pct": 88,
+   "risk_band": "low",
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -5818,20 +5846,6 @@
    "status": "fading"
   },
   {
-   "id": 627462,
-   "url": "https://athenaglauxintelligence.news/event/627462.html",
-   "title": "UN Security Council condemns killing of peacekeepers in Golan Heights",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-17T12:00:00Z",
-   "last_reported": "2026-12-19T09:15:09Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 5.0,
-   "risk_band": "elevated",
-   "confidence_pct": 84,
-   "status": "fading"
-  },
-  {
    "id": 628142,
    "url": "https://athenaglauxintelligence.news/event/628142.html",
    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -5858,6 +5872,20 @@
    "risk_band": "elevated",
    "confidence_pct": 76,
    "status": "peaking"
+  },
+  {
+   "id": 627462,
+   "url": "https://athenaglauxintelligence.news/event/627462.html",
+   "title": "UN Security Council condemns killing of peacekeepers in Golan Heights",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-17T12:00:00Z",
+   "last_reported": "2026-12-19T09:15:09Z",
+   "outlets": 7,
+   "countries": 4,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 620827,
@@ -8833,7 +8861,7 @@
    "title": "US Lifts Sanctions on Colombia Perfume Mogul",
    "section": "Geopolitics",
    "first_reported": "2026-12-16T06:00:38Z",
-   "last_reported": "2026-12-21T19:15:13Z",
+   "last_reported": "2026-12-21T20:11:52Z",
    "outlets": 45,
    "countries": 30,
    "risk_score": 7.0,
@@ -9813,7 +9841,7 @@
    "title": "Fire in the Strait of Ormuz. The missiles hit two ships.",
    "section": "Energy & Environment",
    "first_reported": "2026-12-15T16:46:34Z",
-   "last_reported": "2026-12-21T04:42:36Z",
+   "last_reported": "2026-12-21T19:42:13Z",
    "outlets": 5,
    "countries": 3,
    "risk_score": 1.2,
@@ -9855,7 +9883,7 @@
    "title": "EU officials arrive in Serbia following Barič explosion.",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-15T16:21:30Z",
-   "last_reported": "2026-12-21T19:22:58Z",
+   "last_reported": "2026-12-21T20:00:00Z",
    "outlets": 57,
    "countries": 28,
    "risk_score": 8.3,
@@ -10709,10 +10737,10 @@
    "title": "Syria expects positive outcome on lifting remaining EU sanctions: Foreign minister",
    "section": "Geopolitics",
    "first_reported": "2026-12-15T10:15:02Z",
-   "last_reported": "2026-12-21T16:26:22Z",
-   "outlets": 37,
+   "last_reported": "2026-12-21T19:58:30Z",
+   "outlets": 38,
    "countries": 23,
-   "risk_score": 5.9,
+   "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 88,
    "status": "fading"
@@ -12368,20 +12396,6 @@
    "risk_band": "none detected",
    "confidence_pct": 81,
    "status": "fading"
-  },
-  {
-   "id": 570107,
-   "url": "https://athenaglauxintelligence.news/event/570107.html",
-   "title": "Morocco appoints first ever ambassador to Israel",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-14T20:14:38Z",
-   "last_reported": "2026-12-15T20:42:49Z",
-   "outlets": 35,
-   "countries": 22,
-   "risk_score": 1.9,
-   "risk_band": "low",
-   "confidence_pct": 92,
-   "status": "peaking"
   }
  ]
 }
