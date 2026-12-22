@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-22T19:19:03Z",
+ "generated": "2026-12-22T19:49:57Z",
  "window_days": 7,
  "language": "fr",
- "count": 840,
+ "count": 834,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -13,12 +13,12 @@
    "title": "'Italy to send 12 decommissioned Eurofighter jets to Kyiv' - Bloomberg",
    "section": "Géopolitique",
    "first_reported": "2026-12-22T15:45:59Z",
-   "last_reported": "2026-12-22T18:24:00Z",
+   "last_reported": "2026-12-22T18:41:00Z",
    "outlets": 6,
    "countries": 6,
-   "risk_score": 4.1,
+   "risk_score": 4.0,
    "risk_band": "elevated",
-   "confidence_pct": 86,
+   "confidence_pct": 85,
    "status": "spreading"
   },
   {
@@ -55,12 +55,12 @@
    "title": "NNPC, UTM take FID on $2.5bn floating LNG project",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-22T13:33:49Z",
-   "last_reported": "2026-12-22T18:43:23Z",
-   "outlets": 7,
+   "last_reported": "2026-12-22T20:37:25Z",
+   "outlets": 8,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 82,
+   "confidence_pct": 83,
    "status": "spreading"
   },
   {
@@ -171,7 +171,7 @@
    "outlets": 10,
    "countries": 5,
    "risk_score": 4.0,
-   "risk_band": "elevated",
+   "risk_band": "moderate",
    "confidence_pct": 84,
    "status": "emerging"
   },
@@ -265,13 +265,13 @@
    "title": "Lebanese ex-president Michel Aoun slams port blast findings",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-22T08:03:32Z",
-   "last_reported": "2026-12-22T18:38:00Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 4.2,
+   "last_reported": "2026-12-22T19:14:06Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 4.4,
    "risk_band": "elevated",
-   "confidence_pct": 78,
-   "status": "spreading"
+   "confidence_pct": 81,
+   "status": "peaking"
   },
   {
    "id": 683953,
@@ -400,6 +400,20 @@
    "status": "fading"
   },
   {
+   "id": 688767,
+   "url": "https://athenaglauxintelligence.news/fr/event/688767.html",
+   "title": "Murder of negligence: Maradona's doctor was sentenced to 10 years in prison.",
+   "section": "Santé et science",
+   "first_reported": "2026-12-22T05:38:45Z",
+   "last_reported": "2026-12-22T18:30:32Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 81,
+   "status": "spreading"
+  },
+  {
    "id": 682705,
    "url": "https://athenaglauxintelligence.news/fr/event/682705.html",
    "title": "Chinese satellite weapon test marks 'Sputnik moment' in new space race",
@@ -433,12 +447,12 @@
    "title": "Cyberattack exposes personal data of tens of thousands of journalists in France: Report",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-22T05:15:22Z",
-   "last_reported": "2026-12-22T13:40:48Z",
-   "outlets": 6,
-   "countries": 5,
+   "last_reported": "2026-12-22T19:43:15Z",
+   "outlets": 7,
+   "countries": 6,
    "risk_score": 5.1,
    "risk_band": "elevated",
-   "confidence_pct": 82,
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -542,16 +556,16 @@
   {
    "id": 681272,
    "url": "https://athenaglauxintelligence.news/fr/event/681272.html",
-   "title": "Sheikh Hasina could return to Bangladesh between 25 and 27 December: HT report",
+   "title": "Hasina must get travel document from Bangladesh",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-22T02:58:49Z",
-   "last_reported": "2026-12-22T14:35:23Z",
+   "last_reported": "2026-12-22T19:41:28Z",
    "outlets": 10,
    "countries": 3,
-   "risk_score": 2.8,
+   "risk_score": 2.6,
    "risk_band": "moderate",
    "confidence_pct": 76,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 682365,
@@ -629,12 +643,12 @@
    "title": "America loses it over ‘corrupt’ $25M deal that gives Trump control of Red Cross building land",
    "section": "Entreprises",
    "first_reported": "2026-12-22T01:15:18Z",
-   "last_reported": "2026-12-22T19:05:54Z",
+   "last_reported": "2026-12-22T19:28:04Z",
    "outlets": 37,
    "countries": 24,
    "risk_score": 2.3,
    "risk_band": "moderate",
-   "confidence_pct": 87,
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -797,12 +811,12 @@
    "title": "Britney Spears responds to Justin Timberlake backlash over abortion comments",
    "section": "Géopolitique",
    "first_reported": "2026-12-21T23:49:40Z",
-   "last_reported": "2026-12-22T15:00:17Z",
-   "outlets": 12,
-   "countries": 5,
+   "last_reported": "2026-12-22T19:22:56Z",
+   "outlets": 13,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -825,13 +839,13 @@
    "title": "US approves $12bn Saudi missile warning system sale",
    "section": "Géopolitique",
    "first_reported": "2026-12-21T22:42:18Z",
-   "last_reported": "2026-12-22T19:13:55Z",
-   "outlets": 27,
+   "last_reported": "2026-12-22T19:39:00Z",
+   "outlets": 28,
    "countries": 24,
-   "risk_score": 4.1,
+   "risk_score": 4.6,
    "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 679262,
@@ -860,6 +874,20 @@
    "risk_band": "none detected",
    "confidence_pct": 82,
    "status": "peaking"
+  },
+  {
+   "id": 678929,
+   "url": "https://athenaglauxintelligence.news/fr/event/678929.html",
+   "title": "Iraq vows to prevent attacks on neighbors, defend its sovereignty",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-21T21:44:36Z",
+   "last_reported": "2026-12-22T15:38:22Z",
+   "outlets": 8,
+   "countries": 5,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 88,
+   "status": "spreading"
   },
   {
    "id": 678842,
@@ -902,6 +930,20 @@
    "risk_band": "low",
    "confidence_pct": 81,
    "status": "fading"
+  },
+  {
+   "id": 678686,
+   "url": "https://athenaglauxintelligence.news/fr/event/678686.html",
+   "title": "Diego Maradona death trial: Lead medical advisor sentenced to 10 years",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-21T21:25:00Z",
+   "last_reported": "2026-12-22T19:25:33Z",
+   "outlets": 38,
+   "countries": 24,
+   "risk_score": 7.3,
+   "risk_band": "high",
+   "confidence_pct": 88,
+   "status": "peaking"
   },
   {
    "id": 679279,
@@ -1007,13 +1049,13 @@
    "title": "Sanwo-Olu Bags CIS Fellowship, Highlights Lagos’ Use of Capital Market for Infrastructure",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-21T17:16:13Z",
-   "last_reported": "2026-12-22T17:47:05Z",
+   "last_reported": "2026-12-22T19:20:01Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 1.5,
-   "risk_band": "low",
-   "confidence_pct": 63,
-   "status": "fading"
+   "risk_score": 3.2,
+   "risk_band": "moderate",
+   "confidence_pct": 62,
+   "status": "peaking"
   },
   {
    "id": 676796,
@@ -1077,12 +1119,12 @@
    "title": "Onion prices drop nationwide as NADF boosts production",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-21T16:43:40Z",
-   "last_reported": "2026-12-22T14:06:27Z",
-   "outlets": 5,
+   "last_reported": "2026-12-22T19:04:02Z",
+   "outlets": 6,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 61,
+   "confidence_pct": 64,
    "status": "fading"
   },
   {
@@ -1287,8 +1329,8 @@
    "title": "Trump, Israel’s Eisenkot to meet for first time, with Iran and Gaza on agenda",
    "section": "Géopolitique",
    "first_reported": "2026-12-21T14:30:00Z",
-   "last_reported": "2026-12-22T18:56:51Z",
-   "outlets": 43,
+   "last_reported": "2026-12-22T19:34:44Z",
+   "outlets": 44,
    "countries": 25,
    "risk_score": 5.2,
    "risk_band": "elevated",
@@ -1301,13 +1343,13 @@
    "title": "Sharjah truck-bus crash: 11 Indians among 14 dead, confirms Indian ministry",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-21T14:24:26Z",
-   "last_reported": "2026-12-22T18:53:46Z",
+   "last_reported": "2026-12-22T19:23:32Z",
    "outlets": 10,
    "countries": 4,
-   "risk_score": 5.8,
+   "risk_score": 5.4,
    "risk_band": "elevated",
    "confidence_pct": 84,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 675464,
@@ -1396,15 +1438,15 @@
   {
    "id": 674246,
    "url": "https://athenaglauxintelligence.news/fr/event/674246.html",
-   "title": "Greek court sees evidence linking intelligence agency to Predator spyware since 2019",
+   "title": "Documents Link Greek Spy Agency to Predator Spyware",
    "section": "Géopolitique",
    "first_reported": "2026-12-21T13:19:29Z",
-   "last_reported": "2026-12-22T16:00:39Z",
-   "outlets": 8,
-   "countries": 5,
+   "last_reported": "2026-12-22T18:33:00Z",
+   "outlets": 9,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 83,
+   "confidence_pct": 85,
    "status": "fading"
   },
   {
@@ -1758,6 +1800,20 @@
    "status": "fading"
   },
   {
+   "id": 671791,
+   "url": "https://athenaglauxintelligence.news/fr/event/671791.html",
+   "title": "Iran likely behind ship attacks off Iraq: maritime experts",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-21T09:47:32Z",
+   "last_reported": "2026-12-22T19:40:29Z",
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 4.4,
+   "risk_band": "elevated",
+   "confidence_pct": 78,
+   "status": "peaking"
+  },
+  {
    "id": 671653,
    "url": "https://athenaglauxintelligence.news/fr/event/671653.html",
    "title": "Rape survivor Joanne Young arrives at court to face abusers ahead of sentencing",
@@ -1861,7 +1917,7 @@
    "title": "US welcomes Saddam Haftar’s appointment as east Libya army chief",
    "section": "Géopolitique",
    "first_reported": "2026-12-21T09:06:38Z",
-   "last_reported": "2026-12-22T18:02:05Z",
+   "last_reported": "2026-12-22T19:34:15Z",
    "outlets": 30,
    "countries": 19,
    "risk_score": 1.8,
@@ -1917,13 +1973,13 @@
    "title": "US lawmakers pass chip export restrictions aimed at China",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-21T08:16:32Z",
-   "last_reported": "2026-12-22T17:45:27Z",
+   "last_reported": "2026-12-22T19:12:38Z",
    "outlets": 47,
    "countries": 30,
    "risk_score": 3.1,
    "risk_band": "moderate",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 670713,
@@ -2584,20 +2640,6 @@
    "status": "fading"
   },
   {
-   "id": 667323,
-   "url": "https://athenaglauxintelligence.news/fr/event/667323.html",
-   "title": "China Records Three Cases Of MERS Virus Since 2015",
-   "section": "Santé et science",
-   "first_reported": "2026-12-21T00:31:28Z",
-   "last_reported": "2026-12-22T10:03:09Z",
-   "outlets": 37,
-   "countries": 24,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
-   "confidence_pct": 92,
-   "status": "fading"
-  },
-  {
    "id": 667140,
    "url": "https://athenaglauxintelligence.news/fr/event/667140.html",
    "title": "France reopens its consulate in Libya's Benghazi after 42 years",
@@ -3158,20 +3200,6 @@
    "status": "fading"
   },
   {
-   "id": 663651,
-   "url": "https://athenaglauxintelligence.news/fr/event/663651.html",
-   "title": "2 polar bears, likely a mother and cub, killed by police in Iceland",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-20T14:26:37Z",
-   "last_reported": "2026-12-22T16:46:22Z",
-   "outlets": 19,
-   "countries": 11,
-   "risk_score": 5.3,
-   "risk_band": "elevated",
-   "confidence_pct": 90,
-   "status": "fading"
-  },
-  {
    "id": 663536,
    "url": "https://athenaglauxintelligence.news/fr/event/663536.html",
    "title": "Zelensky says Ukraine has received another IRIS-T system from Germany",
@@ -3401,13 +3429,13 @@
    "title": "Soludo ​‌‌‌​‍​‍⁠⁠⁠​‌⁠‌‍​⁠⁠‌​inaugurates FRSC road traffic crash clinic in Anambra",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-20T10:27:20Z",
-   "last_reported": "2026-12-21T14:45:13Z",
-   "outlets": 5,
+   "last_reported": "2026-12-22T19:44:04Z",
+   "outlets": 6,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 61,
-   "status": "spreading"
+   "confidence_pct": 64,
+   "status": "fading"
   },
   {
    "id": 661690,
@@ -5524,6 +5552,20 @@
    "status": "fading"
   },
   {
+   "id": 641122,
+   "url": "https://athenaglauxintelligence.news/fr/event/641122.html",
+   "title": "Argentine court convicts six in Maradona homicide trial, doctor gets 10 year prison sentence",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-18T15:08:25Z",
+   "last_reported": "2026-12-22T19:20:00Z",
+   "outlets": 34,
+   "countries": 23,
+   "risk_score": 6.7,
+   "risk_band": "high",
+   "confidence_pct": 88,
+   "status": "peaking"
+  },
+  {
    "id": 641018,
    "url": "https://athenaglauxintelligence.news/fr/event/641018.html",
    "title": "James Bond game '007 First Light' to get sequel",
@@ -5944,20 +5986,6 @@
    "status": "fading"
   },
   {
-   "id": 638122,
-   "url": "https://athenaglauxintelligence.news/fr/event/638122.html",
-   "title": "China reports first MERS cases since 2015, with one death in Urumqi",
-   "section": "Santé et science",
-   "first_reported": "2026-12-18T11:14:29Z",
-   "last_reported": "2026-12-22T14:23:42Z",
-   "outlets": 23,
-   "countries": 14,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 91,
-   "status": "fading"
-  },
-  {
    "id": 638285,
    "url": "https://athenaglauxintelligence.news/fr/event/638285.html",
    "title": "Stanford student says ChatGPT helped reconstruct shredded Epstein documents",
@@ -6238,20 +6266,6 @@
    "status": "fading"
   },
   {
-   "id": 636321,
-   "url": "https://athenaglauxintelligence.news/fr/event/636321.html",
-   "title": "Canada has committed to $250 billion FDI in India over 15 years as part of trade deal: Goyal",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-18T08:44:10Z",
-   "last_reported": "2026-12-18T16:28:28Z",
-   "outlets": 9,
-   "countries": 1,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 69,
-   "status": "fading"
-  },
-  {
    "id": 636216,
    "url": "https://athenaglauxintelligence.news/fr/event/636216.html",
    "title": "Finland purchasing Israeli coastal artillery system, despite PM's opinion",
@@ -6263,6 +6277,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 79,
+   "status": "fading"
+  },
+  {
+   "id": 636321,
+   "url": "https://athenaglauxintelligence.news/fr/event/636321.html",
+   "title": "Canada has committed to $250 billion FDI in India over 15 years as part of trade deal: Goyal",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-18T08:44:10Z",
+   "last_reported": "2026-12-18T16:28:28Z",
+   "outlets": 9,
+   "countries": 1,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 69,
    "status": "fading"
   },
   {
@@ -7741,7 +7769,7 @@
    "title": "Anglo slumps after Chile copper mine ordered to shut over spill",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-17T13:33:00Z",
-   "last_reported": "2026-12-22T15:35:21Z",
+   "last_reported": "2026-12-22T19:41:09Z",
    "outlets": 14,
    "countries": 11,
    "risk_score": 2.9,
@@ -11654,118 +11682,6 @@
    "risk_band": "high",
    "confidence_pct": 82,
    "status": "fading"
-  },
-  {
-   "id": 593736,
-   "url": "https://athenaglauxintelligence.news/fr/event/593736.html",
-   "title": "US Senate Passes Eastern Mediterranean Gateway Act, Sending It to Trump",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-15T19:44:06Z",
-   "last_reported": "2026-12-21T16:40:00Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 0.9,
-   "risk_band": "low",
-   "confidence_pct": 82,
-   "status": "fading"
-  },
-  {
-   "id": 593843,
-   "url": "https://athenaglauxintelligence.news/fr/event/593843.html",
-   "title": "MacKenzie Scott donates $1 billion to Feeding America",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-15T19:41:43Z",
-   "last_reported": "2026-12-16T16:33:32Z",
-   "outlets": 10,
-   "countries": 7,
-   "risk_score": 0.8,
-   "risk_band": "low",
-   "confidence_pct": 86,
-   "status": "fading"
-  },
-  {
-   "id": 593793,
-   "url": "https://athenaglauxintelligence.news/fr/event/593793.html",
-   "title": "Flight diverted after 9 hours in the air after man locks himself in toilet with wife",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-15T19:32:19Z",
-   "last_reported": "2026-12-16T18:26:28Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 77,
-   "status": "spreading"
-  },
-  {
-   "id": 613084,
-   "url": "https://athenaglauxintelligence.news/fr/event/613084.html",
-   "title": "Trump confirmed that it will put in place safeguards about artificial intelligence if China takes similar measures",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-15T19:30:00Z",
-   "last_reported": "2026-12-17T02:38:15Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 75,
-   "status": "spreading"
-  },
-  {
-   "id": 593877,
-   "url": "https://athenaglauxintelligence.news/fr/event/593877.html",
-   "title": "Russia Finds New Buyers for Diesel Rejected by the U.S.",
-   "section": "Énergie et environnement",
-   "first_reported": "2026-12-15T19:28:20Z",
-   "last_reported": "2026-12-16T15:06:40Z",
-   "outlets": 11,
-   "countries": 10,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 89,
-   "status": "fading"
-  },
-  {
-   "id": 593992,
-   "url": "https://athenaglauxintelligence.news/fr/event/593992.html",
-   "title": "Seven killed, 20 injured in Russian missile attack on Kyiv on Dec 15",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-15T19:26:00Z",
-   "last_reported": "2026-12-16T11:22:23Z",
-   "outlets": 23,
-   "countries": 19,
-   "risk_score": 5.9,
-   "risk_band": "elevated",
-   "confidence_pct": 91,
-   "status": "fading"
-  },
-  {
-   "id": 593758,
-   "url": "https://athenaglauxintelligence.news/fr/event/593758.html",
-   "title": "Argentina's first presidential election in 20 years.",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-15T19:23:52Z",
-   "last_reported": "2026-12-17T18:37:52Z",
-   "outlets": 10,
-   "countries": 9,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 89,
-   "status": "fading"
-  },
-  {
-   "id": 593931,
-   "url": "https://athenaglauxintelligence.news/fr/event/593931.html",
-   "title": "Canada’s spy agency says shooting at US consulate in Toronto bears ‘hallmarks’ of Iran",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-15T19:19:33Z",
-   "last_reported": "2026-12-17T05:41:14Z",
-   "outlets": 14,
-   "countries": 8,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 85,
-   "status": "peaking"
   }
  ]
 }
