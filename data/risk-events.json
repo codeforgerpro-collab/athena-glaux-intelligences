@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-22T23:33:24Z",
+ "generated": "2026-12-22T23:49:00Z",
  "window_days": 7,
  "language": "en",
- "count": 1744,
+ "count": 1743,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -55,7 +55,7 @@
    "title": "LNG carrier jointly owned by Qatar’s Nakilat hit by ‘unidentified object’ in Gulf",
    "section": "Energy & Environment",
    "first_reported": "2026-12-22T19:09:59Z",
-   "last_reported": "2026-12-22T21:51:00Z",
+   "last_reported": "2026-12-22T23:39:00Z",
    "outlets": 6,
    "countries": 6,
    "risk_score": 4.4,
@@ -181,12 +181,12 @@
    "title": "North Korea Threatens To Target Japan Over Military Buildup",
    "section": "Geopolitics",
    "first_reported": "2026-12-22T16:30:47Z",
-   "last_reported": "2026-12-22T23:20:24Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 3.6,
-   "risk_band": "moderate",
-   "confidence_pct": 75,
+   "last_reported": "2026-12-22T23:44:24Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 4.7,
+   "risk_band": "elevated",
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -363,13 +363,13 @@
    "title": "Intel wins major China AI chip commitments as Nvidia falters",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-22T14:42:21Z",
-   "last_reported": "2026-12-22T17:39:11Z",
-   "outlets": 5,
-   "countries": 4,
+   "last_reported": "2026-12-22T23:37:14Z",
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 79,
-   "status": "spreading"
+   "confidence_pct": 82,
+   "status": "emerging"
   },
   {
    "id": 687793,
@@ -587,7 +587,7 @@
    "title": "Pentagon chief summoned to testify before US Senate on Iran war",
    "section": "Geopolitics",
    "first_reported": "2026-12-22T11:31:56Z",
-   "last_reported": "2026-12-22T22:57:15Z",
+   "last_reported": "2026-12-22T23:26:12Z",
    "outlets": 26,
    "countries": 17,
    "risk_score": 6.9,
@@ -666,32 +666,32 @@
    "status": "fading"
   },
   {
+   "id": 688736,
+   "url": "https://athenaglauxintelligence.news/event/688736.html",
+   "title": "‘Holy grail’: SpaceX Starship lands safely, completing first full recovery of orbital rocket",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-22T11:00:00Z",
+   "last_reported": "2026-12-22T23:29:12Z",
+   "outlets": 18,
+   "countries": 12,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 89,
+   "status": "spreading"
+  },
+  {
    "id": 685353,
    "url": "https://athenaglauxintelligence.news/event/685353.html",
    "title": "SpaceX aims to complete historic Starship double-catch",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-22T11:00:00Z",
    "last_reported": "2026-12-22T23:26:38Z",
-   "outlets": 8,
+   "outlets": 9,
    "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 85,
-   "status": "spreading"
-  },
-  {
-   "id": 688736,
-   "url": "https://athenaglauxintelligence.news/event/688736.html",
-   "title": "‘Holy grail’: SpaceX Starship lands safely, completing first full recovery of orbital rocket",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-22T11:00:00Z",
-   "last_reported": "2026-12-22T22:30:37Z",
-   "outlets": 17,
-   "countries": 11,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 89,
-   "status": "spreading"
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 685391,
@@ -951,7 +951,7 @@
    "title": "European Union pushes back on new US chip restrictions in latest trade dispute",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-22T08:41:15Z",
-   "last_reported": "2026-12-22T19:35:00Z",
+   "last_reported": "2026-12-22T23:19:42Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 1.3,
@@ -1378,20 +1378,6 @@
    "risk_band": "none detected",
    "confidence_pct": 67,
    "status": "peaking"
-  },
-  {
-   "id": 686529,
-   "url": "https://athenaglauxintelligence.news/event/686529.html",
-   "title": "Androulakis and Dimitriadis Due in Court as Predator Trial Resumes",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-22T06:00:09Z",
-   "last_reported": "2026-12-22T13:02:37Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.9,
-   "risk_band": "low",
-   "confidence_pct": 66,
-   "status": "spreading"
   },
   {
    "id": 682484,
@@ -2169,7 +2155,7 @@
    "title": "Hezbollah's battalions are lurking four people by targeting a car in the Slow.",
    "section": "Geopolitics",
    "first_reported": "2026-12-21T23:22:31Z",
-   "last_reported": "2026-12-21T23:36:29Z",
+   "last_reported": "2026-12-22T23:36:43Z",
    "outlets": 3,
    "countries": 2,
    "risk_score": 2.7,
@@ -2184,11 +2170,11 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-21T23:14:35Z",
    "last_reported": "2026-12-22T22:32:16Z",
-   "outlets": 9,
-   "countries": 4,
-   "risk_score": 5.5,
+   "outlets": 10,
+   "countries": 5,
+   "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -2752,6 +2738,20 @@
    "status": "spreading"
   },
   {
+   "id": 677562,
+   "url": "https://athenaglauxintelligence.news/event/677562.html",
+   "title": "Israel apologises to Nepal, pledges support for injured peacekeepers",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-21T18:49:10Z",
+   "last_reported": "2026-12-22T16:53:31Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 5.3,
+   "risk_band": "elevated",
+   "confidence_pct": 75,
+   "status": "spreading"
+  },
+  {
    "id": 677858,
    "url": "https://athenaglauxintelligence.news/event/677858.html",
    "title": "Iran Reports US Attacks on Vessels to IMO as It Seeks to Pressure Blockade",
@@ -2959,6 +2959,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 74,
+   "status": "fading"
+  },
+  {
+   "id": 676768,
+   "url": "https://athenaglauxintelligence.news/event/676768.html",
+   "title": "MSC Cruises orders four LNG-powered ships at Meyer Werft",
+   "section": "Business",
+   "first_reported": "2026-12-21T16:46:20Z",
+   "last_reported": "2026-12-22T23:33:00Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 72,
    "status": "fading"
   },
   {
@@ -3471,7 +3485,7 @@
    "title": "Trump, Israel’s Eisenkot to meet for first time, with Iran and Gaza on agenda",
    "section": "Geopolitics",
    "first_reported": "2026-12-21T14:30:00Z",
-   "last_reported": "2026-12-22T22:40:57Z",
+   "last_reported": "2026-12-22T23:27:36Z",
    "outlets": 85,
    "countries": 45,
    "risk_score": 6.0,
@@ -4093,6 +4107,20 @@
    "risk_score": 1.9,
    "risk_band": "low",
    "confidence_pct": 70,
+   "status": "spreading"
+  },
+  {
+   "id": 673225,
+   "url": "https://athenaglauxintelligence.news/event/673225.html",
+   "title": "CDC has a plan to eliminate measles again",
+   "section": "Health & Science",
+   "first_reported": "2026-12-21T12:00:03Z",
+   "last_reported": "2026-12-22T22:14:26Z",
+   "outlets": 10,
+   "countries": 4,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -5244,20 +5272,6 @@
    "status": "fading"
   },
   {
-   "id": 670788,
-   "url": "https://athenaglauxintelligence.news/event/670788.html",
-   "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-21T08:10:43Z",
-   "last_reported": "2026-12-22T19:46:27Z",
-   "outlets": 44,
-   "countries": 25,
-   "risk_score": 7.2,
-   "risk_band": "high",
-   "confidence_pct": 86,
-   "status": "fading"
-  },
-  {
    "id": 670588,
    "url": "https://athenaglauxintelligence.news/event/670588.html",
    "title": "Israel rejects French foreign minister's account of entering Gaza and blockade being lifted",
@@ -6026,20 +6040,6 @@
    "risk_band": "moderate",
    "confidence_pct": 77,
    "status": "fading"
-  },
-  {
-   "id": 669042,
-   "url": "https://athenaglauxintelligence.news/event/669042.html",
-   "title": "Former EYP chief Kontoleon refuses to answer Predator questions in court",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-21T04:30:42Z",
-   "last_reported": "2026-12-21T19:12:30Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 57,
-   "status": "peaking"
   },
   {
    "id": 668783,
@@ -12291,7 +12291,7 @@
    "title": "Death toll from landslide in central-western Peru rises to 21",
    "section": "Energy & Environment",
    "first_reported": "2026-12-18T16:30:09Z",
-   "last_reported": "2026-12-22T17:00:25Z",
+   "last_reported": "2026-12-22T23:45:00Z",
    "outlets": 7,
    "countries": 6,
    "risk_score": 6.2,
@@ -15830,16 +15830,16 @@
   {
    "id": 654577,
    "url": "https://athenaglauxintelligence.news/event/654577.html",
-   "title": "Yuletide: NSCDC deploys 4,000 personnel across FCT",
+   "title": "Yuletide: NSCDC deploys 2,548 personnel across Kwara’s 16 LGs",
    "section": "Geopolitics",
    "first_reported": "2026-12-17T19:52:13Z",
-   "last_reported": "2026-12-22T19:43:20Z",
+   "last_reported": "2026-12-23T00:12:55Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 0.8,
+   "risk_score": 1.0,
    "risk_band": "low",
    "confidence_pct": 64,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 628199,
@@ -23645,8 +23645,8 @@
    "title": "Fencing events moved from Europe over EU sanctions on Russia",
    "section": "Geopolitics",
    "first_reported": "2026-12-16T06:00:38Z",
-   "last_reported": "2026-12-22T22:59:51Z",
-   "outlets": 99,
+   "last_reported": "2026-12-22T23:17:45Z",
+   "outlets": 100,
    "countries": 54,
    "risk_score": 8.3,
    "risk_band": "critical",
@@ -24408,20 +24408,6 @@
    "risk_band": "elevated",
    "confidence_pct": 89,
    "status": "peaking"
-  },
-  {
-   "id": 595706,
-   "url": "https://athenaglauxintelligence.news/event/595706.html",
-   "title": "Micron, Apple sign US$8.5 billion deal for US-made memory chips",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-15T23:35:29Z",
-   "last_reported": "2026-12-19T16:10:00Z",
-   "outlets": 11,
-   "countries": 6,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 86,
-   "status": "fading"
   }
  ]
 }
