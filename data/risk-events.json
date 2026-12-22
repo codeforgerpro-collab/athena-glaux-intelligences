@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-22T16:58:06Z",
+ "generated": "2026-12-22T17:15:56Z",
  "window_days": 7,
  "language": "en",
- "count": 834,
+ "count": 837,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -22,6 +22,34 @@
    "status": "spreading"
   },
   {
+   "id": 686164,
+   "url": "https://athenaglauxintelligence.news/event/686164.html",
+   "title": "Putin touts Eurasian Economic Union as self-sufficient economic bloc",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-22T12:20:22Z",
+   "last_reported": "2026-12-22T16:53:10Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 73,
+   "status": "peaking"
+  },
+  {
+   "id": 687306,
+   "url": "https://athenaglauxintelligence.news/event/687306.html",
+   "title": "UN raises Gaza appeal, citing immense needs and costly restrictions",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-22T12:00:00Z",
+   "last_reported": "2026-12-22T14:47:30Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 76,
+   "status": "spreading"
+  },
+  {
    "id": 685486,
    "url": "https://athenaglauxintelligence.news/event/685486.html",
    "title": "Zelensky to hold phone call with Trump tomorrow",
@@ -36,12 +64,26 @@
    "status": "peaking"
   },
   {
+   "id": 685966,
+   "url": "https://athenaglauxintelligence.news/event/685966.html",
+   "title": "New tenancy law is a game changer – Kogi govt",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-22T11:04:12Z",
+   "last_reported": "2026-12-22T15:43:59Z",
+   "outlets": 5,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 60,
+   "status": "spreading"
+  },
+  {
    "id": 685162,
    "url": "https://athenaglauxintelligence.news/event/685162.html",
    "title": "19:19 Lukashenko shares EAEU leaders’ decision on referendum in Armenia President",
    "section": "Geopolitics",
    "first_reported": "2026-12-22T10:43:10Z",
-   "last_reported": "2026-12-22T16:30:23Z",
+   "last_reported": "2026-12-22T17:07:39Z",
    "outlets": 5,
    "countries": 5,
    "risk_score": 0.0,
@@ -123,15 +165,29 @@
    "id": 684728,
    "url": "https://athenaglauxintelligence.news/event/684728.html",
    "title": "JSW eyes Rs 45,000 crore investment in Singur, plans EV hub 18 years after Tata Nano exit",
-   "section": "Trade & Industry",
+   "section": "Business",
    "first_reported": "2026-12-22T08:46:31Z",
-   "last_reported": "2026-12-22T16:02:10Z",
-   "outlets": 7,
+   "last_reported": "2026-12-22T16:53:54Z",
+   "outlets": 8,
    "countries": 1,
-   "risk_score": 1.1,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 64,
+   "confidence_pct": 66,
    "status": "spreading"
+  },
+  {
+   "id": 684168,
+   "url": "https://athenaglauxintelligence.news/event/684168.html",
+   "title": "Man, 22, remanded over alleged rape after Nicosia party",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-22T08:30:37Z",
+   "last_reported": "2026-12-22T15:15:50Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 3.7,
+   "risk_band": "moderate",
+   "confidence_pct": 74,
+   "status": "peaking"
   },
   {
    "id": 683649,
@@ -184,10 +240,10 @@
    "last_reported": "2026-12-22T12:26:31Z",
    "outlets": 5,
    "countries": 2,
-   "risk_score": 0.9,
+   "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 66,
-   "status": "fading"
+   "confidence_pct": 67,
+   "status": "emerging"
   },
   {
    "id": 683399,
@@ -260,20 +316,6 @@
    "status": "emerging"
   },
   {
-   "id": 682435,
-   "url": "https://athenaglauxintelligence.news/event/682435.html",
-   "title": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-22T05:50:00Z",
-   "last_reported": "2026-12-22T13:23:24Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 1.4,
-   "risk_band": "low",
-   "confidence_pct": 82,
-   "status": "emerging"
-  },
-  {
    "id": 682705,
    "url": "https://athenaglauxintelligence.news/event/682705.html",
    "title": "Chinese satellite weapon test marks 'Sputnik moment' in new space race",
@@ -330,6 +372,34 @@
    "status": "spreading"
   },
   {
+   "id": 682109,
+   "url": "https://athenaglauxintelligence.news/event/682109.html",
+   "title": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-22T05:12:05Z",
+   "last_reported": "2026-12-22T17:04:57Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 87,
+   "status": "spreading"
+  },
+  {
+   "id": 684414,
+   "url": "https://athenaglauxintelligence.news/event/684414.html",
+   "title": "Congress MPs protest against Lakshadweep cargo restrictions, Priyanka says govt 'suppressing people's voices'",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-22T04:58:55Z",
+   "last_reported": "2026-12-22T14:57:28Z",
+   "outlets": 5,
+   "countries": 1,
+   "risk_score": 2.7,
+   "risk_band": "moderate",
+   "confidence_pct": 60,
+   "status": "peaking"
+  },
+  {
    "id": 683166,
    "url": "https://athenaglauxintelligence.news/event/683166.html",
    "title": "Iran security chief vows revenge for 'assassinations'",
@@ -374,7 +444,7 @@
   {
    "id": 686571,
    "url": "https://athenaglauxintelligence.news/event/686571.html",
-   "title": "Xbox Live Down In ‘Major Outage’",
+   "title": "Xbox outage today: Is Xbox live down?",
    "section": "Trade & Industry",
    "first_reported": "2026-12-22T04:00:00Z",
    "last_reported": "2026-12-22T15:17:34Z",
@@ -386,20 +456,6 @@
    "status": "spreading"
   },
   {
-   "id": 682995,
-   "url": "https://athenaglauxintelligence.news/event/682995.html",
-   "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-22T03:30:19Z",
-   "last_reported": "2026-12-22T13:54:22Z",
-   "outlets": 31,
-   "countries": 20,
-   "risk_score": 5.2,
-   "risk_band": "elevated",
-   "confidence_pct": 90,
-   "status": "peaking"
-  },
-  {
    "id": 681272,
    "url": "https://athenaglauxintelligence.news/event/681272.html",
    "title": "Sheikh Hasina could return to Bangladesh between 25 and 27 December: HT report",
@@ -408,10 +464,10 @@
    "last_reported": "2026-12-22T14:35:23Z",
    "outlets": 10,
    "countries": 3,
-   "risk_score": 2.9,
+   "risk_score": 2.8,
    "risk_band": "moderate",
    "confidence_pct": 76,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 682365,
@@ -503,12 +559,12 @@
    "title": "Forget Trump’s truce: Congress sets stage for new clash with China",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-22T01:07:20Z",
-   "last_reported": "2026-12-22T15:44:56Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 1.3,
+   "last_reported": "2026-12-22T17:05:14Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 78,
+   "confidence_pct": 82,
    "status": "spreading"
   },
   {
@@ -573,7 +629,7 @@
    "title": "Eisenkot lands in Florida for first Trump meeting as Netanyahu slams government on Fox News",
    "section": "Geopolitics",
    "first_reported": "2026-12-22T00:28:53Z",
-   "last_reported": "2026-12-22T15:21:14Z",
+   "last_reported": "2026-12-22T17:07:38Z",
    "outlets": 37,
    "countries": 21,
    "risk_score": 5.4,
@@ -702,7 +758,7 @@
    "last_reported": "2026-12-22T14:44:00Z",
    "outlets": 16,
    "countries": 10,
-   "risk_score": 7.0,
+   "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 88,
    "status": "fading"
@@ -755,12 +811,12 @@
    "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
    "section": "Business",
    "first_reported": "2026-12-21T21:13:24Z",
-   "last_reported": "2026-12-22T16:36:21Z",
-   "outlets": 10,
-   "countries": 6,
-   "risk_score": 1.7,
+   "last_reported": "2026-12-22T16:59:03Z",
+   "outlets": 11,
+   "countries": 7,
+   "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 84,
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -797,10 +853,10 @@
    "title": "Zelensky: Ukraine uses FP-7 ballistic missile for first time to strike Russian target",
    "section": "Geopolitics",
    "first_reported": "2026-12-21T19:15:00Z",
-   "last_reported": "2026-12-22T16:25:09Z",
+   "last_reported": "2026-12-22T17:07:02Z",
    "outlets": 33,
    "countries": 26,
-   "risk_score": 7.8,
+   "risk_score": 7.7,
    "risk_band": "high",
    "confidence_pct": 91,
    "status": "peaking"
@@ -994,12 +1050,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-21T15:51:00Z",
    "last_reported": "2026-12-22T16:42:23Z",
-   "outlets": 7,
-   "countries": 6,
+   "outlets": 8,
+   "countries": 7,
    "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 80,
-   "status": "peaking"
+   "confidence_pct": 82,
+   "status": "spreading"
   },
   {
    "id": 676365,
@@ -1100,15 +1156,29 @@
    "status": "fading"
   },
   {
+   "id": 675687,
+   "url": "https://athenaglauxintelligence.news/event/675687.html",
+   "title": "Trump, Israel’s Eisenkot to meet for first time, with Iran and Gaza on agenda",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-21T14:30:00Z",
+   "last_reported": "2026-12-22T17:01:00Z",
+   "outlets": 23,
+   "countries": 13,
+   "risk_score": 5.4,
+   "risk_band": "elevated",
+   "confidence_pct": 91,
+   "status": "spreading"
+  },
+  {
    "id": 675285,
    "url": "https://athenaglauxintelligence.news/event/675285.html",
-   "title": "Several Indians among 12 killed, 31 injured in Sharjah road accident",
+   "title": "Sharjah truck-bus crash: 11 Indians among 14 dead, confirms Indian ministry",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-21T14:24:26Z",
    "last_reported": "2026-12-22T16:24:32Z",
    "outlets": 10,
    "countries": 4,
-   "risk_score": 5.7,
+   "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 84,
    "status": "spreading"
@@ -1203,12 +1273,26 @@
    "title": "Greek court sees evidence linking intelligence agency to Predator spyware since 2019",
    "section": "Geopolitics",
    "first_reported": "2026-12-21T13:19:29Z",
-   "last_reported": "2026-12-22T10:30:00Z",
+   "last_reported": "2026-12-22T16:00:39Z",
    "outlets": 8,
    "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 83,
+   "status": "fading"
+  },
+  {
+   "id": 674224,
+   "url": "https://athenaglauxintelligence.news/event/674224.html",
+   "title": "Zelenskiy names new ambassadors in major diplomatic reshuffle",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-21T13:17:21Z",
+   "last_reported": "2026-12-22T15:41:44Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 86,
    "status": "peaking"
   },
   {
@@ -1329,7 +1413,7 @@
    "title": "UN official says Lebanon needs international support as UNIFIL mandate set to end",
    "section": "Geopolitics",
    "first_reported": "2026-12-21T12:00:00Z",
-   "last_reported": "2026-12-22T16:11:26Z",
+   "last_reported": "2026-12-22T16:46:12Z",
    "outlets": 8,
    "countries": 8,
    "risk_score": 4.3,
@@ -1497,10 +1581,10 @@
    "title": "US military holds drills near Guantanamo Bay in Cuba as tension rises",
    "section": "Geopolitics",
    "first_reported": "2026-12-21T10:00:31Z",
-   "last_reported": "2026-12-22T16:47:02Z",
-   "outlets": 17,
-   "countries": 15,
-   "risk_score": 5.9,
+   "last_reported": "2026-12-22T16:56:29Z",
+   "outlets": 18,
+   "countries": 16,
+   "risk_score": 6.0,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "spreading"
@@ -1788,16 +1872,16 @@
   {
    "id": 670667,
    "url": "https://athenaglauxintelligence.news/event/670667.html",
-   "title": "Miloš Vučević, former Prime Minister of Serbia, arrested.",
+   "title": "With Miloš Vučević, the President of the Supervisory Board of Aviation Control was Arrested",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-21T07:44:19Z",
-   "last_reported": "2026-12-22T13:23:54Z",
-   "outlets": 32,
-   "countries": 17,
-   "risk_score": 5.4,
+   "last_reported": "2026-12-22T15:40:00Z",
+   "outlets": 33,
+   "countries": 18,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 90,
-   "status": "fading"
+   "confidence_pct": 89,
+   "status": "peaking"
   },
   {
    "id": 670246,
@@ -1862,12 +1946,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-21T07:16:17Z",
    "last_reported": "2026-12-22T16:52:02Z",
-   "outlets": 21,
-   "countries": 12,
-   "risk_score": 7.0,
+   "outlets": 22,
+   "countries": 13,
+   "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 671456,
@@ -1948,9 +2032,9 @@
    "last_reported": "2026-12-22T16:51:53Z",
    "outlets": 6,
    "countries": 3,
-   "risk_score": 1.6,
+   "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 74,
+   "confidence_pct": 75,
    "status": "fading"
   },
   {
@@ -2106,20 +2190,6 @@
    "risk_band": "none detected",
    "confidence_pct": 80,
    "status": "peaking"
-  },
-  {
-   "id": 668422,
-   "url": "https://athenaglauxintelligence.news/event/668422.html",
-   "title": "Two Vessels Struck, Set Ablaze in Hormuz",
-   "section": "Trade & Industry",
-   "first_reported": "2026-12-21T03:38:41Z",
-   "last_reported": "2026-12-22T13:30:08Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 78,
-   "status": "fading"
   },
   {
    "id": 668061,
@@ -2631,7 +2701,7 @@
    "title": "US chip export bill draws backlash from China, EU after 331-0 House vote",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-20T18:01:44Z",
-   "last_reported": "2026-12-22T15:19:38Z",
+   "last_reported": "2026-12-22T17:00:00Z",
    "outlets": 46,
    "countries": 29,
    "risk_score": 2.1,
@@ -6047,7 +6117,7 @@
    "title": "Death toll in Lampedusa shipwreck rises to 19",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-18T07:59:24Z",
-   "last_reported": "2026-12-20T17:34:16Z",
+   "last_reported": "2026-12-22T17:00:56Z",
    "outlets": 41,
    "countries": 29,
    "risk_score": 6.3,
@@ -6859,13 +6929,13 @@
    "title": "Yuletide: NSCDC deploys 4,000 personnel across FCT",
    "section": "Geopolitics",
    "first_reported": "2026-12-17T19:52:13Z",
-   "last_reported": "2026-12-22T16:06:25Z",
+   "last_reported": "2026-12-22T18:01:33Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 63,
-   "status": "peaking"
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 64,
+   "status": "spreading"
   },
   {
    "id": 628199,
@@ -10709,7 +10779,7 @@
    "title": "Polish president vetoes bill on Russia sanctions citing threat to free speech",
    "section": "Geopolitics",
    "first_reported": "2026-12-16T06:00:38Z",
-   "last_reported": "2026-12-22T16:33:00Z",
+   "last_reported": "2026-12-22T17:06:08Z",
    "outlets": 89,
    "countries": 49,
    "risk_score": 8.3,
@@ -11654,34 +11724,6 @@
    "risk_band": "low",
    "confidence_pct": 76,
    "status": "fading"
-  },
-  {
-   "id": 607753,
-   "url": "https://athenaglauxintelligence.news/event/607753.html",
-   "title": "Rs 97 lakh compensation package for family of each deceased mine worker; CM says no objection to CBI probe",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-15T17:06:14Z",
-   "last_reported": "2026-12-17T07:21:33Z",
-   "outlets": 14,
-   "countries": 15,
-   "risk_score": 3.5,
-   "risk_band": "moderate",
-   "confidence_pct": 80,
-   "status": "fading"
-  },
-  {
-   "id": 592524,
-   "url": "https://athenaglauxintelligence.news/event/592524.html",
-   "title": "Trump to sit for deposition in $10 billion BBC defamation case on January 19",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-15T17:02:45Z",
-   "last_reported": "2026-12-16T10:47:46Z",
-   "outlets": 18,
-   "countries": 8,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 87,
-   "status": "peaking"
   }
  ]
 }
