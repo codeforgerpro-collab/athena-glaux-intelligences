@@ -1,12 +1,40 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-22T17:47:47Z",
+ "generated": "2026-12-22T18:18:17Z",
  "window_days": 7,
  "language": "el",
- "count": 831,
+ "count": 837,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 688162,
+   "url": "https://athenaglauxintelligence.news/el/event/688162.html",
+   "title": "'Italy to send 12 decommissioned Eurofighter jets to Kyiv' - Bloomberg",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-22T15:45:59Z",
+   "last_reported": "2026-12-22T17:48:00Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 4.2,
+   "risk_band": "elevated",
+   "confidence_pct": 83,
+   "status": "spreading"
+  },
+  {
+   "id": 687646,
+   "url": "https://athenaglauxintelligence.news/el/event/687646.html",
+   "title": "Intel wins major China AI chip commitments as Nvidia falters",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-22T14:42:21Z",
+   "last_reported": "2026-12-22T17:39:11Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 79,
+   "status": "spreading"
+  },
   {
    "id": 687462,
    "url": "https://athenaglauxintelligence.news/el/event/687462.html",
@@ -55,13 +83,13 @@
    "title": "UN raises Gaza appeal, citing immense needs and costly restrictions",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-22T12:00:00Z",
-   "last_reported": "2026-12-22T14:47:30Z",
-   "outlets": 5,
+   "last_reported": "2026-12-22T17:39:07Z",
+   "outlets": 6,
    "countries": 4,
-   "risk_score": 0.9,
+   "risk_score": 0.8,
    "risk_band": "low",
-   "confidence_pct": 76,
-   "status": "spreading"
+   "confidence_pct": 80,
+   "status": "fading"
   },
   {
    "id": 685486,
@@ -97,12 +125,12 @@
    "title": "19:19 Lukashenko shares EAEU leaders’ decision on referendum in Armenia President",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-22T10:43:10Z",
-   "last_reported": "2026-12-22T17:07:39Z",
-   "outlets": 6,
+   "last_reported": "2026-12-22T18:08:53Z",
+   "outlets": 7,
    "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 80,
+   "confidence_pct": 82,
    "status": "spreading"
   },
   {
@@ -125,12 +153,12 @@
    "title": "El Nino to peak in January, remain strong, says UN",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-22T09:55:35Z",
-   "last_reported": "2026-12-22T15:45:47Z",
-   "outlets": 15,
+   "last_reported": "2026-12-22T19:11:38Z",
+   "outlets": 16,
    "countries": 10,
    "risk_score": 2.5,
    "risk_band": "moderate",
-   "confidence_pct": 90,
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -280,12 +308,12 @@
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-22T07:15:19Z",
    "last_reported": "2026-12-22T17:36:34Z",
-   "outlets": 7,
-   "countries": 2,
-   "risk_score": 5.2,
+   "outlets": 8,
+   "countries": 3,
+   "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 78,
-   "status": "spreading"
+   "confidence_pct": 83,
+   "status": "fading"
   },
   {
    "id": 683534,
@@ -419,26 +447,26 @@
    "title": "Iran security chief vows revenge for 'assassinations'",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-22T04:23:05Z",
-   "last_reported": "2026-12-22T16:35:45Z",
-   "outlets": 30,
-   "countries": 17,
-   "risk_score": 6.9,
+   "last_reported": "2026-12-22T17:50:00Z",
+   "outlets": 31,
+   "countries": 18,
+   "risk_score": 7.4,
    "risk_band": "high",
-   "confidence_pct": 90,
-   "status": "fading"
+   "confidence_pct": 91,
+   "status": "peaking"
   },
   {
    "id": 681683,
    "url": "https://athenaglauxintelligence.news/el/event/681683.html",
-   "title": "Long-distance trains to occupied Crimea are suspended, and now a bridge on another route in is temporarily shut",
+   "title": "Missile War Monitor: Ukrainian drones shut the Henichesk bridge, Russia's back road into Crimea",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-22T04:10:00Z",
    "last_reported": "2026-12-22T17:47:04Z",
-   "outlets": 8,
+   "outlets": 9,
    "countries": 3,
    "risk_score": 2.4,
    "risk_band": "moderate",
-   "confidence_pct": 82,
+   "confidence_pct": 83,
    "status": "spreading"
   },
   {
@@ -498,6 +526,20 @@
    "status": "peaking"
   },
   {
+   "id": 689158,
+   "url": "https://athenaglauxintelligence.news/el/event/689158.html",
+   "title": "Landslide in southern Peru kills at least 23 people",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-22T02:30:33Z",
+   "last_reported": "2026-12-22T18:01:14Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 74,
+   "status": "spreading"
+  },
+  {
    "id": 680977,
    "url": "https://athenaglauxintelligence.news/el/event/680977.html",
    "title": "China summons its chipmakers over threat from new US controls",
@@ -545,13 +587,13 @@
    "title": "America loses it over ‘corrupt’ $25M deal that gives Trump control of Red Cross building land",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-22T01:15:18Z",
-   "last_reported": "2026-12-22T17:13:36Z",
-   "outlets": 25,
-   "countries": 16,
-   "risk_score": 2.0,
+   "last_reported": "2026-12-22T17:51:34Z",
+   "outlets": 28,
+   "countries": 17,
+   "risk_score": 2.3,
    "risk_band": "moderate",
-   "confidence_pct": 88,
-   "status": "peaking"
+   "confidence_pct": 87,
+   "status": "spreading"
   },
   {
    "id": 680317,
@@ -594,6 +636,20 @@
    "risk_band": "low",
    "confidence_pct": 68,
    "status": "spreading"
+  },
+  {
+   "id": 680651,
+   "url": "https://athenaglauxintelligence.news/el/event/680651.html",
+   "title": "Germany’s Merz rejects study group on banning far-right AfD",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-22T01:04:00Z",
+   "last_reported": "2026-12-22T17:54:19Z",
+   "outlets": 12,
+   "countries": 10,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 87,
+   "status": "peaking"
   },
   {
    "id": 680162,
@@ -643,10 +699,10 @@
    "title": "Eisenkot lands in Florida as Netanyahu bashes him on Trump's favorite morning show",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-22T00:28:53Z",
-   "last_reported": "2026-12-22T17:07:38Z",
-   "outlets": 38,
-   "countries": 21,
-   "risk_score": 4.8,
+   "last_reported": "2026-12-22T17:36:50Z",
+   "outlets": 39,
+   "countries": 22,
+   "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "fading"
@@ -826,11 +882,11 @@
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-21T21:13:24Z",
    "last_reported": "2026-12-22T17:37:25Z",
-   "outlets": 11,
+   "outlets": 12,
    "countries": 7,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 86,
+   "risk_score": 3.0,
+   "risk_band": "moderate",
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -895,13 +951,27 @@
    "title": "New Israeli Prime Minister meets Trump for the first time.",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-21T17:24:20Z",
-   "last_reported": "2026-12-22T16:45:42Z",
+   "last_reported": "2026-12-22T17:58:44Z",
    "outlets": 16,
    "countries": 12,
    "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 92,
    "status": "spreading"
+  },
+  {
+   "id": 677766,
+   "url": "https://athenaglauxintelligence.news/el/event/677766.html",
+   "title": "Sanwo-Olu Bags CIS Fellowship, Highlights Lagos’ Use of Capital Market for Infrastructure",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-21T17:16:13Z",
+   "last_reported": "2026-12-22T17:47:05Z",
+   "outlets": 5,
+   "countries": 1,
+   "risk_score": 1.5,
+   "risk_band": "low",
+   "confidence_pct": 63,
+   "status": "fading"
   },
   {
    "id": 676796,
@@ -994,12 +1064,12 @@
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-21T16:31:49Z",
    "last_reported": "2026-12-22T17:43:12Z",
-   "outlets": 13,
+   "outlets": 14,
    "countries": 8,
    "risk_score": 4.3,
    "risk_band": "elevated",
    "confidence_pct": 89,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 676294,
@@ -1176,9 +1246,9 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-21T14:30:00Z",
    "last_reported": "2026-12-22T17:44:00Z",
-   "outlets": 23,
-   "countries": 13,
-   "risk_score": 5.4,
+   "outlets": 24,
+   "countries": 14,
+   "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "spreading"
@@ -1245,12 +1315,12 @@
    "title": "Johannesburg cuts power, water to Nigerian consulate over R8.1m debt",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-21T13:40:02Z",
-   "last_reported": "2026-12-22T17:24:24Z",
-   "outlets": 8,
+   "last_reported": "2026-12-22T18:56:07Z",
+   "outlets": 9,
    "countries": 3,
    "risk_score": 2.0,
-   "risk_band": "moderate",
-   "confidence_pct": 76,
+   "risk_band": "low",
+   "confidence_pct": 77,
    "status": "spreading"
   },
   {
@@ -1308,6 +1378,20 @@
    "risk_band": "none detected",
    "confidence_pct": 86,
    "status": "peaking"
+  },
+  {
+   "id": 675850,
+   "url": "https://athenaglauxintelligence.news/el/event/675850.html",
+   "title": "Gaza rescuers say five killed in Israeli strikes",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-21T13:00:00Z",
+   "last_reported": "2026-12-22T17:45:12Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 79,
+   "status": "spreading"
   },
   {
    "id": 674794,
@@ -1721,13 +1805,13 @@
    "title": "US welcomes Saddam Haftar’s appointment as east Libya army chief",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-21T09:06:38Z",
-   "last_reported": "2026-12-22T15:46:30Z",
+   "last_reported": "2026-12-22T18:02:05Z",
    "outlets": 30,
    "countries": 19,
-   "risk_score": 1.6,
+   "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 90,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 671397,
@@ -1778,9 +1862,9 @@
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-21T08:16:32Z",
    "last_reported": "2026-12-22T17:45:27Z",
-   "outlets": 46,
-   "countries": 29,
-   "risk_score": 3.0,
+   "outlets": 47,
+   "countries": 30,
+   "risk_score": 3.1,
    "risk_band": "moderate",
    "confidence_pct": 89,
    "status": "spreading"
@@ -1819,13 +1903,13 @@
    "title": "Lebanese judge indicts former officials over deadly 2020 Beirut port blast",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-21T08:10:43Z",
-   "last_reported": "2026-12-22T13:58:52Z",
+   "last_reported": "2026-12-22T18:00:11Z",
    "outlets": 43,
    "countries": 24,
-   "risk_score": 7.7,
+   "risk_score": 7.2,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 670588,
@@ -2029,13 +2113,13 @@
    "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-21T06:22:44Z",
-   "last_reported": "2026-12-22T17:33:20Z",
-   "outlets": 12,
-   "countries": 10,
-   "risk_score": 5.2,
+   "last_reported": "2026-12-22T17:51:02Z",
+   "outlets": 14,
+   "countries": 11,
+   "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "peaking"
+   "confidence_pct": 87,
+   "status": "spreading"
   },
   {
    "id": 669461,
@@ -2329,6 +2413,20 @@
    "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 89,
+   "status": "fading"
+  },
+  {
+   "id": 678166,
+   "url": "https://athenaglauxintelligence.news/el/event/678166.html",
+   "title": "Thousands cheer as sun rises over Stonehenge and marks the return of longer daylight hours",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-21T01:09:52Z",
+   "last_reported": "2026-12-22T17:36:59Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -2953,9 +3051,9 @@
    "title": "NATO Allies Deploy Anti-Drone Equipment to Romania Amidst Black Sea Attacks",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-20T14:50:02Z",
-   "last_reported": "2026-12-22T07:38:31Z",
-   "outlets": 11,
-   "countries": 10,
+   "last_reported": "2026-12-22T18:15:40Z",
+   "outlets": 12,
+   "countries": 11,
    "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 91,
@@ -6070,20 +6168,6 @@
    "status": "fading"
   },
   {
-   "id": 636216,
-   "url": "https://athenaglauxintelligence.news/el/event/636216.html",
-   "title": "Finland purchasing Israeli coastal artillery system, despite PM's opinion",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-18T08:44:10Z",
-   "last_reported": "2026-12-21T09:29:00Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 79,
-   "status": "fading"
-  },
-  {
    "id": 636321,
    "url": "https://athenaglauxintelligence.news/el/event/636321.html",
    "title": "Canada has committed to $250 billion FDI in India over 15 years as part of trade deal: Goyal",
@@ -6095,6 +6179,20 @@
    "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 69,
+   "status": "fading"
+  },
+  {
+   "id": 636216,
+   "url": "https://athenaglauxintelligence.news/el/event/636216.html",
+   "title": "Finland purchasing Israeli coastal artillery system, despite PM's opinion",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-18T08:44:10Z",
+   "last_reported": "2026-12-21T09:29:00Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -7350,12 +7448,12 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-17T16:01:23Z",
    "last_reported": "2026-12-22T17:06:27Z",
-   "outlets": 105,
+   "outlets": 106,
    "countries": 52,
    "risk_score": 2.8,
    "risk_band": "moderate",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 624690,
@@ -10807,8 +10905,8 @@
    "title": "Polish president vetoes bill on Russia sanctions citing threat to free speech",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-16T06:00:38Z",
-   "last_reported": "2026-12-22T17:06:08Z",
-   "outlets": 89,
+   "last_reported": "2026-12-22T17:59:16Z",
+   "outlets": 90,
    "countries": 49,
    "risk_score": 8.3,
    "risk_band": "critical",
@@ -11626,20 +11724,6 @@
    "risk_band": "elevated",
    "confidence_pct": 92,
    "status": "dormant"
-  },
-  {
-   "id": 593055,
-   "url": "https://athenaglauxintelligence.news/el/event/593055.html",
-   "title": "UK grants Air Peace permit to commence Lagos-Manchester flight operations",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-15T17:54:26Z",
-   "last_reported": "2026-12-17T10:10:16Z",
-   "outlets": 6,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 77,
-   "status": "fading"
   }
  ]
 }
