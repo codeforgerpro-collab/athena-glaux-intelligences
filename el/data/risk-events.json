@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-23T02:32:17Z",
+ "generated": "2026-12-23T02:48:11Z",
  "window_days": 7,
  "language": "el",
- "count": 1740,
+ "count": 1739,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -84,11 +84,11 @@
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-22T20:33:03Z",
    "last_reported": "2026-12-23T02:13:09Z",
-   "outlets": 9,
-   "countries": 8,
-   "risk_score": 6.2,
+   "outlets": 11,
+   "countries": 9,
+   "risk_score": 6.3,
    "risk_band": "high",
-   "confidence_pct": 89,
+   "confidence_pct": 91,
    "status": "spreading"
   },
   {
@@ -223,12 +223,12 @@
    "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-22T17:20:26Z",
-   "last_reported": "2026-12-23T01:34:18Z",
-   "outlets": 9,
-   "countries": 7,
-   "risk_score": 2.1,
+   "last_reported": "2026-12-23T02:35:42Z",
+   "outlets": 11,
+   "countries": 9,
+   "risk_score": 2.2,
    "risk_band": "moderate",
-   "confidence_pct": 85,
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -237,7 +237,7 @@
    "title": "S&P cuts Nvidia's credit rating after Jensen Huang's message to workers",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-22T17:18:22Z",
-   "last_reported": "2026-12-23T02:07:22Z",
+   "last_reported": "2026-12-23T02:21:35Z",
    "outlets": 6,
    "countries": 5,
    "risk_score": 3.9,
@@ -811,7 +811,7 @@
    "title": "Azim Premji gets Indira Gandhi Prize for Peace 2026",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-22T10:47:36Z",
-   "last_reported": "2026-12-22T14:12:44Z",
+   "last_reported": "2026-12-23T02:21:07Z",
    "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
@@ -1592,16 +1592,16 @@
   {
    "id": 682708,
    "url": "https://athenaglauxintelligence.news/el/event/682708.html",
-   "title": "Cyberattack exposes personal data of tens of thousands of journalists in France: Report",
+   "title": "Journalists personal data stolen in France cyberattack",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-22T05:15:22Z",
-   "last_reported": "2026-12-22T20:49:49Z",
+   "last_reported": "2026-12-23T02:33:01Z",
    "outlets": 10,
    "countries": 9,
-   "risk_score": 5.7,
+   "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 682080,
@@ -1679,7 +1679,7 @@
    "title": "Congress MPs protest against Lakshadweep cargo restrictions, Priyanka says govt 'suppressing people's voices'",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-22T04:58:55Z",
-   "last_reported": "2026-12-22T14:57:28Z",
+   "last_reported": "2026-12-23T02:16:20Z",
    "outlets": 5,
    "countries": 1,
    "risk_score": 2.7,
@@ -2360,20 +2360,6 @@
    "status": "spreading"
   },
   {
-   "id": 679368,
-   "url": "https://athenaglauxintelligence.news/el/event/679368.html",
-   "title": "China's HONOR launches flagship smartphone in Saudi Arabia",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-12-21T23:00:00Z",
-   "last_reported": "2026-12-22T17:51:51Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 69,
-   "status": "fading"
-  },
-  {
    "id": 685215,
    "url": "https://athenaglauxintelligence.news/el/event/685215.html",
    "title": "EU approves state aid for $32 billion Czech nuclear project",
@@ -2386,6 +2372,20 @@
    "risk_band": "none detected",
    "confidence_pct": 76,
    "status": "spreading"
+  },
+  {
+   "id": 679368,
+   "url": "https://athenaglauxintelligence.news/el/event/679368.html",
+   "title": "China's HONOR launches flagship smartphone in Saudi Arabia",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-21T23:00:00Z",
+   "last_reported": "2026-12-22T17:51:51Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 69,
+   "status": "fading"
   },
   {
    "id": 679386,
@@ -2449,13 +2449,13 @@
    "title": "Drone attack damages two apartment buildings in Kyiv, injures two",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-21T22:37:00Z",
-   "last_reported": "2026-12-22T19:40:00Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 4.8,
+   "last_reported": "2026-12-23T01:46:18Z",
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 71,
-   "status": "spreading"
+   "confidence_pct": 76,
+   "status": "fading"
   },
   {
    "id": 679396,
@@ -2590,9 +2590,9 @@
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-21T21:25:00Z",
    "last_reported": "2026-12-23T02:30:37Z",
-   "outlets": 55,
-   "countries": 30,
-   "risk_score": 7.0,
+   "outlets": 56,
+   "countries": 31,
+   "risk_score": 6.9,
    "risk_band": "high",
    "confidence_pct": 87,
    "status": "peaking"
@@ -3004,6 +3004,20 @@
    "status": "fading"
   },
   {
+   "id": 677224,
+   "url": "https://athenaglauxintelligence.news/el/event/677224.html",
+   "title": "Flying for the Holidays? What to Do if Your Flight Is Delayed or Cancelled",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-21T18:01:39Z",
+   "last_reported": "2026-12-23T01:52:18Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 3.4,
+   "risk_band": "moderate",
+   "confidence_pct": 76,
+   "status": "fading"
+  },
+  {
    "id": 677177,
    "url": "https://athenaglauxintelligence.news/el/event/677177.html",
    "title": "‘Bad girls come here’: How the founder of one of Australia’s largest charities welcomes guests",
@@ -3219,13 +3233,13 @@
    "title": "Onion prices drop nationwide as NADF boosts production",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-21T16:43:40Z",
-   "last_reported": "2026-12-23T00:41:17Z",
+   "last_reported": "2026-12-23T03:32:01Z",
    "outlets": 6,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 64,
-   "status": "fading"
+   "confidence_pct": 65,
+   "status": "peaking"
   },
   {
    "id": 676568,
@@ -3388,11 +3402,11 @@
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-21T16:03:55Z",
    "last_reported": "2026-12-23T02:06:33Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 5.6,
-   "risk_band": "elevated",
-   "confidence_pct": 82,
+   "outlets": 9,
+   "countries": 7,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -3710,7 +3724,7 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-21T14:30:00Z",
    "last_reported": "2026-12-23T02:11:07Z",
-   "outlets": 117,
+   "outlets": 118,
    "countries": 56,
    "risk_score": 5.8,
    "risk_band": "elevated",
@@ -6355,12 +6369,12 @@
    "title": "Stock markets fall for 2nd day amid rising crude oil prices; Sensex drops 446 points",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-21T03:38:24Z",
-   "last_reported": "2026-12-22T11:04:30Z",
-   "outlets": 3,
+   "last_reported": "2026-12-23T02:17:52Z",
+   "outlets": 4,
    "countries": 1,
-   "risk_score": 1.2,
+   "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 57,
+   "confidence_pct": 62,
    "status": "fading"
   },
   {
@@ -7066,16 +7080,16 @@
   {
    "id": 666435,
    "url": "https://athenaglauxintelligence.news/el/event/666435.html",
-   "title": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project",
+   "title": "YPF Files US$23B Vaca Muerta Oil Plan",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-20T21:38:38Z",
-   "last_reported": "2026-12-21T20:36:14Z",
-   "outlets": 3,
+   "last_reported": "2026-12-23T02:18:05Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 1.0,
+   "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 64,
-   "status": "fading"
+   "confidence_pct": 69,
+   "status": "peaking"
   },
   {
    "id": 666437,
@@ -7531,13 +7545,13 @@
    "title": "At least 23 dead in new Peru mudslide",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-20T17:50:18Z",
-   "last_reported": "2026-12-22T23:31:24Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 6.3,
-   "risk_band": "high",
-   "confidence_pct": 82,
-   "status": "spreading"
+   "last_reported": "2026-12-23T02:33:58Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 6.0,
+   "risk_band": "elevated",
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 666567,
@@ -10373,13 +10387,13 @@
    "title": "Senegal secures $2 billion IMF loan as debt restructuring looms",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-19T13:01:17Z",
-   "last_reported": "2026-12-23T01:54:07Z",
-   "outlets": 22,
+   "last_reported": "2026-12-23T02:33:34Z",
+   "outlets": 23,
    "countries": 19,
-   "risk_score": 4.0,
-   "risk_band": "moderate",
+   "risk_score": 4.2,
+   "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 654115,
@@ -23841,13 +23855,13 @@
    "title": "Fencing events moved from Europe over EU sanctions on Russia",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-16T06:00:38Z",
-   "last_reported": "2026-12-23T01:39:29Z",
-   "outlets": 102,
+   "last_reported": "2026-12-23T02:43:09Z",
+   "outlets": 103,
    "countries": 55,
-   "risk_score": 8.3,
-   "risk_band": "critical",
+   "risk_score": 7.5,
+   "risk_band": "high",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 596888,
@@ -24338,34 +24352,6 @@
    "risk_band": "low",
    "confidence_pct": 91,
    "status": "fading"
-  },
-  {
-   "id": 625322,
-   "url": "https://athenaglauxintelligence.news/el/event/625322.html",
-   "title": "Modernization, defense alliances and maritime domain awareness, best weapon for Chinese aggression - WPS Spox",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-16T02:41:34Z",
-   "last_reported": "2026-12-17T14:24:51Z",
-   "outlets": 6,
-   "countries": 2,
-   "risk_score": 4.7,
-   "risk_band": "elevated",
-   "confidence_pct": 67,
-   "status": "fading"
-  },
-  {
-   "id": 595465,
-   "url": "https://athenaglauxintelligence.news/el/event/595465.html",
-   "title": "Lula criticizes Trump for not acknowledging his election victory",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-16T02:39:00Z",
-   "last_reported": "2026-12-16T14:56:43Z",
-   "outlets": 6,
-   "countries": 7,
-   "risk_score": 2.7,
-   "risk_band": "moderate",
-   "confidence_pct": 89,
-   "status": "peaking"
   }
  ]
 }
