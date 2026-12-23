@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-23T01:08:59Z",
+ "generated": "2026-12-23T01:24:29Z",
  "window_days": 7,
  "language": "en",
- "count": 1748,
+ "count": 1741,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -19,6 +19,20 @@
    "risk_score": 4.6,
    "risk_band": "elevated",
    "confidence_pct": 54,
+   "status": "spreading"
+  },
+  {
+   "id": 691619,
+   "url": "https://athenaglauxintelligence.news/event/691619.html",
+   "title": "US chip export Bills could reorder trade and risk retaliation",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-22T23:19:55Z",
+   "last_reported": "2026-12-22T23:40:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 66,
    "status": "spreading"
   },
   {
@@ -69,7 +83,7 @@
    "title": "Bolivia: 35 miners trapped in mine",
    "section": "Energy & Environment",
    "first_reported": "2026-12-22T20:33:03Z",
-   "last_reported": "2026-12-23T00:18:28Z",
+   "last_reported": "2026-12-23T00:48:35Z",
    "outlets": 5,
    "countries": 5,
    "risk_score": 5.6,
@@ -150,16 +164,16 @@
   {
    "id": 689880,
    "url": "https://athenaglauxintelligence.news/event/689880.html",
-   "title": "US has 'no immediate plan' on Iran, Trump tells Israeli PM Eisenkot",
+   "title": "Trump accuses Netanyahu of ‘sabotage’ ahead of meeting with Israel’s new leader",
    "section": "Geopolitics",
    "first_reported": "2026-12-22T18:35:15Z",
-   "last_reported": "2026-12-23T01:00:00Z",
-   "outlets": 9,
-   "countries": 8,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 85,
-   "status": "spreading"
+   "last_reported": "2026-12-22T21:45:40Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
+   "status": "peaking"
   },
   {
    "id": 689212,
@@ -209,7 +223,7 @@
    "title": "Trump is caught between China and Congress on chip control bill",
    "section": "Trade & Industry",
    "first_reported": "2026-12-22T17:20:26Z",
-   "last_reported": "2026-12-23T00:46:37Z",
+   "last_reported": "2026-12-23T01:20:05Z",
    "outlets": 4,
    "countries": 4,
    "risk_score": 3.8,
@@ -237,7 +251,7 @@
    "title": "Oil prices up more than 3% on escalating Middle East attacks",
    "section": "Energy & Environment",
    "first_reported": "2026-12-22T16:57:01Z",
-   "last_reported": "2026-12-23T00:58:34Z",
+   "last_reported": "2026-12-23T01:22:49Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 0.9,
@@ -434,12 +448,12 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-22T14:42:21Z",
    "last_reported": "2026-12-23T00:32:06Z",
-   "outlets": 6,
+   "outlets": 7,
    "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 82,
-   "status": "emerging"
+   "confidence_pct": 84,
+   "status": "peaking"
   },
   {
    "id": 687793,
@@ -657,7 +671,7 @@
    "title": "Pentagon chief summoned to testify before US Senate on Iran war",
    "section": "Geopolitics",
    "first_reported": "2026-12-22T11:31:56Z",
-   "last_reported": "2026-12-22T23:26:12Z",
+   "last_reported": "2026-12-23T01:21:09Z",
    "outlets": 26,
    "countries": 17,
    "risk_score": 7.4,
@@ -742,12 +756,12 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-22T11:00:00Z",
    "last_reported": "2026-12-23T01:07:03Z",
-   "outlets": 20,
-   "countries": 14,
+   "outlets": 21,
+   "countries": 15,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 89,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 685353,
@@ -755,7 +769,7 @@
    "title": "SpaceX aims to complete historic Starship double-catch",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-22T11:00:00Z",
-   "last_reported": "2026-12-22T23:26:38Z",
+   "last_reported": "2026-12-23T00:47:26Z",
    "outlets": 9,
    "countries": 7,
    "risk_score": 0.0,
@@ -1077,13 +1091,13 @@
    "title": "US court finds FBI violated domestic surveillance rules",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-22T08:22:46Z",
-   "last_reported": "2026-12-23T00:09:00Z",
-   "outlets": 3,
+   "last_reported": "2026-12-23T01:09:52Z",
+   "outlets": 4,
    "countries": 3,
    "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 62,
-   "status": "peaking"
+   "confidence_pct": 67,
+   "status": "spreading"
   },
   {
    "id": 683747,
@@ -2534,9 +2548,9 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-21T21:25:00Z",
    "last_reported": "2026-12-23T01:03:49Z",
-   "outlets": 53,
+   "outlets": 54,
    "countries": 30,
-   "risk_score": 6.4,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 87,
    "status": "fading"
@@ -2724,6 +2738,34 @@
    "status": "fading"
   },
   {
+   "id": 678497,
+   "url": "https://athenaglauxintelligence.news/event/678497.html",
+   "title": "US holds military drills near Cuba as tensions grow",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-21T20:05:00Z",
+   "last_reported": "2026-12-22T23:55:00Z",
+   "outlets": 19,
+   "countries": 18,
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 92,
+   "status": "peaking"
+  },
+  {
+   "id": 677985,
+   "url": "https://athenaglauxintelligence.news/event/677985.html",
+   "title": "EU pushing Armenia to join union, but Yerevan still undecided — Kremlin",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-21T19:52:59Z",
+   "last_reported": "2026-12-22T15:06:56Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 67,
+   "status": "spreading"
+  },
+  {
    "id": 678081,
    "url": "https://athenaglauxintelligence.news/event/678081.html",
    "title": "Bitcoin rallies after Anthropic research on quantum threat",
@@ -2786,11 +2828,11 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-21T19:45:48Z",
    "last_reported": "2026-12-23T00:56:50Z",
-   "outlets": 8,
+   "outlets": 9,
    "countries": 7,
-   "risk_score": 4.8,
+   "risk_score": 4.7,
    "risk_band": "elevated",
-   "confidence_pct": 84,
+   "confidence_pct": 85,
    "status": "spreading"
   },
   {
@@ -3611,12 +3653,12 @@
    "title": "Trump, Israel’s Eisenkot to meet for first time, with Iran and Gaza on agenda",
    "section": "Geopolitics",
    "first_reported": "2026-12-21T14:30:00Z",
-   "last_reported": "2026-12-23T00:39:40Z",
-   "outlets": 100,
+   "last_reported": "2026-12-23T01:16:40Z",
+   "outlets": 102,
    "countries": 52,
    "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 91,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -4292,20 +4334,6 @@
    "status": "fading"
   },
   {
-   "id": 673292,
-   "url": "https://athenaglauxintelligence.news/event/673292.html",
-   "title": "Joanne Young speaks of grief at miscarriage after stranger raped her",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-21T11:53:39Z",
-   "last_reported": "2026-12-22T14:05:47Z",
-   "outlets": 10,
-   "countries": 4,
-   "risk_score": 1.5,
-   "risk_band": "low",
-   "confidence_pct": 83,
-   "status": "fading"
-  },
-  {
    "id": 673140,
    "url": "https://athenaglauxintelligence.news/event/673140.html",
    "title": "Customs tax stamp: Rewane warns of higher costs",
@@ -4458,20 +4486,6 @@
    "risk_band": "none detected",
    "confidence_pct": 92,
    "status": "peaking"
-  },
-  {
-   "id": 672783,
-   "url": "https://athenaglauxintelligence.news/event/672783.html",
-   "title": "‘Perfect’ husband led double life of sex abuse and endangering wife, court told",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-21T11:14:58Z",
-   "last_reported": "2026-12-21T15:58:56Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 59,
-   "status": "fading"
   },
   {
    "id": 672732,
@@ -4947,34 +4961,6 @@
    "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 57,
-   "status": "fading"
-  },
-  {
-   "id": 671653,
-   "url": "https://athenaglauxintelligence.news/event/671653.html",
-   "title": "Rape survivor Joanne Young arrives at court to face abusers ahead of sentencing",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-21T09:34:34Z",
-   "last_reported": "2026-12-22T15:15:15Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 70,
-   "status": "spreading"
-  },
-  {
-   "id": 671989,
-   "url": "https://athenaglauxintelligence.news/event/671989.html",
-   "title": "Karnataka assembly passes bill to protect state flag, emblem",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-21T09:32:11Z",
-   "last_reported": "2026-12-22T13:38:41Z",
-   "outlets": 7,
-   "countries": 1,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 67,
    "status": "fading"
   },
   {
@@ -5482,20 +5468,6 @@
    "status": "fading"
   },
   {
-   "id": 670480,
-   "url": "https://athenaglauxintelligence.news/event/670480.html",
-   "title": "Worst bushfire danger since Black Summer",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-21T07:59:38Z",
-   "last_reported": "2026-12-22T03:35:24Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 6.3,
-   "risk_band": "high",
-   "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
    "id": 670486,
    "url": "https://athenaglauxintelligence.news/event/670486.html",
    "title": "Barrot pledges renewed ties with Israel, increased pressure on Iran in meeting with Lapid",
@@ -5622,18 +5594,18 @@
    "status": "emerging"
   },
   {
-   "id": 670174,
-   "url": "https://athenaglauxintelligence.news/event/670174.html",
-   "title": "UK man gets life sentence for drugging, raping his wife",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-21T07:24:05Z",
-   "last_reported": "2026-12-22T13:06:09Z",
-   "outlets": 22,
-   "countries": 13,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 89,
-   "status": "fading"
+   "id": 670480,
+   "url": "https://athenaglauxintelligence.news/event/670480.html",
+   "title": "Serious bushfire warning as extreme heat hits Aussie states",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-21T07:23:41Z",
+   "last_reported": "2026-12-23T01:06:39Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 5.8,
+   "risk_band": "elevated",
+   "confidence_pct": 69,
+   "status": "peaking"
   },
   {
    "id": 670153,
@@ -6389,20 +6361,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 54,
-   "status": "spreading"
-  },
-  {
-   "id": 668061,
-   "url": "https://athenaglauxintelligence.news/event/668061.html",
-   "title": "UK man who raped, drugged wife in Pelicot-like case jailed for at least 24 years",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-21T02:54:40Z",
-   "last_reported": "2026-12-22T12:56:38Z",
-   "outlets": 18,
-   "countries": 12,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -24422,62 +24380,6 @@
    "risk_band": "none detected",
    "confidence_pct": 79,
    "status": "fading"
-  },
-  {
-   "id": 595285,
-   "url": "https://athenaglauxintelligence.news/event/595285.html",
-   "title": "US renews $20bn Argentina swap line into 2027 election",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-16T01:23:36Z",
-   "last_reported": "2026-12-17T10:53:24Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 73,
-   "status": "fading"
-  },
-  {
-   "id": 595089,
-   "url": "https://athenaglauxintelligence.news/event/595089.html",
-   "title": "Cuba pardons 709 prisoners ahead of Christmas",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-16T01:20:13Z",
-   "last_reported": "2026-12-20T15:01:52Z",
-   "outlets": 22,
-   "countries": 18,
-   "risk_score": 1.5,
-   "risk_band": "low",
-   "confidence_pct": 87,
-   "status": "peaking"
-  },
-  {
-   "id": 595927,
-   "url": "https://athenaglauxintelligence.news/event/595927.html",
-   "title": "Japan’s JDS program may expand training opportunities for Uzbekistan’s tax authorities",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-16T01:17:55Z",
-   "last_reported": "2026-12-17T12:58:07Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
-   "id": 596015,
-   "url": "https://athenaglauxintelligence.news/event/596015.html",
-   "title": "Zimbabwe: Two Million in Rural Zimbabwe Face Food Shortages in 2027, Govt Says",
-   "section": "Trade & Industry",
-   "first_reported": "2026-12-16T01:11:14Z",
-   "last_reported": "2026-12-17T14:03:11Z",
-   "outlets": 8,
-   "countries": 5,
-   "risk_score": 3.6,
-   "risk_band": "moderate",
-   "confidence_pct": 88,
-   "status": "peaking"
   }
  ]
 }
