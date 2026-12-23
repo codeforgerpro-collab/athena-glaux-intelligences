@@ -1,24 +1,38 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-23T21:25:23Z",
+ "generated": "2026-12-23T21:55:48Z",
  "window_days": 7,
  "language": "el",
- "count": 1731,
+ "count": 1732,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 702305,
+   "url": "https://athenaglauxintelligence.news/el/event/702305.html",
+   "title": "Country Press Centre condemns the country press centre on the north gas tanker.",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-23T19:11:38Z",
+   "last_reported": "2026-12-23T20:13:30Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 73,
+   "status": "spreading"
+  },
   {
    "id": 702045,
    "url": "https://athenaglauxintelligence.news/el/event/702045.html",
    "title": "‘Clear consensus’ for December rate hike despite falling gas prices: Bank of Canada",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-23T18:34:59Z",
-   "last_reported": "2026-12-23T18:44:05Z",
-   "outlets": 3,
+   "last_reported": "2026-12-23T21:23:37Z",
+   "outlets": 4,
    "countries": 2,
    "risk_score": 3.5,
    "risk_band": "moderate",
-   "confidence_pct": 69,
+   "confidence_pct": 74,
    "status": "spreading"
   },
   {
@@ -41,12 +55,12 @@
    "title": "Okpebholo signs N971 billion 2027 budget into law",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-23T17:03:10Z",
-   "last_reported": "2026-12-23T19:20:17Z",
-   "outlets": 3,
+   "last_reported": "2026-12-23T21:49:23Z",
+   "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 55,
+   "confidence_pct": 61,
    "status": "spreading"
   },
   {
@@ -55,13 +69,13 @@
    "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-23T16:20:36Z",
-   "last_reported": "2026-12-23T21:13:00Z",
-   "outlets": 9,
-   "countries": 9,
-   "risk_score": 2.8,
+   "last_reported": "2026-12-23T21:24:00Z",
+   "outlets": 11,
+   "countries": 11,
+   "risk_score": 3.6,
    "risk_band": "moderate",
-   "confidence_pct": 91,
-   "status": "peaking"
+   "confidence_pct": 92,
+   "status": "spreading"
   },
   {
    "id": 700407,
@@ -209,13 +223,13 @@
    "title": "Iran’s navy says another vessel hits mine, catches fire near Hormuz",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-23T14:35:13Z",
-   "last_reported": "2026-12-23T20:59:38Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 1.2,
+   "last_reported": "2026-12-23T21:46:05Z",
+   "outlets": 8,
+   "countries": 5,
+   "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 80,
-   "status": "peaking"
+   "confidence_pct": 82,
+   "status": "spreading"
   },
   {
    "id": 700731,
@@ -335,10 +349,10 @@
    "title": "SpaceX: Starlink was used by unauthorized drones in Ukraine",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-23T13:08:14Z",
-   "last_reported": "2026-12-23T21:16:48Z",
-   "outlets": 29,
-   "countries": 19,
-   "risk_score": 2.3,
+   "last_reported": "2026-12-23T21:48:58Z",
+   "outlets": 32,
+   "countries": 20,
+   "risk_score": 3.6,
    "risk_band": "moderate",
    "confidence_pct": 90,
    "status": "spreading"
@@ -352,10 +366,10 @@
    "last_reported": "2026-12-23T19:36:27Z",
    "outlets": 13,
    "countries": 6,
-   "risk_score": 3.0,
+   "risk_score": 3.1,
    "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 698061,
@@ -363,13 +377,13 @@
    "title": "BBC files UN appeal against Iran after being called ‘military target’",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-23T12:57:53Z",
-   "last_reported": "2026-12-23T19:46:01Z",
+   "last_reported": "2026-12-23T21:43:00Z",
    "outlets": 9,
    "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 84,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 697961,
@@ -447,7 +461,7 @@
    "title": "Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-23T11:51:42Z",
-   "last_reported": "2026-12-23T20:33:08Z",
+   "last_reported": "2026-12-23T21:53:05Z",
    "outlets": 27,
    "countries": 19,
    "risk_score": 4.0,
@@ -481,6 +495,20 @@
    "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 68,
+   "status": "peaking"
+  },
+  {
+   "id": 697366,
+   "url": "https://athenaglauxintelligence.news/el/event/697366.html",
+   "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-23T11:38:12Z",
+   "last_reported": "2026-12-23T21:39:04Z",
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 78,
    "status": "peaking"
   },
   {
@@ -559,13 +587,13 @@
    "title": "EU and Israel set roadmap to reset ties under new Israeli government",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-23T10:43:38Z",
-   "last_reported": "2026-12-23T19:22:15Z",
+   "last_reported": "2026-12-23T21:47:56Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 63,
-   "status": "emerging"
+   "confidence_pct": 64,
+   "status": "spreading"
   },
   {
    "id": 697106,
@@ -1357,13 +1385,13 @@
    "title": "Two men killed in house blaze remembered as ‘tremendous gifts’ at funeral",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-23T02:45:52Z",
-   "last_reported": "2026-12-23T16:11:03Z",
+   "last_reported": "2026-12-23T18:07:45Z",
    "outlets": 9,
    "countries": 2,
-   "risk_score": 4.8,
-   "risk_band": "elevated",
+   "risk_score": 4.0,
+   "risk_band": "moderate",
    "confidence_pct": 75,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 692612,
@@ -1455,13 +1483,13 @@
    "title": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-23T01:30:12Z",
-   "last_reported": "2026-12-23T12:12:35Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 73,
-   "status": "emerging"
+   "last_reported": "2026-12-23T21:33:27Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 79,
+   "status": "fading"
   },
   {
    "id": 692215,
@@ -1590,6 +1618,20 @@
    "status": "spreading"
   },
   {
+   "id": 691764,
+   "url": "https://athenaglauxintelligence.news/el/event/691764.html",
+   "title": "2000-year-old demon head made famous by The Exorcist seized at Heathrow",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-23T00:01:00Z",
+   "last_reported": "2026-12-23T20:25:24Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 4.3,
+   "risk_band": "elevated",
+   "confidence_pct": 80,
+   "status": "peaking"
+  },
+  {
    "id": 691737,
    "url": "https://athenaglauxintelligence.news/el/event/691737.html",
    "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
@@ -1635,15 +1677,15 @@
    "id": 691453,
    "url": "https://athenaglauxintelligence.news/el/event/691453.html",
    "title": "Iraq orders team to Iran, implying blame for tanker attacks",
-   "section": "Εμπόριο & Βιομηχανία",
+   "section": "Γεωπολιτική",
    "first_reported": "2026-12-22T23:17:28Z",
-   "last_reported": "2026-12-23T19:42:00Z",
+   "last_reported": "2026-12-23T21:24:50Z",
    "outlets": 12,
    "countries": 9,
-   "risk_score": 2.4,
+   "risk_score": 3.3,
    "risk_band": "moderate",
    "confidence_pct": 86,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 691390,
@@ -1760,16 +1802,16 @@
   {
    "id": 691286,
    "url": "https://athenaglauxintelligence.news/el/event/691286.html",
-   "title": "At least 23 dead in Peru after second mud avalanche in short time, due to El Niño",
+   "title": "Death toll rises to 54 in Peru mudslide linked to El Nino",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-22T22:04:57Z",
-   "last_reported": "2026-12-23T19:03:21Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 5.1,
+   "last_reported": "2026-12-23T21:40:34Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 6.0,
    "risk_band": "elevated",
-   "confidence_pct": 70,
-   "status": "fading"
+   "confidence_pct": 78,
+   "status": "peaking"
   },
   {
    "id": 691035,
@@ -1890,12 +1932,12 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-22T20:15:39Z",
    "last_reported": "2026-12-23T20:52:00Z",
-   "outlets": 9,
-   "countries": 8,
-   "risk_score": 6.4,
+   "outlets": 10,
+   "countries": 9,
+   "risk_score": 6.8,
    "risk_band": "high",
-   "confidence_pct": 90,
-   "status": "fading"
+   "confidence_pct": 91,
+   "status": "peaking"
   },
   {
    "id": 690663,
@@ -1938,6 +1980,20 @@
    "risk_band": "elevated",
    "confidence_pct": 83,
    "status": "emerging"
+  },
+  {
+   "id": 690205,
+   "url": "https://athenaglauxintelligence.news/el/event/690205.html",
+   "title": "USA: Floods and storm feared on Christmas Eve",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-22T19:49:47Z",
+   "last_reported": "2026-12-23T20:39:59Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 4.4,
+   "risk_band": "elevated",
+   "confidence_pct": 59,
+   "status": "fading"
   },
   {
    "id": 690151,
@@ -2211,8 +2267,8 @@
    "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-22T17:20:26Z",
-   "last_reported": "2026-12-23T17:57:03Z",
-   "outlets": 17,
+   "last_reported": "2026-12-23T21:27:38Z",
+   "outlets": 18,
    "countries": 11,
    "risk_score": 1.9,
    "risk_band": "low",
@@ -2519,7 +2575,7 @@
    "title": "Zelenski's having conversations with Trump before a prospective truce.",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-22T15:34:50Z",
-   "last_reported": "2026-12-23T20:40:00Z",
+   "last_reported": "2026-12-23T21:25:00Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 2.6,
@@ -3317,13 +3373,13 @@
    "title": "Who will succeed Emmanuel Macron? Presidential election in France advanced on April 11 and 25",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-22T11:22:23Z",
-   "last_reported": "2026-12-23T19:21:18Z",
-   "outlets": 29,
-   "countries": 22,
-   "risk_score": 2.2,
-   "risk_band": "moderate",
+   "last_reported": "2026-12-23T22:36:50Z",
+   "outlets": 30,
+   "countries": 23,
+   "risk_score": 1.9,
+   "risk_band": "low",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 686061,
@@ -4768,6 +4824,20 @@
    "status": "fading"
   },
   {
+   "id": 681498,
+   "url": "https://athenaglauxintelligence.news/el/event/681498.html",
+   "title": "170 people died in road accidents in Finland last year",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-22T04:03:08Z",
+   "last_reported": "2026-12-22T18:00:51Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 5.8,
+   "risk_band": "elevated",
+   "confidence_pct": 82,
+   "status": "fading"
+  },
+  {
    "id": 681546,
    "url": "https://athenaglauxintelligence.news/el/event/681546.html",
    "title": "China’s Moonshot AI says new model can run on domestic chips",
@@ -5515,7 +5585,7 @@
    "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-21T23:02:44Z",
-   "last_reported": "2026-12-23T17:12:03Z",
+   "last_reported": "2026-12-23T21:25:20Z",
    "outlets": 10,
    "countries": 6,
    "risk_score": 4.6,
@@ -6117,13 +6187,13 @@
    "title": "Nvidia chips found in Iranian drones",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-21T19:45:48Z",
-   "last_reported": "2026-12-23T15:50:24Z",
-   "outlets": 24,
-   "countries": 15,
-   "risk_score": 3.9,
+   "last_reported": "2026-12-23T20:45:08Z",
+   "outlets": 25,
+   "countries": 16,
+   "risk_score": 3.3,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 677937,
@@ -7122,7 +7192,7 @@
   {
    "id": 675687,
    "url": "https://athenaglauxintelligence.news/el/event/675687.html",
-   "title": "After meeting Eisenkot, Trump says no 'immediate' plan on Iran",
+   "title": "Trump says no 'immediate' Iran plan after Eisenkot meeting",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-21T14:30:00Z",
    "last_reported": "2026-12-23T15:37:37Z",
@@ -9368,7 +9438,7 @@
    "last_reported": "2026-12-23T19:14:47Z",
    "outlets": 10,
    "countries": 4,
-   "risk_score": 3.6,
+   "risk_score": 3.5,
    "risk_band": "moderate",
    "confidence_pct": 83,
    "status": "fading"
@@ -10756,7 +10826,7 @@
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 74,
+   "confidence_pct": 75,
    "status": "fading"
   },
   {
@@ -10961,11 +11031,11 @@
    "title": "UN General Assembly appoints Catherine Pollard Secretary-General ad interim",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-20T19:24:21Z",
-   "last_reported": "2026-12-23T21:06:41Z",
-   "outlets": 16,
-   "countries": 13,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
+   "last_reported": "2026-12-23T22:48:10Z",
+   "outlets": 21,
+   "countries": 15,
+   "risk_score": 1.9,
+   "risk_band": "low",
    "confidence_pct": 91,
    "status": "spreading"
   },
@@ -14097,13 +14167,13 @@
    "title": "IMF report: Ukraine's debt is 'unsustainable' unless restructured",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-19T13:01:17Z",
-   "last_reported": "2026-12-23T18:53:26Z",
-   "outlets": 28,
+   "last_reported": "2026-12-23T21:38:17Z",
+   "outlets": 29,
    "countries": 21,
-   "risk_score": 4.3,
+   "risk_score": 4.5,
    "risk_band": "elevated",
    "confidence_pct": 82,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 654115,
@@ -16239,13 +16309,13 @@
    "title": "Death toll from landslide in southern Peru climbs to 54",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-18T16:30:09Z",
-   "last_reported": "2026-12-23T19:48:32Z",
-   "outlets": 16,
-   "countries": 14,
-   "risk_score": 6.8,
+   "last_reported": "2026-12-23T21:24:00Z",
+   "outlets": 17,
+   "countries": 15,
+   "risk_score": 7.2,
    "risk_band": "high",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 642099,
@@ -24183,62 +24253,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 67,
-   "status": "fading"
-  },
-  {
-   "id": 611764,
-   "url": "https://athenaglauxintelligence.news/el/event/611764.html",
-   "title": "Meta employees to have monthly AI token budgets amid rising costs: Report",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-16T21:54:53Z",
-   "last_reported": "2026-12-18T12:05:29Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 69,
-   "status": "fading"
-  },
-  {
-   "id": 611706,
-   "url": "https://athenaglauxintelligence.news/el/event/611706.html",
-   "title": "Tunisia and Algeria advance plans for 1,400 MW power plant",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-12-16T21:52:21Z",
-   "last_reported": "2026-12-18T10:55:00Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
-   "id": 611581,
-   "url": "https://athenaglauxintelligence.news/el/event/611581.html",
-   "title": "Guterres warns next decade may be more turbulent than past 10 years",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-16T21:40:30Z",
-   "last_reported": "2026-12-17T01:19:51Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 2.6,
-   "risk_band": "moderate",
-   "confidence_pct": 53,
-   "status": "peaking"
-  },
-  {
-   "id": 611654,
-   "url": "https://athenaglauxintelligence.news/el/event/611654.html",
-   "title": "New York opens investigation into NVIDIA",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-16T21:38:31Z",
-   "last_reported": "2026-12-17T12:24:33Z",
-   "outlets": 6,
-   "countries": 6,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 80,
    "status": "fading"
   }
  ]
