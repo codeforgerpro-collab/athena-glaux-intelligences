@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-23T03:14:08Z",
+ "generated": "2026-12-23T03:24:27Z",
  "window_days": 7,
  "language": "fr",
- "count": 1737,
+ "count": 1740,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -126,11 +126,11 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-12-22T19:02:32Z",
    "last_reported": "2026-12-23T03:09:44Z",
-   "outlets": 10,
+   "outlets": 11,
    "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 88,
+   "confidence_pct": 89,
    "status": "peaking"
   },
   {
@@ -263,15 +263,15 @@
    "id": 688927,
    "url": "https://athenaglauxintelligence.news/fr/event/688927.html",
    "title": "Oil prices up more than 3% on escalating Middle East attacks",
-   "section": "Technologie et cyber",
+   "section": "Énergie et environnement",
    "first_reported": "2026-12-22T16:57:01Z",
    "last_reported": "2026-12-23T03:04:26Z",
-   "outlets": 4,
-   "countries": 4,
+   "outlets": 5,
+   "countries": 5,
    "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 70,
-   "status": "peaking"
+   "confidence_pct": 76,
+   "status": "spreading"
   },
   {
    "id": 691238,
@@ -293,13 +293,13 @@
    "title": "FG designates seven individuals, four firms over terrorism financing",
    "section": "Géopolitique",
    "first_reported": "2026-12-22T16:19:55Z",
-   "last_reported": "2026-12-23T00:10:54Z",
+   "last_reported": "2026-12-23T01:15:32Z",
    "outlets": 7,
    "countries": 1,
-   "risk_score": 3.2,
+   "risk_score": 3.4,
    "risk_band": "moderate",
-   "confidence_pct": 68,
-   "status": "peaking"
+   "confidence_pct": 67,
+   "status": "emerging"
   },
   {
    "id": 688789,
@@ -517,13 +517,13 @@
    "title": "NNPC, UTM take FID on $2.5bn floating LNG project",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-22T13:33:49Z",
-   "last_reported": "2026-12-23T00:40:03Z",
-   "outlets": 8,
+   "last_reported": "2026-12-23T03:12:14Z",
+   "outlets": 9,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 84,
-   "status": "fading"
+   "confidence_pct": 85,
+   "status": "peaking"
   },
   {
    "id": 686766,
@@ -752,16 +752,16 @@
   {
    "id": 685486,
    "url": "https://athenaglauxintelligence.news/fr/event/685486.html",
-   "title": "Zelensky to hold phone call with Trump tomorrow",
+   "title": "Zelenskyy, Trump discuss holiday ceasefire, prisoner swap",
    "section": "Géopolitique",
    "first_reported": "2026-12-22T11:11:00Z",
-   "last_reported": "2026-12-22T19:08:18Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 2.5,
+   "last_reported": "2026-12-23T01:46:19Z",
+   "outlets": 9,
+   "countries": 7,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 89,
-   "status": "spreading"
+   "confidence_pct": 91,
+   "status": "fading"
   },
   {
    "id": 685966,
@@ -783,7 +783,7 @@
    "title": "‘Holy grail’: SpaceX Starship lands safely, completing first full recovery of orbital rocket",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-22T11:00:00Z",
-   "last_reported": "2026-12-23T01:07:03Z",
+   "last_reported": "2026-12-23T03:24:00Z",
    "outlets": 21,
    "countries": 15,
    "risk_score": 0.0,
@@ -937,7 +937,7 @@
    "title": "El Nino to peak in January – UN",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-22T09:55:35Z",
-   "last_reported": "2026-12-23T01:55:40Z",
+   "last_reported": "2026-12-23T03:24:00Z",
    "outlets": 17,
    "countries": 10,
    "risk_score": 3.0,
@@ -1430,10 +1430,10 @@
    "last_reported": "2026-12-23T02:49:48Z",
    "outlets": 18,
    "countries": 12,
-   "risk_score": 3.4,
+   "risk_score": 3.2,
    "risk_band": "moderate",
    "confidence_pct": 89,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 683403,
@@ -1623,7 +1623,7 @@
    "title": "Gold retreats to the lowest level in three weeks in the midst of American inflation data.",
    "section": "Économie et marchés",
    "first_reported": "2026-12-22T05:14:04Z",
-   "last_reported": "2026-12-22T07:41:50Z",
+   "last_reported": "2026-12-23T03:12:00Z",
    "outlets": 5,
    "countries": 4,
    "risk_score": 2.2,
@@ -1651,7 +1651,7 @@
    "title": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-22T05:12:05Z",
-   "last_reported": "2026-12-22T17:04:57Z",
+   "last_reported": "2026-12-23T02:51:45Z",
    "outlets": 7,
    "countries": 6,
    "risk_score": 0.0,
@@ -1694,12 +1694,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-22T04:30:00Z",
    "last_reported": "2026-12-23T02:03:47Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 4.1,
-   "risk_band": "elevated",
-   "confidence_pct": 82,
-   "status": "peaking"
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 3.6,
+   "risk_band": "moderate",
+   "confidence_pct": 85,
+   "status": "fading"
   },
   {
    "id": 681909,
@@ -1722,7 +1722,7 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-22T04:23:05Z",
    "last_reported": "2026-12-23T03:09:50Z",
-   "outlets": 32,
+   "outlets": 33,
    "countries": 18,
    "risk_score": 6.7,
    "risk_band": "high",
@@ -1896,6 +1896,20 @@
    "risk_band": "moderate",
    "confidence_pct": 79,
    "status": "spreading"
+  },
+  {
+   "id": 680899,
+   "url": "https://athenaglauxintelligence.news/fr/event/680899.html",
+   "title": "China Focus: China fuels steel industry's green shift with hydrogen",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-22T02:47:24Z",
+   "last_reported": "2026-12-23T03:14:41Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 50,
+   "status": "fading"
   },
   {
    "id": 682365,
@@ -2374,6 +2388,20 @@
    "status": "spreading"
   },
   {
+   "id": 679459,
+   "url": "https://athenaglauxintelligence.news/fr/event/679459.html",
+   "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-21T23:02:44Z",
+   "last_reported": "2026-12-23T03:11:24Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 4.4,
+   "risk_band": "elevated",
+   "confidence_pct": 71,
+   "status": "spreading"
+  },
+  {
    "id": 685215,
    "url": "https://athenaglauxintelligence.news/fr/event/685215.html",
    "title": "EU approves state aid for $32 billion Czech nuclear project",
@@ -2838,16 +2866,16 @@
   {
    "id": 676530,
    "url": "https://athenaglauxintelligence.news/fr/event/676530.html",
-   "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+   "title": "IMF approves new $2 billion financing deal for Senegal",
    "section": "Économie et marchés",
    "first_reported": "2026-12-21T19:46:54Z",
-   "last_reported": "2026-12-23T00:33:28Z",
-   "outlets": 11,
-   "countries": 6,
-   "risk_score": 4.2,
+   "last_reported": "2026-12-23T03:21:14Z",
+   "outlets": 12,
+   "countries": 7,
+   "risk_score": 4.4,
    "risk_band": "elevated",
    "confidence_pct": 89,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 677939,
@@ -2883,13 +2911,13 @@
    "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-21T19:45:48Z",
-   "last_reported": "2026-12-23T02:55:21Z",
-   "outlets": 9,
-   "countries": 7,
-   "risk_score": 4.7,
+   "last_reported": "2026-12-23T03:10:10Z",
+   "outlets": 11,
+   "countries": 9,
+   "risk_score": 4.5,
    "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "spreading"
+   "confidence_pct": 87,
+   "status": "peaking"
   },
   {
    "id": 677937,
@@ -3060,6 +3088,20 @@
    "status": "peaking"
   },
   {
+   "id": 677144,
+   "url": "https://athenaglauxintelligence.news/fr/event/677144.html",
+   "title": "LCCI demands cheaper power, loans to revive manufacturing",
+   "section": "Entreprises",
+   "first_reported": "2026-12-21T17:56:15Z",
+   "last_reported": "2026-12-23T03:10:48Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 54,
+   "status": "peaking"
+  },
+  {
    "id": 677840,
    "url": "https://athenaglauxintelligence.news/fr/event/677840.html",
    "title": "Saudi Arabia opens luxury Red Sea marina with capacity for 159 yachts",
@@ -3206,11 +3248,11 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-12-21T16:51:18Z",
    "last_reported": "2026-12-23T03:03:14Z",
-   "outlets": 6,
+   "outlets": 7,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 74,
+   "confidence_pct": 76,
    "status": "fading"
   },
   {
@@ -3416,11 +3458,11 @@
    "section": "Accidents et urgences",
    "first_reported": "2026-12-21T16:03:55Z",
    "last_reported": "2026-12-23T02:55:14Z",
-   "outlets": 11,
-   "countries": 9,
-   "risk_score": 6.3,
+   "outlets": 14,
+   "countries": 10,
+   "risk_score": 6.4,
    "risk_band": "high",
-   "confidence_pct": 88,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -3569,12 +3611,12 @@
    "title": "Dreaming of a hot Christmas? Cyprus temperatures to reach 25C+",
    "section": "Économie et marchés",
    "first_reported": "2026-12-21T15:33:42Z",
-   "last_reported": "2026-12-22T20:47:35Z",
+   "last_reported": "2026-12-23T03:10:00Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 68,
+   "confidence_pct": 69,
    "status": "fading"
   },
   {
@@ -3688,6 +3730,20 @@
    "risk_band": "none detected",
    "confidence_pct": 60,
    "status": "emerging"
+  },
+  {
+   "id": 675366,
+   "url": "https://athenaglauxintelligence.news/fr/event/675366.html",
+   "title": "China's top political advisor pays official goodwill visit to Vietnam",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-21T14:54:03Z",
+   "last_reported": "2026-12-23T03:14:40Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 53,
+   "status": "peaking"
   },
   {
    "id": 677499,
@@ -3891,13 +3947,13 @@
    "title": "Johannesburg cuts power, water to Nigerian consulate over R8.1m debt",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-21T13:40:02Z",
-   "last_reported": "2026-12-23T01:52:28Z",
-   "outlets": 13,
+   "last_reported": "2026-12-23T03:10:17Z",
+   "outlets": 14,
    "countries": 5,
-   "risk_score": 1.8,
+   "risk_score": 2.0,
    "risk_band": "low",
-   "confidence_pct": 82,
-   "status": "fading"
+   "confidence_pct": 83,
+   "status": "spreading"
   },
   {
    "id": 674681,
@@ -5022,15 +5078,15 @@
   {
    "id": 671673,
    "url": "https://athenaglauxintelligence.news/fr/event/671673.html",
-   "title": "Two Disasters in Two Weeks: Ecuador Community Left Devastated",
+   "title": "China provides assistance to Ecuador for disaster relief: FM spokesperson",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-21T09:45:57Z",
-   "last_reported": "2026-12-22T18:33:50Z",
-   "outlets": 4,
+   "last_reported": "2026-12-23T03:14:40Z",
+   "outlets": 5,
    "countries": 4,
    "risk_score": 3.8,
    "risk_band": "moderate",
-   "confidence_pct": 75,
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -7336,8 +7392,8 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-20T19:24:21Z",
    "last_reported": "2026-12-23T01:17:39Z",
-   "outlets": 4,
-   "countries": 4,
+   "outlets": 5,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 77,
@@ -18857,13 +18913,13 @@
    "title": "Catherine Pollard proposed as interim UN Secretary-General",
    "section": "Géopolitique",
    "first_reported": "2026-12-17T06:49:38Z",
-   "last_reported": "2026-12-22T15:10:36Z",
-   "outlets": 33,
-   "countries": 27,
-   "risk_score": 1.4,
+   "last_reported": "2026-12-22T17:19:38Z",
+   "outlets": 34,
+   "countries": 28,
+   "risk_score": 1.3,
    "risk_band": "low",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 616819,
@@ -24309,20 +24365,6 @@
    "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 70,
-   "status": "fading"
-  },
-  {
-   "id": 595257,
-   "url": "https://athenaglauxintelligence.news/fr/event/595257.html",
-   "title": "Fire breaks out at SpaceX Starbase test site in Texas",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-16T03:16:17Z",
-   "last_reported": "2026-12-17T01:16:48Z",
-   "outlets": 10,
-   "countries": 7,
-   "risk_score": 4.5,
-   "risk_band": "elevated",
-   "confidence_pct": 86,
    "status": "fading"
   }
  ]
