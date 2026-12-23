@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-23T10:54:46Z",
+ "generated": "2026-12-23T11:15:25Z",
  "window_days": 7,
  "language": "fr",
- "count": 1741,
+ "count": 1740,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -28,11 +28,11 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-12-23T08:34:10Z",
    "last_reported": "2026-12-23T11:07:16Z",
-   "outlets": 3,
+   "outlets": 4,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 62,
+   "confidence_pct": 70,
    "status": "spreading"
   },
   {
@@ -307,12 +307,12 @@
    "title": "China weighs rare earth export curbs as US-China chip war threatens to escalate",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-23T03:13:23Z",
-   "last_reported": "2026-12-23T10:29:15Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 4.2,
+   "last_reported": "2026-12-23T11:08:34Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 4.3,
    "risk_band": "elevated",
-   "confidence_pct": 78,
+   "confidence_pct": 80,
    "status": "spreading"
   },
   {
@@ -335,7 +335,7 @@
    "title": "At least 19 terrorists killed as Pakistan strikes militant hideouts in Afghanistan",
    "section": "Géopolitique",
    "first_reported": "2026-12-23T02:06:06Z",
-   "last_reported": "2026-12-23T10:08:48Z",
+   "last_reported": "2026-12-23T11:04:24Z",
    "outlets": 11,
    "countries": 6,
    "risk_score": 6.2,
@@ -601,13 +601,13 @@
    "title": "Israel open to Syria dialogue, Israeli PM says after meeting Trump",
    "section": "Géopolitique",
    "first_reported": "2026-12-22T20:17:00Z",
-   "last_reported": "2026-12-23T09:20:03Z",
-   "outlets": 13,
-   "countries": 11,
+   "last_reported": "2026-12-23T10:54:11Z",
+   "outlets": 15,
+   "countries": 12,
    "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 93,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 690151,
@@ -671,7 +671,7 @@
    "title": "Nakilat LNG carrier Al Shamal hit by unidentified object in Arabian Gulf",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-22T19:09:59Z",
-   "last_reported": "2026-12-23T08:28:22Z",
+   "last_reported": "2026-12-23T11:00:36Z",
    "outlets": 10,
    "countries": 8,
    "risk_score": 4.4,
@@ -713,13 +713,13 @@
    "title": "Israeli Prime Minister gifts Trump an olive tree made from Hamas rocket remnants and a stone from Gaza.",
    "section": "Géopolitique",
    "first_reported": "2026-12-22T18:49:26Z",
-   "last_reported": "2026-12-23T07:04:52Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 2.3,
-   "risk_band": "moderate",
-   "confidence_pct": 78,
-   "status": "peaking"
+   "last_reported": "2026-12-23T09:55:19Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 4.7,
+   "risk_band": "elevated",
+   "confidence_pct": 83,
+   "status": "fading"
   },
   {
    "id": 689622,
@@ -748,6 +748,20 @@
    "risk_band": "none detected",
    "confidence_pct": 81,
    "status": "fading"
+  },
+  {
+   "id": 695998,
+   "url": "https://athenaglauxintelligence.news/fr/event/695998.html",
+   "title": "US may attack Iran again sometime before January 3 — Tucker Carlson",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-22T18:35:42Z",
+   "last_reported": "2026-12-23T10:57:05Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 63,
+   "status": "peaking"
   },
   {
    "id": 689539,
@@ -958,20 +972,6 @@
    "risk_band": "elevated",
    "confidence_pct": 75,
    "status": "spreading"
-  },
-  {
-   "id": 688416,
-   "url": "https://athenaglauxintelligence.news/fr/event/688416.html",
-   "title": "Nigeria sanctions 7 individuals, 4 firms over terrorism financing",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-22T16:19:55Z",
-   "last_reported": "2026-12-23T05:25:46Z",
-   "outlets": 9,
-   "countries": 2,
-   "risk_score": 3.3,
-   "risk_band": "moderate",
-   "confidence_pct": 80,
-   "status": "peaking"
   },
   {
    "id": 688789,
@@ -1315,9 +1315,9 @@
    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
    "section": "Géopolitique",
    "first_reported": "2026-12-22T13:47:00Z",
-   "last_reported": "2026-12-23T10:05:09Z",
-   "outlets": 17,
-   "countries": 14,
+   "last_reported": "2026-12-23T10:59:51Z",
+   "outlets": 18,
+   "countries": 15,
    "risk_score": 4.0,
    "risk_band": "elevated",
    "confidence_pct": 91,
@@ -1497,7 +1497,7 @@
    "title": "EAEU can increase agricultural exports amid El Nino — Tokayev",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-22T12:32:46Z",
-   "last_reported": "2026-12-23T08:08:07Z",
+   "last_reported": "2026-12-23T10:55:02Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
@@ -1758,6 +1758,20 @@
    "status": "fading"
   },
   {
+   "id": 685353,
+   "url": "https://athenaglauxintelligence.news/fr/event/685353.html",
+   "title": "SpaceX aims to complete historic Starship double-catch",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-22T11:00:00Z",
+   "last_reported": "2026-12-23T11:00:00Z",
+   "outlets": 10,
+   "countries": 8,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 87,
+   "status": "fading"
+  },
+  {
    "id": 688736,
    "url": "https://athenaglauxintelligence.news/fr/event/688736.html",
    "title": "‘Holy grail’: SpaceX Starship lands safely, completing first full recovery of orbital rocket",
@@ -1769,20 +1783,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 90,
-   "status": "peaking"
-  },
-  {
-   "id": 685353,
-   "url": "https://athenaglauxintelligence.news/fr/event/685353.html",
-   "title": "SpaceX aims to complete historic Starship double-catch",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-22T11:00:00Z",
-   "last_reported": "2026-12-23T00:47:26Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 87,
    "status": "peaking"
   },
   {
@@ -2038,6 +2038,20 @@
    "status": "emerging"
   },
   {
+   "id": 689997,
+   "url": "https://athenaglauxintelligence.news/fr/event/689997.html",
+   "title": "Türkiye continues to leave its mark on world culture, arts: Erdogan",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-22T09:30:32Z",
+   "last_reported": "2026-12-23T10:53:12Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 63,
+   "status": "peaking"
+  },
+  {
    "id": 684696,
    "url": "https://athenaglauxintelligence.news/fr/event/684696.html",
    "title": "Bitcoin nears its worst quarter since 2022 crypto collapse",
@@ -2105,6 +2119,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 67,
+   "status": "fading"
+  },
+  {
+   "id": 688416,
+   "url": "https://athenaglauxintelligence.news/fr/event/688416.html",
+   "title": "Nigeria sanctions 7 individuals, 4 firms over terrorism financing",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-22T08:51:41Z",
+   "last_reported": "2026-12-23T10:53:13Z",
+   "outlets": 11,
+   "countries": 3,
+   "risk_score": 3.2,
+   "risk_band": "moderate",
+   "confidence_pct": 83,
    "status": "fading"
   },
   {
@@ -2306,15 +2334,15 @@
   {
    "id": 685204,
    "url": "https://athenaglauxintelligence.news/fr/event/685204.html",
-   "title": "Suvendu bars Rahul Gandhi from Asansol mine site",
-   "section": "Énergie et environnement",
+   "title": "Rahul Gandhi stopped by police on way to Bengal mine blast site",
+   "section": "Accidents et urgences",
    "first_reported": "2026-12-22T07:47:54Z",
    "last_reported": "2026-12-23T10:33:15Z",
-   "outlets": 6,
+   "outlets": 7,
    "countries": 1,
-   "risk_score": 3.4,
+   "risk_score": 2.9,
    "risk_band": "moderate",
-   "confidence_pct": 62,
+   "confidence_pct": 63,
    "status": "spreading"
   },
   {
@@ -2379,7 +2407,7 @@
    "title": "Singapore jails man who punched passenger for reclining seat on flight",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-22T07:27:42Z",
-   "last_reported": "2026-12-22T19:57:57Z",
+   "last_reported": "2026-12-23T10:30:16Z",
    "outlets": 5,
    "countries": 5,
    "risk_score": 0.0,
@@ -3023,12 +3051,12 @@
    "title": "Rupee falls 39 paise to 92.79 against US dollar, extends losing streak to fifth session",
    "section": "Économie et marchés",
    "first_reported": "2026-12-22T02:59:12Z",
-   "last_reported": "2026-12-23T04:56:48Z",
+   "last_reported": "2026-12-23T10:42:30Z",
    "outlets": 3,
    "countries": 3,
-   "risk_score": 1.5,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 72,
+   "confidence_pct": 73,
    "status": "peaking"
   },
   {
@@ -3373,12 +3401,12 @@
    "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
    "section": "Géopolitique",
    "first_reported": "2026-12-22T00:41:01Z",
-   "last_reported": "2026-12-23T07:28:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.4,
+   "last_reported": "2026-12-23T10:48:36Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 76,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -4059,7 +4087,7 @@
    "title": "Nvidia chips found in Iranian drones: report",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-21T19:45:48Z",
-   "last_reported": "2026-12-23T07:32:25Z",
+   "last_reported": "2026-12-23T10:55:37Z",
    "outlets": 20,
    "countries": 13,
    "risk_score": 4.1,
@@ -9071,12 +9099,12 @@
    "title": "Serbia's Prime Minister will be Dejan Šoškić. Uh, that's good.",
    "section": "Géopolitique",
    "first_reported": "2026-12-20T17:24:29Z",
-   "last_reported": "2026-12-23T09:45:38Z",
-   "outlets": 12,
-   "countries": 5,
+   "last_reported": "2026-12-23T09:50:53Z",
+   "outlets": 13,
+   "countries": 6,
    "risk_score": 2.4,
    "risk_band": "moderate",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -11073,13 +11101,13 @@
    "title": "Army Lieutenant Colonel detained for 90 days over Easter Sunday attacks",
    "section": "Géopolitique",
    "first_reported": "2026-12-20T02:07:44Z",
-   "last_reported": "2026-12-22T10:46:39Z",
+   "last_reported": "2026-12-23T10:50:48Z",
    "outlets": 4,
    "countries": 2,
-   "risk_score": 4.9,
+   "risk_score": 4.6,
    "risk_band": "elevated",
-   "confidence_pct": 64,
-   "status": "peaking"
+   "confidence_pct": 63,
+   "status": "fading"
   },
   {
    "id": 658646,
@@ -11888,7 +11916,7 @@
    "last_reported": "2026-12-23T09:53:38Z",
    "outlets": 26,
    "countries": 19,
-   "risk_score": 4.0,
+   "risk_score": 3.9,
    "risk_band": "moderate",
    "confidence_pct": 82,
    "status": "fading"
@@ -19188,20 +19216,6 @@
    "status": "fading"
   },
   {
-   "id": 627462,
-   "url": "https://athenaglauxintelligence.news/fr/event/627462.html",
-   "title": "UN Security Council condemns killing of peacekeepers in Golan Heights",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-17T12:00:00Z",
-   "last_reported": "2026-12-19T09:15:09Z",
-   "outlets": 7,
-   "countries": 4,
-   "risk_score": 5.0,
-   "risk_band": "elevated",
-   "confidence_pct": 84,
-   "status": "fading"
-  },
-  {
    "id": 628635,
    "url": "https://athenaglauxintelligence.news/fr/event/628635.html",
    "title": "Russian hacker sentenced to more than eight years in U.S. prison for cyberattacks targeting oil and gas infrastructure",
@@ -19214,6 +19228,20 @@
    "risk_band": "elevated",
    "confidence_pct": 76,
    "status": "peaking"
+  },
+  {
+   "id": 627462,
+   "url": "https://athenaglauxintelligence.news/fr/event/627462.html",
+   "title": "UN Security Council condemns killing of peacekeepers in Golan Heights",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-17T12:00:00Z",
+   "last_reported": "2026-12-19T09:15:09Z",
+   "outlets": 7,
+   "countries": 4,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 620830,
@@ -24337,48 +24365,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 86,
-   "status": "fading"
-  },
-  {
-   "id": 602892,
-   "url": "https://athenaglauxintelligence.news/fr/event/602892.html",
-   "title": "Taiwan, Japan ink strategic economic pact amid regional tensions",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-16T11:13:05Z",
-   "last_reported": "2026-12-17T08:34:37Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.9,
-   "risk_band": "low",
-   "confidence_pct": 72,
-   "status": "fading"
-  },
-  {
-   "id": 603504,
-   "url": "https://athenaglauxintelligence.news/fr/event/603504.html",
-   "title": "Rescuers continue searching site of Serbian arms factory blast as EU sends help",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-16T10:59:00Z",
-   "last_reported": "2026-12-17T16:22:27Z",
-   "outlets": 8,
-   "countries": 7,
-   "risk_score": 6.3,
-   "risk_band": "high",
-   "confidence_pct": 83,
-   "status": "peaking"
-  },
-  {
-   "id": 632831,
-   "url": "https://athenaglauxintelligence.news/fr/event/632831.html",
-   "title": "Centre assures justice to families of Chinakuri mine blast victims",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-16T10:55:23Z",
-   "last_reported": "2026-12-23T10:27:31Z",
-   "outlets": 39,
-   "countries": 20,
-   "risk_score": 6.5,
-   "risk_band": "high",
-   "confidence_pct": 87,
    "status": "fading"
   }
  ]
