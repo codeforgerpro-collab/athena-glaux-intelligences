@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-23T00:36:51Z",
+ "generated": "2026-12-23T00:53:19Z",
  "window_days": 7,
  "language": "fr",
- "count": 1743,
+ "count": 1745,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -125,12 +125,12 @@
    "title": "UN reports ‘clear progress’ in talks with Iran on Strait of Hormuz mechanism",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-22T18:35:59Z",
-   "last_reported": "2026-12-22T23:45:19Z",
-   "outlets": 4,
-   "countries": 3,
+   "last_reported": "2026-12-23T00:42:50Z",
+   "outlets": 5,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 74,
+   "confidence_pct": 79,
    "status": "spreading"
   },
   {
@@ -188,6 +188,20 @@
    "risk_band": "elevated",
    "confidence_pct": 80,
    "status": "spreading"
+  },
+  {
+   "id": 689127,
+   "url": "https://athenaglauxintelligence.news/fr/event/689127.html",
+   "title": "Trump is caught between China and Congress on chip control bill",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-22T17:20:26Z",
+   "last_reported": "2026-12-23T00:46:37Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 63,
+   "status": "peaking"
   },
   {
    "id": 689009,
@@ -1805,12 +1819,12 @@
    "title": "Landslide in southern Peru kills at least 23 people",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-22T02:30:33Z",
-   "last_reported": "2026-12-22T22:56:18Z",
-   "outlets": 12,
-   "countries": 10,
-   "risk_score": 6.1,
+   "last_reported": "2026-12-23T00:48:51Z",
+   "outlets": 13,
+   "countries": 11,
+   "risk_score": 6.0,
    "risk_band": "high",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "fading"
   },
   {
@@ -2682,6 +2696,20 @@
    "status": "peaking"
   },
   {
+   "id": 676530,
+   "url": "https://athenaglauxintelligence.news/fr/event/676530.html",
+   "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-21T19:46:54Z",
+   "last_reported": "2026-12-23T00:33:28Z",
+   "outlets": 11,
+   "countries": 6,
+   "risk_score": 4.2,
+   "risk_band": "elevated",
+   "confidence_pct": 89,
+   "status": "fading"
+  },
+  {
    "id": 677939,
    "url": "https://athenaglauxintelligence.news/fr/event/677939.html",
    "title": "Cyber threats jolt banks awake",
@@ -3099,20 +3127,6 @@
    "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 60,
-   "status": "spreading"
-  },
-  {
-   "id": 676530,
-   "url": "https://athenaglauxintelligence.news/fr/event/676530.html",
-   "title": "Senegal president welcomes $2 billion IMF bailout loan",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-21T16:31:49Z",
-   "last_reported": "2026-12-22T18:41:14Z",
-   "outlets": 15,
-   "countries": 8,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -3555,9 +3569,9 @@
    "title": "Trump, Israel’s Eisenkot to meet for first time, with Iran and Gaza on agenda",
    "section": "Géopolitique",
    "first_reported": "2026-12-21T14:30:00Z",
-   "last_reported": "2026-12-23T00:13:14Z",
-   "outlets": 97,
-   "countries": 50,
+   "last_reported": "2026-12-23T00:39:40Z",
+   "outlets": 100,
+   "countries": 52,
    "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 91,
@@ -4311,12 +4325,12 @@
    "title": "Russia attacks Kyiv with ballistic missiles, strikes Zaporizhzhia",
    "section": "Géopolitique",
    "first_reported": "2026-12-21T11:38:14Z",
-   "last_reported": "2026-12-22T23:04:46Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 3.0,
-   "risk_band": "moderate",
-   "confidence_pct": 78,
+   "last_reported": "2026-12-23T00:18:25Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 5.4,
+   "risk_band": "elevated",
+   "confidence_pct": 81,
    "status": "spreading"
   },
   {
@@ -6786,16 +6800,16 @@
   {
    "id": 667138,
    "url": "https://athenaglauxintelligence.news/fr/event/667138.html",
-   "title": "Seoul shares open sharply higher on tech gains",
+   "title": "Seoul shares end over 2 pct lower on tech losses",
    "section": "Économie et marchés",
    "first_reported": "2026-12-21T00:01:49Z",
-   "last_reported": "2026-12-22T02:47:03Z",
+   "last_reported": "2026-12-23T00:37:02Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 53,
-   "status": "spreading"
+   "risk_score": 3.3,
+   "risk_band": "moderate",
+   "confidence_pct": 54,
+   "status": "peaking"
   },
   {
    "id": 667674,
@@ -10267,6 +10281,20 @@
    "risk_score": 1.0,
    "risk_band": "low",
    "confidence_pct": 76,
+   "status": "peaking"
+  },
+  {
+   "id": 692023,
+   "url": "https://athenaglauxintelligence.news/fr/event/692023.html",
+   "title": "IMF acknowledges Abu Khazam as Central Bank of Libya Governor",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-19T13:01:17Z",
+   "last_reported": "2026-12-22T23:08:32Z",
+   "outlets": 21,
+   "countries": 18,
+   "risk_score": 4.1,
+   "risk_band": "elevated",
+   "confidence_pct": 88,
    "status": "peaking"
   },
   {
@@ -15119,13 +15147,13 @@
    "title": "(5th LD) More university student councils oppose chief justice impeachment",
    "section": "Géopolitique",
    "first_reported": "2026-12-18T02:28:08Z",
-   "last_reported": "2026-12-23T00:21:52Z",
+   "last_reported": "2026-12-23T00:47:02Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 3.8,
+   "risk_score": 3.9,
    "risk_band": "moderate",
    "confidence_pct": 51,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 631142,
