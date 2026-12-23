@@ -1,85 +1,85 @@
 {
  "name": "ATHENA Forecast Desk - public record",
- "generated": "2026-12-23T07:40:15Z",
+ "generated": "2026-12-23T08:00:36Z",
  "page": "https://athenaglauxintelligence.news/forecast-desk.html",
  "scorecard": "https://athenaglauxintelligence.news/forecast-scorecard.html",
  "desk": "https://forecast.athenaglauxintelligence.news/",
- "events": 85,
- "events_closed": 20,
- "questions": 270,
- "questions_resolved": 146,
- "scored": 146,
- "right_side": 110,
+ "events": 92,
+ "events_closed": 27,
+ "questions": 300,
+ "questions_resolved": 161,
+ "scored": 161,
+ "right_side": 120,
  "brier": {
-  "desk_day_one": 0.1658,
-  "desk_latest": 0.1686,
-  "base_rate": 0.1706,
+  "desk_day_one": 0.1654,
+  "desk_latest": 0.1678,
+  "base_rate": 0.1697,
   "coin_flip": 0.25
  },
  "latest_resolved": [
   {
-   "question": "Will EUR/TRY close above 55.5 on 2026-12-18?",
-   "event": "Turkish lira and the euro - 21 days",
-   "resolved": "2026-12-22T07:27:43Z",
-   "sealed_p_yes": 0.671,
-   "outcome": "no",
-   "brier": 0.45
-  },
-  {
-   "question": "Will EUR/USD close above 1.1 on 2026-12-18?",
-   "event": "Turkish lira and the euro - 21 days",
-   "resolved": "2026-12-22T07:27:43Z",
-   "sealed_p_yes": 0.256,
-   "outcome": "no",
-   "brier": 0.066
-  },
-  {
-   "question": "Will Jebel Ali be rated Watch or worse on the Maritime desk by 22 December 2026?",
+   "question": "Will the Strait of Hormuz be back to Elevated or better on the Maritime desk by 22 December 2026?",
    "event": "Gulf shipping: Hormuz and Jebel Ali - 14 days",
-   "resolved": "2026-12-22T07:27:43Z",
-   "sealed_p_yes": 0.562,
-   "outcome": "yes",
-   "brier": 0.191
+   "resolved": "2026-12-23T07:40:17Z",
+   "sealed_p_yes": 0.167,
+   "outcome": "no",
+   "brier": 0.028
   },
   {
-   "question": "Will Ningbo be rated Watch or worse on the Maritime desk by 22 December 2026?",
+   "question": "Will Bab el-Mandeb be back to Elevated or better on the Maritime desk by 22 December 2026?",
+   "event": "Red Sea shipping: Bab el-Mandeb - 14 days",
+   "resolved": "2026-12-23T07:40:17Z",
+   "sealed_p_yes": 0.167,
+   "outcome": "no",
+   "brier": 0.028
+  },
+  {
+   "question": "Will the Kerch Strait be back to Elevated or better on the Maritime desk by 22 December 2026?",
+   "event": "Black Sea shipping: Odesa, Novorossiysk, Kerch Strait - 14 days",
+   "resolved": "2026-12-23T07:40:17Z",
+   "sealed_p_yes": 0.167,
+   "outcome": "no",
+   "brier": 0.028
+  },
+  {
+   "question": "Will Shanghai be rated Elevated or worse on the Maritime desk by 22 December 2026?",
    "event": "East Asia shipping: Taiwan Strait, Shanghai, Ningbo, Busan, Singapore, Malacca - 14 days",
-   "resolved": "2026-12-22T07:27:43Z",
+   "resolved": "2026-12-23T07:40:17Z",
+   "sealed_p_yes": 0.315,
+   "outcome": "no",
+   "brier": 0.099
+  },
+  {
+   "question": "Will the Strait of Malacca be rated Watch or worse on the Maritime desk by 22 December 2026?",
+   "event": "East Asia shipping: Taiwan Strait, Shanghai, Ningbo, Busan, Singapore, Malacca - 14 days",
+   "resolved": "2026-12-23T07:40:17Z",
    "sealed_p_yes": 0.562,
-   "outcome": "yes",
-   "brier": 0.191
+   "outcome": "no",
+   "brier": 0.316
   },
   {
-   "question": "Will Ningbo be rated Watch or worse on the Maritime desk by 29 December 2026?",
-   "event": "East Asia shipping: Taiwan Strait, Shanghai, Ningbo, Busan, Singapore, Malacca - 21 days",
-   "resolved": "2026-12-22T07:27:43Z",
-   "sealed_p_yes": 0.705,
-   "outcome": "yes",
-   "brier": 0.087
+   "question": "Will Rotterdam be rated Elevated or worse on the Maritime desk by 22 December 2026?",
+   "event": "Northern Europe shipping: Rotterdam, Antwerp, Hamburg, Dover, Danish Straits - 14 days",
+   "resolved": "2026-12-23T07:40:17Z",
+   "sealed_p_yes": 0.315,
+   "outcome": "no",
+   "brier": 0.099
   },
   {
-   "question": "Will Ningbo be rated Watch or worse on the Maritime desk by 07 January 2027?",
-   "event": "East Asia shipping: Taiwan Strait, Shanghai, Ningbo, Busan, Singapore, Malacca - 30 days",
-   "resolved": "2026-12-22T07:27:43Z",
-   "sealed_p_yes": 0.783,
-   "outcome": "yes",
-   "brier": 0.047
+   "question": "Will the Strait of Dover be rated Watch or worse on the Maritime desk by 22 December 2026?",
+   "event": "Northern Europe shipping: Rotterdam, Antwerp, Hamburg, Dover, Danish Straits - 14 days",
+   "resolved": "2026-12-23T07:40:17Z",
+   "sealed_p_yes": 0.562,
+   "outcome": "no",
+   "brier": 0.316
   },
   {
-   "question": "Will Jebel Ali be rated Watch or worse on the Maritime desk by 07 January 2027?",
-   "event": "Gulf shipping: Hormuz and Jebel Ali - 30 days",
-   "resolved": "2026-12-22T07:27:43Z",
-   "sealed_p_yes": 0.783,
-   "outcome": "yes",
-   "brier": 0.047
-  },
-  {
-   "question": "Will Jebel Ali be rated Watch or worse on the Maritime desk by 11 January 2027?",
-   "event": "Gulf shipping: Hormuz and Jebel Ali - 21 days",
-   "resolved": "2026-12-22T07:14:22Z",
-   "sealed_p_yes": 0.736,
-   "outcome": "yes",
-   "brier": 0.069
+   "question": "Will the Danish Straits be back to Elevated or better on the Maritime desk by 22 December 2026?",
+   "event": "Northern Europe shipping: Rotterdam, Antwerp, Hamburg, Dover, Danish Straits - 14 days",
+   "resolved": "2026-12-23T07:40:17Z",
+   "sealed_p_yes": 0.167,
+   "outcome": "no",
+   "brier": 0.028
   }
  ],
  "note": "Sealed day-one calls, scored after each question resolves. Few resolved questions are an early sign, not proof."
