@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-24T15:04:30Z",
+ "generated": "2026-12-24T15:34:59Z",
  "window_days": 7,
  "language": "fr",
- "count": 1682,
+ "count": 1684,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -15,10 +15,10 @@
    "first_reported": "2026-12-24T14:31:36Z",
    "last_reported": "2026-12-24T15:03:57Z",
    "outlets": 3,
-   "countries": 3,
-   "risk_score": 4.9,
+   "countries": 4,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 62,
+   "confidence_pct": 72,
    "status": "spreading"
   },
   {
@@ -28,11 +28,25 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-24T13:29:22Z",
    "last_reported": "2026-12-24T15:01:00Z",
-   "outlets": 4,
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 2.6,
+   "risk_band": "moderate",
+   "confidence_pct": 85,
+   "status": "spreading"
+  },
+  {
+   "id": 711956,
+   "url": "https://athenaglauxintelligence.news/fr/event/711956.html",
+   "title": "Zelenskyy reports ‘violations by the Russian side’ as Trump-brokered Ukraine ceasefire goes into effect",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-24T12:28:00Z",
+   "last_reported": "2026-12-24T15:00:15Z",
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 77,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 80,
    "status": "spreading"
   },
   {
@@ -47,6 +61,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 57,
+   "status": "spreading"
+  },
+  {
+   "id": 711055,
+   "url": "https://athenaglauxintelligence.news/fr/event/711055.html",
+   "title": "Spain Arrests Four NGO Staff Accused of Financing Hamas",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-24T11:57:20Z",
+   "last_reported": "2026-12-24T13:04:36Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 2.0,
+   "risk_band": "low",
+   "confidence_pct": 62,
    "status": "spreading"
   },
   {
@@ -69,13 +97,13 @@
    "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
    "section": "Économie et marchés",
    "first_reported": "2026-12-24T09:55:54Z",
-   "last_reported": "2026-12-24T13:35:54Z",
-   "outlets": 11,
+   "last_reported": "2026-12-24T15:21:07Z",
+   "outlets": 12,
    "countries": 9,
-   "risk_score": 5.0,
+   "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "spreading"
+   "confidence_pct": 85,
+   "status": "peaking"
   },
   {
    "id": 709203,
@@ -83,7 +111,7 @@
    "title": "Türkiye’s Defense Ministry launches process to relinquish ownership of S-400 systems",
    "section": "Géopolitique",
    "first_reported": "2026-12-24T09:12:59Z",
-   "last_reported": "2026-12-24T13:57:36Z",
+   "last_reported": "2026-12-24T14:39:19Z",
    "outlets": 17,
    "countries": 9,
    "risk_score": 2.5,
@@ -104,6 +132,48 @@
    "risk_band": "low",
    "confidence_pct": 68,
    "status": "emerging"
+  },
+  {
+   "id": 708999,
+   "url": "https://athenaglauxintelligence.news/fr/event/708999.html",
+   "title": "14:20 Russia and Ukraine exchanged bodies of fallen soldiers - 22 for 251",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-24T08:48:25Z",
+   "last_reported": "2026-12-24T15:12:43Z",
+   "outlets": 11,
+   "countries": 7,
+   "risk_score": 1.4,
+   "risk_band": "low",
+   "confidence_pct": 91,
+   "status": "spreading"
+  },
+  {
+   "id": 709306,
+   "url": "https://athenaglauxintelligence.news/fr/event/709306.html",
+   "title": "‘I will destroy you’: CIA director threatens Trump administration official in heated Mar-a-Lago confrontation",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-24T08:30:18Z",
+   "last_reported": "2026-12-24T15:15:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 69,
+   "status": "emerging"
+  },
+  {
+   "id": 708673,
+   "url": "https://athenaglauxintelligence.news/fr/event/708673.html",
+   "title": "Israeli army detains 16 Palestinians, including girl, elderly woman, in occupied West Bank",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-24T08:17:24Z",
+   "last_reported": "2026-12-24T13:07:25Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 72,
+   "status": "peaking"
   },
   {
    "id": 708623,
@@ -134,6 +204,20 @@
    "status": "peaking"
   },
   {
+   "id": 708399,
+   "url": "https://athenaglauxintelligence.news/fr/event/708399.html",
+   "title": "Israel orders seizure of 53 cryptocurrency wallets holding over $6M",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-24T07:48:00Z",
+   "last_reported": "2026-12-24T14:24:52Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 79,
+   "status": "spreading"
+  },
+  {
    "id": 708807,
    "url": "https://athenaglauxintelligence.news/fr/event/708807.html",
    "title": "Christmas: Ewalefoh urges Nigerians to sustain hope, unity",
@@ -145,6 +229,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 70,
+   "status": "peaking"
+  },
+  {
+   "id": 708357,
+   "url": "https://athenaglauxintelligence.news/fr/event/708357.html",
+   "title": "Macron pledges efforts to facilitate Gaza aid, halt Israeli occupiers' expansion",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-24T07:43:43Z",
+   "last_reported": "2026-12-24T12:53:28Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 68,
    "status": "peaking"
   },
   {
@@ -201,6 +299,20 @@
    "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 82,
+   "status": "spreading"
+  },
+  {
+   "id": 707726,
+   "url": "https://athenaglauxintelligence.news/fr/event/707726.html",
+   "title": "Rights group says Houthis killed 21 civilians in besieged Taiz province over last 5 days",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-24T06:35:56Z",
+   "last_reported": "2026-12-24T14:33:07Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 6.6,
+   "risk_band": "high",
+   "confidence_pct": 76,
    "status": "spreading"
   },
   {
@@ -361,15 +473,15 @@
    "id": 706241,
    "url": "https://athenaglauxintelligence.news/fr/event/706241.html",
    "title": "Resolve Sheikh Hasina return issue in 'spirit of good neighbourly relations': UN urges India, Bangladesh",
-   "section": "Commerce et industrie",
+   "section": "Géopolitique",
    "first_reported": "2026-12-24T03:37:33Z",
-   "last_reported": "2026-12-24T13:45:25Z",
-   "outlets": 9,
+   "last_reported": "2026-12-24T15:21:03Z",
+   "outlets": 10,
    "countries": 4,
    "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 78,
-   "status": "emerging"
+   "status": "peaking"
   },
   {
    "id": 706264,
@@ -517,8 +629,8 @@
    "title": "Suicide bomber kills multiple at funeral prayers in Pakistan's Khyber",
    "section": "Géopolitique",
    "first_reported": "2026-12-24T02:05:21Z",
-   "last_reported": "2026-12-24T14:04:06Z",
-   "outlets": 58,
+   "last_reported": "2026-12-24T15:31:12Z",
+   "outlets": 60,
    "countries": 30,
    "risk_score": 8.4,
    "risk_band": "critical",
@@ -608,6 +720,34 @@
    "risk_band": "low",
    "confidence_pct": 90,
    "status": "spreading"
+  },
+  {
+   "id": 705117,
+   "url": "https://athenaglauxintelligence.news/fr/event/705117.html",
+   "title": "U.S. imposes visa restrictions on 20 Guatemalan politicians",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-24T01:19:47Z",
+   "last_reported": "2026-12-24T15:16:08Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.7,
+   "risk_band": "low",
+   "confidence_pct": 65,
+   "status": "spreading"
+  },
+  {
+   "id": 705432,
+   "url": "https://athenaglauxintelligence.news/fr/event/705432.html",
+   "title": "Kremlin highlights Russia’s responsible approach to observing holiday ceasefires",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-24T01:04:00Z",
+   "last_reported": "2026-12-24T15:31:20Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 69,
+   "status": "peaking"
   },
   {
    "id": 705111,
@@ -797,13 +937,13 @@
    "title": "OpenAI CEO calls for federal agency to regulate most powerful AI systems",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-23T22:16:31Z",
-   "last_reported": "2026-12-24T13:17:09Z",
-   "outlets": 12,
-   "countries": 8,
-   "risk_score": 1.0,
+   "last_reported": "2026-12-24T14:47:45Z",
+   "outlets": 13,
+   "countries": 9,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 88,
-   "status": "fading"
+   "confidence_pct": 89,
+   "status": "peaking"
   },
   {
    "id": 703611,
@@ -1413,10 +1553,10 @@
    "title": "Pakistan shrugs off Afghan Taliban's 'hilarious' claims of airstrikes in North Waziristan",
    "section": "Géopolitique",
    "first_reported": "2026-12-23T14:51:44Z",
-   "last_reported": "2026-12-24T12:40:27Z",
-   "outlets": 19,
+   "last_reported": "2026-12-24T14:55:11Z",
+   "outlets": 20,
    "countries": 8,
-   "risk_score": 6.1,
+   "risk_score": 6.0,
    "risk_band": "high",
    "confidence_pct": 89,
    "status": "peaking"
@@ -1469,27 +1609,13 @@
    "title": "Unfinished wars of 2026: Iran, Israel, Ukraine and Trump's test",
    "section": "Géopolitique",
    "first_reported": "2026-12-23T14:39:18Z",
-   "last_reported": "2026-12-24T06:00:00Z",
-   "outlets": 6,
-   "countries": 5,
+   "last_reported": "2026-12-24T15:10:11Z",
+   "outlets": 7,
+   "countries": 6,
    "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 84,
    "status": "fading"
-  },
-  {
-   "id": 699197,
-   "url": "https://athenaglauxintelligence.news/fr/event/699197.html",
-   "title": "Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-23T14:35:13Z",
-   "last_reported": "2026-12-24T08:53:18Z",
-   "outlets": 18,
-   "countries": 11,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 89,
-   "status": "spreading"
   },
   {
    "id": 699194,
@@ -1716,6 +1842,20 @@
    "status": "emerging"
   },
   {
+   "id": 698292,
+   "url": "https://athenaglauxintelligence.news/fr/event/698292.html",
+   "title": "Third suspect arrested over Nicosia cocaine seizure",
+   "section": "Santé et science",
+   "first_reported": "2026-12-23T13:21:00Z",
+   "last_reported": "2026-12-24T12:54:35Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 4.0,
+   "risk_band": "elevated",
+   "confidence_pct": 62,
+   "status": "fading"
+  },
+  {
    "id": 700338,
    "url": "https://athenaglauxintelligence.news/fr/event/700338.html",
    "title": "SpaceX slowed Starlink in Ukraine over drone use",
@@ -1724,7 +1864,7 @@
    "last_reported": "2026-12-24T14:39:34Z",
    "outlets": 79,
    "countries": 42,
-   "risk_score": 2.8,
+   "risk_score": 3.0,
    "risk_band": "moderate",
    "confidence_pct": 91,
    "status": "fading"
@@ -1959,13 +2099,13 @@
    "title": "Israel kills six more Palestinians in Gaza as death toll reaches 74,968",
    "section": "Géopolitique",
    "first_reported": "2026-12-23T12:07:09Z",
-   "last_reported": "2026-12-24T13:41:32Z",
+   "last_reported": "2026-12-24T15:25:46Z",
    "outlets": 9,
    "countries": 7,
    "risk_score": 7.0,
    "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "spreading"
+   "confidence_pct": 89,
+   "status": "peaking"
   },
   {
    "id": 697556,
@@ -1987,13 +2127,13 @@
    "title": "Saida Mirziyoyeva mesmerizes Saudi Arabia with ‘culturally considerate’ style",
    "section": "Géopolitique",
    "first_reported": "2026-12-23T12:01:43Z",
-   "last_reported": "2026-12-24T14:22:07Z",
+   "last_reported": "2026-12-24T15:16:50Z",
    "outlets": 4,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 64,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 697892,
@@ -2246,6 +2386,20 @@
    "risk_band": "low",
    "confidence_pct": 83,
    "status": "peaking"
+  },
+  {
+   "id": 696774,
+   "url": "https://athenaglauxintelligence.news/fr/event/696774.html",
+   "title": "Ugandan ruling party leadership endorses Museveni's son for 2031 election",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-23T10:43:13Z",
+   "last_reported": "2026-12-24T15:24:25Z",
+   "outlets": 10,
+   "countries": 7,
+   "risk_score": 1.5,
+   "risk_band": "low",
+   "confidence_pct": 89,
+   "status": "fading"
   },
   {
    "id": 701974,
@@ -2556,6 +2710,20 @@
    "status": "fading"
   },
   {
+   "id": 695470,
+   "url": "https://athenaglauxintelligence.news/fr/event/695470.html",
+   "title": "Eisenkot sought a fresh start with Trump, but Netanyahu's shadow loomed over Mar-a-Lago - analysis",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-23T08:27:22Z",
+   "last_reported": "2026-12-24T13:44:03Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 1.4,
+   "risk_band": "low",
+   "confidence_pct": 80,
+   "status": "fading"
+  },
+  {
    "id": 695826,
    "url": "https://athenaglauxintelligence.news/fr/event/695826.html",
    "title": "FG to unveil national poverty intelligence lab in January 2027",
@@ -2603,13 +2771,13 @@
    "title": "Oil falls on Trump comments ruling out immediate Iran action",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-23T08:05:03Z",
-   "last_reported": "2026-12-24T07:43:50Z",
-   "outlets": 23,
+   "last_reported": "2026-12-24T15:08:00Z",
+   "outlets": 24,
    "countries": 19,
-   "risk_score": 1.7,
-   "risk_band": "low",
+   "risk_score": 2.3,
+   "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 695223,
@@ -2693,6 +2861,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 70,
+   "status": "peaking"
+  },
+  {
+   "id": 702035,
+   "url": "https://athenaglauxintelligence.news/fr/event/702035.html",
+   "title": "Uzbekistan’s population sells $23bn in foreign currency to banks in January-November 2026",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-23T07:45:00Z",
+   "last_reported": "2026-12-24T10:15:02Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 60,
    "status": "peaking"
   },
   {
@@ -2948,6 +3130,20 @@
    "status": "spreading"
   },
   {
+   "id": 693896,
+   "url": "https://athenaglauxintelligence.news/fr/event/693896.html",
+   "title": "Brussels court backs online visa applications for 2 Gaza students",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-23T06:00:02Z",
+   "last_reported": "2026-12-24T14:42:52Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 69,
+   "status": "fading"
+  },
+  {
    "id": 693892,
    "url": "https://athenaglauxintelligence.news/fr/event/693892.html",
    "title": "Singapore raises cyberthreat alert to heightened level amid ‘intensifying’ threats",
@@ -3086,20 +3282,6 @@
    "risk_band": "elevated",
    "confidence_pct": 69,
    "status": "fading"
-  },
-  {
-   "id": 711148,
-   "url": "https://athenaglauxintelligence.news/fr/event/711148.html",
-   "title": "House used as cigarette storage facility raided, RM4.78mil in goods seized",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-23T05:16:00Z",
-   "last_reported": "2026-12-24T14:36:40Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 2.8,
-   "risk_band": "moderate",
-   "confidence_pct": 55,
-   "status": "peaking"
   },
   {
    "id": 693973,
@@ -3412,16 +3594,16 @@
   {
    "id": 692799,
    "url": "https://athenaglauxintelligence.news/fr/event/692799.html",
-   "title": "Man arrested as cannabis worth €1.6m seized in Dublin",
+   "title": "Man charged after estimated €1.6m of cannabis seized in Co Dublin",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-23T02:58:54Z",
-   "last_reported": "2026-12-24T13:11:04Z",
+   "last_reported": "2026-12-24T15:16:48Z",
    "outlets": 6,
    "countries": 3,
-   "risk_score": 4.9,
+   "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 74,
-   "status": "spreading"
+   "confidence_pct": 72,
+   "status": "peaking"
   },
   {
    "id": 692663,
@@ -3704,20 +3886,6 @@
    "status": "fading"
   },
   {
-   "id": 697878,
-   "url": "https://athenaglauxintelligence.news/fr/event/697878.html",
-   "title": "Dutch Court Bans Meta Smart Glasses Sales Over Privacy Concerns: Here's What You Should Know",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-23T00:24:02Z",
-   "last_reported": "2026-12-24T14:11:38Z",
-   "outlets": 31,
-   "countries": 17,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "spreading"
-  },
-  {
    "id": 691873,
    "url": "https://athenaglauxintelligence.news/fr/event/691873.html",
    "title": "Colombia Says Strike Killed Rebel Commander",
@@ -3930,16 +4098,16 @@
   {
    "id": 691021,
    "url": "https://athenaglauxintelligence.news/fr/event/691021.html",
-   "title": "Hezbollah supporters block Beirut roads as protests ramp up",
+   "title": "Hezbollah suspends Lebanon protests for Christmas holiday",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-22T22:05:59Z",
-   "last_reported": "2026-12-24T08:46:43Z",
-   "outlets": 49,
+   "last_reported": "2026-12-24T12:40:49Z",
+   "outlets": 50,
    "countries": 29,
-   "risk_score": 7.1,
+   "risk_score": 7.4,
    "risk_band": "high",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 691286,
@@ -5160,6 +5328,20 @@
    "status": "fading"
   },
   {
+   "id": 687024,
+   "url": "https://athenaglauxintelligence.news/fr/event/687024.html",
+   "title": "Oil prices fell before the holidays: Brent at $90",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-22T13:40:53Z",
+   "last_reported": "2026-12-24T09:21:45Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 76,
+   "status": "fading"
+  },
+  {
    "id": 687610,
    "url": "https://athenaglauxintelligence.news/fr/event/687610.html",
    "title": "Christmas Tree Remembers Those Missing Since Turkey’s 1974 Cyprus Invasion",
@@ -5622,20 +5804,6 @@
    "status": "emerging"
   },
   {
-   "id": 685915,
-   "url": "https://athenaglauxintelligence.news/fr/event/685915.html",
-   "title": "Spain boycotts 2027 Eurovision contest over Israel's presence",
-   "section": "Culture et personnalités",
-   "first_reported": "2026-12-22T11:54:35Z",
-   "last_reported": "2026-12-24T08:02:05Z",
-   "outlets": 29,
-   "countries": 20,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
    "id": 685897,
    "url": "https://athenaglauxintelligence.news/fr/event/685897.html",
    "title": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
@@ -5717,20 +5885,6 @@
    "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 94,
-   "status": "fading"
-  },
-  {
-   "id": 685701,
-   "url": "https://athenaglauxintelligence.news/fr/event/685701.html",
-   "title": "Health of Gaza hospital director Abu Safiya deteriorates amid abuse in Israeli prison, lawyer says",
-   "section": "Santé et science",
-   "first_reported": "2026-12-22T11:30:26Z",
-   "last_reported": "2026-12-24T08:18:37Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 2.3,
-   "risk_band": "moderate",
-   "confidence_pct": 77,
    "status": "fading"
   },
   {
@@ -6700,6 +6854,20 @@
    "status": "spreading"
   },
   {
+   "id": 683393,
+   "url": "https://athenaglauxintelligence.news/fr/event/683393.html",
+   "title": "Reckitt Benckiser pares back sales outlook again",
+   "section": "Entreprises",
+   "first_reported": "2026-12-22T07:27:19Z",
+   "last_reported": "2026-12-22T09:13:50Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 61,
+   "status": "spreading"
+  },
+  {
    "id": 683882,
    "url": "https://athenaglauxintelligence.news/fr/event/683882.html",
    "title": "Mexico OKs Volaris-Viva airline merger with consumer safeguards",
@@ -7027,12 +7195,12 @@
    "title": "Hanwha Ocean headquarters raided over alleged tech leak",
    "section": "Géopolitique",
    "first_reported": "2026-12-22T05:38:37Z",
-   "last_reported": "2026-12-22T20:33:40Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.8,
+   "last_reported": "2026-12-24T15:28:00Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 59,
+   "confidence_pct": 68,
    "status": "fading"
   },
   {
@@ -8357,7 +8525,7 @@
    "title": "The 48-hour truce enters into force between Russia and Ukraine",
    "section": "Géopolitique",
    "first_reported": "2026-12-21T21:45:13Z",
-   "last_reported": "2026-12-24T14:38:06Z",
+   "last_reported": "2026-12-24T15:08:00Z",
    "outlets": 44,
    "countries": 33,
    "risk_score": 4.9,
@@ -9393,13 +9561,13 @@
    "title": "Woodside Ships First Scarborough LNG Nearly 50 Years After First Discovery",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-21T16:03:00Z",
-   "last_reported": "2026-12-24T12:45:05Z",
-   "outlets": 11,
+   "last_reported": "2026-12-24T15:11:11Z",
+   "outlets": 12,
    "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 89,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 676255,
@@ -13733,13 +13901,13 @@
    "title": "Catherine Pollard sworn in caretaker UN secretary-general",
    "section": "Géopolitique",
    "first_reported": "2026-12-20T19:24:21Z",
-   "last_reported": "2026-12-24T13:39:36Z",
+   "last_reported": "2026-12-24T15:19:03Z",
    "outlets": 51,
    "countries": 32,
-   "risk_score": 1.6,
+   "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 665729,
@@ -19412,20 +19580,6 @@
    "status": "fading"
   },
   {
-   "id": 640541,
-   "url": "https://athenaglauxintelligence.news/fr/event/640541.html",
-   "title": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-18T14:19:16Z",
-   "last_reported": "2026-12-24T08:17:47Z",
-   "outlets": 8,
-   "countries": 4,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 88,
-   "status": "fading"
-  },
-  {
    "id": 640456,
    "url": "https://athenaglauxintelligence.news/fr/event/640456.html",
    "title": "Brazil orders 16 Gripen fighter jets from Saab for $2.1 bn",
@@ -21786,7 +21940,7 @@
    "last_reported": "2026-12-24T15:03:13Z",
    "outlets": 43,
    "countries": 29,
-   "risk_score": 7.3,
+   "risk_score": 7.2,
    "risk_band": "high",
    "confidence_pct": 86,
    "status": "peaking"
@@ -23427,132 +23581,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 76,
-   "status": "fading"
-  },
-  {
-   "id": 624220,
-   "url": "https://athenaglauxintelligence.news/fr/event/624220.html",
-   "title": "Newsweek files class action against OpenAI over training",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-17T15:29:55Z",
-   "last_reported": "2026-12-18T13:22:29Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 74,
-   "status": "fading"
-  },
-  {
-   "id": 624324,
-   "url": "https://athenaglauxintelligence.news/fr/event/624324.html",
-   "title": "Stocks push higher after Bank of England surprisingly holds interest rates",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-17T15:27:12Z",
-   "last_reported": "2026-12-17T17:32:29Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 59,
-   "status": "spreading"
-  },
-  {
-   "id": 624894,
-   "url": "https://athenaglauxintelligence.news/fr/event/624894.html",
-   "title": "Alice Huang, Chinese businesswoman in Nvidia scandal, ‘will soon be indicted’",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-17T15:22:46Z",
-   "last_reported": "2026-12-18T02:05:07Z",
-   "outlets": 9,
-   "countries": 7,
-   "risk_score": 1.4,
-   "risk_band": "low",
-   "confidence_pct": 85,
-   "status": "emerging"
-  },
-  {
-   "id": 624515,
-   "url": "https://athenaglauxintelligence.news/fr/event/624515.html",
-   "title": "Estonia plans to build 300 bunkers on Russian border by end of 2027 — defense minister",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-17T15:22:00Z",
-   "last_reported": "2026-12-18T10:26:00Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 79,
-   "status": "peaking"
-  },
-  {
-   "id": 625063,
-   "url": "https://athenaglauxintelligence.news/fr/event/625063.html",
-   "title": "Senate Banking panel seeks testimony from Nvidia executives, Commerce official",
-   "section": "Entreprises",
-   "first_reported": "2026-12-17T15:15:53Z",
-   "last_reported": "2026-12-17T17:41:16Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 1.2,
-   "risk_band": "low",
-   "confidence_pct": 53,
-   "status": "spreading"
-  },
-  {
-   "id": 624450,
-   "url": "https://athenaglauxintelligence.news/fr/event/624450.html",
-   "title": "Aguiar-White will present a vow of regret to pay tribute to \"great journalist\" Judith Sousa",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-17T15:15:00Z",
-   "last_reported": "2026-12-18T13:37:26Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 4.6,
-   "risk_band": "elevated",
-   "confidence_pct": 61,
-   "status": "fading"
-  },
-  {
-   "id": 624006,
-   "url": "https://athenaglauxintelligence.news/fr/event/624006.html",
-   "title": "UN Security Council condemns Israeli strike that killed 4 Nepali peacekeepers in Syria's Golan Heights",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-17T15:14:38Z",
-   "last_reported": "2026-12-19T14:05:37Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 5.6,
-   "risk_band": "elevated",
-   "confidence_pct": 83,
-   "status": "spreading"
-  },
-  {
-   "id": 624032,
-   "url": "https://athenaglauxintelligence.news/fr/event/624032.html",
-   "title": "Iran moves all university classes online amid energy shortages",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-17T15:09:40Z",
-   "last_reported": "2026-12-18T12:04:58Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 5.0,
-   "risk_band": "elevated",
-   "confidence_pct": 84,
-   "status": "peaking"
-  },
-  {
-   "id": 624260,
-   "url": "https://athenaglauxintelligence.news/fr/event/624260.html",
-   "title": "Nigerian Bottling Company equips around 19,500 young Nigerians with skills for employment and entrepreneurship",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-17T15:05:00Z",
-   "last_reported": "2026-12-19T17:13:13Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 59,
    "status": "fading"
   }
  ]
