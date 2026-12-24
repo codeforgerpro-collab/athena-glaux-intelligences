@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-24T00:21:29Z",
+ "generated": "2026-12-24T00:52:42Z",
  "window_days": 7,
  "language": "en",
- "count": 1716,
+ "count": 1715,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -69,9 +69,9 @@
    "title": "US, China extend trade truce until July 10",
    "section": "Geopolitics",
    "first_reported": "2026-12-23T21:03:54Z",
-   "last_reported": "2026-12-24T00:11:08Z",
-   "outlets": 29,
-   "countries": 15,
+   "last_reported": "2026-12-24T00:30:10Z",
+   "outlets": 31,
+   "countries": 16,
    "risk_score": 2.7,
    "risk_band": "moderate",
    "confidence_pct": 86,
@@ -181,13 +181,13 @@
    "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
    "section": "Geopolitics",
    "first_reported": "2026-12-23T16:20:36Z",
-   "last_reported": "2026-12-23T22:28:37Z",
-   "outlets": 14,
-   "countries": 13,
-   "risk_score": 3.4,
+   "last_reported": "2026-12-24T00:32:46Z",
+   "outlets": 17,
+   "countries": 15,
+   "risk_score": 3.3,
    "risk_band": "moderate",
-   "confidence_pct": 92,
-   "status": "spreading"
+   "confidence_pct": 93,
+   "status": "peaking"
   },
   {
    "id": 700407,
@@ -209,13 +209,13 @@
    "title": "Osun Assembly passes N977.17bn 2027 budget, raises estimates by N49.8bn",
    "section": "Economy & Markets",
    "first_reported": "2026-12-23T15:50:35Z",
-   "last_reported": "2026-12-23T18:41:41Z",
+   "last_reported": "2026-12-24T00:18:18Z",
    "outlets": 6,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 67,
-   "status": "spreading"
+   "status": "emerging"
   },
   {
    "id": 699622,
@@ -489,13 +489,13 @@
    "title": "SpaceX: Starlink was used by unauthorized drones in Ukraine",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-23T13:08:14Z",
-   "last_reported": "2026-12-23T23:55:00Z",
-   "outlets": 44,
-   "countries": 26,
-   "risk_score": 3.3,
+   "last_reported": "2026-12-24T00:19:00Z",
+   "outlets": 45,
+   "countries": 27,
+   "risk_score": 2.9,
    "risk_band": "moderate",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 698302,
@@ -629,12 +629,12 @@
    "title": "Ukraine truce starts after day of massive Russian attacks",
    "section": "Geopolitics",
    "first_reported": "2026-12-23T11:46:26Z",
-   "last_reported": "2026-12-24T00:04:27Z",
-   "outlets": 12,
-   "countries": 10,
+   "last_reported": "2026-12-24T00:26:03Z",
+   "outlets": 13,
+   "countries": 11,
    "risk_score": 6.3,
    "risk_band": "high",
-   "confidence_pct": 91,
+   "confidence_pct": 92,
    "status": "spreading"
   },
   {
@@ -657,10 +657,10 @@
    "title": "Christmas travel plans hit by blizzard conditions in parts of US",
    "section": "Energy & Environment",
    "first_reported": "2026-12-23T11:34:23Z",
-   "last_reported": "2026-12-23T22:16:20Z",
-   "outlets": 10,
-   "countries": 7,
-   "risk_score": 5.9,
+   "last_reported": "2026-12-24T00:40:50Z",
+   "outlets": 11,
+   "countries": 8,
+   "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 84,
    "status": "peaking"
@@ -750,6 +750,20 @@
    "status": "spreading"
   },
   {
+   "id": 701974,
+   "url": "https://athenaglauxintelligence.news/event/701974.html",
+   "title": "Lawmakers urge Trump to approve federal backing for investment in Syria",
+   "section": "Business",
+   "first_reported": "2026-12-23T10:39:06Z",
+   "last_reported": "2026-12-24T00:41:35Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 60,
+   "status": "fading"
+  },
+  {
    "id": 697106,
    "url": "https://athenaglauxintelligence.news/event/697106.html",
    "title": "Decisions from the Government meeting: 130 million euros for hospital debts.",
@@ -795,14 +809,14 @@
    "id": 696702,
    "url": "https://athenaglauxintelligence.news/event/696702.html",
    "title": "Tata Sons Chairman Chandrasekaran asks employees to brace for prolonged volatility",
-   "section": "Energy & Environment",
+   "section": "Business",
    "first_reported": "2026-12-23T10:08:18Z",
-   "last_reported": "2026-12-23T13:47:04Z",
+   "last_reported": "2026-12-24T00:34:38Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.0,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 51,
+   "confidence_pct": 52,
    "status": "fading"
   },
   {
@@ -811,13 +825,13 @@
    "title": "ADC crisis: Appeal Court upholds Gombe’s right to challenge Mark-led leadership",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-23T09:51:10Z",
-   "last_reported": "2026-12-24T00:04:14Z",
-   "outlets": 11,
+   "last_reported": "2026-12-24T00:18:31Z",
+   "outlets": 12,
    "countries": 1,
-   "risk_score": 2.5,
+   "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 78,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 696065,
@@ -1007,7 +1021,7 @@
    "title": "Oil Falls as Trump Eases Iran Strike Fears",
    "section": "Energy & Environment",
    "first_reported": "2026-12-23T08:05:03Z",
-   "last_reported": "2026-12-23T21:57:00Z",
+   "last_reported": "2026-12-24T00:26:43Z",
    "outlets": 12,
    "countries": 10,
    "risk_score": 1.4,
@@ -1046,16 +1060,16 @@
   {
    "id": 695121,
    "url": "https://athenaglauxintelligence.news/event/695121.html",
-   "title": "In defence of Santa Claus",
+   "title": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation",
    "section": "Economy & Markets",
    "first_reported": "2026-12-23T08:00:00Z",
-   "last_reported": "2026-12-23T22:00:00Z",
-   "outlets": 4,
+   "last_reported": "2026-12-24T00:30:49Z",
+   "outlets": 5,
    "countries": 4,
-   "risk_score": 1.0,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 70,
-   "status": "peaking"
+   "confidence_pct": 75,
+   "status": "spreading"
   },
   {
    "id": 695053,
@@ -1604,6 +1618,20 @@
    "status": "peaking"
   },
   {
+   "id": 703031,
+   "url": "https://athenaglauxintelligence.news/event/703031.html",
+   "title": "At least 11 killed in traffic accident in Mexico’s Chiapas state",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-23T02:01:15Z",
+   "last_reported": "2026-12-23T23:48:29Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.6,
+   "risk_band": "elevated",
+   "confidence_pct": 74,
+   "status": "peaking"
+  },
+  {
    "id": 692435,
    "url": "https://athenaglauxintelligence.news/event/692435.html",
    "title": "BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt",
@@ -1721,13 +1749,13 @@
    "title": "FM Lim expresses hope to strengthen ties with Ukraine amid diplomatic row",
    "section": "Geopolitics",
    "first_reported": "2026-12-23T01:18:27Z",
-   "last_reported": "2026-12-23T01:46:32Z",
+   "last_reported": "2026-12-24T00:37:02Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 2.3,
-   "risk_band": "moderate",
-   "confidence_pct": 50,
-   "status": "spreading"
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 51,
+   "status": "peaking"
   },
   {
    "id": 692324,
@@ -2141,13 +2169,13 @@
    "title": "Trump and Aizenkott: No plans for new attacks on Iran",
    "section": "Geopolitics",
    "first_reported": "2026-12-22T20:15:39Z",
-   "last_reported": "2026-12-23T21:45:00Z",
-   "outlets": 11,
-   "countries": 10,
-   "risk_score": 6.6,
+   "last_reported": "2026-12-24T00:16:31Z",
+   "outlets": 12,
+   "countries": 11,
+   "risk_score": 6.4,
    "risk_band": "high",
-   "confidence_pct": 92,
-   "status": "spreading"
+   "confidence_pct": 93,
+   "status": "peaking"
   },
   {
    "id": 690663,
@@ -2631,13 +2659,13 @@
    "title": "North Korea threatens to target Japan over military buildup",
    "section": "Geopolitics",
    "first_reported": "2026-12-22T16:30:47Z",
-   "last_reported": "2026-12-24T00:00:55Z",
+   "last_reported": "2026-12-24T00:32:03Z",
    "outlets": 18,
    "countries": 13,
-   "risk_score": 6.2,
+   "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 696225,
@@ -2712,10 +2740,10 @@
   {
    "id": 689350,
    "url": "https://athenaglauxintelligence.news/event/689350.html",
-   "title": "Türkiye raises minimum wage 30% for 2027",
+   "title": "Driving leave in 2027: this would be what it costs with an increase in minimum wage",
    "section": "Economy & Markets",
    "first_reported": "2026-12-22T15:53:57Z",
-   "last_reported": "2026-12-23T23:06:21Z",
+   "last_reported": "2026-12-24T00:17:21Z",
    "outlets": 9,
    "countries": 5,
    "risk_score": 1.2,
@@ -3197,6 +3225,20 @@
    "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 77,
+   "status": "fading"
+  },
+  {
+   "id": 686619,
+   "url": "https://athenaglauxintelligence.news/event/686619.html",
+   "title": "All 7 ministers from Malaysia’s UMNO submit resignations",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-22T13:01:00Z",
+   "last_reported": "2026-12-24T00:41:15Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 78,
    "status": "fading"
   },
   {
@@ -4255,13 +4297,13 @@
    "title": "Indian drone spotted again along Meherpur border, BGB fires shots",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-22T08:30:00Z",
-   "last_reported": "2026-12-23T19:15:00Z",
+   "last_reported": "2026-12-24T00:26:03Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.2,
+   "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 52,
-   "status": "spreading"
+   "confidence_pct": 50,
+   "status": "fading"
   },
   {
    "id": 683821,
@@ -11256,12 +11298,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-20T19:24:21Z",
    "last_reported": "2026-12-24T00:11:00Z",
-   "outlets": 33,
+   "outlets": 34,
    "countries": 23,
    "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 91,
-   "status": "spreading"
+   "confidence_pct": 92,
+   "status": "peaking"
   },
   {
    "id": 665729,
@@ -23973,62 +24015,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 58,
-   "status": "fading"
-  },
-  {
-   "id": 613586,
-   "url": "https://athenaglauxintelligence.news/event/613586.html",
-   "title": "November inflation seen at 2.0%, ringgit opens higher",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-17T00:37:00Z",
-   "last_reported": "2026-12-18T02:14:31Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 1.4,
-   "risk_band": "low",
-   "confidence_pct": 58,
-   "status": "spreading"
-  },
-  {
-   "id": 613167,
-   "url": "https://athenaglauxintelligence.news/event/613167.html",
-   "title": "Singapore, Canada ink economic partnership framework to deepen ties in 6 areas",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-17T00:34:55Z",
-   "last_reported": "2026-12-17T21:25:27Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 613181,
-   "url": "https://athenaglauxintelligence.news/event/613181.html",
-   "title": "Motorcycles top road accidents in the country at 40 percent",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-17T00:32:38Z",
-   "last_reported": "2026-12-18T04:25:20Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 73,
-   "status": "fading"
-  },
-  {
-   "id": 613180,
-   "url": "https://athenaglauxintelligence.news/event/613180.html",
-   "title": "Brazil: Search for 15 missing in the shipwreck of a suspended fishing boat",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-17T00:22:33Z",
-   "last_reported": "2026-12-17T06:03:00Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 2.7,
-   "risk_band": "moderate",
-   "confidence_pct": 76,
    "status": "fading"
   }
  ]
