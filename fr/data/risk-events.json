@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-24T21:02:39Z",
+ "generated": "2026-12-24T21:29:21Z",
  "window_days": 7,
  "language": "fr",
- "count": 1647,
+ "count": 1650,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 716559,
+   "url": "https://athenaglauxintelligence.news/fr/event/716559.html",
+   "title": "Trump to decide on possible Cuba military action within weeks",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-24T19:05:21Z",
+   "last_reported": "2026-12-24T20:44:38Z",
+   "outlets": 18,
+   "countries": 15,
+   "risk_score": 3.3,
+   "risk_band": "moderate",
+   "confidence_pct": 93,
+   "status": "spreading"
+  },
   {
    "id": 716068,
    "url": "https://athenaglauxintelligence.news/fr/event/716068.html",
@@ -41,7 +55,7 @@
    "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-24T18:06:07Z",
-   "last_reported": "2026-12-24T20:33:00Z",
+   "last_reported": "2026-12-24T20:57:00Z",
    "outlets": 10,
    "countries": 9,
    "risk_score": 0.9,
@@ -64,6 +78,20 @@
    "status": "peaking"
   },
   {
+   "id": 716616,
+   "url": "https://athenaglauxintelligence.news/fr/event/716616.html",
+   "title": "Expert study says Venezuela twin quakes may have killed almost 35,000",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-24T16:31:29Z",
+   "last_reported": "2026-12-24T19:55:18Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 6.6,
+   "risk_band": "high",
+   "confidence_pct": 83,
+   "status": "spreading"
+  },
+  {
    "id": 714435,
    "url": "https://athenaglauxintelligence.news/fr/event/714435.html",
    "title": "Latin patriarch arrives in Bethlehem for Christmas Eve celebrations",
@@ -76,6 +104,20 @@
    "risk_band": "none detected",
    "confidence_pct": 66,
    "status": "emerging"
+  },
+  {
+   "id": 714438,
+   "url": "https://athenaglauxintelligence.news/fr/event/714438.html",
+   "title": "Major Fire at Aspropyrgos Logistics Warehouse Prompts Smoke Alert",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-24T15:17:22Z",
+   "last_reported": "2026-12-24T20:37:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 57,
+   "status": "peaking"
   },
   {
    "id": 713964,
@@ -111,9 +153,9 @@
    "title": "At least 3 killed and 7 wounded at a taxi explosion in Damascus",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-24T14:31:36Z",
-   "last_reported": "2026-12-24T19:44:31Z",
-   "outlets": 25,
-   "countries": 14,
+   "last_reported": "2026-12-24T20:11:45Z",
+   "outlets": 26,
+   "countries": 15,
    "risk_score": 6.9,
    "risk_band": "high",
    "confidence_pct": 88,
@@ -122,16 +164,16 @@
   {
    "id": 713260,
    "url": "https://athenaglauxintelligence.news/fr/event/713260.html",
-   "title": "New prototype of Türkiye’s 5th-generation fighter jet Kaan takes to skies for 1st time",
+   "title": "New prototype of Türkiye's 5th-generation fighter jet KAAN takes to skies for 1st time",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-24T14:30:14Z",
-   "last_reported": "2026-12-24T18:00:49Z",
-   "outlets": 9,
-   "countries": 3,
+   "last_reported": "2026-12-24T21:24:00Z",
+   "outlets": 11,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 83,
-   "status": "spreading"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 712585,
@@ -335,13 +377,13 @@
    "title": "Türkiye’s Defense Ministry launches process to relinquish ownership of S-400 systems",
    "section": "Géopolitique",
    "first_reported": "2026-12-24T09:12:59Z",
-   "last_reported": "2026-12-24T20:46:27Z",
-   "outlets": 19,
-   "countries": 10,
-   "risk_score": 2.2,
+   "last_reported": "2026-12-24T21:16:31Z",
+   "outlets": 22,
+   "countries": 11,
+   "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 709194,
@@ -384,6 +426,20 @@
    "risk_band": "low",
    "confidence_pct": 91,
    "status": "spreading"
+  },
+  {
+   "id": 708985,
+   "url": "https://athenaglauxintelligence.news/fr/event/708985.html",
+   "title": "Serbian President Candidate Radomir Saičić: Borders cannot divide the Serbian people, BiH among the first destinations",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-24T08:39:14Z",
+   "last_reported": "2026-12-24T19:40:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
+   "status": "fading"
   },
   {
    "id": 709306,
@@ -458,15 +514,15 @@
   {
    "id": 708470,
    "url": "https://athenaglauxintelligence.news/fr/event/708470.html",
-   "title": "Four stars for a show with no plot: Emily in Paris goes out on a high",
+   "title": "Emily in Paris Returns for Its Final Season",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-24T08:01:00Z",
-   "last_reported": "2026-12-24T18:45:38Z",
-   "outlets": 7,
+   "last_reported": "2026-12-24T21:00:00Z",
+   "outlets": 8,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
+   "confidence_pct": 79,
    "status": "spreading"
   },
   {
@@ -686,9 +742,9 @@
    "section": "Énergie et environnement",
    "first_reported": "2026-12-24T05:27:52Z",
    "last_reported": "2026-12-24T20:35:43Z",
-   "outlets": 17,
-   "countries": 14,
-   "risk_score": 7.8,
+   "outlets": 19,
+   "countries": 15,
+   "risk_score": 8.0,
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "spreading"
@@ -1035,13 +1091,13 @@
    "title": "Pausing government services after cyber attacks",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-24T01:44:00Z",
-   "last_reported": "2026-12-24T10:51:42Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 5.3,
+   "last_reported": "2026-12-24T20:28:23Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 5.1,
    "risk_band": "elevated",
-   "confidence_pct": 81,
-   "status": "emerging"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 706043,
@@ -1427,7 +1483,7 @@
    "title": "US senators urge Israeli premier to lift Gaza medical evacuation ban",
    "section": "Géopolitique",
    "first_reported": "2026-12-23T21:29:06Z",
-   "last_reported": "2026-12-24T19:05:57Z",
+   "last_reported": "2026-12-24T21:28:08Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 5.6,
@@ -1581,13 +1637,13 @@
    "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
    "section": "Géopolitique",
    "first_reported": "2026-12-23T19:18:00Z",
-   "last_reported": "2026-12-24T19:47:00Z",
-   "outlets": 17,
+   "last_reported": "2026-12-24T21:19:00Z",
+   "outlets": 18,
    "countries": 14,
    "risk_score": 2.0,
    "risk_band": "moderate",
    "confidence_pct": 92,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 704956,
@@ -1707,12 +1763,12 @@
    "title": "Report says strikes target Kataeb Hezbollah stronghold in Iraq",
    "section": "Géopolitique",
    "first_reported": "2026-12-23T17:55:35Z",
-   "last_reported": "2026-12-24T20:36:55Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 5.5,
+   "last_reported": "2026-12-24T20:40:16Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 83,
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -2836,6 +2892,20 @@
    "status": "spreading"
   },
   {
+   "id": 696876,
+   "url": "https://athenaglauxintelligence.news/fr/event/696876.html",
+   "title": "Benjamin Koppel shares the family's special Christmas tradition: 'We all know mine is best'.",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-23T10:56:59Z",
+   "last_reported": "2026-12-24T20:09:12Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 60,
+   "status": "fading"
+  },
+  {
    "id": 696879,
    "url": "https://athenaglauxintelligence.news/fr/event/696879.html",
    "title": "Investments group Fidelity latest firm hit by data breach",
@@ -3205,13 +3275,13 @@
    "title": "Eisenkot invites Netanyahu to discuss his meeting with Trump — PM’s office",
    "section": "Géopolitique",
    "first_reported": "2026-12-23T08:27:22Z",
-   "last_reported": "2026-12-24T18:41:06Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 1.4,
+   "last_reported": "2026-12-24T21:00:00Z",
+   "outlets": 9,
+   "countries": 5,
+   "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 84,
-   "status": "fading"
+   "confidence_pct": 89,
+   "status": "spreading"
   },
   {
    "id": 695378,
@@ -3370,7 +3440,7 @@
   {
    "id": 695024,
    "url": "https://athenaglauxintelligence.news/fr/event/695024.html",
-   "title": "FM introduces banking reforms bill to hike FDI in PSU banks in Lok Sabha; referred to Standing Committee",
+   "title": "FM introduces Banking Corporate Governance Reforms Bill in Lok Sabha, referred to Standing Committee",
    "section": "Économie et marchés",
    "first_reported": "2026-12-23T07:44:26Z",
    "last_reported": "2026-12-24T13:19:33Z",
@@ -4801,13 +4871,13 @@
    "title": "26 miners rescued from flooded gold mine in northern Bolivia",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-22T20:33:03Z",
-   "last_reported": "2026-12-24T17:32:47Z",
-   "outlets": 42,
-   "countries": 29,
-   "risk_score": 6.4,
+   "last_reported": "2026-12-24T19:58:33Z",
+   "outlets": 43,
+   "countries": 30,
+   "risk_score": 6.0,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 690525,
@@ -6012,6 +6082,20 @@
    "risk_band": "elevated",
    "confidence_pct": 77,
    "status": "fading"
+  },
+  {
+   "id": 686553,
+   "url": "https://athenaglauxintelligence.news/fr/event/686553.html",
+   "title": "In the floods in the DR Congo, 115 dead and over 10 missing",
+   "section": "Énergie et environnement",
+   "first_reported": "2026-12-22T13:07:36Z",
+   "last_reported": "2026-12-24T19:58:20Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 6.5,
+   "risk_band": "high",
+   "confidence_pct": 65,
+   "status": "peaking"
   },
   {
    "id": 686732,
@@ -12753,10 +12837,10 @@
    "title": "Bethlehem celebrates Christmas with hopes for brighter post-war future",
    "section": "Géopolitique",
    "first_reported": "2026-12-21T06:52:00Z",
-   "last_reported": "2026-12-24T20:29:00Z",
-   "outlets": 25,
-   "countries": 16,
-   "risk_score": 6.4,
+   "last_reported": "2026-12-24T21:17:17Z",
+   "outlets": 27,
+   "countries": 17,
+   "risk_score": 6.6,
    "risk_band": "high",
    "confidence_pct": 91,
    "status": "spreading"
@@ -15959,8 +16043,8 @@
    "title": "US Senate fails to pass defence spending bill for first time in 65 years",
    "section": "Géopolitique",
    "first_reported": "2026-12-20T09:24:16Z",
-   "last_reported": "2026-12-21T21:01:18Z",
-   "outlets": 25,
+   "last_reported": "2026-12-21T20:37:15Z",
+   "outlets": 24,
    "countries": 16,
    "risk_score": 2.9,
    "risk_band": "moderate",
@@ -23021,48 +23105,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 62,
-   "status": "fading"
-  },
-  {
-   "id": 628150,
-   "url": "https://athenaglauxintelligence.news/fr/event/628150.html",
-   "title": "US considers sending oil to China for refining, energy chief says",
-   "section": "Énergie et environnement",
-   "first_reported": "2026-12-17T21:16:15Z",
-   "last_reported": "2026-12-18T20:00:00Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 84,
-   "status": "fading"
-  },
-  {
-   "id": 642581,
-   "url": "https://athenaglauxintelligence.news/fr/event/642581.html",
-   "title": "Brazil Debt Seen Near 110% of GDP by 2037",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-17T21:15:32Z",
-   "last_reported": "2026-12-19T11:01:10Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 1.4,
-   "risk_band": "low",
-   "confidence_pct": 75,
-   "status": "fading"
-  },
-  {
-   "id": 628056,
-   "url": "https://athenaglauxintelligence.news/fr/event/628056.html",
-   "title": "600,000 Belgian taxpayers’ personal details exposed in cyberattack",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-17T21:13:47Z",
-   "last_reported": "2026-12-21T15:14:59Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 5.1,
-   "risk_band": "elevated",
-   "confidence_pct": 85,
    "status": "fading"
   }
  ]
