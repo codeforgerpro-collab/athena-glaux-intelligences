@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-24T06:48Z",
+ "generated": "2026-12-24T07:18Z",
  "source": "https://athenaglauxintelligence.news/questions-of-the-day.html",
  "note": "Public view: questions, allowed answers, settlement source and date. No forecasts - those are on Omphalos.",
  "summary": {
-  "running": 16,
-  "resolved": 1,
-  "scored": 1,
+  "running": 15,
+  "resolved": 2,
+  "scored": 2,
   "hits": 0,
   "ratio": null,
   "min_resolved": 5,
   "chance": null,
   "range": null,
   "early": false,
-  "next_days": -7
+  "next_days": 7
  },
  "categories": [
   {
@@ -26,10 +26,10 @@
   },
   {
    "cat": "economy",
-   "open": 5,
-   "next": -7,
-   "resolved": 1,
-   "scored": 1,
+   "open": 4,
+   "next": 13,
+   "resolved": 2,
+   "scored": 2,
    "hits": 0,
    "ratio": null
   },
@@ -62,10 +62,10 @@
   },
   {
    "cat": "__all__",
-   "open": 16,
-   "next": -7,
-   "resolved": 1,
-   "scored": 1,
+   "open": 15,
+   "next": 7,
+   "resolved": 2,
+   "scored": 2,
    "hits": 0,
    "ratio": null
   }
@@ -133,7 +133,7 @@
    "type": "multi",
    "stakes": "medium",
    "set_on": "2026-12-04",
-   "status": "open",
+   "status": "resolved",
    "grade": "after_repair",
    "category": "economy",
    "sealed_at": "2026-12-04T17:41Z",
@@ -150,7 +150,8 @@
     "fr": "Communiqué de la BCE « Décisions de politique monétaire », 17 décembre 2026"
    },
    "date": "2026-12-17",
-   "days": -7
+   "days": -7,
+   "outcome": "Raise"
   },
   {
    "id": "QD-2026-003",
