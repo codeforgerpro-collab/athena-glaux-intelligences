@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-24T08:23Z",
+ "generated": "2026-12-24T09:05Z",
  "source": "https://athenaglauxintelligence.news/questions-of-the-day.html",
  "note": "Public view: questions, allowed answers, settlement source and date. No forecasts - those are on Omphalos.",
  "summary": {
-  "running": 15,
+  "running": 16,
   "resolved": 2,
   "scored": 2,
   "hits": 0,
@@ -26,7 +26,7 @@
   },
   {
    "cat": "economy",
-   "open": 4,
+   "open": 5,
    "next": 13,
    "resolved": 2,
    "scored": 2,
@@ -62,7 +62,7 @@
   },
   {
    "cat": "__all__",
-   "open": 15,
+   "open": 16,
    "next": 7,
    "resolved": 2,
    "scored": 2,
@@ -734,6 +734,40 @@
    },
    "date": "2027-01-31",
    "days": 38
+  },
+  {
+   "id": "QD-2026-022",
+   "area": {
+    "en": "Central banks, oil and prices",
+    "el": "Κεντρικές τράπεζες, πετρέλαιο και τιμές",
+    "fr": "Banques centrales, pétrole et prix"
+   },
+   "question": {
+    "en": "Will the annual HICP inflation rate of Cyprus for December 2026 (all items), as first published by Eurostat, be strictly higher than its November 2026 rate of 4.6%? (Eurostat's first publication of the December 2026 rate is expected around 20 January 2027.)",
+    "el": "Θα είναι ο ετήσιος πληθωρισμός ΕνΔΤΚ της Κύπρου για τον Δεκέμβριο 2026 (γενικός δείκτης), όπως θα δημοσιευθεί πρώτα από τη Eurostat, αυστηρά υψηλότερος από τον ρυθμό του Νοεμβρίου 2026, 4,6%; (Η πρώτη δημοσίευση της Eurostat αναμένεται γύρω στις 20 Ιανουαρίου 2027.)",
+    "fr": "Le taux d'inflation annuel IPCH de Chypre pour décembre 2026 (ensemble), tel que publié en premier par Eurostat, sera-t-il strictement supérieur à son taux de novembre 2026, 4,6 % ? (La première publication d'Eurostat est attendue vers le 20 janvier 2027.)"
+   },
+   "answers": [
+    "Yes",
+    "No"
+   ],
+   "type": "binary",
+   "stakes": "medium",
+   "set_on": "2026-12-24",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "economy",
+   "sealed_at": "2026-12-24T09:03Z",
+   "fingerprint": "32b7511822717027a93e3a5e2edbf6392968d28d296aff744f5c3bd92e1c1ec7",
+   "revisions": 0,
+   "revised_at": null,
+   "source": {
+    "en": "Eurostat, HICP annual rate of change (prc_hicp_minr), Cyprus, December 2026, first publication",
+    "el": "Eurostat, ετήσιος ρυθμός μεταβολής ΕνΔΤΚ (prc_hicp_minr), Κύπρου, Δεκέμβριο 2026, πρώτη δημοσίευση",
+    "fr": "Eurostat, taux de variation annuel de l'IPCH (prc_hicp_minr), Cyprus, décembre 2026, première publication"
+   },
+   "date": "2027-01-23",
+   "days": 30
   }
  ]
 }
