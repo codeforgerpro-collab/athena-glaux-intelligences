@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-25T22:27:56Z",
+ "generated": "2026-12-25T22:58:22Z",
  "window_days": 7,
  "language": "en",
  "count": 1612,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 732488,
+   "url": "https://athenaglauxintelligence.news/event/732488.html",
+   "title": "NATO lacks ships to monitor the RF fleet in the Arctic, Le Monde",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-25T20:33:14Z",
+   "last_reported": "2026-12-25T21:28:42Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
+   "status": "spreading"
+  },
   {
    "id": 731622,
    "url": "https://athenaglauxintelligence.news/event/731622.html",
@@ -70,7 +84,7 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-25T16:37:58Z",
    "last_reported": "2026-12-25T21:59:00Z",
-   "outlets": 27,
+   "outlets": 28,
    "countries": 19,
    "risk_score": 6.8,
    "risk_band": "high",
@@ -126,11 +140,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-25T15:40:30Z",
    "last_reported": "2026-12-25T22:07:57Z",
-   "outlets": 19,
-   "countries": 13,
-   "risk_score": 4.7,
+   "outlets": 20,
+   "countries": 14,
+   "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -210,8 +224,8 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-25T12:48:18Z",
    "last_reported": "2026-12-25T23:16:00Z",
-   "outlets": 22,
-   "countries": 18,
+   "outlets": 23,
+   "countries": 19,
    "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 91,
@@ -294,9 +308,9 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-25T11:09:25Z",
    "last_reported": "2026-12-25T21:19:39Z",
-   "outlets": 12,
-   "countries": 8,
-   "risk_score": 1.8,
+   "outlets": 13,
+   "countries": 9,
+   "risk_score": 1.9,
    "risk_band": "low",
    "confidence_pct": 91,
    "status": "spreading"
@@ -321,12 +335,12 @@
    "title": "Finnish president says object shot down in Finland was likely Russian Kh-101 cruise missile",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T10:39:29Z",
-   "last_reported": "2026-12-25T21:51:06Z",
+   "last_reported": "2026-12-25T22:44:51Z",
    "outlets": 74,
    "countries": 38,
-   "risk_score": 5.8,
+   "risk_score": 6.0,
    "risk_band": "elevated",
-   "confidence_pct": 92,
+   "confidence_pct": 91,
    "status": "peaking"
   },
   {
@@ -448,7 +462,7 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-25T09:29:01Z",
    "last_reported": "2026-12-25T22:45:50Z",
-   "outlets": 39,
+   "outlets": 40,
    "countries": 24,
    "risk_score": 6.2,
    "risk_band": "high",
@@ -515,15 +529,15 @@
    "id": 724052,
    "url": "https://athenaglauxintelligence.news/event/724052.html",
    "title": "Israeli PM Eisenkot Speaks with Top Democrats Jeffries, Schumer to Reset Ties",
-   "section": "Economy & Markets",
+   "section": "Geopolitics",
    "first_reported": "2026-12-25T08:26:59Z",
-   "last_reported": "2026-12-25T17:39:13Z",
+   "last_reported": "2026-12-25T22:31:46Z",
    "outlets": 5,
    "countries": 3,
-   "risk_score": 0.9,
+   "risk_score": 0.8,
    "risk_band": "low",
-   "confidence_pct": 75,
-   "status": "peaking"
+   "confidence_pct": 76,
+   "status": "fading"
   },
   {
    "id": 724021,
@@ -601,10 +615,10 @@
    "title": "Two tankers explode near the Strait of Hormuz",
    "section": "Trade & Industry",
    "first_reported": "2026-12-25T07:58:05Z",
-   "last_reported": "2026-12-25T22:26:26Z",
+   "last_reported": "2026-12-25T22:43:11Z",
    "outlets": 7,
    "countries": 3,
-   "risk_score": 1.4,
+   "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 85,
    "status": "spreading"
@@ -830,8 +844,8 @@
    "countries": 4,
    "risk_score": 2.6,
    "risk_band": "moderate",
-   "confidence_pct": 73,
-   "status": "peaking"
+   "confidence_pct": 74,
+   "status": "spreading"
   },
   {
    "id": 722437,
@@ -937,13 +951,13 @@
    "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T03:49:57Z",
-   "last_reported": "2026-12-25T21:09:00Z",
-   "outlets": 22,
-   "countries": 17,
+   "last_reported": "2026-12-25T22:30:00Z",
+   "outlets": 23,
+   "countries": 18,
    "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 720700,
@@ -1106,12 +1120,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-25T01:12:40Z",
    "last_reported": "2026-12-25T20:28:00Z",
-   "outlets": 12,
-   "countries": 6,
+   "outlets": 13,
+   "countries": 7,
    "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "spreading"
+   "confidence_pct": 88,
+   "status": "peaking"
   },
   {
    "id": 719115,
@@ -1189,13 +1203,13 @@
    "title": "A winter storm cuts power and cancels hundreds of flights in America.",
    "section": "Energy & Environment",
    "first_reported": "2026-12-25T00:14:56Z",
-   "last_reported": "2026-12-25T15:00:48Z",
-   "outlets": 11,
-   "countries": 10,
-   "risk_score": 5.2,
+   "last_reported": "2026-12-25T22:09:46Z",
+   "outlets": 12,
+   "countries": 11,
+   "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "peaking"
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 718787,
@@ -1472,10 +1486,10 @@
    "last_reported": "2026-12-25T21:51:06Z",
    "outlets": 11,
    "countries": 7,
-   "risk_score": 6.0,
-   "risk_band": "elevated",
+   "risk_score": 6.5,
+   "risk_band": "high",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 716696,
@@ -1522,15 +1536,15 @@
   {
    "id": 716086,
    "url": "https://athenaglauxintelligence.news/event/716086.html",
-   "title": "Several UK festive swims cancelled over new water safety guidelines",
+   "title": "Safety reassurances issued as festive swims cancelled over new guidance",
    "section": "Business",
    "first_reported": "2026-12-24T18:29:53Z",
-   "last_reported": "2026-12-25T07:00:11Z",
+   "last_reported": "2026-12-25T22:34:35Z",
    "outlets": 4,
    "countries": 1,
-   "risk_score": 3.8,
+   "risk_score": 3.9,
    "risk_band": "moderate",
-   "confidence_pct": 59,
+   "confidence_pct": 58,
    "status": "fading"
   },
   {
@@ -1615,6 +1629,20 @@
    "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 85,
+   "status": "fading"
+  },
+  {
+   "id": 715677,
+   "url": "https://athenaglauxintelligence.news/event/715677.html",
+   "title": "There are 2100 houses left in Kiev without warmth: when the flood is returned and where it will be heated.",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-24T17:17:00Z",
+   "last_reported": "2026-12-25T22:23:45Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 61,
    "status": "fading"
   },
   {
@@ -2659,7 +2687,7 @@
    "title": "Transfer of S-400s from Turkey to Indonesia could take 25-40 days — TV",
    "section": "Geopolitics",
    "first_reported": "2026-12-24T09:12:59Z",
-   "last_reported": "2026-12-25T20:09:29Z",
+   "last_reported": "2026-12-25T22:40:17Z",
    "outlets": 29,
    "countries": 16,
    "risk_score": 2.3,
@@ -4129,13 +4157,13 @@
    "title": "The yield of land slide victims in Peru rose to 73.",
    "section": "Economy & Markets",
    "first_reported": "2026-12-23T21:52:30Z",
-   "last_reported": "2026-12-25T21:45:00Z",
-   "outlets": 6,
-   "countries": 5,
+   "last_reported": "2026-12-25T22:30:00Z",
+   "outlets": 7,
+   "countries": 6,
    "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 74,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 703428,
@@ -4625,6 +4653,20 @@
    "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 88,
+   "status": "fading"
+  },
+  {
+   "id": 701515,
+   "url": "https://athenaglauxintelligence.news/event/701515.html",
+   "title": "Oligarchs, sanctions and Putin: The mysterious history of the Sydney to Hobart’s fastest yacht",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-23T18:00:00Z",
+   "last_reported": "2026-12-25T22:52:10Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 45,
    "status": "fading"
   },
   {
@@ -6980,20 +7022,6 @@
    "status": "fading"
   },
   {
-   "id": 698938,
-   "url": "https://athenaglauxintelligence.news/event/698938.html",
-   "title": "1 year on, 21% of schools ignore SC directive on sanitary pads",
-   "section": "Trade & Industry",
-   "first_reported": "2026-12-23T05:00:00Z",
-   "last_reported": "2026-12-24T20:34:26Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 68,
-   "status": "fading"
-  },
-  {
    "id": 693468,
    "url": "https://athenaglauxintelligence.news/event/693468.html",
    "title": "Singapore's core inflation rises to 1.9 pct in November",
@@ -7005,6 +7033,20 @@
    "risk_score": 2.0,
    "risk_band": "moderate",
    "confidence_pct": 73,
+   "status": "fading"
+  },
+  {
+   "id": 698938,
+   "url": "https://athenaglauxintelligence.news/event/698938.html",
+   "title": "1 year on, 21% of schools ignore SC directive on sanitary pads",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-23T05:00:00Z",
+   "last_reported": "2026-12-24T20:34:26Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 68,
    "status": "fading"
   },
   {
@@ -12403,8 +12445,8 @@
    "title": "48-hour Christmas truce between Russia, Ukraine ends",
    "section": "Geopolitics",
    "first_reported": "2026-12-21T21:45:13Z",
-   "last_reported": "2026-12-25T21:53:16Z",
-   "outlets": 65,
+   "last_reported": "2026-12-25T22:08:51Z",
+   "outlets": 66,
    "countries": 41,
    "risk_score": 4.5,
    "risk_band": "elevated",
@@ -16242,7 +16284,7 @@
    "last_reported": "2026-12-25T14:36:51Z",
    "outlets": 48,
    "countries": 29,
-   "risk_score": 5.8,
+   "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "fading"
@@ -22531,48 +22573,6 @@
    "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 70,
-   "status": "peaking"
-  },
-  {
-   "id": 646025,
-   "url": "https://athenaglauxintelligence.news/event/646025.html",
-   "title": "Govt increases petrol price by Rs2 per litre, keeps diesel rate unchanged",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-18T22:55:42Z",
-   "last_reported": "2026-12-24T17:04:53Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.6,
-   "risk_band": "low",
-   "confidence_pct": 60,
-   "status": "peaking"
-  },
-  {
-   "id": 646075,
-   "url": "https://athenaglauxintelligence.news/event/646075.html",
-   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro’s ouster",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-18T22:51:21Z",
-   "last_reported": "2026-12-19T23:55:20Z",
-   "outlets": 30,
-   "countries": 24,
-   "risk_score": 2.3,
-   "risk_band": "moderate",
-   "confidence_pct": 90,
-   "status": "fading"
-  },
-  {
-   "id": 645828,
-   "url": "https://athenaglauxintelligence.news/event/645828.html",
-   "title": "Kmart latest brand hit by a hack",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-18T22:35:45Z",
-   "last_reported": "2026-12-20T01:44:08Z",
-   "outlets": 7,
-   "countries": 3,
-   "risk_score": 5.2,
-   "risk_band": "elevated",
-   "confidence_pct": 76,
    "status": "peaking"
   }
  ]
