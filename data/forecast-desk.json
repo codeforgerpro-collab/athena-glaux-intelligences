@@ -1,22 +1,46 @@
 {
  "name": "ATHENA Forecast Desk - public record",
- "generated": "2026-12-25T07:30:43Z",
+ "generated": "2026-12-25T07:53:13Z",
  "page": "https://athenaglauxintelligence.news/forecast-desk.html",
  "scorecard": "https://athenaglauxintelligence.news/forecast-scorecard.html",
  "desk": "https://forecast.athenaglauxintelligence.news/",
  "events": 99,
  "events_closed": 34,
  "questions": 317,
- "questions_resolved": 181,
- "scored": 181,
- "right_side": 128,
+ "questions_resolved": 184,
+ "scored": 184,
+ "right_side": 131,
  "brier": {
-  "desk_day_one": 0.1866,
-  "desk_latest": 0.1844,
-  "base_rate": 0.1905,
+  "desk_day_one": 0.1864,
+  "desk_latest": 0.1824,
+  "base_rate": 0.1902,
   "coin_flip": 0.25
  },
  "latest_resolved": [
+  {
+   "question": "Will VIX close above 22 on 2026-12-22?",
+   "event": "Global markets: US 10-year yield, VIX, S&P 500, Nasdaq, US dollar - 14 days",
+   "resolved": "2026-12-25T07:30:44Z",
+   "sealed_p_yes": 0.452,
+   "outcome": "no",
+   "brier": 0.204
+  },
+  {
+   "question": "Will Nasdaq Composite close above 23800 on 2026-12-22?",
+   "event": "Global markets: US 10-year yield, VIX, S&P 500, Nasdaq, US dollar - 14 days",
+   "resolved": "2026-12-25T07:30:44Z",
+   "sealed_p_yes": 0.632,
+   "outcome": "yes",
+   "brier": 0.135
+  },
+  {
+   "question": "Will Rotterdam be rated Watch or worse on the Maritime desk by 06 January 2027?",
+   "event": "Northern Europe shipping: Rotterdam, Antwerp, Hamburg, Dover, Danish Straits - 14 days",
+   "resolved": "2026-12-25T07:30:44Z",
+   "sealed_p_yes": 0.586,
+   "outcome": "yes",
+   "brier": 0.172
+  },
   {
    "question": "Will EUR/TRY close above 55.5 on 2026-12-22?",
    "event": "Turkish lira, Israeli shekel and the euro - 14 days",
@@ -56,30 +80,6 @@
    "sealed_p_yes": 0.37,
    "outcome": "no",
    "brier": 0.137
-  },
-  {
-   "question": "Will EUR/KRW close above 1430 on 2026-12-22?",
-   "event": "East Asian currencies: yuan, yen and won against the euro - 14 days",
-   "resolved": "2026-12-24T07:19:54Z",
-   "sealed_p_yes": 0.13,
-   "outcome": "yes",
-   "brier": 0.756
-  },
-  {
-   "question": "Will EUR/GBP close above 0.835 on 2026-12-22?",
-   "event": "Northern European currencies: pound, Norwegian krone and Swedish krona against the euro - 14 days",
-   "resolved": "2026-12-24T07:19:54Z",
-   "sealed_p_yes": 0.609,
-   "outcome": "yes",
-   "brier": 0.153
-  },
-  {
-   "question": "Will EUR/NOK close above 10.7 on 2026-12-22?",
-   "event": "Northern European currencies: pound, Norwegian krone and Swedish krona against the euro - 14 days",
-   "resolved": "2026-12-24T07:19:54Z",
-   "sealed_p_yes": 0.489,
-   "outcome": "no",
-   "brier": 0.239
   }
  ],
  "note": "Sealed day-one calls, scored after each question resolves. Few resolved questions are an early sign, not proof."
