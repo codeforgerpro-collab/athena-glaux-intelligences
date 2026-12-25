@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-25T16:49:18Z",
+ "generated": "2026-12-25T17:04:27Z",
  "window_days": 7,
  "language": "fr",
- "count": 1623,
+ "count": 1622,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -38,15 +38,15 @@
   {
    "id": 726654,
    "url": "https://athenaglauxintelligence.news/fr/event/726654.html",
-   "title": "IRGC Spokesman Threatens US AI Centers, Carriers If War Resumes",
+   "title": "Iran threatens to target US regional AI hubs if war restarts",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-25T12:55:00Z",
-   "last_reported": "2026-12-25T15:57:42Z",
-   "outlets": 6,
+   "last_reported": "2026-12-25T16:47:21Z",
+   "outlets": 7,
    "countries": 4,
    "risk_score": 5.9,
    "risk_band": "elevated",
-   "confidence_pct": 79,
+   "confidence_pct": 82,
    "status": "spreading"
   },
   {
@@ -140,11 +140,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-25T10:39:29Z",
    "last_reported": "2026-12-25T16:44:07Z",
-   "outlets": 61,
+   "outlets": 62,
    "countries": 36,
-   "risk_score": 5.0,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 91,
+   "confidence_pct": 92,
    "status": "fading"
   },
   {
@@ -174,6 +174,20 @@
    "risk_band": "none detected",
    "confidence_pct": 68,
    "status": "spreading"
+  },
+  {
+   "id": 724888,
+   "url": "https://athenaglauxintelligence.news/fr/event/724888.html",
+   "title": "BNP leader killed, Ctg-2 MP among over 50 hurt in Fatikchhari mosque clash; Section 144 imposed",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-25T10:02:17Z",
+   "last_reported": "2026-12-25T16:01:26Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 4.5,
+   "risk_band": "elevated",
+   "confidence_pct": 52,
+   "status": "fading"
   },
   {
    "id": 724889,
@@ -237,7 +251,7 @@
    "title": "Christmas Day stampede at Calabar rice distribution leaves 19 dead, 12 injured",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-25T09:29:01Z",
-   "last_reported": "2026-12-25T16:11:06Z",
+   "last_reported": "2026-12-25T16:57:44Z",
    "outlets": 21,
    "countries": 11,
    "risk_score": 7.2,
@@ -727,13 +741,13 @@
    "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-25T01:59:19Z",
-   "last_reported": "2026-12-25T16:10:33Z",
-   "outlets": 14,
-   "countries": 11,
-   "risk_score": 6.9,
+   "last_reported": "2026-12-25T16:57:45Z",
+   "outlets": 17,
+   "countries": 12,
+   "risk_score": 7.1,
    "risk_band": "high",
-   "confidence_pct": 90,
-   "status": "peaking"
+   "confidence_pct": 91,
+   "status": "spreading"
   },
   {
    "id": 719776,
@@ -1021,13 +1035,13 @@
    "title": "France suspends online fine payments after reported cyberattack on government portal",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-24T21:09:06Z",
-   "last_reported": "2026-12-25T01:42:01Z",
-   "outlets": 5,
+   "last_reported": "2026-12-25T16:53:59Z",
+   "outlets": 6,
    "countries": 3,
-   "risk_score": 5.4,
+   "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 80,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 717279,
@@ -1084,20 +1098,6 @@
    "risk_band": "moderate",
    "confidence_pct": 92,
    "status": "spreading"
-  },
-  {
-   "id": 716475,
-   "url": "https://athenaglauxintelligence.news/fr/event/716475.html",
-   "title": "Coimbatore techie murder: Boyfriend arrested in Goa; search for missing head continues",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-24T18:57:44Z",
-   "last_reported": "2026-12-25T14:28:57Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 4.1,
-   "risk_band": "elevated",
-   "confidence_pct": 60,
-   "status": "peaking"
   },
   {
    "id": 716696,
@@ -1425,15 +1425,15 @@
    "id": 714186,
    "url": "https://athenaglauxintelligence.news/fr/event/714186.html",
    "title": "Skyroot begins work on ₹400 crore rocket campus in Tirupati",
-   "section": "Commerce et industrie",
+   "section": "Entreprises",
    "first_reported": "2026-12-24T15:39:40Z",
-   "last_reported": "2026-12-25T12:54:09Z",
-   "outlets": 4,
+   "last_reported": "2026-12-25T16:44:13Z",
+   "outlets": 5,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 58,
-   "status": "spreading"
+   "confidence_pct": 62,
+   "status": "fading"
   },
   {
    "id": 714056,
@@ -1567,13 +1567,13 @@
    "title": "Ukraine receives another US$1.2bn from World Bank backed by UK guarantees",
    "section": "Économie et marchés",
    "first_reported": "2026-12-24T15:00:00Z",
-   "last_reported": "2026-12-25T15:27:00Z",
-   "outlets": 3,
+   "last_reported": "2026-12-25T16:45:10Z",
+   "outlets": 4,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 67,
-   "status": "fading"
+   "confidence_pct": 71,
+   "status": "peaking"
   },
   {
    "id": 713116,
@@ -1623,13 +1623,13 @@
    "title": "Merry Christmas from space: NASA captures stunning ‘Christmas Tree Cluster’ 2,500 light-years away",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-24T14:22:48Z",
-   "last_reported": "2026-12-25T14:29:49Z",
-   "outlets": 9,
+   "last_reported": "2026-12-25T16:33:51Z",
+   "outlets": 10,
    "countries": 9,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 712728,
@@ -2352,11 +2352,11 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-12-24T08:28:29Z",
    "last_reported": "2026-12-25T16:02:20Z",
-   "outlets": 9,
-   "countries": 8,
-   "risk_score": 2.4,
+   "outlets": 10,
+   "countries": 9,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 84,
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -2834,20 +2834,6 @@
    "risk_band": "none detected",
    "confidence_pct": 67,
    "status": "spreading"
-  },
-  {
-   "id": 707660,
-   "url": "https://athenaglauxintelligence.news/fr/event/707660.html",
-   "title": "Coimbatore techie’s boyfriend detained day after woman’s headless body found",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-24T05:08:44Z",
-   "last_reported": "2026-12-25T14:06:10Z",
-   "outlets": 6,
-   "countries": 2,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 72,
-   "status": "fading"
   },
   {
    "id": 707293,
@@ -7691,6 +7677,20 @@
    "risk_score": 4.5,
    "risk_band": "elevated",
    "confidence_pct": 89,
+   "status": "fading"
+  },
+  {
+   "id": 689622,
+   "url": "https://athenaglauxintelligence.news/fr/event/689622.html",
+   "title": "50 Cent pardoned by New York governor over drug convictions",
+   "section": "Santé et science",
+   "first_reported": "2026-12-22T18:36:36Z",
+   "last_reported": "2026-12-25T06:27:03Z",
+   "outlets": 21,
+   "countries": 12,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 90,
    "status": "fading"
   },
   {
@@ -15682,7 +15682,7 @@
    "last_reported": "2026-12-25T14:36:51Z",
    "outlets": 48,
    "countries": 29,
-   "risk_score": 5.9,
+   "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "fading"
@@ -22713,20 +22713,6 @@
    "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 90,
-   "status": "fading"
-  },
-  {
-   "id": 646174,
-   "url": "https://athenaglauxintelligence.news/fr/event/646174.html",
-   "title": "Cuban economy buckles as US piles on pressure",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-18T16:56:12Z",
-   "last_reported": "2026-12-19T16:37:35Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 77,
    "status": "fading"
   }
  ]
