@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T18:59Z",
+ "generated": "2026-12-25T19:20Z",
  "source": "https://athenaglauxintelligence.news/questions-of-the-day.html",
  "note": "Public view: questions, allowed answers, settlement source and date. No forecasts - those are on Omphalos.",
  "summary": {
-  "running": 16,
-  "resolved": 2,
-  "scored": 2,
-  "hits": 0,
+  "running": 15,
+  "resolved": 3,
+  "scored": 3,
+  "hits": 1,
   "ratio": null,
   "min_resolved": 5,
   "chance": null,
@@ -17,11 +17,11 @@
  "categories": [
   {
    "cat": "geopolitics",
-   "open": 4,
-   "next": 6,
-   "resolved": 0,
-   "scored": 0,
-   "hits": 0,
+   "open": 3,
+   "next": 37,
+   "resolved": 1,
+   "scored": 1,
+   "hits": 1,
    "ratio": null
   },
   {
@@ -62,11 +62,11 @@
   },
   {
    "cat": "__all__",
-   "open": 16,
+   "open": 15,
    "next": 6,
-   "resolved": 2,
-   "scored": 2,
-   "hits": 0,
+   "resolved": 3,
+   "scored": 3,
+   "hits": 1,
    "ratio": null
   }
  ],
@@ -210,7 +210,7 @@
    "type": "binary",
    "stakes": "medium",
    "set_on": "2026-12-04",
-   "status": "open",
+   "status": "resolved",
    "grade": "after_repair",
    "category": "geopolitics",
    "sealed_at": "2026-12-04T17:41Z",
@@ -227,7 +227,8 @@
     "fr": "Déclarations officielles des ministères de la Défense, commandements ou gouvernements des États membres de l'OTAN"
    },
    "date": "2026-12-31",
-   "days": 6
+   "days": 6,
+   "outcome": "Yes"
   },
   {
    "id": "QD-2026-005",
