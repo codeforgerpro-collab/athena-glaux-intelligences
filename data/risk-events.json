@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-25T23:49:14Z",
+ "generated": "2026-12-26T00:18:53Z",
  "window_days": 7,
  "language": "en",
- "count": 1615,
+ "count": 1617,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -20,6 +20,20 @@
    "risk_band": "none detected",
    "confidence_pct": 65,
    "status": "spreading"
+  },
+  {
+   "id": 732179,
+   "url": "https://athenaglauxintelligence.news/event/732179.html",
+   "title": "Avalanches, roads closed, skiers spilled - Snow chaos cuts off Alpine resorts",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-25T19:40:00Z",
+   "last_reported": "2026-12-25T22:42:40Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.8,
+   "risk_band": "moderate",
+   "confidence_pct": 70,
+   "status": "emerging"
   },
   {
    "id": 731622,
@@ -58,7 +72,7 @@
    "last_reported": "2026-12-25T23:34:51Z",
    "outlets": 12,
    "countries": 10,
-   "risk_score": 4.0,
+   "risk_score": 3.9,
    "risk_band": "moderate",
    "confidence_pct": 93,
    "status": "spreading"
@@ -92,6 +106,20 @@
    "status": "spreading"
   },
   {
+   "id": 729598,
+   "url": "https://athenaglauxintelligence.news/event/729598.html",
+   "title": "The ceasefire is over – a new attack on Kyiv",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-25T16:58:00Z",
+   "last_reported": "2026-12-25T23:01:25Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.8,
+   "risk_band": "elevated",
+   "confidence_pct": 66,
+   "status": "spreading"
+  },
+  {
    "id": 729409,
    "url": "https://athenaglauxintelligence.news/event/729409.html",
    "title": "Kuwait condemns drone attacks launched from Iraqi territory",
@@ -111,13 +139,13 @@
    "title": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-25T16:34:33Z",
-   "last_reported": "2026-12-25T18:23:27Z",
-   "outlets": 3,
+   "last_reported": "2026-12-26T00:00:00Z",
+   "outlets": 4,
    "countries": 2,
    "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 61,
-   "status": "spreading"
+   "confidence_pct": 67,
+   "status": "emerging"
   },
   {
    "id": 729692,
@@ -349,8 +377,8 @@
    "title": "Finnish president says object shot down in Finland was likely Russian Kh-101 cruise missile",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T10:39:29Z",
-   "last_reported": "2026-12-25T23:29:40Z",
-   "outlets": 77,
+   "last_reported": "2026-12-25T23:46:39Z",
+   "outlets": 78,
    "countries": 39,
    "risk_score": 6.0,
    "risk_band": "elevated",
@@ -475,7 +503,7 @@
    "title": "Christmas Day stampede at Calabar rice distribution leaves 19 dead, 12 injured",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-25T09:29:01Z",
-   "last_reported": "2026-12-25T23:06:33Z",
+   "last_reported": "2026-12-26T00:32:10Z",
    "outlets": 41,
    "countries": 25,
    "risk_score": 6.2,
@@ -630,12 +658,12 @@
    "section": "Trade & Industry",
    "first_reported": "2026-12-25T07:58:05Z",
    "last_reported": "2026-12-25T23:39:27Z",
-   "outlets": 8,
-   "countries": 4,
+   "outlets": 9,
+   "countries": 5,
    "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 86,
-   "status": "spreading"
+   "confidence_pct": 88,
+   "status": "peaking"
   },
   {
    "id": 723830,
@@ -722,6 +750,20 @@
    "status": "spreading"
   },
   {
+   "id": 722894,
+   "url": "https://athenaglauxintelligence.news/event/722894.html",
+   "title": "Russia-Ukraine Christmas Ceasefire Ends After 48 Hours",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-25T06:00:00Z",
+   "last_reported": "2026-12-26T00:15:24Z",
+   "outlets": 15,
+   "countries": 14,
+   "risk_score": 3.4,
+   "risk_band": "moderate",
+   "confidence_pct": 94,
+   "status": "spreading"
+  },
+  {
    "id": 722555,
    "url": "https://athenaglauxintelligence.news/event/722555.html",
    "title": "Israel Says Soldier Likely Killed by Israeli Strikes After Abducted by Hamas",
@@ -734,20 +776,6 @@
    "risk_band": "elevated",
    "confidence_pct": 76,
    "status": "emerging"
-  },
-  {
-   "id": 722894,
-   "url": "https://athenaglauxintelligence.news/event/722894.html",
-   "title": "Russia-Ukraine Christmas Ceasefire Ends After 48 Hours",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-25T06:00:00Z",
-   "last_reported": "2026-12-25T23:45:55Z",
-   "outlets": 14,
-   "countries": 13,
-   "risk_score": 3.5,
-   "risk_band": "moderate",
-   "confidence_pct": 94,
-   "status": "spreading"
   },
   {
    "id": 723081,
@@ -937,12 +965,12 @@
    "title": "New UK record minimum temperature reached on Christmas Day",
    "section": "Energy & Environment",
    "first_reported": "2026-12-25T04:17:40Z",
-   "last_reported": "2026-12-25T13:19:27Z",
+   "last_reported": "2026-12-26T00:06:36Z",
    "outlets": 8,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 75,
+   "confidence_pct": 74,
    "status": "fading"
   },
   {
@@ -1175,13 +1203,27 @@
    "title": "Japan approves a record €77.3 billion defence budget",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T00:51:45Z",
-   "last_reported": "2026-12-25T19:31:00Z",
-   "outlets": 21,
+   "last_reported": "2026-12-26T00:09:35Z",
+   "outlets": 22,
    "countries": 14,
-   "risk_score": 1.8,
+   "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 85,
-   "status": "peaking"
+   "status": "fading"
+  },
+  {
+   "id": 718919,
+   "url": "https://athenaglauxintelligence.news/event/718919.html",
+   "title": "Japan allocates $2.3 billion to extract rare earth elements from the Pacific bottom.",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-25T00:29:35Z",
+   "last_reported": "2026-12-26T00:00:00Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 75,
+   "status": "fading"
   },
   {
    "id": 720774,
@@ -1511,13 +1553,13 @@
    "title": "Paraguay River hits record high as floods, storms kill 28",
    "section": "Energy & Environment",
    "first_reported": "2026-12-24T19:00:12Z",
-   "last_reported": "2026-12-25T21:51:06Z",
-   "outlets": 12,
+   "last_reported": "2026-12-25T23:40:34Z",
+   "outlets": 13,
    "countries": 7,
-   "risk_score": 6.6,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 716696,
@@ -1567,13 +1609,13 @@
    "title": "Safety reassurances issued as festive swims cancelled over new guidance",
    "section": "Business",
    "first_reported": "2026-12-24T18:29:53Z",
-   "last_reported": "2026-12-25T22:34:35Z",
+   "last_reported": "2026-12-26T00:06:36Z",
    "outlets": 4,
    "countries": 1,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 58,
-   "status": "fading"
+   "risk_score": 4.1,
+   "risk_band": "elevated",
+   "confidence_pct": 57,
+   "status": "peaking"
   },
   {
    "id": 715963,
@@ -1623,9 +1665,9 @@
    "title": "China says US should ‘cease threats of force’ against Cuba",
    "section": "Geopolitics",
    "first_reported": "2026-12-24T18:00:00Z",
-   "last_reported": "2026-12-25T20:31:36Z",
-   "outlets": 21,
-   "countries": 13,
+   "last_reported": "2026-12-25T23:45:40Z",
+   "outlets": 22,
+   "countries": 14,
    "risk_score": 4.4,
    "risk_band": "elevated",
    "confidence_pct": 91,
@@ -2561,12 +2603,12 @@
    "title": "Five jailed over Thai school bus fire that killed 23",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-24T10:50:40Z",
-   "last_reported": "2026-12-25T12:40:39Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 5.4,
+   "last_reported": "2026-12-26T00:00:11Z",
+   "outlets": 9,
+   "countries": 7,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 86,
+   "confidence_pct": 88,
    "status": "fading"
   },
   {
@@ -3832,15 +3874,15 @@
   {
    "id": 705418,
    "url": "https://athenaglauxintelligence.news/event/705418.html",
-   "title": "Malaysia's king orders all ministers, deputy ministers to remain in their posts",
+   "title": "King's decree will ensure political stability, says Anwar",
    "section": "Geopolitics",
    "first_reported": "2026-12-24T02:04:03Z",
-   "last_reported": "2026-12-25T08:57:43Z",
-   "outlets": 11,
-   "countries": 7,
+   "last_reported": "2026-12-25T23:22:00Z",
+   "outlets": 12,
+   "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
+   "confidence_pct": 83,
    "status": "fading"
   },
   {
@@ -7092,20 +7134,6 @@
    "status": "fading"
   },
   {
-   "id": 693468,
-   "url": "https://athenaglauxintelligence.news/event/693468.html",
-   "title": "Singapore's core inflation rises to 1.9 pct in November",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-23T05:00:00Z",
-   "last_reported": "2026-12-23T10:40:42Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 2.0,
-   "risk_band": "moderate",
-   "confidence_pct": 73,
-   "status": "fading"
-  },
-  {
    "id": 698938,
    "url": "https://athenaglauxintelligence.news/event/698938.html",
    "title": "1 year on, 21% of schools ignore SC directive on sanitary pads",
@@ -7117,6 +7145,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 68,
+   "status": "fading"
+  },
+  {
+   "id": 693468,
+   "url": "https://athenaglauxintelligence.news/event/693468.html",
+   "title": "Singapore's core inflation rises to 1.9 pct in November",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-23T05:00:00Z",
+   "last_reported": "2026-12-23T10:40:42Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -8055,6 +8097,20 @@
    "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 91,
+   "status": "fading"
+  },
+  {
+   "id": 690529,
+   "url": "https://athenaglauxintelligence.news/event/690529.html",
+   "title": "Charli XCX responds to Sky Ferreira’s ‘Wuthering Heights’ songwriting credits claims: “It’s hurtful and destructive”",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-22T20:52:21Z",
+   "last_reported": "2026-12-24T13:49:35Z",
+   "outlets": 7,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 71,
    "status": "fading"
   },
   {
@@ -10443,7 +10499,7 @@
    "title": "NATO member Finland shoots down Russian missile",
    "section": "Geopolitics",
    "first_reported": "2026-12-22T08:56:17Z",
-   "last_reported": "2026-12-25T22:54:57Z",
+   "last_reported": "2026-12-25T23:13:00Z",
    "outlets": 10,
    "countries": 10,
    "risk_score": 2.1,
@@ -12512,11 +12568,11 @@
   {
    "id": 693274,
    "url": "https://athenaglauxintelligence.news/event/693274.html",
-   "title": "48-hour Christmas truce between Russia, Ukraine ends",
+   "title": "Christmas truce between Russia and Ukraine ended",
    "section": "Geopolitics",
    "first_reported": "2026-12-21T21:45:13Z",
    "last_reported": "2026-12-25T22:56:34Z",
-   "outlets": 67,
+   "outlets": 68,
    "countries": 41,
    "risk_score": 4.6,
    "risk_band": "elevated",
@@ -13510,12 +13566,12 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-21T16:22:16Z",
    "last_reported": "2026-12-25T23:43:33Z",
-   "outlets": 24,
-   "countries": 18,
-   "risk_score": 4.0,
+   "outlets": 25,
+   "countries": 19,
+   "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 676294,
@@ -16354,7 +16410,7 @@
    "last_reported": "2026-12-25T14:36:51Z",
    "outlets": 48,
    "countries": 29,
-   "risk_score": 5.7,
+   "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "fading"
@@ -22588,34 +22644,6 @@
    "risk_band": "high",
    "confidence_pct": 86,
    "status": "spreading"
-  },
-  {
-   "id": 647074,
-   "url": "https://athenaglauxintelligence.news/event/647074.html",
-   "title": "Drought-hit Fiji extends state of disaster by 30 days",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-19T00:07:31Z",
-   "last_reported": "2026-12-20T04:46:22Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 83,
-   "status": "fading"
-  },
-  {
-   "id": 646854,
-   "url": "https://athenaglauxintelligence.news/event/646854.html",
-   "title": "Bassey Surges to €40m Valuation, Overtaking Lookman as Nigeria’s Second Most Valuable Star",
-   "section": "Business",
-   "first_reported": "2026-12-19T00:01:42Z",
-   "last_reported": "2026-12-21T00:12:35Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 53,
-   "status": "fading"
   }
  ]
 }
