@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-26T22:14:59Z",
+ "generated": "2026-12-26T22:46:12Z",
  "window_days": 7,
  "language": "el",
- "count": 1658,
+ "count": 1667,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -27,12 +27,26 @@
    "title": "Russian drone breached Polish airspace",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-26T19:41:34Z",
-   "last_reported": "2026-12-26T21:25:10Z",
-   "outlets": 23,
-   "countries": 17,
+   "last_reported": "2026-12-26T22:17:29Z",
+   "outlets": 24,
+   "countries": 18,
    "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 93,
+   "status": "spreading"
+  },
+  {
+   "id": 750296,
+   "url": "https://athenaglauxintelligence.news/el/event/750296.html",
+   "title": "Israel says it killed head of Hamas' West Bank headquarters in Gaza strike",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-26T18:57:34Z",
+   "last_reported": "2026-12-26T22:26:33Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 6.0,
+   "risk_band": "elevated",
+   "confidence_pct": 67,
    "status": "spreading"
   },
   {
@@ -94,16 +108,16 @@
   {
    "id": 747682,
    "url": "https://athenaglauxintelligence.news/el/event/747682.html",
-   "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access",
+   "title": "Lebanon suspends flights at Beirut airport for 6 hours over protests",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-26T15:56:00Z",
-   "last_reported": "2026-12-26T21:01:44Z",
-   "outlets": 15,
-   "countries": 11,
-   "risk_score": 4.1,
+   "last_reported": "2026-12-26T22:26:55Z",
+   "outlets": 18,
+   "countries": 13,
+   "risk_score": 4.4,
    "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "spreading"
+   "confidence_pct": 85,
+   "status": "peaking"
   },
   {
    "id": 747535,
@@ -276,16 +290,16 @@
   {
    "id": 744851,
    "url": "https://athenaglauxintelligence.news/el/event/744851.html",
-   "title": "Seven elderly receive care after a fire in a nursing home in SC; two remain hospitalized",
+   "title": "Porto Belo declares emergency situation after fire that killed 14 people in nursing home",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-26T12:42:53Z",
-   "last_reported": "2026-12-26T18:15:25Z",
-   "outlets": 3,
+   "last_reported": "2026-12-26T22:09:53Z",
+   "outlets": 4,
    "countries": 2,
-   "risk_score": 5.0,
+   "risk_score": 5.4,
    "risk_band": "elevated",
-   "confidence_pct": 66,
-   "status": "fading"
+   "confidence_pct": 71,
+   "status": "peaking"
   },
   {
    "id": 745092,
@@ -358,15 +372,29 @@
    "status": "peaking"
   },
   {
+   "id": 744222,
+   "url": "https://athenaglauxintelligence.news/el/event/744222.html",
+   "title": "Israel: Attack against Hezbollah leader in Lebanon",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-26T11:35:09Z",
+   "last_reported": "2026-12-26T22:26:50Z",
+   "outlets": 11,
+   "countries": 9,
+   "risk_score": 6.0,
+   "risk_band": "elevated",
+   "confidence_pct": 92,
+   "status": "spreading"
+  },
+  {
    "id": 744237,
    "url": "https://athenaglauxintelligence.news/el/event/744237.html",
    "title": "US military repositions key aircraft near Cuba: AFP analysis",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-26T11:27:17Z",
-   "last_reported": "2026-12-26T20:30:50Z",
-   "outlets": 10,
-   "countries": 9,
-   "risk_score": 3.6,
+   "last_reported": "2026-12-26T21:19:00Z",
+   "outlets": 11,
+   "countries": 10,
+   "risk_score": 3.5,
    "risk_band": "moderate",
    "confidence_pct": 89,
    "status": "spreading"
@@ -526,6 +554,20 @@
    "status": "fading"
   },
   {
+   "id": 741534,
+   "url": "https://athenaglauxintelligence.news/el/event/741534.html",
+   "title": "IDF strikes Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-26T07:44:09Z",
+   "last_reported": "2026-12-26T21:17:03Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.7,
+   "risk_band": "low",
+   "confidence_pct": 70,
+   "status": "spreading"
+  },
+  {
    "id": 743891,
    "url": "https://athenaglauxintelligence.news/el/event/743891.html",
    "title": "General elections for the President of Serbia will be held tomorrow, with three candidates in the race.",
@@ -640,16 +682,16 @@
   {
    "id": 739747,
    "url": "https://athenaglauxintelligence.news/el/event/739747.html",
-   "title": "Iraq moves against pro-Iran militia after US embassy threat",
+   "title": "Iraq vows 'iron fist' response to pro-Iran group threats",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-26T06:00:09Z",
-   "last_reported": "2026-12-26T16:31:59Z",
-   "outlets": 6,
+   "last_reported": "2026-12-26T22:11:55Z",
+   "outlets": 7,
    "countries": 6,
-   "risk_score": 3.5,
+   "risk_score": 3.1,
    "risk_band": "moderate",
-   "confidence_pct": 84,
-   "status": "spreading"
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 739319,
@@ -856,7 +898,7 @@
    "last_reported": "2026-12-26T21:12:00Z",
    "outlets": 24,
    "countries": 18,
-   "risk_score": 6.3,
+   "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 87,
    "status": "fading"
@@ -881,13 +923,13 @@
    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-26T01:08:24Z",
-   "last_reported": "2026-12-26T19:50:25Z",
-   "outlets": 65,
+   "last_reported": "2026-12-26T22:03:21Z",
+   "outlets": 66,
    "countries": 42,
-   "risk_score": 7.3,
+   "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 93,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 736355,
@@ -1086,6 +1128,20 @@
    "status": "peaking"
   },
   {
+   "id": 742604,
+   "url": "https://athenaglauxintelligence.news/el/event/742604.html",
+   "title": "The oil announced that the price of diesel fuel would not be adjusted next week.",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-25T20:20:30Z",
+   "last_reported": "2026-12-26T17:00:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 68,
+   "status": "fading"
+  },
+  {
    "id": 733563,
    "url": "https://athenaglauxintelligence.news/el/event/733563.html",
    "title": "Kebbi Govt raises alarm over political violence, seeks probe of killing",
@@ -1120,7 +1176,7 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T19:42:16Z",
    "last_reported": "2026-12-26T16:32:33Z",
-   "outlets": 21,
+   "outlets": 22,
    "countries": 12,
    "risk_score": 5.6,
    "risk_band": "elevated",
@@ -1266,6 +1322,20 @@
    "risk_band": "none detected",
    "confidence_pct": 59,
    "status": "peaking"
+  },
+  {
+   "id": 730661,
+   "url": "https://athenaglauxintelligence.news/el/event/730661.html",
+   "title": "City of Skopje will expand a notorious chokepoint street",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-25T17:55:54Z",
+   "last_reported": "2026-12-26T22:25:50Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 56,
+   "status": "fading"
   },
   {
    "id": 730274,
@@ -1522,16 +1592,30 @@
   {
    "id": 727571,
    "url": "https://athenaglauxintelligence.news/el/event/727571.html",
-   "title": "Israeli military says it struck senior Hezbollah member",
+   "title": "Israeli military says it struck Hezbollah's chief of staff",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T14:27:27Z",
    "last_reported": "2026-12-26T22:12:30Z",
-   "outlets": 18,
-   "countries": 13,
-   "risk_score": 5.4,
+   "outlets": 20,
+   "countries": 14,
+   "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "spreading"
+  },
+  {
+   "id": 727777,
+   "url": "https://athenaglauxintelligence.news/el/event/727777.html",
+   "title": "New incident at a factory in Serbia where 20 people died: The Army destroyed a drone!",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-25T14:13:12Z",
+   "last_reported": "2026-12-26T20:39:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.9,
+   "risk_band": "moderate",
+   "confidence_pct": 65,
+   "status": "fading"
   },
   {
    "id": 727295,
@@ -1590,6 +1674,20 @@
    "status": "fading"
   },
   {
+   "id": 746053,
+   "url": "https://athenaglauxintelligence.news/el/event/746053.html",
+   "title": "Drones attack Russia’s Perm, media report",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-25T12:57:00Z",
+   "last_reported": "2026-12-26T18:22:39Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 67,
+   "status": "fading"
+  },
+  {
    "id": 726654,
    "url": "https://athenaglauxintelligence.news/el/event/726654.html",
    "title": "Iran threatens to target US regional AI hubs if war restarts",
@@ -1609,13 +1707,13 @@
    "title": "After the missile, a Russian military plane has breached Finland's airspace.",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T12:48:18Z",
-   "last_reported": "2026-12-26T21:25:48Z",
+   "last_reported": "2026-12-26T22:29:22Z",
    "outlets": 44,
    "countries": 30,
-   "risk_score": 6.9,
+   "risk_score": 7.0,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 726922,
@@ -1798,6 +1896,20 @@
    "risk_band": "elevated",
    "confidence_pct": 93,
    "status": "peaking"
+  },
+  {
+   "id": 737095,
+   "url": "https://athenaglauxintelligence.news/el/event/737095.html",
+   "title": "Cold water supply disrupted in Dudinka in 111 homes",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-25T11:29:29Z",
+   "last_reported": "2026-12-26T21:27:00Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 1.7,
+   "risk_band": "low",
+   "confidence_pct": 65,
+   "status": "fading"
   },
   {
    "id": 725739,
@@ -2225,8 +2337,8 @@
    "title": "Two women killed, 24 injured by falling shrapnel from intercepted Iran-backed Houthi missile in Riyadh",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T08:05:08Z",
-   "last_reported": "2026-12-26T20:44:00Z",
-   "outlets": 38,
+   "last_reported": "2026-12-26T21:35:34Z",
+   "outlets": 39,
    "countries": 24,
    "risk_score": 6.8,
    "risk_band": "high",
@@ -4374,6 +4486,20 @@
    "risk_band": "moderate",
    "confidence_pct": 94,
    "status": "peaking"
+  },
+  {
+   "id": 741537,
+   "url": "https://athenaglauxintelligence.news/el/event/741537.html",
+   "title": "The eye of the intruder, three dead and two wounded in a traffic accident.",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-24T13:18:23Z",
+   "last_reported": "2026-12-26T22:16:09Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 5.2,
+   "risk_band": "elevated",
+   "confidence_pct": 87,
+   "status": "fading"
   },
   {
    "id": 713315,
@@ -6560,6 +6686,20 @@
    "status": "peaking"
   },
   {
+   "id": 707459,
+   "url": "https://athenaglauxintelligence.news/el/event/707459.html",
+   "title": "Armistice in force – Zelensky wants to extend it",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-23T21:40:00Z",
+   "last_reported": "2026-12-26T18:09:38Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 75,
+   "status": "fading"
+  },
+  {
    "id": 703351,
    "url": "https://athenaglauxintelligence.news/el/event/703351.html",
    "title": "VietJet Australia’s first plane arrives to take on Qantas and Virgin",
@@ -6999,12 +7139,12 @@
    "title": "Attacks around Lula's inauguration planned in Brazil",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-23T18:34:57Z",
-   "last_reported": "2026-12-25T00:04:03Z",
-   "outlets": 10,
-   "countries": 8,
+   "last_reported": "2026-12-26T22:21:00Z",
+   "outlets": 12,
+   "countries": 9,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 88,
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -7062,6 +7202,20 @@
    "risk_band": "low",
    "confidence_pct": 48,
    "status": "spreading"
+  },
+  {
+   "id": 748797,
+   "url": "https://athenaglauxintelligence.news/el/event/748797.html",
+   "title": "Christmas in a country of contrasts",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-23T18:00:00Z",
+   "last_reported": "2026-12-26T18:00:00Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 2.3,
+   "risk_band": "moderate",
+   "confidence_pct": 73,
+   "status": "fading"
   },
   {
    "id": 701428,
@@ -8532,6 +8686,20 @@
    "risk_band": "none detected",
    "confidence_pct": 67,
    "status": "peaking"
+  },
+  {
+   "id": 696639,
+   "url": "https://athenaglauxintelligence.news/el/event/696639.html",
+   "title": "Israel targets Hezbollah military official in Lebanon",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-23T10:14:54Z",
+   "last_reported": "2026-12-26T21:00:50Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 2.5,
+   "risk_band": "moderate",
+   "confidence_pct": 75,
+   "status": "spreading"
   },
   {
    "id": 696495,
@@ -10337,20 +10505,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 73,
-   "status": "peaking"
-  },
-  {
-   "id": 691021,
-   "url": "https://athenaglauxintelligence.news/el/event/691021.html",
-   "title": "Hezbollah supporters block Beirut airport road as protests resume",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-22T22:05:59Z",
-   "last_reported": "2026-12-26T15:56:00Z",
-   "outlets": 52,
-   "countries": 29,
-   "risk_score": 6.8,
-   "risk_band": "high",
-   "confidence_pct": 87,
    "status": "peaking"
   },
   {
@@ -17874,16 +18028,16 @@
   {
    "id": 672109,
    "url": "https://athenaglauxintelligence.news/el/event/672109.html",
-   "title": "Israel says destroyed Hamas weapon facilities in Gaza",
+   "title": "11 killed in Gaza as Israel says it targets senior Hamas official",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-21T10:04:33Z",
-   "last_reported": "2026-12-26T19:51:16Z",
+   "last_reported": "2026-12-26T22:26:55Z",
    "outlets": 4,
    "countries": 3,
-   "risk_score": 4.4,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 75,
-   "status": "fading"
+   "confidence_pct": 74,
+   "status": "peaking"
   },
   {
    "id": 672070,
@@ -22301,7 +22455,7 @@
    "title": "Trump mulls military action against Cuba",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-20T08:06:00Z",
-   "last_reported": "2026-12-26T17:26:43Z",
+   "last_reported": "2026-12-26T22:26:33Z",
    "outlets": 16,
    "countries": 12,
    "risk_score": 4.2,
@@ -23189,34 +23343,6 @@
    "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 64,
-   "status": "fading"
-  },
-  {
-   "id": 657580,
-   "url": "https://athenaglauxintelligence.news/el/event/657580.html",
-   "title": "The price of the dollar against the pound within the central bank.",
-   "section": "Οικονομία & Αγορές",
-   "first_reported": "2026-12-19T22:34:21Z",
-   "last_reported": "2026-12-25T04:53:27Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "spreading"
-  },
-  {
-   "id": 657501,
-   "url": "https://athenaglauxintelligence.news/el/event/657501.html",
-   "title": "Iran is preparing to break the American maritime blockade",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-19T22:16:56Z",
-   "last_reported": "2026-12-21T14:31:11Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 5.2,
-   "risk_band": "elevated",
-   "confidence_pct": 73,
    "status": "fading"
   }
  ]
