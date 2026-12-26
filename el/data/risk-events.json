@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-26T21:29:27Z",
+ "generated": "2026-12-26T21:58:55Z",
  "window_days": 7,
  "language": "el",
- "count": 1658,
+ "count": 1659,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -28,8 +28,8 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-26T19:41:34Z",
    "last_reported": "2026-12-26T21:06:07Z",
-   "outlets": 19,
-   "countries": 15,
+   "outlets": 21,
+   "countries": 16,
    "risk_score": 1.7,
    "risk_band": "low",
    "confidence_pct": 93,
@@ -83,7 +83,7 @@
    "title": "Tinubu Orders Probe Into Stampedes In Bauchi, Calabar",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-26T16:10:30Z",
-   "last_reported": "2026-12-26T20:50:31Z",
+   "last_reported": "2026-12-26T22:44:12Z",
    "outlets": 9,
    "countries": 1,
    "risk_score": 6.0,
@@ -150,16 +150,16 @@
   {
    "id": 746753,
    "url": "https://athenaglauxintelligence.news/el/event/746753.html",
-   "title": "Zelensky alert for great Russian attack by the end of the year",
+   "title": "Zelensky warns of \"massive\" Russian attack before New Year",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-26T14:45:32Z",
-   "last_reported": "2026-12-26T19:05:31Z",
-   "outlets": 10,
-   "countries": 7,
-   "risk_score": 1.8,
+   "last_reported": "2026-12-26T21:51:22Z",
+   "outlets": 11,
+   "countries": 8,
+   "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 92,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 746224,
@@ -170,7 +170,7 @@
    "last_reported": "2026-12-26T22:26:47Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 3.6,
+   "risk_score": 3.5,
    "risk_band": "moderate",
    "confidence_pct": 68,
    "status": "spreading"
@@ -188,6 +188,20 @@
    "risk_band": "moderate",
    "confidence_pct": 92,
    "status": "spreading"
+  },
+  {
+   "id": 745815,
+   "url": "https://athenaglauxintelligence.news/el/event/745815.html",
+   "title": "Fire rips through retirement home killing 14 on Christmas Day: report",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-26T14:06:31Z",
+   "last_reported": "2026-12-26T21:17:32Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.4,
+   "risk_band": "elevated",
+   "confidence_pct": 69,
+   "status": "emerging"
   },
   {
    "id": 745458,
@@ -280,11 +294,11 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-26T12:29:58Z",
    "last_reported": "2026-12-26T21:08:36Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 2.8,
+   "outlets": 11,
+   "countries": 9,
+   "risk_score": 2.9,
    "risk_band": "moderate",
-   "confidence_pct": 91,
+   "confidence_pct": 92,
    "status": "fading"
   },
   {
@@ -461,12 +475,12 @@
    "title": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-26T08:06:04Z",
-   "last_reported": "2026-12-26T19:09:56Z",
-   "outlets": 7,
+   "last_reported": "2026-12-26T21:30:32Z",
+   "outlets": 8,
    "countries": 7,
    "risk_score": 6.3,
    "risk_band": "high",
-   "confidence_pct": 82,
+   "confidence_pct": 84,
    "status": "peaking"
   },
   {
@@ -932,6 +946,20 @@
    "status": "peaking"
   },
   {
+   "id": 734540,
+   "url": "https://athenaglauxintelligence.news/el/event/734540.html",
+   "title": "Hizbullah is up and running international airport roads in Beirut.",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-25T23:05:43Z",
+   "last_reported": "2026-12-26T21:16:00Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 81,
+   "status": "spreading"
+  },
+  {
    "id": 742066,
    "url": "https://athenaglauxintelligence.news/el/event/742066.html",
    "title": "Boxing Day flood warnings in place as heavy rain and 40mph gusts replace mild Christmas",
@@ -972,6 +1000,20 @@
    "risk_band": "low",
    "confidence_pct": 90,
    "status": "peaking"
+  },
+  {
+   "id": 732743,
+   "url": "https://athenaglauxintelligence.news/el/event/732743.html",
+   "title": "Iraq’s sovereignty and independence must be preserved",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2026-12-25T20:57:57Z",
+   "last_reported": "2026-12-26T21:46:32Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 62,
+   "status": "fading"
   },
   {
    "id": 732740,
@@ -1231,13 +1273,13 @@
    "title": "After years... Israel reveals the circumstances of the death of a soldier in Gaza.",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T17:46:27Z",
-   "last_reported": "2026-12-26T19:55:43Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 4.8,
+   "last_reported": "2026-12-26T21:39:03Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 70,
-   "status": "fading"
+   "confidence_pct": 78,
+   "status": "peaking"
   },
   {
    "id": 729956,
@@ -1273,12 +1315,12 @@
    "title": "UAE expresses solidarity with DR Congo after deadly floods",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-25T17:09:44Z",
-   "last_reported": "2026-12-26T08:35:19Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 5.8,
+   "last_reported": "2026-12-26T21:51:36Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 5.9,
    "risk_band": "elevated",
-   "confidence_pct": 77,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -1469,12 +1511,12 @@
    "title": "Israeli military says it struck senior Hezbollah member",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T14:27:27Z",
-   "last_reported": "2026-12-26T21:15:35Z",
-   "outlets": 13,
-   "countries": 10,
-   "risk_score": 5.1,
+   "last_reported": "2026-12-26T21:46:49Z",
+   "outlets": 16,
+   "countries": 12,
+   "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -1553,13 +1595,13 @@
    "title": "After the missile, a Russian military plane has breached Finland's airspace.",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T12:48:18Z",
-   "last_reported": "2026-12-26T19:31:51Z",
-   "outlets": 43,
+   "last_reported": "2026-12-26T21:25:48Z",
+   "outlets": 44,
    "countries": 30,
-   "risk_score": 6.4,
+   "risk_score": 6.9,
    "risk_band": "high",
-   "confidence_pct": 91,
-   "status": "fading"
+   "confidence_pct": 92,
+   "status": "spreading"
   },
   {
    "id": 726922,
@@ -2169,13 +2211,13 @@
    "title": "Two women killed, 24 injured by falling shrapnel from intercepted Iran-backed Houthi missile in Riyadh",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T08:05:08Z",
-   "last_reported": "2026-12-26T20:43:50Z",
-   "outlets": 37,
-   "countries": 23,
-   "risk_score": 7.5,
+   "last_reported": "2026-12-26T20:44:00Z",
+   "outlets": 38,
+   "countries": 24,
+   "risk_score": 6.8,
    "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "peaking"
+   "confidence_pct": 87,
+   "status": "fading"
   },
   {
    "id": 723871,
@@ -5417,13 +5459,13 @@
    "title": "Early presidential elections will be held in Serbia",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-24T06:46:00Z",
-   "last_reported": "2026-12-26T21:01:32Z",
-   "outlets": 8,
-   "countries": 5,
+   "last_reported": "2026-12-26T21:47:00Z",
+   "outlets": 9,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 89,
-   "status": "fading"
+   "confidence_pct": 90,
+   "status": "peaking"
   },
   {
    "id": 707726,
@@ -23189,34 +23231,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
-   "id": 657380,
-   "url": "https://athenaglauxintelligence.news/el/event/657380.html",
-   "title": "Vandals daub paint on mural at Ukraine's Babyn Yar, site of mass Nazi killings",
-   "section": "Επιχειρήσεις",
-   "first_reported": "2026-12-19T21:55:57Z",
-   "last_reported": "2026-12-22T11:22:26Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 54,
-   "status": "fading"
-  },
-  {
-   "id": 657642,
-   "url": "https://athenaglauxintelligence.news/el/event/657642.html",
-   "title": "Anglo says Chile copper mine will be halted for 15 more days",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-12-19T21:45:07Z",
-   "last_reported": "2026-12-24T08:05:25Z",
-   "outlets": 8,
-   "countries": 7,
-   "risk_score": 2.9,
-   "risk_band": "moderate",
-   "confidence_pct": 85,
    "status": "fading"
   }
  ]
