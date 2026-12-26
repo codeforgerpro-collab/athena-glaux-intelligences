@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-26T19:21:03Z",
+ "generated": "2026-12-26T19:51:24Z",
  "window_days": 7,
  "language": "en",
- "count": 1661,
+ "count": 1664,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -38,13 +38,13 @@
   {
    "id": 747570,
    "url": "https://athenaglauxintelligence.news/event/747570.html",
-   "title": "Calabar stampede: NDC accuses Tinubu, APC of exploiting hunger for votes",
+   "title": "Tinubu Orders Probe Into Stampedes In Bauchi, Calabar",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-26T16:10:30Z",
    "last_reported": "2026-12-26T19:24:17Z",
    "outlets": 8,
    "countries": 1,
-   "risk_score": 5.5,
+   "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 72,
    "status": "spreading"
@@ -92,17 +92,31 @@
    "status": "spreading"
   },
   {
+   "id": 747344,
+   "url": "https://athenaglauxintelligence.news/event/747344.html",
+   "title": "\" Federal Nationality \" participates in the plenary of the Arab Parliament of Cairo",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-26T14:46:08Z",
+   "last_reported": "2026-12-26T19:19:18Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 69,
+   "status": "fading"
+  },
+  {
    "id": 746753,
    "url": "https://athenaglauxintelligence.news/event/746753.html",
    "title": "Zelensky alert for great Russian attack by the end of the year",
    "section": "Geopolitics",
    "first_reported": "2026-12-26T14:45:32Z",
    "last_reported": "2026-12-26T19:05:31Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 1.7,
+   "outlets": 10,
+   "countries": 7,
+   "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 88,
+   "confidence_pct": 92,
    "status": "spreading"
   },
   {
@@ -139,12 +153,12 @@
    "title": "Polish fighter jets intercept Russian reconnaissance aircraft over Baltic Sea",
    "section": "Geopolitics",
    "first_reported": "2026-12-26T13:40:35Z",
-   "last_reported": "2026-12-26T17:51:34Z",
-   "outlets": 8,
-   "countries": 5,
+   "last_reported": "2026-12-26T19:28:16Z",
+   "outlets": 10,
+   "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 86,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -251,13 +265,27 @@
    "title": "Paraguay evacuates town of 7,500 amid floods linked to El Nino",
    "section": "Energy & Environment",
    "first_reported": "2026-12-26T11:51:24Z",
-   "last_reported": "2026-12-26T18:25:49Z",
-   "outlets": 12,
-   "countries": 11,
-   "risk_score": 6.4,
+   "last_reported": "2026-12-26T19:31:34Z",
+   "outlets": 13,
+   "countries": 12,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 93,
    "status": "peaking"
+  },
+  {
+   "id": 744237,
+   "url": "https://athenaglauxintelligence.news/event/744237.html",
+   "title": "US repositions 19 tanker planes to Florida as Cuba tensions escalate",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-26T11:27:17Z",
+   "last_reported": "2026-12-26T19:35:55Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 3.1,
+   "risk_band": "moderate",
+   "confidence_pct": 74,
+   "status": "spreading"
   },
   {
    "id": 743733,
@@ -377,12 +405,12 @@
    "title": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-26T08:06:04Z",
-   "last_reported": "2026-12-26T18:23:44Z",
-   "outlets": 6,
-   "countries": 6,
-   "risk_score": 6.2,
+   "last_reported": "2026-12-26T19:09:56Z",
+   "outlets": 7,
+   "countries": 7,
+   "risk_score": 6.3,
    "risk_band": "high",
-   "confidence_pct": 80,
+   "confidence_pct": 82,
    "status": "peaking"
   },
   {
@@ -517,12 +545,12 @@
    "title": "Israeli forces kill 11, including child, in Gaza: civil defence",
    "section": "Geopolitics",
    "first_reported": "2026-12-26T06:28:41Z",
-   "last_reported": "2026-12-26T19:01:54Z",
-   "outlets": 11,
-   "countries": 9,
-   "risk_score": 6.8,
+   "last_reported": "2026-12-26T19:14:09Z",
+   "outlets": 14,
+   "countries": 11,
+   "risk_score": 7.0,
    "risk_band": "high",
-   "confidence_pct": 91,
+   "confidence_pct": 92,
    "status": "spreading"
   },
   {
@@ -566,6 +594,20 @@
    "risk_band": "none detected",
    "confidence_pct": 87,
    "status": "peaking"
+  },
+  {
+   "id": 738882,
+   "url": "https://athenaglauxintelligence.news/event/738882.html",
+   "title": "Tech giants must listen on data centres – or risk losing the social licence to build them",
+   "section": "Business",
+   "first_reported": "2026-12-26T05:00:00Z",
+   "last_reported": "2026-12-26T19:43:18Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.8,
+   "risk_band": "low",
+   "confidence_pct": 46,
+   "status": "fading"
   },
   {
    "id": 742695,
@@ -680,20 +722,6 @@
    "status": "emerging"
   },
   {
-   "id": 737503,
-   "url": "https://athenaglauxintelligence.news/event/737503.html",
-   "title": "Households urged to seek out fixed deals ahead of January 1 energy price jump",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-26T02:45:44Z",
-   "last_reported": "2026-12-26T10:00:31Z",
-   "outlets": 5,
-   "countries": 1,
-   "risk_score": 1.4,
-   "risk_band": "low",
-   "confidence_pct": 58,
-   "status": "fading"
-  },
-  {
    "id": 737335,
    "url": "https://athenaglauxintelligence.news/event/737335.html",
    "title": "Netherlands: Happy ending had hostage in a psychiatric clinic – two perpetrators arrested",
@@ -758,10 +786,10 @@
    "last_reported": "2026-12-26T18:18:25Z",
    "outlets": 23,
    "countries": 17,
-   "risk_score": 6.8,
+   "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 87,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 736243,
@@ -1231,13 +1259,13 @@
    "title": "Kuwait condemns drone attacks launched from Iraqi territory",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T16:37:58Z",
-   "last_reported": "2026-12-26T17:23:00Z",
-   "outlets": 30,
-   "countries": 20,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
+   "last_reported": "2026-12-26T19:30:15Z",
+   "outlets": 31,
+   "countries": 21,
+   "risk_score": 6.1,
+   "risk_band": "high",
    "confidence_pct": 92,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 729267,
@@ -1284,15 +1312,15 @@
   {
    "id": 728610,
    "url": "https://athenaglauxintelligence.news/event/728610.html",
-   "title": "Russia plans to finish rolling out its answer to Starlink by 2028",
+   "title": "Russia plans to complete Starlink-Like satellite network by 2028",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-25T15:54:48Z",
-   "last_reported": "2026-12-26T09:13:00Z",
+   "last_reported": "2026-12-26T19:39:00Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 69,
+   "confidence_pct": 70,
    "status": "fading"
   },
   {
@@ -1338,6 +1366,20 @@
    "status": "peaking"
   },
   {
+   "id": 728481,
+   "url": "https://athenaglauxintelligence.news/event/728481.html",
+   "title": "‘We’re OK, only just’: West Melton wildfire evacuees to return in stages",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-25T15:33:41Z",
+   "last_reported": "2026-12-26T18:02:07Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 4.6,
+   "risk_band": "elevated",
+   "confidence_pct": 50,
+   "status": "peaking"
+  },
+  {
    "id": 728385,
    "url": "https://athenaglauxintelligence.news/event/728385.html",
    "title": "Iberia Communicates to its Clients a Cyber Attack to the Missing Luggage Management System",
@@ -1371,13 +1413,13 @@
    "title": "Israel Says It Uncovered Five Hezbollah Tunnels in Southern Lebanon",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T14:27:27Z",
-   "last_reported": "2026-12-25T17:00:00Z",
-   "outlets": 4,
+   "last_reported": "2026-12-26T19:42:31Z",
+   "outlets": 5,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 75,
-   "status": "spreading"
+   "confidence_pct": 81,
+   "status": "fading"
   },
   {
    "id": 727295,
@@ -1452,16 +1494,16 @@
   {
    "id": 726781,
    "url": "https://athenaglauxintelligence.news/event/726781.html",
-   "title": "Finland suspects a Russian military aircraft has violated its airspace.",
+   "title": "After the missile, a Russian military plane has breached Finland's airspace.",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T12:48:18Z",
-   "last_reported": "2026-12-26T16:37:54Z",
+   "last_reported": "2026-12-26T19:31:51Z",
    "outlets": 43,
    "countries": 30,
-   "risk_score": 7.0,
+   "risk_score": 6.4,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 726922,
@@ -1581,9 +1623,9 @@
    "title": "Greece Condemns Violation of Finnish Airspace",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T12:21:34Z",
-   "last_reported": "2026-12-26T18:07:19Z",
-   "outlets": 16,
-   "countries": 11,
+   "last_reported": "2026-12-26T19:20:11Z",
+   "outlets": 17,
+   "countries": 12,
    "risk_score": 1.9,
    "risk_band": "low",
    "confidence_pct": 90,
@@ -1727,6 +1769,20 @@
    "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 91,
+   "status": "peaking"
+  },
+  {
+   "id": 726058,
+   "url": "https://athenaglauxintelligence.news/event/726058.html",
+   "title": "AI-powered cyberattacks put global banks on high alert: report",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-25T10:39:21Z",
+   "last_reported": "2026-12-26T05:30:24Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 4.8,
+   "risk_band": "elevated",
+   "confidence_pct": 63,
    "status": "peaking"
   },
   {
@@ -2057,13 +2113,13 @@
    "title": "Two women killed, 24 injured by falling shrapnel from intercepted Iran-backed Houthi missile in Riyadh",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T08:05:08Z",
-   "last_reported": "2026-12-26T18:29:39Z",
-   "outlets": 33,
-   "countries": 19,
+   "last_reported": "2026-12-26T18:55:16Z",
+   "outlets": 34,
+   "countries": 20,
    "risk_score": 7.4,
    "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "spreading"
+   "confidence_pct": 87,
+   "status": "peaking"
   },
   {
    "id": 723871,
@@ -3779,10 +3835,10 @@
    "title": "Heavy snowfall, avalanche kill 7 in Indian Kashmir",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-24T15:33:38Z",
-   "last_reported": "2026-12-26T13:00:58Z",
-   "outlets": 14,
-   "countries": 8,
-   "risk_score": 5.5,
+   "last_reported": "2026-12-26T19:16:20Z",
+   "outlets": 15,
+   "countries": 9,
+   "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "fading"
@@ -4052,6 +4108,20 @@
    "risk_band": "none detected",
    "confidence_pct": 86,
    "status": "peaking"
+  },
+  {
+   "id": 714959,
+   "url": "https://athenaglauxintelligence.news/event/714959.html",
+   "title": "Uzbekistan imports more gasoline in 22 days of December than in previous four months",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-24T14:14:00Z",
+   "last_reported": "2026-12-26T15:14:53Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 71,
+   "status": "fading"
   },
   {
    "id": 712728,
@@ -5904,15 +5974,15 @@
   {
    "id": 705567,
    "url": "https://athenaglauxintelligence.news/event/705567.html",
-   "title": "Hillary Clinton: Motorcade 'forgot Chelsea' at Kremlin like Christmas favorite 'Home Alone'",
+   "title": "Hillary breaks up - Clinton's forgotten daughter in the Kremlin!",
    "section": "Geopolitics",
    "first_reported": "2026-12-24T02:15:00Z",
-   "last_reported": "2026-12-26T10:43:18Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 1.2,
-   "risk_band": "low",
-   "confidence_pct": 79,
+   "last_reported": "2026-12-26T18:45:22Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 83,
    "status": "fading"
   },
   {
@@ -7663,6 +7733,20 @@
    "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 66,
+   "status": "fading"
+  },
+  {
+   "id": 698336,
+   "url": "https://athenaglauxintelligence.news/event/698336.html",
+   "title": "Ekpenyong denies Christmas giveaway rumour as crowd gathers at Calabar residence",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-23T13:05:22Z",
+   "last_reported": "2026-12-26T19:17:23Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 52,
    "status": "fading"
   },
   {
@@ -12767,13 +12851,13 @@
    "title": "EU and NATO alert on Russian missile in Finland",
    "section": "Geopolitics",
    "first_reported": "2026-12-22T08:56:17Z",
-   "last_reported": "2026-12-26T10:15:54Z",
-   "outlets": 13,
+   "last_reported": "2026-12-26T19:39:27Z",
+   "outlets": 14,
    "countries": 12,
-   "risk_score": 2.0,
+   "risk_score": 3.0,
    "risk_band": "moderate",
-   "confidence_pct": 92,
-   "status": "peaking"
+   "confidence_pct": 93,
+   "status": "fading"
   },
   {
    "id": 684102,
@@ -15805,13 +15889,13 @@
    "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-21T16:22:16Z",
-   "last_reported": "2026-12-26T06:27:11Z",
-   "outlets": 27,
-   "countries": 21,
-   "risk_score": 4.8,
-   "risk_band": "elevated",
+   "last_reported": "2026-12-26T19:04:00Z",
+   "outlets": 28,
+   "countries": 22,
+   "risk_score": 4.0,
+   "risk_band": "moderate",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 676294,
@@ -17681,12 +17765,12 @@
    "title": "Israel says destroyed Hamas weapon facilities in Gaza",
    "section": "Geopolitics",
    "first_reported": "2026-12-21T10:04:33Z",
-   "last_reported": "2026-12-25T11:55:01Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 68,
+   "last_reported": "2026-12-26T19:51:16Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 4.4,
+   "risk_band": "elevated",
+   "confidence_pct": 75,
    "status": "fading"
   },
   {
@@ -18664,7 +18748,7 @@
    "last_reported": "2026-12-26T11:14:46Z",
    "outlets": 47,
    "countries": 29,
-   "risk_score": 5.7,
+   "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "fading"
@@ -23218,48 +23302,6 @@
    "risk_band": "elevated",
    "confidence_pct": 75,
    "status": "peaking"
-  },
-  {
-   "id": 657814,
-   "url": "https://athenaglauxintelligence.news/event/657814.html",
-   "title": "Fire hits warehouse in Taguig City",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-19T19:50:50Z",
-   "last_reported": "2026-12-20T01:48:35Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 62,
-   "status": "peaking"
-  },
-  {
-   "id": 656810,
-   "url": "https://athenaglauxintelligence.news/event/656810.html",
-   "title": "Canada's Alberta province says cyberattack may affect 350,000 people",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-19T19:37:02Z",
-   "last_reported": "2026-12-22T21:21:52Z",
-   "outlets": 9,
-   "countries": 6,
-   "risk_score": 5.2,
-   "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
-   "id": 657431,
-   "url": "https://athenaglauxintelligence.news/event/657431.html",
-   "title": "Kuwait Sets New SIM Card Limits: 10 for Citizens, 3 for Expats and 2 for Visitors",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-19T19:31:00Z",
-   "last_reported": "2026-12-20T19:24:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 66,
-   "status": "fading"
   }
  ]
 }
