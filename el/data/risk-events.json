@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-26T06:20:40Z",
+ "generated": "2026-12-26T06:42:50Z",
  "window_days": 7,
  "language": "el",
- "count": 1613,
+ "count": 1615,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 738868,
+   "url": "https://athenaglauxintelligence.news/el/event/738868.html",
+   "title": "S. Korea to begin work on nuclear-powered submarine, seeks US fuel",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-26T05:00:06Z",
+   "last_reported": "2026-12-26T06:35:37Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 70,
+   "status": "spreading"
+  },
   {
    "id": 738452,
    "url": "https://athenaglauxintelligence.news/el/event/738452.html",
@@ -20,6 +34,20 @@
    "risk_band": "high",
    "confidence_pct": 63,
    "status": "spreading"
+  },
+  {
+   "id": 738460,
+   "url": "https://athenaglauxintelligence.news/el/event/738460.html",
+   "title": "Saudi Arabia scraps tourist visas' profession requirement for GCC residents",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-26T03:22:41Z",
+   "last_reported": "2026-12-26T06:33:35Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 60,
+   "status": "peaking"
   },
   {
    "id": 737335,
@@ -55,9 +83,9 @@
    "title": "Tragedy in Brazil: At least 14 dead from fire in a nursing home",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-26T01:08:24Z",
-   "last_reported": "2026-12-26T06:11:52Z",
-   "outlets": 32,
-   "countries": 20,
+   "last_reported": "2026-12-26T06:30:18Z",
+   "outlets": 35,
+   "countries": 21,
    "risk_score": 7.3,
    "risk_band": "high",
    "confidence_pct": 93,
@@ -69,13 +97,13 @@
    "title": "4 tourists killed as boulder crushes cab on Jammu-Srinagar highway",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-26T00:51:54Z",
-   "last_reported": "2026-12-26T03:57:01Z",
-   "outlets": 4,
+   "last_reported": "2026-12-26T06:15:03Z",
+   "outlets": 5,
    "countries": 1,
-   "risk_score": 5.4,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 54,
-   "status": "spreading"
+   "confidence_pct": 59,
+   "status": "peaking"
   },
   {
    "id": 736356,
@@ -83,9 +111,9 @@
    "title": "US warship spotted off Cuba as fears of military strike mount",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-26T00:30:48Z",
-   "last_reported": "2026-12-26T05:40:17Z",
-   "outlets": 28,
-   "countries": 19,
+   "last_reported": "2026-12-26T06:26:25Z",
+   "outlets": 32,
+   "countries": 22,
    "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 93,
@@ -304,16 +332,16 @@
   {
    "id": 730089,
    "url": "https://athenaglauxintelligence.news/el/event/730089.html",
-   "title": "Tens of thousands of households at Christmas without electricity 060",
+   "title": "Christmas without electricity for 115,000 households and businesses due to bad weather in the US",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-25T16:55:47Z",
    "last_reported": "2026-12-26T06:11:52Z",
-   "outlets": 4,
-   "countries": 4,
+   "outlets": 5,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 75,
-   "status": "peaking"
+   "confidence_pct": 79,
+   "status": "spreading"
   },
   {
    "id": 729409,
@@ -475,13 +503,13 @@
    "title": "Finland says airspace violated, suspects Russian military aircraft",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T12:48:18Z",
-   "last_reported": "2026-12-26T05:39:00Z",
-   "outlets": 32,
-   "countries": 25,
-   "risk_score": 6.6,
+   "last_reported": "2026-12-26T06:11:00Z",
+   "outlets": 33,
+   "countries": 26,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 726447,
@@ -518,11 +546,11 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T12:21:34Z",
    "last_reported": "2026-12-26T05:27:39Z",
-   "outlets": 9,
-   "countries": 6,
+   "outlets": 10,
+   "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 88,
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -615,27 +643,27 @@
    "title": "8 killed in Meghalaya coal mine explosion, several feared trapped",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-25T10:51:26Z",
-   "last_reported": "2026-12-26T06:05:54Z",
+   "last_reported": "2026-12-26T06:28:16Z",
    "outlets": 11,
    "countries": 5,
    "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 81,
+   "confidence_pct": 80,
    "status": "spreading"
   },
   {
    "id": 725708,
    "url": "https://athenaglauxintelligence.news/el/event/725708.html",
-   "title": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+   "title": "Kyiv again hit by Russian rockets, shortly after end Christmas file",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T10:45:00Z",
-   "last_reported": "2026-12-26T06:59:13Z",
-   "outlets": 39,
-   "countries": 27,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 92,
-   "status": "spreading"
+   "last_reported": "2026-12-26T01:56:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 62,
+   "status": "peaking"
   },
   {
    "id": 725523,
@@ -1021,13 +1049,13 @@
    "title": "Sara Duterte takes swipe at Tito Sotto for accepting VP post",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T06:09:05Z",
-   "last_reported": "2026-12-26T05:24:21Z",
+   "last_reported": "2026-12-26T06:24:55Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 0.8,
+   "risk_score": 0.7,
    "risk_band": "low",
-   "confidence_pct": 54,
-   "status": "fading"
+   "confidence_pct": 55,
+   "status": "peaking"
   },
   {
    "id": 722719,
@@ -1044,20 +1072,6 @@
    "status": "spreading"
   },
   {
-   "id": 722894,
-   "url": "https://athenaglauxintelligence.news/el/event/722894.html",
-   "title": "Russia-Ukraine Christmas Ceasefire Ends After 48 Hours",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-25T06:00:00Z",
-   "last_reported": "2026-12-26T05:58:45Z",
-   "outlets": 19,
-   "countries": 17,
-   "risk_score": 3.0,
-   "risk_band": "moderate",
-   "confidence_pct": 92,
-   "status": "peaking"
-  },
-  {
    "id": 722555,
    "url": "https://athenaglauxintelligence.news/el/event/722555.html",
    "title": "Israel Says Soldier Likely Killed by Israeli Strikes After Abducted by Hamas",
@@ -1070,6 +1084,20 @@
    "risk_band": "elevated",
    "confidence_pct": 76,
    "status": "emerging"
+  },
+  {
+   "id": 722894,
+   "url": "https://athenaglauxintelligence.news/el/event/722894.html",
+   "title": "Russia-Ukraine Christmas Ceasefire Ends After 48 Hours",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-25T06:00:00Z",
+   "last_reported": "2026-12-26T01:29:00Z",
+   "outlets": 17,
+   "countries": 16,
+   "risk_score": 3.0,
+   "risk_band": "moderate",
+   "confidence_pct": 92,
+   "status": "fading"
   },
   {
    "id": 723081,
@@ -1282,18 +1310,32 @@
    "status": "spreading"
   },
   {
+   "id": 720994,
+   "url": "https://athenaglauxintelligence.news/el/event/720994.html",
+   "title": "12 Bangladeshis return home after serving prison term in India",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-25T03:50:37Z",
+   "last_reported": "2026-12-26T06:13:13Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 1.4,
+   "risk_band": "low",
+   "confidence_pct": 76,
+   "status": "fading"
+  },
+  {
    "id": 721566,
    "url": "https://athenaglauxintelligence.news/el/event/721566.html",
    "title": "Russia and Ukraine accuse each other of violating the ceasefire during Christmas",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T03:49:57Z",
-   "last_reported": "2026-12-26T05:16:39Z",
-   "outlets": 27,
+   "last_reported": "2026-12-26T00:21:04Z",
+   "outlets": 25,
    "countries": 18,
-   "risk_score": 2.4,
+   "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 720700,
@@ -1322,6 +1364,20 @@
    "risk_band": "moderate",
    "confidence_pct": 79,
    "status": "spreading"
+  },
+  {
+   "id": 720417,
+   "url": "https://athenaglauxintelligence.news/el/event/720417.html",
+   "title": "Kinshasa floods leave at least 115 dead",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-25T03:00:20Z",
+   "last_reported": "2026-12-26T06:09:06Z",
+   "outlets": 18,
+   "countries": 13,
+   "risk_score": 6.6,
+   "risk_band": "high",
+   "confidence_pct": 91,
+   "status": "peaking"
   },
   {
    "id": 725777,
@@ -1406,20 +1462,6 @@
    "risk_band": "none detected",
    "confidence_pct": 60,
    "status": "spreading"
-  },
-  {
-   "id": 720417,
-   "url": "https://athenaglauxintelligence.news/el/event/720417.html",
-   "title": "Kinshasa floods leave at least 115 dead",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-12-25T01:59:19Z",
-   "last_reported": "2026-12-26T05:00:00Z",
-   "outlets": 21,
-   "countries": 15,
-   "risk_score": 6.3,
-   "risk_band": "high",
-   "confidence_pct": 92,
-   "status": "fading"
   },
   {
    "id": 719592,
@@ -1609,8 +1651,8 @@
    "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-24T23:34:03Z",
-   "last_reported": "2026-12-26T05:02:03Z",
-   "outlets": 48,
+   "last_reported": "2026-12-26T06:38:49Z",
+   "outlets": 49,
    "countries": 31,
    "risk_score": 4.6,
    "risk_band": "elevated",
@@ -1623,10 +1665,10 @@
    "title": "China warns of global economic chaos over US chip law",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-24T23:33:13Z",
-   "last_reported": "2026-12-26T05:30:54Z",
-   "outlets": 16,
-   "countries": 12,
-   "risk_score": 3.3,
+   "last_reported": "2026-12-26T06:21:04Z",
+   "outlets": 17,
+   "countries": 13,
+   "risk_score": 3.2,
    "risk_band": "moderate",
    "confidence_pct": 86,
    "status": "peaking"
@@ -1721,13 +1763,13 @@
    "title": "The Christmas truce is over. The Russian army used it to advance.",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-24T21:11:20Z",
-   "last_reported": "2026-12-26T05:22:42Z",
-   "outlets": 9,
-   "countries": 6,
+   "last_reported": "2026-12-26T06:21:39Z",
+   "outlets": 10,
+   "countries": 7,
    "risk_score": 2.5,
    "risk_band": "moderate",
-   "confidence_pct": 91,
-   "status": "peaking"
+   "confidence_pct": 92,
+   "status": "spreading"
   },
   {
    "id": 717592,
@@ -1917,9 +1959,9 @@
    "title": "Ecuador landslides triggered by heavy rains kill 17",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-24T18:37:11Z",
-   "last_reported": "2026-12-26T06:11:52Z",
-   "outlets": 28,
-   "countries": 23,
+   "last_reported": "2026-12-26T06:24:37Z",
+   "outlets": 31,
+   "countries": 24,
    "risk_score": 7.2,
    "risk_band": "high",
    "confidence_pct": 92,
@@ -2069,15 +2111,15 @@
    "id": 715677,
    "url": "https://athenaglauxintelligence.news/el/event/715677.html",
    "title": "Through the Russian fire, Kiev suffered 11 people, left shore remained without water.",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "section": "Γεωπολιτική",
    "first_reported": "2026-12-24T17:17:00Z",
-   "last_reported": "2026-12-26T05:23:38Z",
-   "outlets": 10,
-   "countries": 6,
-   "risk_score": 5.7,
+   "last_reported": "2026-12-26T05:28:27Z",
+   "outlets": 11,
+   "countries": 7,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 84,
-   "status": "spreading"
+   "confidence_pct": 85,
+   "status": "peaking"
   },
   {
    "id": 715218,
@@ -2824,16 +2866,16 @@
   {
    "id": 711956,
    "url": "https://athenaglauxintelligence.news/el/event/711956.html",
-   "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+   "title": "Russia-Ukraine Christmas Ceasefire Ends After 48 Hours",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-24T12:28:00Z",
-   "last_reported": "2026-12-25T20:22:21Z",
-   "outlets": 22,
-   "countries": 13,
-   "risk_score": 3.3,
-   "risk_band": "moderate",
-   "confidence_pct": 93,
-   "status": "fading"
+   "last_reported": "2026-12-26T06:59:13Z",
+   "outlets": 89,
+   "countries": 48,
+   "risk_score": 4.9,
+   "risk_band": "elevated",
+   "confidence_pct": 92,
+   "status": "spreading"
   },
   {
    "id": 711132,
@@ -3379,6 +3421,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 71,
+   "status": "fading"
+  },
+  {
+   "id": 708899,
+   "url": "https://athenaglauxintelligence.news/el/event/708899.html",
+   "title": "Ukraine’s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-24T08:25:13Z",
+   "last_reported": "2026-12-26T06:01:23Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 68,
    "status": "fading"
   },
   {
@@ -8256,16 +8312,16 @@
   {
    "id": 691937,
    "url": "https://athenaglauxintelligence.news/el/event/691937.html",
-   "title": "Ukraine, missiles on Kiev on the eve of the truce",
+   "title": "Kiev under missile fire hours after the Christmas truce",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-22T23:48:34Z",
-   "last_reported": "2026-12-26T06:10:53Z",
-   "outlets": 10,
-   "countries": 10,
-   "risk_score": 5.7,
+   "last_reported": "2026-12-26T06:14:17Z",
+   "outlets": 12,
+   "countries": 11,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 91,
-   "status": "fading"
+   "confidence_pct": 92,
+   "status": "spreading"
   },
   {
    "id": 691589,
@@ -9866,16 +9922,16 @@
   {
    "id": 686553,
    "url": "https://athenaglauxintelligence.news/el/event/686553.html",
-   "title": "In the floods in the DR Congo, 115 dead and over 10 missing",
+   "title": "115 Killed, Over 5,600 Affected As Heavy Floods Hit Congo",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-22T13:07:36Z",
    "last_reported": "2026-12-25T19:21:12Z",
-   "outlets": 35,
-   "countries": 25,
-   "risk_score": 7.2,
+   "outlets": 39,
+   "countries": 26,
+   "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 686732,
@@ -13985,13 +14041,13 @@
    "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-21T16:22:16Z",
-   "last_reported": "2026-12-26T05:40:00Z",
-   "outlets": 26,
-   "countries": 20,
-   "risk_score": 3.8,
-   "risk_band": "moderate",
+   "last_reported": "2026-12-26T06:27:11Z",
+   "outlets": 27,
+   "countries": 21,
+   "risk_score": 4.8,
+   "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 676294,
@@ -21769,11 +21825,11 @@
    "title": "IMF unlocks $755mn for DR Congo, expands financing to combat Ebola",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-19T13:01:17Z",
-   "last_reported": "2026-12-25T18:10:25Z",
+   "last_reported": "2026-12-26T06:30:23Z",
    "outlets": 45,
    "countries": 26,
    "risk_score": 4.0,
-   "risk_band": "elevated",
+   "risk_band": "moderate",
    "confidence_pct": 83,
    "status": "fading"
   },
@@ -22560,34 +22616,6 @@
    "risk_band": "low",
    "confidence_pct": 85,
    "status": "fading"
-  },
-  {
-   "id": 654865,
-   "url": "https://athenaglauxintelligence.news/el/event/654865.html",
-   "title": "Nii Lante Vanderpuye elected new NDC National Chairman",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-19T06:31:28Z",
-   "last_reported": "2026-12-21T18:11:40Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 1.4,
-   "risk_band": "low",
-   "confidence_pct": 59,
-   "status": "fading"
-  },
-  {
-   "id": 650041,
-   "url": "https://athenaglauxintelligence.news/el/event/650041.html",
-   "title": "Fahmi queries Hamzah on judicial independence under PN",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-19T06:29:58Z",
-   "last_reported": "2026-12-20T06:46:06Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 55,
-   "status": "peaking"
   }
  ]
 }
