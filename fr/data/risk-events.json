@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-26T22:46:12Z",
+ "generated": "2026-12-26T23:15:47Z",
  "window_days": 7,
  "language": "fr",
- "count": 1667,
+ "count": 1668,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -34,6 +34,20 @@
    "risk_band": "low",
    "confidence_pct": 93,
    "status": "spreading"
+  },
+  {
+   "id": 749624,
+   "url": "https://athenaglauxintelligence.news/fr/event/749624.html",
+   "title": "Turkey tightens security around Hamas leader over elimination fears",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-26T19:03:59Z",
+   "last_reported": "2026-12-26T21:55:31Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 2.5,
+   "risk_band": "moderate",
+   "confidence_pct": 67,
+   "status": "peaking"
   },
   {
    "id": 750296,
@@ -111,13 +125,13 @@
    "title": "Lebanon suspends flights at Beirut airport for 6 hours over protests",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-26T15:56:00Z",
-   "last_reported": "2026-12-26T22:26:55Z",
-   "outlets": 18,
-   "countries": 13,
-   "risk_score": 4.4,
+   "last_reported": "2026-12-26T23:02:05Z",
+   "outlets": 22,
+   "countries": 15,
+   "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "peaking"
+   "confidence_pct": 86,
+   "status": "spreading"
   },
   {
    "id": 747535,
@@ -378,9 +392,9 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-26T11:35:09Z",
    "last_reported": "2026-12-26T22:26:50Z",
-   "outlets": 11,
+   "outlets": 12,
    "countries": 9,
-   "risk_score": 6.0,
+   "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 92,
    "status": "spreading"
@@ -489,12 +503,12 @@
    "title": "Iraq's Kataib Hezbollah warns residents near US embassy to move away",
    "section": "Géopolitique",
    "first_reported": "2026-12-26T09:12:51Z",
-   "last_reported": "2026-12-26T20:22:46Z",
+   "last_reported": "2026-12-26T22:42:13Z",
    "outlets": 25,
    "countries": 16,
-   "risk_score": 5.3,
+   "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "peaking"
   },
   {
@@ -895,13 +909,13 @@
    "title": "SSPDF confirms 15 killed in Tonj East helicopter crash",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-26T01:20:01Z",
-   "last_reported": "2026-12-26T21:12:00Z",
-   "outlets": 24,
+   "last_reported": "2026-12-26T22:58:06Z",
+   "outlets": 25,
    "countries": 18,
-   "risk_score": 6.2,
+   "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 87,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 736243,
@@ -979,13 +993,13 @@
    "title": "US warship spotted off Cuba as fears of military strike mount",
    "section": "Géopolitique",
    "first_reported": "2026-12-26T00:30:48Z",
-   "last_reported": "2026-12-26T20:50:39Z",
-   "outlets": 64,
+   "last_reported": "2026-12-26T21:44:30Z",
+   "outlets": 65,
    "countries": 43,
-   "risk_score": 4.5,
+   "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 92,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 735955,
@@ -1060,16 +1074,16 @@
   {
    "id": 732743,
    "url": "https://athenaglauxintelligence.news/fr/event/732743.html",
-   "title": "Iraq’s sovereignty and independence must be preserved",
-   "section": "Entreprises",
+   "title": "Iran’s new ambassador to Iraq",
+   "section": "Géopolitique",
    "first_reported": "2026-12-25T20:57:57Z",
-   "last_reported": "2026-12-26T21:46:32Z",
+   "last_reported": "2026-12-26T22:07:47Z",
    "outlets": 3,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 62,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 732740,
@@ -1385,13 +1399,13 @@
    "title": "US European Command Reports No Major Long-Range Strikes During Christmas Truce",
    "section": "Géopolitique",
    "first_reported": "2026-12-25T17:23:00Z",
-   "last_reported": "2026-12-26T15:25:00Z",
-   "outlets": 6,
-   "countries": 3,
-   "risk_score": 1.5,
+   "last_reported": "2026-12-26T23:02:32Z",
+   "outlets": 8,
+   "countries": 4,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 82,
-   "status": "fading"
+   "confidence_pct": 86,
+   "status": "peaking"
   },
   {
    "id": 729834,
@@ -1595,12 +1609,12 @@
    "title": "Israeli military says it struck Hezbollah's chief of staff",
    "section": "Géopolitique",
    "first_reported": "2026-12-25T14:27:27Z",
-   "last_reported": "2026-12-26T22:12:30Z",
-   "outlets": 20,
+   "last_reported": "2026-12-26T22:58:20Z",
+   "outlets": 21,
    "countries": 14,
-   "risk_score": 5.3,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 91,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -1629,6 +1643,20 @@
    "risk_score": 1.2,
    "risk_band": "low",
    "confidence_pct": 64,
+   "status": "fading"
+  },
+  {
+   "id": 726953,
+   "url": "https://athenaglauxintelligence.news/fr/event/726953.html",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-25T13:31:41Z",
+   "last_reported": "2026-12-26T23:05:06Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 81,
    "status": "fading"
   },
   {
@@ -1830,16 +1858,16 @@
   {
    "id": 726512,
    "url": "https://athenaglauxintelligence.news/fr/event/726512.html",
-   "title": "Greece Condemns Violation of Finnish Airspace",
+   "title": "Finnish Minister of Defence doesn't rule out \"no stage\" with Russian missile incident",
    "section": "Géopolitique",
    "first_reported": "2026-12-25T12:21:34Z",
-   "last_reported": "2026-12-26T19:20:11Z",
-   "outlets": 17,
-   "countries": 12,
-   "risk_score": 1.9,
+   "last_reported": "2026-12-26T21:55:00Z",
+   "outlets": 18,
+   "countries": 13,
+   "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 90,
-   "status": "spreading"
+   "confidence_pct": 91,
+   "status": "fading"
   },
   {
    "id": 726054,
@@ -1886,13 +1914,13 @@
   {
    "id": 725877,
    "url": "https://athenaglauxintelligence.news/fr/event/725877.html",
-   "title": "Iran set the Australian Navy as a terrorist organization",
+   "title": "Iran Designates Australian Navy As ‘Terrorist Organization’",
    "section": "Géopolitique",
    "first_reported": "2026-12-25T11:36:40Z",
-   "last_reported": "2026-12-26T20:54:00Z",
-   "outlets": 24,
-   "countries": 17,
-   "risk_score": 4.4,
+   "last_reported": "2026-12-26T22:00:49Z",
+   "outlets": 25,
+   "countries": 18,
+   "risk_score": 4.3,
    "risk_band": "elevated",
    "confidence_pct": 93,
    "status": "peaking"
@@ -13756,6 +13784,20 @@
    "status": "peaking"
   },
   {
+   "id": 682517,
+   "url": "https://athenaglauxintelligence.news/fr/event/682517.html",
+   "title": "Peter Obi clears air on asset declaration allegations",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-22T06:00:22Z",
+   "last_reported": "2026-12-24T11:21:56Z",
+   "outlets": 7,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 68,
+   "status": "fading"
+  },
+  {
    "id": 682449,
    "url": "https://athenaglauxintelligence.news/fr/event/682449.html",
    "title": "Dateline soars on US$250M Trafigura commitment and Californian gold offtake",
@@ -18031,13 +18073,13 @@
    "title": "11 killed in Gaza as Israel says it targets senior Hamas official",
    "section": "Géopolitique",
    "first_reported": "2026-12-21T10:04:33Z",
-   "last_reported": "2026-12-26T22:26:55Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 5.2,
+   "last_reported": "2026-12-26T23:08:29Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 74,
-   "status": "peaking"
+   "confidence_pct": 79,
+   "status": "spreading"
   },
   {
    "id": 672070,
@@ -23315,34 +23357,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 689347,
-   "url": "https://athenaglauxintelligence.news/fr/event/689347.html",
-   "title": "Suburbs where home owners are selling property at a loss",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-19T23:00:00Z",
-   "last_reported": "2026-12-22T18:00:00Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "peaking"
-  },
-  {
-   "id": 657802,
-   "url": "https://athenaglauxintelligence.news/fr/event/657802.html",
-   "title": "Rain and wind cause flooding and damage in Rio de Janeiro",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-19T22:57:58Z",
-   "last_reported": "2026-12-21T09:23:49Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 2.5,
-   "risk_band": "moderate",
-   "confidence_pct": 64,
    "status": "fading"
   }
  ]
