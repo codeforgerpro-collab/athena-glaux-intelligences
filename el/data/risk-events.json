@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-26T11:33:25Z",
+ "generated": "2026-12-26T12:03:46Z",
  "window_days": 7,
  "language": "el",
- "count": 1618,
+ "count": 1621,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 743542,
+   "url": "https://athenaglauxintelligence.news/el/event/743542.html",
+   "title": "Man dies following shooting in Kildare on Christmas Day",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-26T11:15:18Z",
+   "last_reported": "2026-12-26T11:39:05Z",
+   "outlets": 7,
+   "countries": 2,
+   "risk_score": 5.3,
+   "risk_band": "elevated",
+   "confidence_pct": 73,
+   "status": "spreading"
+  },
   {
    "id": 741357,
    "url": "https://athenaglauxintelligence.news/el/event/741357.html",
@@ -22,17 +36,31 @@
    "status": "spreading"
   },
   {
+   "id": 742940,
+   "url": "https://athenaglauxintelligence.news/el/event/742940.html",
+   "title": "El Nino-linked flooding, landslides kill 17 in Ecuador",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-26T07:45:00Z",
+   "last_reported": "2026-12-26T10:34:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.2,
+   "risk_band": "elevated",
+   "confidence_pct": 71,
+   "status": "peaking"
+  },
+  {
    "id": 740823,
    "url": "https://athenaglauxintelligence.news/el/event/740823.html",
    "title": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-26T07:23:04Z",
    "last_reported": "2026-12-26T10:56:53Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 5.1,
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 81,
+   "confidence_pct": 84,
    "status": "spreading"
   },
   {
@@ -62,6 +90,20 @@
    "risk_band": "moderate",
    "confidence_pct": 60,
    "status": "spreading"
+  },
+  {
+   "id": 739319,
+   "url": "https://athenaglauxintelligence.news/el/event/739319.html",
+   "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from front-line village",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-26T05:32:04Z",
+   "last_reported": "2026-12-26T11:38:41Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.6,
+   "risk_band": "moderate",
+   "confidence_pct": 63,
+   "status": "emerging"
   },
   {
    "id": 738868,
@@ -232,6 +274,20 @@
    "status": "peaking"
   },
   {
+   "id": 734151,
+   "url": "https://athenaglauxintelligence.news/el/event/734151.html",
+   "title": "'Avoid travelling' warning to train passengers in northern England",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-25T22:35:45Z",
+   "last_reported": "2026-12-26T11:37:18Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 1.5,
+   "risk_band": "low",
+   "confidence_pct": 73,
+   "status": "spreading"
+  },
+  {
    "id": 732488,
    "url": "https://athenaglauxintelligence.news/el/event/732488.html",
    "title": "NATO lacks ships to monitor the RF fleet in the Arctic, Le Monde",
@@ -293,10 +349,10 @@
    "title": "Iraq’s Kataeb Hezbollah claims Thursday attack on Kuwait",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T19:42:16Z",
-   "last_reported": "2026-12-26T10:29:15Z",
-   "outlets": 21,
+   "last_reported": "2026-12-26T11:24:07Z",
+   "outlets": 20,
    "countries": 12,
-   "risk_score": 5.8,
+   "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 92,
    "status": "peaking"
@@ -363,9 +419,9 @@
    "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T19:01:22Z",
-   "last_reported": "2026-12-26T11:09:10Z",
-   "outlets": 29,
-   "countries": 16,
+   "last_reported": "2026-12-26T12:02:47Z",
+   "outlets": 32,
+   "countries": 17,
    "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 85,
@@ -384,6 +440,20 @@
    "risk_band": "none detected",
    "confidence_pct": 83,
    "status": "peaking"
+  },
+  {
+   "id": 737474,
+   "url": "https://athenaglauxintelligence.news/el/event/737474.html",
+   "title": "Snappi Cyberattack Exposes Data of 20,737 Greek Bank Customers",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-25T18:45:04Z",
+   "last_reported": "2026-12-26T11:32:28Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 62,
+   "status": "fading"
   },
   {
    "id": 731301,
@@ -573,10 +643,10 @@
    "title": "Pakistan shuts Al Jazeera office over militant attack coverage; network slams ban as 'serious escalation'",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T15:40:30Z",
-   "last_reported": "2026-12-26T11:11:15Z",
-   "outlets": 27,
-   "countries": 17,
-   "risk_score": 4.8,
+   "last_reported": "2026-12-26T11:52:43Z",
+   "outlets": 30,
+   "countries": 19,
+   "risk_score": 5.0,
    "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "spreading"
@@ -608,6 +678,20 @@
    "risk_band": "none detected",
    "confidence_pct": 75,
    "status": "spreading"
+  },
+  {
+   "id": 727295,
+   "url": "https://athenaglauxintelligence.news/el/event/727295.html",
+   "title": "Lebanese Resist Hezbollah’s Attempts to Paralyze the Country",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-25T14:09:49Z",
+   "last_reported": "2026-12-26T11:35:36Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.2,
+   "risk_band": "low",
+   "confidence_pct": 64,
+   "status": "fading"
   },
   {
    "id": 726907,
@@ -699,13 +783,13 @@
    "title": "More than 250 killed in clashes between Chad army, Boko Haram",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T12:40:22Z",
-   "last_reported": "2026-12-26T11:32:46Z",
-   "outlets": 41,
-   "countries": 27,
-   "risk_score": 7.9,
+   "last_reported": "2026-12-26T11:59:38Z",
+   "outlets": 43,
+   "countries": 28,
+   "risk_score": 8.0,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 726447,
@@ -1088,16 +1172,16 @@
   {
    "id": 725858,
    "url": "https://athenaglauxintelligence.news/el/event/725858.html",
-   "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+   "title": "Christmas Day tragedy: 19 killed in stampede after rumours of free rice distribution in Nigeria",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-25T09:29:01Z",
-   "last_reported": "2026-12-26T09:58:30Z",
+   "last_reported": "2026-12-26T11:43:58Z",
    "outlets": 44,
    "countries": 27,
    "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 724596,
@@ -1259,13 +1343,13 @@
    "title": "Iran says 4 \"violating\" oil tankers explode after hitting mines in Hormuz Strait",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-25T07:58:05Z",
-   "last_reported": "2026-12-26T10:19:54Z",
+   "last_reported": "2026-12-26T11:58:42Z",
    "outlets": 14,
    "countries": 8,
    "risk_score": 2.0,
    "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 723830,
@@ -1273,13 +1357,13 @@
    "title": "Russian Drone Attacks Injure 5 in Kherson Region During Christmas Truce",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T07:58:00Z",
-   "last_reported": "2026-12-25T19:15:00Z",
+   "last_reported": "2026-12-26T11:28:00Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 4.5,
-   "risk_band": "elevated",
+   "risk_score": 4.0,
+   "risk_band": "moderate",
    "confidence_pct": 67,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 723741,
@@ -1539,13 +1623,13 @@
    "title": "At a fire in a restaurant in Bentbaš, Sarajevo, at least three people died.",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-25T05:04:00Z",
-   "last_reported": "2026-12-26T09:53:00Z",
-   "outlets": 18,
+   "last_reported": "2026-12-26T10:44:00Z",
+   "outlets": 19,
    "countries": 9,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
+   "risk_score": 6.1,
+   "risk_band": "high",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 722231,
@@ -1693,13 +1777,13 @@
    "title": "Kinshasa floods leave at least 115 dead",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-25T03:00:20Z",
-   "last_reported": "2026-12-26T09:41:32Z",
-   "outlets": 19,
+   "last_reported": "2026-12-26T11:31:43Z",
+   "outlets": 20,
    "countries": 13,
-   "risk_score": 6.3,
+   "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 725777,
@@ -2029,13 +2113,13 @@
    "title": "China warns of global economic chaos over US chip law",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-24T23:33:13Z",
-   "last_reported": "2026-12-26T07:30:00Z",
-   "outlets": 19,
-   "countries": 14,
-   "risk_score": 3.2,
+   "last_reported": "2026-12-26T11:30:35Z",
+   "outlets": 20,
+   "countries": 15,
+   "risk_score": 3.0,
    "risk_band": "moderate",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 718448,
@@ -2295,12 +2379,12 @@
    "title": "Hostage in clinic in Nijmegen past, two hostages arrested",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-24T19:20:59Z",
-   "last_reported": "2026-12-26T07:56:31Z",
-   "outlets": 7,
+   "last_reported": "2026-12-26T11:38:51Z",
+   "outlets": 8,
    "countries": 2,
    "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 75,
+   "confidence_pct": 76,
    "status": "fading"
   },
   {
@@ -2547,12 +2631,12 @@
    "title": "Explosions in Kiev shortly after ceasefire",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-24T17:17:00Z",
-   "last_reported": "2026-12-26T07:22:42Z",
+   "last_reported": "2026-12-26T11:07:29Z",
    "outlets": 13,
    "countries": 8,
-   "risk_score": 5.4,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -3734,16 +3818,16 @@
   {
    "id": 709203,
    "url": "https://athenaglauxintelligence.news/el/event/709203.html",
-   "title": "Indonesia denies planning to buy S-400 air defense from Turkiye",
+   "title": "Indonesia denies planning to buy S-400 air defence from Turkey",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-24T09:12:59Z",
-   "last_reported": "2026-12-26T08:28:18Z",
-   "outlets": 35,
-   "countries": 19,
-   "risk_score": 2.5,
+   "last_reported": "2026-12-26T10:08:28Z",
+   "outlets": 37,
+   "countries": 21,
+   "risk_score": 2.3,
    "risk_band": "moderate",
-   "confidence_pct": 92,
-   "status": "spreading"
+   "confidence_pct": 91,
+   "status": "fading"
   },
   {
    "id": 709194,
@@ -17919,12 +18003,12 @@
    "title": "Natural gas prices rise on New York exchange",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-21T05:07:00Z",
-   "last_reported": "2026-12-25T05:06:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.0,
+   "last_reported": "2026-12-26T11:29:01Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 69,
+   "confidence_pct": 76,
    "status": "fading"
   },
   {
@@ -20789,13 +20873,13 @@
    "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-20T09:17:27Z",
-   "last_reported": "2026-12-26T10:04:47Z",
-   "outlets": 17,
-   "countries": 13,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 90,
-   "status": "fading"
+   "last_reported": "2026-12-26T11:43:17Z",
+   "outlets": 18,
+   "countries": 14,
+   "risk_score": 6.0,
+   "risk_band": "high",
+   "confidence_pct": 91,
+   "status": "peaking"
   },
   {
    "id": 661326,
@@ -22616,48 +22700,6 @@
    "risk_band": "moderate",
    "confidence_pct": 66,
    "status": "peaking"
-  },
-  {
-   "id": 653051,
-   "url": "https://athenaglauxintelligence.news/el/event/653051.html",
-   "title": "US VP Vance heckled during speech at conservative conference",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-19T12:00:00Z",
-   "last_reported": "2026-12-21T23:56:00Z",
-   "outlets": 25,
-   "countries": 19,
-   "risk_score": 3.0,
-   "risk_band": "moderate",
-   "confidence_pct": 90,
-   "status": "fading"
-  },
-  {
-   "id": 653134,
-   "url": "https://athenaglauxintelligence.news/el/event/653134.html",
-   "title": "Nepalese foreign minister visits UN peacekeepers wounded in Israeli attack in southern Syria",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-19T11:57:31Z",
-   "last_reported": "2026-12-20T17:02:37Z",
-   "outlets": 11,
-   "countries": 9,
-   "risk_score": 6.6,
-   "risk_band": "high",
-   "confidence_pct": 90,
-   "status": "peaking"
-  },
-  {
-   "id": 652993,
-   "url": "https://athenaglauxintelligence.news/el/event/652993.html",
-   "title": "Chinese FM meets Kenyan counterpart",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-19T11:52:27Z",
-   "last_reported": "2026-12-20T02:27:39Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 55,
-   "status": "spreading"
   }
  ]
 }
