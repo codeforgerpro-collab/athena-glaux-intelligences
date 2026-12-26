@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-26T00:18:53Z",
+ "generated": "2026-12-26T00:50:58Z",
  "window_days": 7,
  "language": "fr",
- "count": 1617,
+ "count": 1620,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -22,6 +22,20 @@
    "status": "spreading"
   },
   {
+   "id": 733131,
+   "url": "https://athenaglauxintelligence.news/fr/event/733131.html",
+   "title": "Putin congratulated journalists on the upcoming New Year",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-25T20:27:53Z",
+   "last_reported": "2026-12-26T00:44:02Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 63,
+   "status": "peaking"
+  },
+  {
    "id": 732179,
    "url": "https://athenaglauxintelligence.news/fr/event/732179.html",
    "title": "Avalanches, roads closed, skiers spilled - Snow chaos cuts off Alpine resorts",
@@ -36,6 +50,20 @@
    "status": "emerging"
   },
   {
+   "id": 731547,
+   "url": "https://athenaglauxintelligence.news/fr/event/731547.html",
+   "title": "Pro-unification parties agree to form Northern Cyprus government",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-25T19:14:29Z",
+   "last_reported": "2026-12-25T23:50:58Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 67,
+   "status": "emerging"
+  },
+  {
    "id": 731622,
    "url": "https://athenaglauxintelligence.news/fr/event/731622.html",
    "title": "'Israel fixed the expiry on 15 April to dismantle Hamas'",
@@ -47,6 +75,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 81,
+   "status": "spreading"
+  },
+  {
+   "id": 731531,
+   "url": "https://athenaglauxintelligence.news/fr/event/731531.html",
+   "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-25T19:01:22Z",
+   "last_reported": "2026-12-26T00:34:08Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 5.2,
+   "risk_band": "elevated",
+   "confidence_pct": 85,
    "status": "spreading"
   },
   {
@@ -69,9 +111,9 @@
    "title": "The 48-hour truce between Moscow and Kiev ended",
    "section": "Géopolitique",
    "first_reported": "2026-12-25T17:32:54Z",
-   "last_reported": "2026-12-25T23:34:51Z",
-   "outlets": 12,
-   "countries": 10,
+   "last_reported": "2026-12-26T00:34:30Z",
+   "outlets": 14,
+   "countries": 12,
    "risk_score": 3.9,
    "risk_band": "moderate",
    "confidence_pct": 93,
@@ -346,16 +388,16 @@
   {
    "id": 726929,
    "url": "https://athenaglauxintelligence.news/fr/event/726929.html",
-   "title": "Pope Leo XIV denounces wars, injustice, disregard for human dignity",
+   "title": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-25T11:09:25Z",
-   "last_reported": "2026-12-25T21:19:39Z",
-   "outlets": 13,
+   "last_reported": "2026-12-26T00:16:28Z",
+   "outlets": 14,
    "countries": 9,
-   "risk_score": 1.9,
+   "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 91,
-   "status": "spreading"
+   "confidence_pct": 92,
+   "status": "fading"
   },
   {
    "id": 725494,
@@ -654,16 +696,16 @@
   {
    "id": 723768,
    "url": "https://athenaglauxintelligence.news/fr/event/723768.html",
-   "title": "Iran reports fires on two oil tankers near Hormuz",
+   "title": "Iran Claims 2 More Oil Tankers Explode In Strait Of Hormuz",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-25T07:58:05Z",
-   "last_reported": "2026-12-25T23:39:27Z",
-   "outlets": 9,
+   "last_reported": "2026-12-26T00:23:51Z",
+   "outlets": 11,
    "countries": 5,
-   "risk_score": 1.8,
-   "risk_band": "low",
+   "risk_score": 2.1,
+   "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 723830,
@@ -713,13 +755,13 @@
    "title": "Malaysia condemns suicide bombing in Pakistan – Anwar",
    "section": "Géopolitique",
    "first_reported": "2026-12-25T06:19:22Z",
-   "last_reported": "2026-12-25T15:27:28Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 6.6,
+   "last_reported": "2026-12-26T00:16:28Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 6.4,
    "risk_band": "high",
-   "confidence_pct": 77,
-   "status": "emerging"
+   "confidence_pct": 81,
+   "status": "fading"
   },
   {
    "id": 722653,
@@ -755,9 +797,9 @@
    "title": "Russia-Ukraine Christmas Ceasefire Ends After 48 Hours",
    "section": "Géopolitique",
    "first_reported": "2026-12-25T06:00:00Z",
-   "last_reported": "2026-12-26T00:15:24Z",
-   "outlets": 15,
-   "countries": 14,
+   "last_reported": "2026-12-26T00:20:00Z",
+   "outlets": 16,
+   "countries": 15,
    "risk_score": 3.4,
    "risk_band": "moderate",
    "confidence_pct": 94,
@@ -783,13 +825,13 @@
    "title": "Traffic towards Palam halted due to the fire at Bentbaš; vehicles redirected to transit",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-25T05:54:00Z",
-   "last_reported": "2026-12-25T07:25:59Z",
-   "outlets": 6,
+   "last_reported": "2026-12-26T00:21:04Z",
+   "outlets": 7,
    "countries": 2,
-   "risk_score": 4.9,
+   "risk_score": 4.2,
    "risk_band": "elevated",
-   "confidence_pct": 78,
-   "status": "spreading"
+   "confidence_pct": 80,
+   "status": "fading"
   },
   {
    "id": 722492,
@@ -990,11 +1032,11 @@
   {
    "id": 721566,
    "url": "https://athenaglauxintelligence.news/fr/event/721566.html",
-   "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+   "title": "Russia and Ukraine accuse each other of violating the ceasefire during Christmas",
    "section": "Géopolitique",
    "first_reported": "2026-12-25T03:49:57Z",
-   "last_reported": "2026-12-25T23:30:00Z",
-   "outlets": 24,
+   "last_reported": "2026-12-26T00:21:04Z",
+   "outlets": 25,
    "countries": 18,
    "risk_score": 2.1,
    "risk_band": "moderate",
@@ -1511,12 +1553,12 @@
    "title": "Hostage in tbs-clinic Nijmegen, police forces present mass",
    "section": "Géopolitique",
    "first_reported": "2026-12-24T19:20:59Z",
-   "last_reported": "2026-12-25T22:55:03Z",
-   "outlets": 6,
-   "countries": 1,
-   "risk_score": 5.6,
+   "last_reported": "2026-12-26T00:21:00Z",
+   "outlets": 7,
+   "countries": 2,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 69,
+   "confidence_pct": 76,
    "status": "spreading"
   },
   {
@@ -1707,12 +1749,12 @@
    "title": "In Kiev there were explosions",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-24T17:17:00Z",
-   "last_reported": "2026-12-25T23:00:24Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 4.0,
+   "last_reported": "2026-12-26T00:04:40Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 3.6,
    "risk_band": "moderate",
-   "confidence_pct": 69,
+   "confidence_pct": 75,
    "status": "spreading"
   },
   {
@@ -1833,13 +1875,13 @@
    "title": "Feria de Cali 2026: Six Days When Colombia’s Salsa Capital Turns Grief Into Joy",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-24T16:45:00Z",
-   "last_reported": "2026-12-25T00:20:16Z",
+   "last_reported": "2026-12-26T00:45:00Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 4.7,
+   "risk_score": 4.1,
    "risk_band": "elevated",
-   "confidence_pct": 61,
-   "status": "peaking"
+   "confidence_pct": 60,
+   "status": "fading"
   },
   {
    "id": 715064,
@@ -4770,16 +4812,16 @@
   {
    "id": 701515,
    "url": "https://athenaglauxintelligence.news/fr/event/701515.html",
-   "title": "Oligarchs, sanctions and Putin: The mysterious history of the Sydney to Hobart’s fastest yacht",
+   "title": "Sydney to Hobart Yacht Race LIVE updates: 91 boats prepare for 81st Boxing Day race",
    "section": "Géopolitique",
    "first_reported": "2026-12-23T18:00:00Z",
-   "last_reported": "2026-12-25T22:52:10Z",
+   "last_reported": "2026-12-26T00:30:17Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.9,
+   "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 45,
-   "status": "fading"
+   "confidence_pct": 52,
+   "status": "spreading"
   },
   {
    "id": 701428,
@@ -7134,20 +7176,6 @@
    "status": "fading"
   },
   {
-   "id": 698938,
-   "url": "https://athenaglauxintelligence.news/fr/event/698938.html",
-   "title": "1 year on, 21% of schools ignore SC directive on sanitary pads",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-23T05:00:00Z",
-   "last_reported": "2026-12-24T20:34:26Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 68,
-   "status": "fading"
-  },
-  {
    "id": 693468,
    "url": "https://athenaglauxintelligence.news/fr/event/693468.html",
    "title": "Singapore's core inflation rises to 1.9 pct in November",
@@ -7159,6 +7187,20 @@
    "risk_score": 2.0,
    "risk_band": "moderate",
    "confidence_pct": 73,
+   "status": "fading"
+  },
+  {
+   "id": 698938,
+   "url": "https://athenaglauxintelligence.news/fr/event/698938.html",
+   "title": "1 year on, 21% of schools ignore SC directive on sanitary pads",
+   "section": "Commerce et industrie",
+   "first_reported": "2026-12-23T05:00:00Z",
+   "last_reported": "2026-12-24T20:34:26Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 68,
    "status": "fading"
   },
   {
@@ -18395,13 +18437,13 @@
    "title": "Death toll in Peru rises to 73 after mudslide triggered by heavy rains",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-20T17:50:18Z",
-   "last_reported": "2026-12-25T21:57:05Z",
-   "outlets": 26,
+   "last_reported": "2026-12-26T00:49:50Z",
+   "outlets": 27,
    "countries": 20,
    "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 666567,
