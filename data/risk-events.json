@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-26T01:52:43Z",
+ "generated": "2026-12-26T02:22:49Z",
  "window_days": 7,
  "language": "en",
- "count": 1628,
+ "count": 1626,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -80,16 +80,16 @@
   {
    "id": 731622,
    "url": "https://athenaglauxintelligence.news/event/731622.html",
-   "title": "'Israel fixed the expiry on 15 April to dismantle Hamas'",
+   "title": "Channel 13: Israel set the deadline for the disarmament of Hamas on 15 April",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T19:11:52Z",
-   "last_reported": "2026-12-25T20:25:48Z",
-   "outlets": 5,
+   "last_reported": "2026-12-26T01:39:00Z",
+   "outlets": 6,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
-   "status": "spreading"
+   "confidence_pct": 84,
+   "status": "emerging"
   },
   {
    "id": 731531,
@@ -97,12 +97,12 @@
    "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T19:01:22Z",
-   "last_reported": "2026-12-26T01:43:20Z",
-   "outlets": 10,
+   "last_reported": "2026-12-26T01:51:17Z",
+   "outlets": 12,
    "countries": 7,
-   "risk_score": 4.9,
+   "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -377,13 +377,13 @@
    "title": "Iran designates Australian Navy as terrorist organization",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T11:36:40Z",
-   "last_reported": "2026-12-26T00:59:00Z",
-   "outlets": 15,
+   "last_reported": "2026-12-26T02:17:53Z",
+   "outlets": 16,
    "countries": 12,
-   "risk_score": 4.1,
+   "risk_score": 4.6,
    "risk_band": "elevated",
    "confidence_pct": 93,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 725739,
@@ -839,13 +839,13 @@
    "title": "Russia-Ukraine Christmas Ceasefire Ends After 48 Hours",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T06:00:00Z",
-   "last_reported": "2026-12-26T00:20:00Z",
-   "outlets": 16,
-   "countries": 15,
-   "risk_score": 3.4,
+   "last_reported": "2026-12-26T01:29:00Z",
+   "outlets": 17,
+   "countries": 16,
+   "risk_score": 3.0,
    "risk_band": "moderate",
-   "confidence_pct": 94,
-   "status": "spreading"
+   "confidence_pct": 92,
+   "status": "fading"
   },
   {
    "id": 722555,
@@ -1049,13 +1049,13 @@
    "title": "New UK record minimum temperature reached on Christmas Day",
    "section": "Energy & Environment",
    "first_reported": "2026-12-25T04:17:40Z",
-   "last_reported": "2026-12-26T00:06:36Z",
-   "outlets": 8,
+   "last_reported": "2026-12-26T01:48:52Z",
+   "outlets": 9,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 74,
-   "status": "fading"
+   "confidence_pct": 76,
+   "status": "spreading"
   },
   {
    "id": 721759,
@@ -1700,6 +1700,34 @@
    "risk_band": "low",
    "confidence_pct": 86,
    "status": "fading"
+  },
+  {
+   "id": 716432,
+   "url": "https://athenaglauxintelligence.news/event/716432.html",
+   "title": "EU residents celebrate Christmas in austerity mode",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-24T18:41:34Z",
+   "last_reported": "2026-12-26T01:25:52Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 75,
+   "status": "fading"
+  },
+  {
+   "id": 716214,
+   "url": "https://athenaglauxintelligence.news/event/716214.html",
+   "title": "At least 8 dead due to flooding and landslides in Ecuador",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-24T18:37:11Z",
+   "last_reported": "2026-12-26T01:53:40Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 80,
+   "status": "spreading"
   },
   {
    "id": 716068,
@@ -2508,10 +2536,10 @@
    "last_reported": "2026-12-26T00:53:48Z",
    "outlets": 6,
    "countries": 1,
-   "risk_score": 1.0,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 64,
-   "status": "spreading"
+   "confidence_pct": 62,
+   "status": "peaking"
   },
   {
    "id": 711777,
@@ -7330,20 +7358,6 @@
    "status": "fading"
   },
   {
-   "id": 693468,
-   "url": "https://athenaglauxintelligence.news/event/693468.html",
-   "title": "Singapore's core inflation rises to 1.9 pct in November",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-23T05:00:00Z",
-   "last_reported": "2026-12-23T10:40:42Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 2.0,
-   "risk_band": "moderate",
-   "confidence_pct": 73,
-   "status": "fading"
-  },
-  {
    "id": 698938,
    "url": "https://athenaglauxintelligence.news/event/698938.html",
    "title": "1 year on, 21% of schools ignore SC directive on sanitary pads",
@@ -7355,6 +7369,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 68,
+   "status": "fading"
+  },
+  {
+   "id": 693468,
+   "url": "https://athenaglauxintelligence.news/event/693468.html",
+   "title": "Singapore's core inflation rises to 1.9 pct in November",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-23T05:00:00Z",
+   "last_reported": "2026-12-23T10:40:42Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -13747,13 +13775,13 @@
    "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-21T16:22:16Z",
-   "last_reported": "2026-12-25T23:43:33Z",
-   "outlets": 25,
-   "countries": 19,
+   "last_reported": "2026-12-26T02:04:33Z",
+   "outlets": 26,
+   "countries": 20,
    "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 676294,
@@ -22741,62 +22769,6 @@
    "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 80,
-   "status": "fading"
-  },
-  {
-   "id": 647737,
-   "url": "https://athenaglauxintelligence.news/event/647737.html",
-   "title": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-19T02:21:53Z",
-   "last_reported": "2026-12-21T03:07:46Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 76,
-   "status": "fading"
-  },
-  {
-   "id": 648344,
-   "url": "https://athenaglauxintelligence.news/event/648344.html",
-   "title": "At least 10 killed, more than 30 injured in Russian strikes on Ukraine",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-19T02:21:00Z",
-   "last_reported": "2026-12-25T07:30:04Z",
-   "outlets": 9,
-   "countries": 7,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "fading"
-  },
-  {
-   "id": 647567,
-   "url": "https://athenaglauxintelligence.news/event/647567.html",
-   "title": "After the last increase in gasoline and solar prices today, Sunday, 20-12-2026.",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-19T01:58:39Z",
-   "last_reported": "2026-12-21T02:42:50Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.7,
-   "risk_band": "low",
-   "confidence_pct": 79,
-   "status": "fading"
-  },
-  {
-   "id": 647839,
-   "url": "https://athenaglauxintelligence.news/event/647839.html",
-   "title": "Second Google engineer resigns publicly amid AI concerns",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-19T01:57:39Z",
-   "last_reported": "2026-12-21T03:08:48Z",
-   "outlets": 15,
-   "countries": 14,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 86,
    "status": "fading"
   }
  ]
