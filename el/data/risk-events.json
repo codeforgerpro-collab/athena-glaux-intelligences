@@ -1,6 +1,6 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-26T00:50:58Z",
+ "generated": "2026-12-26T01:22:03Z",
  "window_days": 7,
  "language": "el",
  "count": 1620,
@@ -112,9 +112,9 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T17:32:54Z",
    "last_reported": "2026-12-26T00:34:30Z",
-   "outlets": 14,
-   "countries": 12,
-   "risk_score": 3.9,
+   "outlets": 16,
+   "countries": 14,
+   "risk_score": 3.8,
    "risk_band": "moderate",
    "confidence_pct": 93,
    "status": "spreading"
@@ -153,12 +153,12 @@
    "title": "The ceasefire is over – a new attack on Kyiv",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T16:58:00Z",
-   "last_reported": "2026-12-25T23:01:25Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 5.8,
+   "last_reported": "2026-12-26T01:03:38Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 66,
+   "confidence_pct": 80,
    "status": "spreading"
   },
   {
@@ -307,13 +307,13 @@
    "title": "Finland summons Russian ambassador over Dec. 23 airspace violation",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T12:48:18Z",
-   "last_reported": "2026-12-25T23:44:12Z",
-   "outlets": 26,
-   "countries": 20,
-   "risk_score": 5.0,
+   "last_reported": "2026-12-26T00:34:59Z",
+   "outlets": 29,
+   "countries": 22,
+   "risk_score": 5.9,
    "risk_band": "elevated",
    "confidence_pct": 92,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 726512,
@@ -360,16 +360,16 @@
   {
    "id": 725877,
    "url": "https://athenaglauxintelligence.news/el/event/725877.html",
-   "title": "Iran designates Australian Navy as a terrorist organization",
+   "title": "Iran designates Australian Navy as terrorist organization",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T11:36:40Z",
-   "last_reported": "2026-12-25T20:05:00Z",
-   "outlets": 14,
-   "countries": 11,
-   "risk_score": 4.5,
+   "last_reported": "2026-12-26T00:59:00Z",
+   "outlets": 15,
+   "countries": 12,
+   "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 93,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 725739,
@@ -416,13 +416,13 @@
   {
    "id": 725523,
    "url": "https://athenaglauxintelligence.news/el/event/725523.html",
-   "title": "Finnish president says object shot down in Finland was likely Russian Kh-101 cruise missile",
+   "title": "Finland says object it shot down was 'highly likely' Russian cruise missile",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T10:39:29Z",
-   "last_reported": "2026-12-25T23:46:39Z",
+   "last_reported": "2026-12-26T00:51:11Z",
    "outlets": 78,
    "countries": 39,
-   "risk_score": 6.0,
+   "risk_score": 5.9,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "peaking"
@@ -626,16 +626,16 @@
   {
    "id": 724021,
    "url": "https://athenaglauxintelligence.news/el/event/724021.html",
-   "title": "Wretched Weather in US Prompts Holiday Travel Chaos",
+   "title": "Wretched weather prompts travel chaos",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-25T08:23:49Z",
-   "last_reported": "2026-12-25T17:48:41Z",
-   "outlets": 11,
-   "countries": 8,
-   "risk_score": 3.0,
+   "last_reported": "2026-12-26T01:14:28Z",
+   "outlets": 12,
+   "countries": 9,
+   "risk_score": 2.6,
    "risk_band": "moderate",
-   "confidence_pct": 87,
-   "status": "spreading"
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 724555,
@@ -1084,6 +1084,20 @@
    "risk_band": "none detected",
    "confidence_pct": 66,
    "status": "peaking"
+  },
+  {
+   "id": 720177,
+   "url": "https://athenaglauxintelligence.news/el/event/720177.html",
+   "title": "U.S. New York state extends restrictions on large-scale data center construction",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-25T02:49:13Z",
+   "last_reported": "2026-12-26T01:14:28Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 56,
+   "status": "fading"
   },
   {
    "id": 720255,
@@ -1550,13 +1564,13 @@
   {
    "id": 716461,
    "url": "https://athenaglauxintelligence.news/el/event/716461.html",
-   "title": "Hostage in tbs-clinic Nijmegen, police forces present mass",
+   "title": "Hostage in clinic in Nijmegen past, two hostages arrested",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-24T19:20:59Z",
    "last_reported": "2026-12-26T00:21:00Z",
    "outlets": 7,
    "countries": 2,
-   "risk_score": 5.8,
+   "risk_score": 6.0,
    "risk_band": "elevated",
    "confidence_pct": 76,
    "status": "spreading"
@@ -1595,13 +1609,13 @@
    "title": "Paraguay River hits record high as floods, storms kill 28",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-24T19:00:12Z",
-   "last_reported": "2026-12-25T23:40:34Z",
+   "last_reported": "2026-12-25T23:45:19Z",
    "outlets": 13,
    "countries": 7,
-   "risk_score": 6.5,
-   "risk_band": "high",
+   "risk_score": 6.0,
+   "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 716696,
@@ -1707,13 +1721,13 @@
    "title": "China says US should ‘cease threats of force’ against Cuba",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-24T18:00:00Z",
-   "last_reported": "2026-12-25T23:45:40Z",
+   "last_reported": "2026-12-26T00:52:11Z",
    "outlets": 22,
    "countries": 14,
-   "risk_score": 4.4,
+   "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 715841,
@@ -1749,12 +1763,12 @@
    "title": "In Kiev there were explosions",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-24T17:17:00Z",
-   "last_reported": "2026-12-26T00:04:40Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 3.6,
+   "last_reported": "2026-12-26T00:40:37Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 3.5,
    "risk_band": "moderate",
-   "confidence_pct": 75,
+   "confidence_pct": 78,
    "status": "spreading"
   },
   {
@@ -1931,12 +1945,12 @@
    "title": "Iran rejects involvement in cyber attacks against France",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-24T16:23:00Z",
-   "last_reported": "2026-12-25T21:56:55Z",
-   "outlets": 7,
-   "countries": 6,
+   "last_reported": "2026-12-26T00:06:26Z",
+   "outlets": 8,
+   "countries": 7,
    "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "fading"
   },
   {
@@ -4815,10 +4829,10 @@
    "title": "Sydney to Hobart Yacht Race LIVE updates: 91 boats prepare for 81st Boxing Day race",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-23T18:00:00Z",
-   "last_reported": "2026-12-26T00:30:17Z",
+   "last_reported": "2026-12-26T00:58:12Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.7,
+   "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 52,
    "status": "spreading"
@@ -14839,10 +14853,10 @@
    "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-21T12:06:57Z",
-   "last_reported": "2026-12-24T13:17:17Z",
+   "last_reported": "2026-12-26T00:49:11Z",
    "outlets": 38,
    "countries": 27,
-   "risk_score": 6.0,
+   "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "fading"
@@ -22672,20 +22686,6 @@
    "risk_band": "moderate",
    "confidence_pct": 82,
    "status": "fading"
-  },
-  {
-   "id": 647328,
-   "url": "https://athenaglauxintelligence.news/el/event/647328.html",
-   "title": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-19T01:22:01Z",
-   "last_reported": "2026-12-21T08:28:29Z",
-   "outlets": 68,
-   "countries": 36,
-   "risk_score": 7.1,
-   "risk_band": "high",
-   "confidence_pct": 86,
-   "status": "spreading"
   }
  ]
 }
