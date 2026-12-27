@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-27T21:02:03Z",
+ "generated": "2026-12-27T21:28:13Z",
  "window_days": 7,
  "language": "en",
- "count": 1677,
+ "count": 1676,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -19,6 +19,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 75,
+   "status": "spreading"
+  },
+  {
+   "id": 763139,
+   "url": "https://athenaglauxintelligence.news/event/763139.html",
+   "title": "Somalia: Trump Directs Ban on U.S. Remittances",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-27T17:32:06Z",
+   "last_reported": "2026-12-27T21:17:24Z",
+   "outlets": 14,
+   "countries": 12,
+   "risk_score": 2.6,
+   "risk_band": "moderate",
+   "confidence_pct": 93,
    "status": "spreading"
   },
   {
@@ -83,12 +97,12 @@
    "title": "Radomir Saičić on the outcome of the presidential elections",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T15:00:47Z",
-   "last_reported": "2026-12-27T20:42:55Z",
-   "outlets": 5,
-   "countries": 1,
+   "last_reported": "2026-12-27T20:59:07Z",
+   "outlets": 11,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 68,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -391,13 +405,13 @@
    "title": "Strikes in Ukraine kill 12, drone crashes in Moldova",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T11:00:00Z",
-   "last_reported": "2026-12-27T19:28:10Z",
-   "outlets": 14,
+   "last_reported": "2026-12-27T21:11:34Z",
+   "outlets": 15,
    "countries": 11,
-   "risk_score": 6.5,
+   "risk_score": 6.4,
    "risk_band": "high",
-   "confidence_pct": 91,
-   "status": "peaking"
+   "confidence_pct": 92,
+   "status": "spreading"
   },
   {
    "id": 759180,
@@ -811,13 +825,13 @@
    "title": "Virat Kohli, kids face scary fan moment in Kabini",
    "section": "Trade & Industry",
    "first_reported": "2026-12-27T07:03:25Z",
-   "last_reported": "2026-12-27T15:42:55Z",
+   "last_reported": "2026-12-27T21:12:53Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 0.7,
+   "risk_score": 0.6,
    "risk_band": "low",
    "confidence_pct": 54,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 757311,
@@ -867,12 +881,12 @@
    "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T06:09:42Z",
-   "last_reported": "2026-12-27T20:19:56Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 6.6,
+   "last_reported": "2026-12-27T21:02:56Z",
+   "outlets": 11,
+   "countries": 9,
+   "risk_score": 6.7,
    "risk_band": "high",
-   "confidence_pct": 85,
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -937,13 +951,13 @@
    "title": "3 killed and 2 hurt in strike that targeted Hezbollah commander",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T05:11:54Z",
-   "last_reported": "2026-12-27T20:28:09Z",
-   "outlets": 39,
+   "last_reported": "2026-12-27T21:11:05Z",
+   "outlets": 38,
    "countries": 29,
    "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 756482,
@@ -962,15 +976,15 @@
   {
    "id": 756396,
    "url": "https://athenaglauxintelligence.news/event/756396.html",
-   "title": "Serbian presidential election has begun",
+   "title": "The Serbian presidential elections have so far been low",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T05:03:19Z",
-   "last_reported": "2026-12-27T18:07:00Z",
-   "outlets": 12,
-   "countries": 9,
+   "last_reported": "2026-12-27T21:01:32Z",
+   "outlets": 14,
+   "countries": 11,
    "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 91,
+   "confidence_pct": 92,
    "status": "peaking"
   },
   {
@@ -1014,6 +1028,20 @@
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "peaking"
+  },
+  {
+   "id": 755342,
+   "url": "https://athenaglauxintelligence.news/event/755342.html",
+   "title": "Indian Railways launches new Vande Bharat trains, hydrogen train in 2026; top facts",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-27T04:20:52Z",
+   "last_reported": "2026-12-27T12:52:58Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 56,
+   "status": "emerging"
   },
   {
    "id": 755169,
@@ -1399,12 +1427,12 @@
    "title": "Stampedes: Police demand notice before palliative distribution in Jigawa, Kano",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-26T20:12:05Z",
-   "last_reported": "2026-12-27T17:01:49Z",
-   "outlets": 5,
+   "last_reported": "2026-12-27T21:09:24Z",
+   "outlets": 6,
    "countries": 1,
-   "risk_score": 3.0,
+   "risk_score": 2.9,
    "risk_band": "moderate",
-   "confidence_pct": 66,
+   "confidence_pct": 69,
    "status": "fading"
   },
   {
@@ -1478,6 +1506,20 @@
    "status": "spreading"
   },
   {
+   "id": 749946,
+   "url": "https://athenaglauxintelligence.news/event/749946.html",
+   "title": "EXIT POLL 24.9% AT 4 PM ANNOUNCED: \"This is one of the most peaceful and best election processes",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-26T19:06:03Z",
+   "last_reported": "2026-12-27T16:00:52Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 67,
+   "status": "peaking"
+  },
+  {
    "id": 749624,
    "url": "https://athenaglauxintelligence.news/event/749624.html",
    "title": "Turkey moves Hamas leader to ‘secure site’ over Israel assassination fears",
@@ -1508,16 +1550,16 @@
   {
    "id": 749132,
    "url": "https://athenaglauxintelligence.news/event/749132.html",
-   "title": "Cuban president says will not surrender in face of US aggression",
+   "title": "Cuban president: We will not surrender to US",
    "section": "Geopolitics",
    "first_reported": "2026-12-26T18:29:56Z",
-   "last_reported": "2026-12-27T17:20:56Z",
-   "outlets": 20,
+   "last_reported": "2026-12-27T20:56:53Z",
+   "outlets": 21,
    "countries": 14,
-   "risk_score": 2.6,
+   "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 752187,
@@ -2001,12 +2043,12 @@
    "title": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame",
    "section": "Geopolitics",
    "first_reported": "2026-12-26T13:07:51Z",
-   "last_reported": "2026-12-27T19:41:22Z",
-   "outlets": 17,
-   "countries": 12,
-   "risk_score": 6.3,
+   "last_reported": "2026-12-27T21:11:10Z",
+   "outlets": 18,
+   "countries": 13,
+   "risk_score": 6.4,
    "risk_band": "high",
-   "confidence_pct": 91,
+   "confidence_pct": 92,
    "status": "peaking"
   },
   {
@@ -6411,12 +6453,12 @@
    "title": "Initial election results in Serbia: Radomir Saičić secured 83.7% of the votes",
    "section": "Geopolitics",
    "first_reported": "2026-12-24T16:39:57Z",
-   "last_reported": "2026-12-27T20:49:11Z",
-   "outlets": 10,
-   "countries": 5,
+   "last_reported": "2026-12-27T21:16:44Z",
+   "outlets": 15,
+   "countries": 9,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 90,
+   "confidence_pct": 93,
    "status": "spreading"
   },
   {
@@ -7601,12 +7643,12 @@
    "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-24T09:00:09Z",
-   "last_reported": "2026-12-27T13:22:42Z",
+   "last_reported": "2026-12-27T20:55:45Z",
    "outlets": 16,
    "countries": 10,
    "risk_score": 2.3,
    "risk_band": "moderate",
-   "confidence_pct": 90,
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -8186,16 +8228,16 @@
   {
    "id": 715803,
    "url": "https://athenaglauxintelligence.news/event/715803.html",
-   "title": "Polls close in Serbia’s early presidential election",
+   "title": "Presidential Election Completes Change of Power in Serbia",
    "section": "Geopolitics",
    "first_reported": "2026-12-24T06:46:00Z",
-   "last_reported": "2026-12-27T19:21:31Z",
-   "outlets": 18,
-   "countries": 10,
+   "last_reported": "2026-12-27T20:13:59Z",
+   "outlets": 19,
+   "countries": 11,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 93,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 707726,
@@ -15842,20 +15884,6 @@
    "status": "emerging"
   },
   {
-   "id": 714780,
-   "url": "https://athenaglauxintelligence.news/event/714780.html",
-   "title": "Marcos may still rejoin ICC as PHL faces legal tests, 2028 elections",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-22T09:33:13Z",
-   "last_reported": "2026-12-27T19:35:18Z",
-   "outlets": 70,
-   "countries": 37,
-   "risk_score": 3.8,
-   "risk_band": "moderate",
-   "confidence_pct": 85,
-   "status": "fading"
-  },
-  {
    "id": 689997,
    "url": "https://athenaglauxintelligence.news/event/689997.html",
    "title": "Türkiye continues to leave its mark on world culture, arts: Erdogan",
@@ -16596,20 +16624,6 @@
    "risk_band": "elevated",
    "confidence_pct": 78,
    "status": "spreading"
-  },
-  {
-   "id": 682709,
-   "url": "https://athenaglauxintelligence.news/event/682709.html",
-   "title": "JUST IN: Obinna: ‘I’ve never had sexual relations with any man’ – Pastor Bolaji Idowu",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-22T06:19:28Z",
-   "last_reported": "2026-12-27T15:15:12Z",
-   "outlets": 8,
-   "countries": 2,
-   "risk_score": 2.7,
-   "risk_band": "moderate",
-   "confidence_pct": 77,
-   "status": "peaking"
   },
   {
    "id": 683350,
@@ -23456,34 +23470,6 @@
    "risk_band": "low",
    "confidence_pct": 64,
    "status": "peaking"
-  },
-  {
-   "id": 666260,
-   "url": "https://athenaglauxintelligence.news/event/666260.html",
-   "title": "Missing oil tanker targeting near the oil port of Basra",
-   "section": "Trade & Industry",
-   "first_reported": "2026-12-20T21:10:15Z",
-   "last_reported": "2026-12-24T12:40:04Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 78,
-   "status": "fading"
-  },
-  {
-   "id": 666460,
-   "url": "https://athenaglauxintelligence.news/event/666460.html",
-   "title": "SpaceX launches 16th Starship, aiming for first 'tower-catch' of entire vehicle",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-20T21:06:45Z",
-   "last_reported": "2026-12-22T02:41:37Z",
-   "outlets": 37,
-   "countries": 26,
-   "risk_score": 2.9,
-   "risk_band": "moderate",
-   "confidence_pct": 89,
-   "status": "fading"
   }
  ]
 }
