@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-27T04:35:26Z",
+ "generated": "2026-12-27T05:06:24Z",
  "window_days": 7,
  "language": "en",
- "count": 1669,
+ "count": 1667,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -55,12 +55,12 @@
    "title": "13 dead in Bolivia in El Nino-linked heat wave",
    "section": "Energy & Environment",
    "first_reported": "2026-12-27T01:21:12Z",
-   "last_reported": "2026-12-27T03:07:36Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 6.1,
+   "last_reported": "2026-12-27T04:45:00Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 6.3,
    "risk_band": "high",
-   "confidence_pct": 74,
+   "confidence_pct": 80,
    "status": "spreading"
   },
   {
@@ -69,10 +69,10 @@
    "title": "Indian border traders fear disruption as Sheikh Hasina plans Bangladesh return",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T00:15:36Z",
-   "last_reported": "2026-12-27T04:26:02Z",
+   "last_reported": "2026-12-27T04:39:09Z",
    "outlets": 6,
    "countries": 5,
-   "risk_score": 4.1,
+   "risk_score": 4.4,
    "risk_band": "elevated",
    "confidence_pct": 78,
    "status": "spreading"
@@ -97,12 +97,12 @@
    "title": "Venezuela to provide 3,355 homes to earthquake-displaced residents",
    "section": "Energy & Environment",
    "first_reported": "2026-12-26T21:54:57Z",
-   "last_reported": "2026-12-27T02:10:59Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 4.5,
+   "last_reported": "2026-12-27T04:20:41Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 64,
+   "confidence_pct": 72,
    "status": "peaking"
   },
   {
@@ -122,16 +122,16 @@
   {
    "id": 749948,
    "url": "https://athenaglauxintelligence.news/event/749948.html",
-   "title": "China is trying to overthrow Trump from war with Cuba.",
+   "title": "US Lawmakers Warn Trump Against Cuba Attack",
    "section": "Geopolitics",
    "first_reported": "2026-12-26T19:42:10Z",
-   "last_reported": "2026-12-27T01:59:33Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 2.9,
+   "last_reported": "2026-12-27T04:03:05Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 2.3,
    "risk_band": "moderate",
-   "confidence_pct": 73,
-   "status": "emerging"
+   "confidence_pct": 79,
+   "status": "peaking"
   },
   {
    "id": 750041,
@@ -260,6 +260,20 @@
    "status": "peaking"
   },
   {
+   "id": 748617,
+   "url": "https://athenaglauxintelligence.news/event/748617.html",
+   "title": "Dozens killed in back-to-back Christmas food stampedes in Nigeria",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-26T16:32:00Z",
+   "last_reported": "2026-12-27T05:00:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 68,
+   "status": "fading"
+  },
+  {
    "id": 747570,
    "url": "https://athenaglauxintelligence.news/event/747570.html",
    "title": "Tinubu Orders Probe Into Stampedes In Bauchi, Calabar",
@@ -346,10 +360,10 @@
   {
    "id": 747344,
    "url": "https://athenaglauxintelligence.news/event/747344.html",
-   "title": "\" Federal Nationality \" participates in the plenary of the Arab Parliament of Cairo",
+   "title": "The Consultative Council participates in the 2nd plenary meeting of the current role of the Arab Parliament in Cairo.",
    "section": "Geopolitics",
    "first_reported": "2026-12-26T14:46:08Z",
-   "last_reported": "2026-12-26T19:19:18Z",
+   "last_reported": "2026-12-27T04:58:52Z",
    "outlets": 3,
    "countries": 3,
    "risk_score": 0.0,
@@ -573,13 +587,13 @@
    "title": "Paraguay evacuates town of 7,500 amid floods linked to El Nino",
    "section": "Energy & Environment",
    "first_reported": "2026-12-26T11:51:24Z",
-   "last_reported": "2026-12-26T19:31:34Z",
-   "outlets": 13,
-   "countries": 12,
-   "risk_score": 6.5,
-   "risk_band": "high",
+   "last_reported": "2026-12-27T05:00:00Z",
+   "outlets": 14,
+   "countries": 13,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
    "confidence_pct": 93,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 744222,
@@ -587,9 +601,9 @@
    "title": "Israel: Attack against Hezbollah leader in Lebanon",
    "section": "Geopolitics",
    "first_reported": "2026-12-26T11:35:09Z",
-   "last_reported": "2026-12-27T04:31:57Z",
-   "outlets": 28,
-   "countries": 20,
+   "last_reported": "2026-12-27T04:53:43Z",
+   "outlets": 30,
+   "countries": 21,
    "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 93,
@@ -602,12 +616,12 @@
    "section": "Trade & Industry",
    "first_reported": "2026-12-26T11:27:17Z",
    "last_reported": "2026-12-27T04:32:49Z",
-   "outlets": 24,
-   "countries": 20,
-   "risk_score": 3.2,
+   "outlets": 25,
+   "countries": 21,
+   "risk_score": 3.3,
    "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 743733,
@@ -736,6 +750,20 @@
    "status": "fading"
   },
   {
+   "id": 740680,
+   "url": "https://athenaglauxintelligence.news/event/740680.html",
+   "title": "Nigeria’s war against terrorists strengthened by US intelligence – Defence Minister",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-26T08:07:27Z",
+   "last_reported": "2026-12-27T03:16:46Z",
+   "outlets": 5,
+   "countries": 1,
+   "risk_score": 5.4,
+   "risk_band": "elevated",
+   "confidence_pct": 68,
+   "status": "fading"
+  },
+  {
    "id": 741879,
    "url": "https://athenaglauxintelligence.news/event/741879.html",
    "title": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
@@ -797,10 +825,10 @@
    "title": "Israel says Hezbollah Chief of Staff Bilal Abu Issa killed in airstrike near Beirut",
    "section": "Geopolitics",
    "first_reported": "2026-12-26T07:44:09Z",
-   "last_reported": "2026-12-27T04:23:46Z",
-   "outlets": 19,
-   "countries": 15,
-   "risk_score": 6.2,
+   "last_reported": "2026-12-27T04:58:51Z",
+   "outlets": 23,
+   "countries": 16,
+   "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 92,
    "status": "spreading"
@@ -937,13 +965,13 @@
    "title": "Israeli forces kill 11, including child, in Gaza: civil defence",
    "section": "Geopolitics",
    "first_reported": "2026-12-26T06:28:41Z",
-   "last_reported": "2026-12-27T02:57:52Z",
-   "outlets": 22,
+   "last_reported": "2026-12-27T04:54:53Z",
+   "outlets": 23,
    "countries": 17,
    "risk_score": 7.2,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 739747,
@@ -1161,13 +1189,13 @@
    "title": "Military helicopter crash kills 15 in South Sudan",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-26T01:20:01Z",
-   "last_reported": "2026-12-27T03:25:35Z",
-   "outlets": 26,
-   "countries": 19,
-   "risk_score": 6.3,
+   "last_reported": "2026-12-27T05:05:14Z",
+   "outlets": 27,
+   "countries": 20,
+   "risk_score": 6.7,
    "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "fading"
+   "confidence_pct": 87,
+   "status": "peaking"
   },
   {
    "id": 736243,
@@ -1343,13 +1371,13 @@
    "title": "Iran’s new ambassador to Iraq",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T20:57:57Z",
-   "last_reported": "2026-12-26T22:07:47Z",
+   "last_reported": "2026-12-27T04:54:22Z",
    "outlets": 3,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 62,
-   "status": "peaking"
+   "confidence_pct": 63,
+   "status": "fading"
   },
   {
    "id": 732740,
@@ -1679,12 +1707,12 @@
    "title": "Israeli forces shell areas in southern Syria",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T17:25:14Z",
-   "last_reported": "2026-12-27T04:01:33Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 6.0,
+   "last_reported": "2026-12-27T04:59:05Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 6.4,
    "risk_band": "high",
-   "confidence_pct": 84,
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -1903,13 +1931,13 @@
    "title": "Coinbase says hackers exploited bug to steal corporate cash",
    "section": "Economy & Markets",
    "first_reported": "2026-12-25T13:31:41Z",
-   "last_reported": "2026-12-27T02:07:47Z",
-   "outlets": 10,
+   "last_reported": "2026-12-27T04:58:36Z",
+   "outlets": 11,
    "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 726907,
@@ -2015,13 +2043,13 @@
    "title": "Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%",
    "section": "Economy & Markets",
    "first_reported": "2026-12-25T12:40:30Z",
-   "last_reported": "2026-12-27T03:38:33Z",
+   "last_reported": "2026-12-27T04:43:02Z",
    "outlets": 8,
    "countries": 1,
-   "risk_score": 2.2,
-   "risk_band": "moderate",
-   "confidence_pct": 67,
-   "status": "fading"
+   "risk_score": 4.1,
+   "risk_band": "elevated",
+   "confidence_pct": 66,
+   "status": "peaking"
   },
   {
    "id": 726487,
@@ -2253,13 +2281,13 @@
    "title": "Pope Leo urges world to 'wake up' in Christmas message",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-25T11:09:25Z",
-   "last_reported": "2026-12-26T14:56:08Z",
-   "outlets": 21,
-   "countries": 15,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 90,
-   "status": "peaking"
+   "last_reported": "2026-12-27T04:54:20Z",
+   "outlets": 22,
+   "countries": 16,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 91,
+   "status": "fading"
   },
   {
    "id": 725933,
@@ -2323,13 +2351,13 @@
    "title": "Heat hits record for year again in Sao Paulo",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-25T10:33:21Z",
-   "last_reported": "2026-12-27T02:35:00Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 2.6,
+   "last_reported": "2026-12-27T04:50:00Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 2.5,
    "risk_band": "moderate",
-   "confidence_pct": 71,
-   "status": "spreading"
+   "confidence_pct": 76,
+   "status": "peaking"
   },
   {
    "id": 725330,
@@ -7528,15 +7556,15 @@
   {
    "id": 701717,
    "url": "https://athenaglauxintelligence.news/event/701717.html",
-   "title": "South America battles deadly floods amid El Nino",
+   "title": "Floods Hit South America as El Niño Peaks",
    "section": "Energy & Environment",
    "first_reported": "2026-12-23T18:21:41Z",
-   "last_reported": "2026-12-25T01:53:38Z",
-   "outlets": 7,
-   "countries": 7,
-   "risk_score": 5.2,
+   "last_reported": "2026-12-27T04:20:28Z",
+   "outlets": 13,
+   "countries": 12,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 88,
+   "confidence_pct": 92,
    "status": "fading"
   },
   {
@@ -8296,6 +8324,20 @@
    "status": "emerging"
   },
   {
+   "id": 698433,
+   "url": "https://athenaglauxintelligence.news/event/698433.html",
+   "title": "Algerian oil is on the top of Ubek's raw materials.",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-23T13:23:04Z",
+   "last_reported": "2026-12-24T09:22:16Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 2.0,
+   "risk_band": "low",
+   "confidence_pct": 61,
+   "status": "fading"
+  },
+  {
    "id": 700338,
    "url": "https://athenaglauxintelligence.news/event/700338.html",
    "title": "SpaceX slowed Starlink in Ukraine over drone use",
@@ -8623,13 +8665,13 @@
    "title": "Israeli strikes on Gaza kill at least 11, including child",
    "section": "Geopolitics",
    "first_reported": "2026-12-23T12:07:09Z",
-   "last_reported": "2026-12-26T18:45:34Z",
-   "outlets": 17,
+   "last_reported": "2026-12-27T04:37:03Z",
+   "outlets": 18,
    "countries": 15,
-   "risk_score": 7.3,
+   "risk_score": 6.6,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 697556,
@@ -10690,20 +10732,6 @@
    "status": "fading"
   },
   {
-   "id": 691737,
-   "url": "https://athenaglauxintelligence.news/event/691737.html",
-   "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-23T00:00:00Z",
-   "last_reported": "2026-12-24T04:39:00Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 6.5,
-   "risk_band": "high",
-   "confidence_pct": 72,
-   "status": "fading"
-  },
-  {
    "id": 691732,
    "url": "https://athenaglauxintelligence.news/event/691732.html",
    "title": "Finland: Final Christmas preparations are underway at Santa's Arctic home",
@@ -10716,6 +10744,20 @@
    "risk_band": "none detected",
    "confidence_pct": 59,
    "status": "peaking"
+  },
+  {
+   "id": 691737,
+   "url": "https://athenaglauxintelligence.news/event/691737.html",
+   "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-23T00:00:00Z",
+   "last_reported": "2026-12-24T04:39:00Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 6.5,
+   "risk_band": "high",
+   "confidence_pct": 72,
+   "status": "fading"
   },
   {
    "id": 691937,
@@ -12669,7 +12711,7 @@
    "title": "Today's dollar price in Peru, Friday 25 December: check the exchange rate at banks and exchange houses",
    "section": "Economy & Markets",
    "first_reported": "2026-12-22T12:16:23Z",
-   "last_reported": "2026-12-26T05:00:00Z",
+   "last_reported": "2026-12-27T04:17:25Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
@@ -13431,6 +13473,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 73,
+   "status": "fading"
+  },
+  {
+   "id": 684383,
+   "url": "https://athenaglauxintelligence.news/event/684383.html",
+   "title": "EIG’s MidOcean boosts Gorgon LNG stake",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-22T09:17:20Z",
+   "last_reported": "2026-12-25T13:02:13Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
    "status": "fading"
   },
   {
@@ -14290,16 +14346,16 @@
   {
    "id": 682193,
    "url": "https://athenaglauxintelligence.news/event/682193.html",
-   "title": "DOH logs 500 road crash injury cases since Dec. 21; most involve motorcycles",
+   "title": "DOH records 94 fireworks-related injuries, up 64.91% from 2025",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-22T05:24:51Z",
-   "last_reported": "2026-12-26T05:29:51Z",
+   "last_reported": "2026-12-27T04:38:40Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
+   "risk_score": 1.9,
+   "risk_band": "low",
    "confidence_pct": 55,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 684052,
@@ -23288,90 +23344,6 @@
    "risk_band": "none detected",
    "confidence_pct": 62,
    "status": "fading"
-  },
-  {
-   "id": 659940,
-   "url": "https://athenaglauxintelligence.news/event/659940.html",
-   "title": "Trump says Democrats gave Iran 'Hope Certificate'",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-20T05:00:00Z",
-   "last_reported": "2026-12-22T02:40:23Z",
-   "outlets": 10,
-   "countries": 8,
-   "risk_score": 5.0,
-   "risk_band": "elevated",
-   "confidence_pct": 92,
-   "status": "peaking"
-  },
-  {
-   "id": 660121,
-   "url": "https://athenaglauxintelligence.news/event/660121.html",
-   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-20T04:53:58Z",
-   "last_reported": "2026-12-21T21:32:24Z",
-   "outlets": 12,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 78,
-   "status": "peaking"
-  },
-  {
-   "id": 659502,
-   "url": "https://athenaglauxintelligence.news/event/659502.html",
-   "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-20T04:53:38Z",
-   "last_reported": "2026-12-20T17:32:23Z",
-   "outlets": 5,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 63,
-   "status": "peaking"
-  },
-  {
-   "id": 661231,
-   "url": "https://athenaglauxintelligence.news/event/661231.html",
-   "title": "21 injured as truck rams college bus from behind in Chitwan",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-20T04:52:16Z",
-   "last_reported": "2026-12-21T04:04:38Z",
-   "outlets": 7,
-   "countries": 3,
-   "risk_score": 5.3,
-   "risk_band": "elevated",
-   "confidence_pct": 80,
-   "status": "spreading"
-  },
-  {
-   "id": 661442,
-   "url": "https://athenaglauxintelligence.news/event/661442.html",
-   "title": "India cricket board says funds recovered after bank cyberattack",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-20T04:48:32Z",
-   "last_reported": "2026-12-22T06:03:54Z",
-   "outlets": 13,
-   "countries": 8,
-   "risk_score": 4.8,
-   "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "fading"
-  },
-  {
-   "id": 659470,
-   "url": "https://athenaglauxintelligence.news/event/659470.html",
-   "title": "Mustapha Foyo Gbande, Dzifa Tegah elected NDC Deputy General Secretaries",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-20T04:46:06Z",
-   "last_reported": "2026-12-20T06:12:25Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 52,
-   "status": "spreading"
   }
  ]
 }
