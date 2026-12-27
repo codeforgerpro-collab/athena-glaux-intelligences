@@ -1,26 +1,12 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-27T01:37:17Z",
+ "generated": "2026-12-27T02:07:16Z",
  "window_days": 7,
  "language": "fr",
- "count": 1667,
+ "count": 1664,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
-  {
-   "id": 752420,
-   "url": "https://athenaglauxintelligence.news/fr/event/752420.html",
-   "title": "Lebanese airlines cancel dozens of flights due to protests in Beirut",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-26T22:34:46Z",
-   "last_reported": "2026-12-27T00:41:00Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 67,
-   "status": "spreading"
-  },
   {
    "id": 751563,
    "url": "https://athenaglauxintelligence.news/fr/event/751563.html",
@@ -34,6 +20,20 @@
    "risk_band": "moderate",
    "confidence_pct": 64,
    "status": "spreading"
+  },
+  {
+   "id": 751650,
+   "url": "https://athenaglauxintelligence.news/fr/event/751650.html",
+   "title": "Israeli officer says Dohet al-Hoss strike not linked to Lebanese politics",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-26T20:07:58Z",
+   "last_reported": "2026-12-27T01:44:20Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.2,
+   "risk_band": "elevated",
+   "confidence_pct": 70,
+   "status": "emerging"
   },
   {
    "id": 749948,
@@ -69,12 +69,12 @@
    "title": "Turkey tightens security around Hamas leader over elimination fears",
    "section": "Géopolitique",
    "first_reported": "2026-12-26T19:03:59Z",
-   "last_reported": "2026-12-26T23:59:00Z",
-   "outlets": 4,
+   "last_reported": "2026-12-27T02:04:08Z",
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 2.5,
-   "risk_band": "moderate",
-   "confidence_pct": 75,
+   "risk_score": 4.4,
+   "risk_band": "elevated",
+   "confidence_pct": 81,
    "status": "peaking"
   },
   {
@@ -139,13 +139,13 @@
    "title": "Tinubu Orders Probe Into Stampedes In Bauchi, Calabar",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-26T16:10:30Z",
-   "last_reported": "2026-12-26T22:44:12Z",
+   "last_reported": "2026-12-27T00:58:21Z",
    "outlets": 9,
    "countries": 1,
-   "risk_score": 6.0,
-   "risk_band": "high",
+   "risk_score": 5.1,
+   "risk_band": "elevated",
    "confidence_pct": 73,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 747682,
@@ -153,12 +153,12 @@
    "title": "Hezbollah protest blocks airport and cancels more than 30 flights",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-26T15:56:00Z",
-   "last_reported": "2026-12-27T00:05:00Z",
-   "outlets": 27,
-   "countries": 19,
+   "last_reported": "2026-12-27T01:39:21Z",
+   "outlets": 30,
+   "countries": 21,
    "risk_score": 5.1,
    "risk_band": "elevated",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -237,13 +237,13 @@
    "title": "Zelensky warns of \"massive\" Russian attack before New Year",
    "section": "Géopolitique",
    "first_reported": "2026-12-26T14:45:32Z",
-   "last_reported": "2026-12-26T23:28:25Z",
-   "outlets": 14,
-   "countries": 10,
+   "last_reported": "2026-12-27T01:44:20Z",
+   "outlets": 15,
+   "countries": 11,
    "risk_score": 1.9,
    "risk_band": "low",
    "confidence_pct": 93,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 746224,
@@ -258,20 +258,6 @@
    "risk_band": "moderate",
    "confidence_pct": 68,
    "status": "spreading"
-  },
-  {
-   "id": 748301,
-   "url": "https://athenaglauxintelligence.news/fr/event/748301.html",
-   "title": "Bauchi stampede kills about 20 women, says governor",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-26T14:27:43Z",
-   "last_reported": "2026-12-27T00:40:58Z",
-   "outlets": 6,
-   "countries": 1,
-   "risk_score": 5.0,
-   "risk_band": "elevated",
-   "confidence_pct": 69,
-   "status": "emerging"
   },
   {
    "id": 746154,
@@ -405,10 +391,10 @@
    "title": "Iraq puts nationwide security forces on highest alert after militia threat",
    "section": "Géopolitique",
    "first_reported": "2026-12-26T12:29:58Z",
-   "last_reported": "2026-12-27T00:12:03Z",
+   "last_reported": "2026-12-27T01:39:26Z",
    "outlets": 13,
    "countries": 11,
-   "risk_score": 3.1,
+   "risk_score": 3.0,
    "risk_band": "moderate",
    "confidence_pct": 92,
    "status": "peaking"
@@ -461,13 +447,13 @@
    "title": "Israel: Attack against Hezbollah leader in Lebanon",
    "section": "Géopolitique",
    "first_reported": "2026-12-26T11:35:09Z",
-   "last_reported": "2026-12-27T01:02:37Z",
-   "outlets": 21,
-   "countries": 16,
+   "last_reported": "2026-12-27T01:16:15Z",
+   "outlets": 23,
+   "countries": 18,
    "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 94,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 744237,
@@ -475,13 +461,13 @@
    "title": "US repositions 19 tanker planes to Florida as Cuba tensions escalate",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-26T11:27:17Z",
-   "last_reported": "2026-12-27T00:48:57Z",
-   "outlets": 19,
-   "countries": 16,
-   "risk_score": 3.4,
+   "last_reported": "2026-12-27T01:42:15Z",
+   "outlets": 21,
+   "countries": 17,
+   "risk_score": 3.3,
    "risk_band": "moderate",
    "confidence_pct": 89,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 743733,
@@ -528,16 +514,16 @@
   {
    "id": 743542,
    "url": "https://athenaglauxintelligence.news/fr/event/743542.html",
-   "title": "Man arrested as man dies following Christmas Day shooting incident in Kildare",
+   "title": "Man dies after Christmas Day shooting at house in Co Kildare as man known to him arrested",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-26T11:15:18Z",
-   "last_reported": "2026-12-26T13:16:17Z",
+   "last_reported": "2026-12-26T14:26:00Z",
    "outlets": 8,
    "countries": 2,
-   "risk_score": 5.4,
+   "risk_score": 4.7,
    "risk_band": "elevated",
-   "confidence_pct": 75,
-   "status": "spreading"
+   "confidence_pct": 73,
+   "status": "fading"
   },
   {
    "id": 743431,
@@ -584,13 +570,13 @@
   {
    "id": 743998,
    "url": "https://athenaglauxintelligence.news/fr/event/743998.html",
-   "title": "Iraq's Kataib Hezbollah warns residents near US embassy to move away",
+   "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
    "section": "Géopolitique",
    "first_reported": "2026-12-26T09:12:51Z",
-   "last_reported": "2026-12-26T23:53:03Z",
+   "last_reported": "2026-12-27T02:01:39Z",
    "outlets": 25,
    "countries": 16,
-   "risk_score": 4.9,
+   "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "peaking"
@@ -601,13 +587,13 @@
    "title": "Russian attacks leave some consumers without electricity in Kyiv and three oblasts",
    "section": "Géopolitique",
    "first_reported": "2026-12-26T08:26:00Z",
-   "last_reported": "2026-12-26T18:44:31Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 2.5,
+   "last_reported": "2026-12-27T01:01:00Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 2.4,
    "risk_band": "moderate",
-   "confidence_pct": 74,
-   "status": "peaking"
+   "confidence_pct": 79,
+   "status": "fading"
   },
   {
    "id": 741879,
@@ -769,13 +755,13 @@
    "title": "Israeli forces kill 11, including child, in Gaza: civil defence",
    "section": "Géopolitique",
    "first_reported": "2026-12-26T06:28:41Z",
-   "last_reported": "2026-12-27T00:49:21Z",
-   "outlets": 19,
-   "countries": 15,
-   "risk_score": 6.7,
+   "last_reported": "2026-12-27T01:39:21Z",
+   "outlets": 21,
+   "countries": 17,
+   "risk_score": 7.3,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 739747,
@@ -786,9 +772,9 @@
    "last_reported": "2026-12-26T22:11:55Z",
    "outlets": 7,
    "countries": 6,
-   "risk_score": 3.1,
+   "risk_score": 2.9,
    "risk_band": "moderate",
-   "confidence_pct": 86,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -853,12 +839,12 @@
    "title": "Dominican Republic seizes fuel shipment bound for Cuba",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-26T04:18:22Z",
-   "last_reported": "2026-12-27T00:48:57Z",
-   "outlets": 8,
-   "countries": 7,
+   "last_reported": "2026-12-27T01:16:07Z",
+   "outlets": 9,
+   "countries": 8,
    "risk_score": 2.4,
    "risk_band": "moderate",
-   "confidence_pct": 84,
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -952,11 +938,11 @@
    "section": "Accidents et urgences",
    "first_reported": "2026-12-26T02:06:54Z",
    "last_reported": "2026-12-27T01:12:17Z",
-   "outlets": 15,
+   "outlets": 16,
    "countries": 11,
    "risk_score": 4.0,
    "risk_band": "moderate",
-   "confidence_pct": 88,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -1010,10 +996,10 @@
    "last_reported": "2026-12-27T01:27:21Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 4.9,
+   "risk_score": 4.6,
    "risk_band": "elevated",
-   "confidence_pct": 60,
-   "status": "peaking"
+   "confidence_pct": 61,
+   "status": "fading"
   },
   {
    "id": 736936,
@@ -1021,10 +1007,10 @@
    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-26T01:08:24Z",
-   "last_reported": "2026-12-26T23:18:44Z",
-   "outlets": 67,
+   "last_reported": "2026-12-27T01:32:43Z",
+   "outlets": 68,
    "countries": 42,
-   "risk_score": 7.1,
+   "risk_score": 7.0,
    "risk_band": "high",
    "confidence_pct": 93,
    "status": "peaking"
@@ -1077,10 +1063,10 @@
    "title": "US warship spotted off Cuba as fears of military strike mount",
    "section": "Géopolitique",
    "first_reported": "2026-12-26T00:30:48Z",
-   "last_reported": "2026-12-26T23:47:59Z",
-   "outlets": 66,
+   "last_reported": "2026-12-27T01:43:51Z",
+   "outlets": 68,
    "countries": 43,
-   "risk_score": 4.6,
+   "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 92,
    "status": "peaking"
@@ -1122,10 +1108,10 @@
    "last_reported": "2026-12-26T17:43:37Z",
    "outlets": 7,
    "countries": 2,
-   "risk_score": 6.3,
-   "risk_band": "high",
+   "risk_score": 5.8,
+   "risk_band": "elevated",
    "confidence_pct": 70,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 734151,
@@ -1716,32 +1702,18 @@
    "status": "fading"
   },
   {
-   "id": 727295,
-   "url": "https://athenaglauxintelligence.news/fr/event/727295.html",
-   "title": "Lebanese army issues ultimatum to Hezbollah",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-25T14:09:49Z",
-   "last_reported": "2026-12-26T23:33:00Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 2.2,
-   "risk_band": "moderate",
-   "confidence_pct": 73,
-   "status": "fading"
-  },
-  {
    "id": 726953,
    "url": "https://athenaglauxintelligence.news/fr/event/726953.html",
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "title": "Coinbase says hackers exploited bug to steal corporate cash",
    "section": "Économie et marchés",
    "first_reported": "2026-12-25T13:31:41Z",
-   "last_reported": "2026-12-27T00:47:08Z",
-   "outlets": 6,
-   "countries": 5,
+   "last_reported": "2026-12-27T01:45:13Z",
+   "outlets": 8,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 83,
-   "status": "peaking"
+   "confidence_pct": 86,
+   "status": "spreading"
   },
   {
    "id": 726907,
@@ -2337,13 +2309,13 @@
    "title": "In Nigeria, 39 people died in a stampede over Christmas food distribution in two days",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-25T09:29:01Z",
-   "last_reported": "2026-12-26T19:04:33Z",
-   "outlets": 62,
+   "last_reported": "2026-12-27T01:41:52Z",
+   "outlets": 64,
    "countries": 37,
    "risk_score": 6.4,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 724596,
@@ -2464,7 +2436,7 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-25T08:05:08Z",
    "last_reported": "2026-12-27T01:20:32Z",
-   "outlets": 40,
+   "outlets": 42,
    "countries": 24,
    "risk_score": 6.6,
    "risk_band": "high",
@@ -3247,12 +3219,12 @@
    "title": "Cuba condemns Trinidad’s diplomatic downgrade",
    "section": "Géopolitique",
    "first_reported": "2026-12-25T00:08:22Z",
-   "last_reported": "2026-12-26T21:58:51Z",
+   "last_reported": "2026-12-26T23:17:00Z",
    "outlets": 17,
    "countries": 12,
    "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 90,
+   "confidence_pct": 91,
    "status": "fading"
   },
   {
@@ -3500,11 +3472,11 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-24T21:04:00Z",
    "last_reported": "2026-12-27T00:56:04Z",
-   "outlets": 36,
-   "countries": 22,
-   "risk_score": 5.0,
+   "outlets": 38,
+   "countries": 23,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 88,
+   "confidence_pct": 89,
    "status": "fading"
   },
   {
@@ -4737,6 +4709,20 @@
    "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 66,
+   "status": "fading"
+  },
+  {
+   "id": 741487,
+   "url": "https://athenaglauxintelligence.news/fr/event/741487.html",
+   "title": "Cyber security ‘incident’ hits London council with residents warned their data may have been accessed",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-24T12:28:09Z",
+   "last_reported": "2026-12-26T18:09:22Z",
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 2.3,
+   "risk_band": "moderate",
+   "confidence_pct": 77,
    "status": "fading"
   },
   {
@@ -8210,6 +8196,20 @@
    "risk_band": "moderate",
    "confidence_pct": 87,
    "status": "fading"
+  },
+  {
+   "id": 698022,
+   "url": "https://athenaglauxintelligence.news/fr/event/698022.html",
+   "title": "15:41 Brest’s Christmas Lights 2027 In Pictures",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-23T12:55:51Z",
+   "last_reported": "2026-12-24T18:30:00Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 76,
+   "status": "peaking"
   },
   {
    "id": 698089,
@@ -23301,48 +23301,6 @@
    "risk_score": 4.6,
    "risk_band": "elevated",
    "confidence_pct": 63,
-   "status": "fading"
-  },
-  {
-   "id": 658646,
-   "url": "https://athenaglauxintelligence.news/fr/event/658646.html",
-   "title": "Cyberattacks on large Korean firms surge nearly 10-fold in December",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-20T01:56:26Z",
-   "last_reported": "2026-12-21T13:45:32Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 5.3,
-   "risk_band": "elevated",
-   "confidence_pct": 70,
-   "status": "fading"
-  },
-  {
-   "id": 658590,
-   "url": "https://athenaglauxintelligence.news/fr/event/658590.html",
-   "title": "Russian mass attack on Zaporizhzhia injures 25 people",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-20T01:53:14Z",
-   "last_reported": "2026-12-23T07:30:00Z",
-   "outlets": 11,
-   "countries": 7,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
-   "id": 658785,
-   "url": "https://athenaglauxintelligence.news/fr/event/658785.html",
-   "title": "Australia’s Home Affairs is hacked as a week of cyberattacks ends",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-20T01:52:00Z",
-   "last_reported": "2026-12-20T20:25:58Z",
-   "outlets": 28,
-   "countries": 20,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
-   "confidence_pct": 91,
    "status": "fading"
   }
  ]
