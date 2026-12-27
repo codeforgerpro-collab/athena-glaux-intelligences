@@ -1,24 +1,38 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-27T21:28:13Z",
+ "generated": "2026-12-27T21:57:27Z",
  "window_days": 7,
  "language": "en",
- "count": 1676,
+ "count": 1673,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 763916,
+   "url": "https://athenaglauxintelligence.news/event/763916.html",
+   "title": "Most Convincing Victory in the History of Presidential Elections in Serbia: Saičić Has More Percentages Than Milošević in 1989",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-27T19:03:00Z",
+   "last_reported": "2026-12-27T21:13:42Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 1.2,
+   "risk_band": "low",
+   "confidence_pct": 86,
+   "status": "spreading"
+  },
   {
    "id": 763375,
    "url": "https://athenaglauxintelligence.news/event/763375.html",
    "title": "Where is Bogoljub Karić During the Election Voting: No One Spotted Him",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T17:35:14Z",
-   "last_reported": "2026-12-27T19:56:13Z",
-   "outlets": 4,
+   "last_reported": "2026-12-27T21:02:06Z",
+   "outlets": 6,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 75,
+   "confidence_pct": 80,
    "status": "spreading"
   },
   {
@@ -97,7 +111,7 @@
    "title": "Radomir Saičić on the outcome of the presidential elections",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T15:00:47Z",
-   "last_reported": "2026-12-27T20:59:07Z",
+   "last_reported": "2026-12-27T21:33:29Z",
    "outlets": 11,
    "countries": 5,
    "risk_score": 0.0,
@@ -195,13 +209,13 @@
    "title": "Israel's central bank governor Amir Yaron announces his resignation",
    "section": "Economy & Markets",
    "first_reported": "2026-12-27T13:00:08Z",
-   "last_reported": "2026-12-27T17:57:47Z",
-   "outlets": 16,
-   "countries": 10,
-   "risk_score": 2.0,
+   "last_reported": "2026-12-27T21:24:32Z",
+   "outlets": 17,
+   "countries": 11,
+   "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 87,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 760459,
@@ -302,20 +316,6 @@
    "status": "spreading"
   },
   {
-   "id": 761910,
-   "url": "https://athenaglauxintelligence.news/event/761910.html",
-   "title": "Hezbollah warns commander’s slaying will have ‘dangerous consequences’",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-27T11:55:34Z",
-   "last_reported": "2026-12-27T20:09:34Z",
-   "outlets": 9,
-   "countries": 6,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "spreading"
-  },
-  {
    "id": 761372,
    "url": "https://athenaglauxintelligence.news/event/761372.html",
    "title": "Vodafone cyber attack confirmed as 25,000 customers contacted",
@@ -412,6 +412,20 @@
    "risk_band": "high",
    "confidence_pct": 92,
    "status": "spreading"
+  },
+  {
+   "id": 761910,
+   "url": "https://athenaglauxintelligence.news/event/761910.html",
+   "title": "Hezbollah warns commander’s slaying will have ‘dangerous consequences’",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-27T10:57:39Z",
+   "last_reported": "2026-12-27T20:09:34Z",
+   "outlets": 10,
+   "countries": 7,
+   "risk_score": 5.8,
+   "risk_band": "elevated",
+   "confidence_pct": 89,
+   "status": "peaking"
   },
   {
    "id": 759180,
@@ -531,12 +545,12 @@
    "title": "Presidential elections in Serbia: The number of citizens who voted in Sarajevo is known.",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T09:51:50Z",
-   "last_reported": "2026-12-27T16:59:29Z",
-   "outlets": 3,
-   "countries": 2,
+   "last_reported": "2026-12-27T20:26:04Z",
+   "outlets": 4,
+   "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 67,
+   "confidence_pct": 76,
    "status": "emerging"
   },
   {
@@ -811,13 +825,13 @@
    "title": "Israeli strikes hit eastern Lebanon",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T07:07:23Z",
-   "last_reported": "2026-12-27T18:53:39Z",
+   "last_reported": "2026-12-27T21:49:35Z",
    "outlets": 13,
    "countries": 11,
-   "risk_score": 5.8,
+   "risk_score": 5.4,
    "risk_band": "elevated",
-   "confidence_pct": 92,
-   "status": "peaking"
+   "confidence_pct": 91,
+   "status": "fading"
   },
   {
    "id": 758759,
@@ -890,20 +904,6 @@
    "status": "spreading"
   },
   {
-   "id": 756529,
-   "url": "https://athenaglauxintelligence.news/event/756529.html",
-   "title": "Houthis claim 4 attacks on vital facilities, military sites in Saudi Arabia",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-27T06:01:54Z",
-   "last_reported": "2026-12-27T20:52:29Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 3.0,
-   "risk_band": "moderate",
-   "confidence_pct": 71,
-   "status": "peaking"
-  },
-  {
    "id": 757209,
    "url": "https://athenaglauxintelligence.news/event/757209.html",
    "title": "Serbia votes in presidential election after student movement ends Vucic's 14-year political dominance",
@@ -916,6 +916,20 @@
    "risk_band": "low",
    "confidence_pct": 87,
    "status": "spreading"
+  },
+  {
+   "id": 757103,
+   "url": "https://athenaglauxintelligence.news/event/757103.html",
+   "title": "'Stop At 2 Stanzas Or Face Case': Karnataka Minister On Vande Mataram Row",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-27T05:41:44Z",
+   "last_reported": "2026-12-27T21:35:38Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 54,
+   "status": "fading"
   },
   {
    "id": 756516,
@@ -948,13 +962,13 @@
   {
    "id": 757062,
    "url": "https://athenaglauxintelligence.news/event/757062.html",
-   "title": "3 killed and 2 hurt in strike that targeted Hezbollah commander",
+   "title": "Hezbollah confirms death of senior commander in Israeli strike",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T05:11:54Z",
-   "last_reported": "2026-12-27T21:11:05Z",
-   "outlets": 38,
+   "last_reported": "2026-12-27T21:28:57Z",
+   "outlets": 40,
    "countries": 29,
-   "risk_score": 6.7,
+   "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 92,
    "status": "spreading"
@@ -1819,13 +1833,13 @@
    "title": "United States moves at least 22 military planes closer to Cuba",
    "section": "Geopolitics",
    "first_reported": "2026-12-26T15:49:41Z",
-   "last_reported": "2026-12-27T08:33:44Z",
-   "outlets": 14,
-   "countries": 13,
-   "risk_score": 4.0,
+   "last_reported": "2026-12-27T21:53:16Z",
+   "outlets": 15,
+   "countries": 14,
+   "risk_score": 3.6,
    "risk_band": "moderate",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 753013,
@@ -6450,14 +6464,14 @@
   {
    "id": 739646,
    "url": "https://athenaglauxintelligence.news/event/739646.html",
-   "title": "Initial election results in Serbia: Radomir Saičić secured 83.7% of the votes",
+   "title": "These are the first election results in Serbia: Radomir Saičić is the new president",
    "section": "Geopolitics",
    "first_reported": "2026-12-24T16:39:57Z",
-   "last_reported": "2026-12-27T21:16:44Z",
-   "outlets": 15,
-   "countries": 9,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
+   "last_reported": "2026-12-27T21:34:47Z",
+   "outlets": 16,
+   "countries": 10,
+   "risk_score": 1.2,
+   "risk_band": "low",
    "confidence_pct": 93,
    "status": "spreading"
   },
@@ -23414,62 +23428,6 @@
    "risk_band": "none detected",
    "confidence_pct": 62,
    "status": "spreading"
-  },
-  {
-   "id": 666473,
-   "url": "https://athenaglauxintelligence.news/event/666473.html",
-   "title": "Iran Army shoots down US MQM-170 drone over Strait of Hormuz",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-20T21:53:00Z",
-   "last_reported": "2026-12-27T20:40:33Z",
-   "outlets": 10,
-   "countries": 7,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 88,
-   "status": "fading"
-  },
-  {
-   "id": 666803,
-   "url": "https://athenaglauxintelligence.news/event/666803.html",
-   "title": "First step in 65 years: The US Senate fails to pass the annual defense act: Help to Ukraine in question",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-20T21:42:00Z",
-   "last_reported": "2026-12-21T09:20:23Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 64,
-   "status": "peaking"
-  },
-  {
-   "id": 666435,
-   "url": "https://athenaglauxintelligence.news/event/666435.html",
-   "title": "YPF Files US$23B Vaca Muerta Oil Plan",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-20T21:38:38Z",
-   "last_reported": "2026-12-23T02:18:05Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 69,
-   "status": "peaking"
-  },
-  {
-   "id": 666437,
-   "url": "https://athenaglauxintelligence.news/event/666437.html",
-   "title": "Spain Set to Pardon Its Ex-Attorney General",
-   "section": "Business",
-   "first_reported": "2026-12-20T21:35:29Z",
-   "last_reported": "2026-12-21T15:31:12Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.7,
-   "risk_band": "low",
-   "confidence_pct": 64,
-   "status": "peaking"
   }
  ]
 }
