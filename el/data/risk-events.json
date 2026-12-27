@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-27T00:34:27Z",
+ "generated": "2026-12-27T01:05:28Z",
  "window_days": 7,
  "language": "el",
- "count": 1668,
+ "count": 1670,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 752420,
+   "url": "https://athenaglauxintelligence.news/el/event/752420.html",
+   "title": "Lebanese airlines cancel dozens of flights due to protests in Beirut",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-26T22:34:46Z",
+   "last_reported": "2026-12-27T00:41:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 67,
+   "status": "spreading"
+  },
   {
    "id": 751563,
    "url": "https://athenaglauxintelligence.news/el/event/751563.html",
@@ -41,13 +55,13 @@
    "title": "Russian drone breached Polish airspace",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-26T19:41:34Z",
-   "last_reported": "2026-12-26T22:29:16Z",
-   "outlets": 25,
-   "countries": 18,
-   "risk_score": 1.7,
+   "last_reported": "2026-12-27T00:22:19Z",
+   "outlets": 26,
+   "countries": 19,
+   "risk_score": 1.4,
    "risk_band": "low",
    "confidence_pct": 93,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 749624,
@@ -55,12 +69,12 @@
    "title": "Turkey tightens security around Hamas leader over elimination fears",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-26T19:03:59Z",
-   "last_reported": "2026-12-26T21:55:31Z",
-   "outlets": 3,
-   "countries": 2,
+   "last_reported": "2026-12-26T23:59:00Z",
+   "outlets": 4,
+   "countries": 3,
    "risk_score": 2.5,
    "risk_band": "moderate",
-   "confidence_pct": 67,
+   "confidence_pct": 75,
    "status": "peaking"
   },
   {
@@ -80,16 +94,16 @@
   {
    "id": 748960,
    "url": "https://athenaglauxintelligence.news/el/event/748960.html",
-   "title": "Dnipro loses power after Russian attack, electric-powered transport halted",
+   "title": "Ukraine: Without Electricity Dnipro City Because of Russian Attack · Global Voices",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-26T17:54:00Z",
    "last_reported": "2026-12-27T00:10:00Z",
-   "outlets": 4,
+   "outlets": 5,
    "countries": 2,
-   "risk_score": 2.6,
-   "risk_band": "moderate",
-   "confidence_pct": 68,
-   "status": "peaking"
+   "risk_score": 5.3,
+   "risk_band": "elevated",
+   "confidence_pct": 71,
+   "status": "spreading"
   },
   {
    "id": 747630,
@@ -274,6 +288,20 @@
    "status": "spreading"
   },
   {
+   "id": 747365,
+   "url": "https://athenaglauxintelligence.news/el/event/747365.html",
+   "title": "Fresh avalanche in J&K sparks panic after nine killed in two days; several missing",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-26T14:13:54Z",
+   "last_reported": "2026-12-27T00:08:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 60,
+   "status": "emerging"
+  },
+  {
    "id": 745815,
    "url": "https://athenaglauxintelligence.news/el/event/745815.html",
    "title": "Fire rips through retirement home killing 14 on Christmas Day: report",
@@ -349,10 +377,10 @@
    "title": "Porto Belo declares emergency situation after fire that killed 14 people in nursing home",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-26T12:42:53Z",
-   "last_reported": "2026-12-26T23:36:43Z",
+   "last_reported": "2026-12-27T00:48:57Z",
    "outlets": 4,
    "countries": 2,
-   "risk_score": 5.5,
+   "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 71,
    "status": "spreading"
@@ -434,9 +462,9 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-26T11:35:09Z",
    "last_reported": "2026-12-27T00:11:08Z",
-   "outlets": 19,
-   "countries": 14,
-   "risk_score": 6.7,
+   "outlets": 20,
+   "countries": 15,
+   "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 93,
    "status": "spreading"
@@ -447,9 +475,9 @@
    "title": "US repositions 19 tanker planes to Florida as Cuba tensions escalate",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-26T11:27:17Z",
-   "last_reported": "2026-12-27T00:26:27Z",
-   "outlets": 17,
-   "countries": 14,
+   "last_reported": "2026-12-27T00:48:57Z",
+   "outlets": 19,
+   "countries": 16,
    "risk_score": 3.4,
    "risk_band": "moderate",
    "confidence_pct": 89,
@@ -510,6 +538,20 @@
    "risk_band": "elevated",
    "confidence_pct": 75,
    "status": "spreading"
+  },
+  {
+   "id": 743431,
+   "url": "https://athenaglauxintelligence.news/el/event/743431.html",
+   "title": "Iran can have budget without oil revenue after US blockade, says deputy",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2026-12-26T10:32:23Z",
+   "last_reported": "2026-12-27T00:04:13Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 4.5,
+   "risk_band": "elevated",
+   "confidence_pct": 64,
+   "status": "fading"
   },
   {
    "id": 742403,
@@ -615,7 +657,7 @@
    "title": "IDF strikes Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-26T07:44:09Z",
-   "last_reported": "2026-12-26T22:30:00Z",
+   "last_reported": "2026-12-27T00:55:09Z",
    "outlets": 5,
    "countries": 3,
    "risk_score": 0.8,
@@ -811,13 +853,13 @@
    "title": "Dominican Republic seizes fuel shipment bound for Cuba",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-26T04:18:22Z",
-   "last_reported": "2026-12-27T00:00:02Z",
-   "outlets": 7,
+   "last_reported": "2026-12-27T00:48:57Z",
+   "outlets": 8,
    "countries": 7,
-   "risk_score": 3.6,
+   "risk_score": 2.4,
    "risk_band": "moderate",
-   "confidence_pct": 82,
-   "status": "peaking"
+   "confidence_pct": 84,
+   "status": "spreading"
   },
   {
    "id": 738452,
@@ -1676,15 +1718,15 @@
   {
    "id": 727295,
    "url": "https://athenaglauxintelligence.news/el/event/727295.html",
-   "title": "Lebanese Resist Hezbollah’s Attempts to Paralyze the Country",
+   "title": "Lebanese army issues ultimatum to Hezbollah",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-25T14:09:49Z",
-   "last_reported": "2026-12-26T11:35:36Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.2,
-   "risk_band": "low",
-   "confidence_pct": 64,
+   "last_reported": "2026-12-26T23:33:00Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 2.2,
+   "risk_band": "moderate",
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -1693,13 +1735,13 @@
    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-25T13:31:41Z",
-   "last_reported": "2026-12-26T23:05:06Z",
-   "outlets": 5,
-   "countries": 4,
+   "last_reported": "2026-12-27T00:47:08Z",
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 81,
-   "status": "fading"
+   "confidence_pct": 83,
+   "status": "peaking"
   },
   {
    "id": 726907,
@@ -3460,10 +3502,10 @@
    "last_reported": "2026-12-27T00:32:14Z",
    "outlets": 35,
    "countries": 22,
-   "risk_score": 5.5,
+   "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 717279,
@@ -5683,8 +5725,8 @@
    "title": "Early presidential elections will be held in Serbia",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-24T06:46:00Z",
-   "last_reported": "2026-12-26T23:10:01Z",
-   "outlets": 10,
+   "last_reported": "2026-12-27T00:00:00Z",
+   "outlets": 11,
    "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
@@ -10771,6 +10813,20 @@
    "risk_score": 4.3,
    "risk_band": "elevated",
    "confidence_pct": 63,
+   "status": "fading"
+  },
+  {
+   "id": 690883,
+   "url": "https://athenaglauxintelligence.news/el/event/690883.html",
+   "title": "Light rain and snowfall likely in Himalayan regions",
+   "section": "Οικονομία & Αγορές",
+   "first_reported": "2026-12-22T20:40:29Z",
+   "last_reported": "2026-12-27T00:32:45Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 64,
    "status": "fading"
   },
   {
@@ -19557,7 +19613,7 @@
    "title": "Natural gas prices rise on New York exchange",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-21T05:07:00Z",
-   "last_reported": "2026-12-26T11:29:01Z",
+   "last_reported": "2026-12-27T00:48:00Z",
    "outlets": 4,
    "countries": 4,
    "risk_score": 1.1,
@@ -23330,34 +23386,6 @@
    "risk_band": "elevated",
    "confidence_pct": 81,
    "status": "fading"
-  },
-  {
-   "id": 658224,
-   "url": "https://athenaglauxintelligence.news/el/event/658224.html",
-   "title": "Coalition reports Houthi drone attack on Jeddah gas facility",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-20T00:46:08Z",
-   "last_reported": "2026-12-21T05:08:08Z",
-   "outlets": 21,
-   "countries": 15,
-   "risk_score": 6.1,
-   "risk_band": "high",
-   "confidence_pct": 85,
-   "status": "fading"
-  },
-  {
-   "id": 679431,
-   "url": "https://athenaglauxintelligence.news/el/event/679431.html",
-   "title": "Child sexual exploitation ‘how to’ manual allegedly found, 22 arrested",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-20T00:39:44Z",
-   "last_reported": "2026-12-21T23:12:53Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 4.1,
-   "risk_band": "elevated",
-   "confidence_pct": 50,
-   "status": "peaking"
   }
  ]
 }
