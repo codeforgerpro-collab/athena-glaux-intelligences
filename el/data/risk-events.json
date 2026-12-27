@@ -1,24 +1,24 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-27T15:38:25Z",
+ "generated": "2026-12-27T15:52:10Z",
  "window_days": 7,
  "language": "el",
- "count": 1667,
+ "count": 1666,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
   {
    "id": 761372,
    "url": "https://athenaglauxintelligence.news/el/event/761372.html",
-   "title": "Vodafone says some customer information accessed in cyber attack",
+   "title": "Vodafone cyber attack confirmed as 25,000 customers contacted",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-27T14:19:24Z",
-   "last_reported": "2026-12-27T15:35:49Z",
-   "outlets": 8,
-   "countries": 3,
-   "risk_score": 5.5,
+   "last_reported": "2026-12-27T15:38:30Z",
+   "outlets": 11,
+   "countries": 5,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 80,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -41,9 +41,9 @@
    "title": "Israel's central bank governor Amir Yaron announces his resignation",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-27T13:00:08Z",
-   "last_reported": "2026-12-27T15:06:00Z",
-   "outlets": 11,
-   "countries": 8,
+   "last_reported": "2026-12-27T15:47:26Z",
+   "outlets": 12,
+   "countries": 9,
    "risk_score": 1.9,
    "risk_band": "low",
    "confidence_pct": 85,
@@ -84,11 +84,11 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-27T12:24:40Z",
    "last_reported": "2026-12-27T14:50:55Z",
-   "outlets": 9,
-   "countries": 7,
+   "outlets": 10,
+   "countries": 8,
    "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 90,
+   "confidence_pct": 92,
    "status": "spreading"
   },
   {
@@ -153,10 +153,10 @@
    "title": "Iran prioritises military spending as war squeezes finances",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-27T10:37:00Z",
-   "last_reported": "2026-12-27T14:56:09Z",
+   "last_reported": "2026-12-27T15:33:40Z",
    "outlets": 11,
    "countries": 8,
-   "risk_score": 6.9,
+   "risk_score": 7.0,
    "risk_band": "high",
    "confidence_pct": 91,
    "status": "spreading"
@@ -251,13 +251,13 @@
    "title": "ONLINE: Russia sent 229 drones to Ukraine last night, 192 of them destroyed",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-27T09:03:00Z",
-   "last_reported": "2026-12-27T11:44:38Z",
-   "outlets": 4,
+   "last_reported": "2026-12-27T15:43:21Z",
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 75,
-   "status": "spreading"
+   "risk_score": 2.2,
+   "risk_band": "moderate",
+   "confidence_pct": 77,
+   "status": "fading"
   },
   {
    "id": 758337,
@@ -335,9 +335,9 @@
    "title": "Helicopter crash kills 4 in eastern Nepal: police",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-27T07:56:00Z",
-   "last_reported": "2026-12-27T15:18:00Z",
-   "outlets": 25,
-   "countries": 18,
+   "last_reported": "2026-12-27T15:45:00Z",
+   "outlets": 26,
+   "countries": 19,
    "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 89,
@@ -400,6 +400,20 @@
    "status": "peaking"
   },
   {
+   "id": 756964,
+   "url": "https://athenaglauxintelligence.news/el/event/756964.html",
+   "title": "Highway shut, flights cancelled, tourists stranded as heavy snowfall blankets Jammu and Kashmir; Videos",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-27T06:42:17Z",
+   "last_reported": "2026-12-27T15:12:22Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 56,
+   "status": "peaking"
+  },
+  {
    "id": 757210,
    "url": "https://athenaglauxintelligence.news/el/event/757210.html",
    "title": "Israel kills Hezbollah headpiece, first attack at Beirut since ceasefire",
@@ -442,15 +456,29 @@
    "status": "spreading"
   },
   {
+   "id": 758038,
+   "url": "https://athenaglauxintelligence.news/el/event/758038.html",
+   "title": "\" Emir aviation \" cancels 8 flights between Dubai and Beirut on 27 and 28 December",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-27T05:19:42Z",
+   "last_reported": "2026-12-27T15:40:34Z",
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 78,
+   "status": "emerging"
+  },
+  {
    "id": 757062,
    "url": "https://athenaglauxintelligence.news/el/event/757062.html",
    "title": "3 killed and 2 hurt in strike that targeted Hezbollah commander",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-27T05:11:54Z",
-   "last_reported": "2026-12-27T14:46:28Z",
-   "outlets": 29,
-   "countries": 22,
-   "risk_score": 6.8,
+   "last_reported": "2026-12-27T15:48:12Z",
+   "outlets": 30,
+   "countries": 23,
+   "risk_score": 6.9,
    "risk_band": "high",
    "confidence_pct": 92,
    "status": "peaking"
@@ -476,11 +504,11 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-27T05:03:19Z",
    "last_reported": "2026-12-27T14:39:45Z",
-   "outlets": 9,
+   "outlets": 10,
    "countries": 8,
-   "risk_score": 1.0,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -510,6 +538,20 @@
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "fading"
+  },
+  {
+   "id": 755169,
+   "url": "https://athenaglauxintelligence.news/el/event/755169.html",
+   "title": "21 killed in stampede at Cameroon stadium ahead of French rapper Tiakola's concert",
+   "section": "Πολιτισμός & Πρόσωπα",
+   "first_reported": "2026-12-27T04:02:05Z",
+   "last_reported": "2026-12-27T15:48:00Z",
+   "outlets": 32,
+   "countries": 25,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 87,
+   "status": "spreading"
   },
   {
    "id": 755006,
@@ -587,13 +629,13 @@
    "title": "New growth drivers lift China's industrial profits 14.8 pct in first 11 months",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-27T02:49:37Z",
-   "last_reported": "2026-12-27T10:01:00Z",
-   "outlets": 9,
-   "countries": 6,
+   "last_reported": "2026-12-27T15:30:00Z",
+   "outlets": 10,
+   "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 79,
-   "status": "peaking"
+   "confidence_pct": 82,
+   "status": "fading"
   },
   {
    "id": 754031,
@@ -738,16 +780,16 @@
   {
    "id": 752646,
    "url": "https://athenaglauxintelligence.news/el/event/752646.html",
-   "title": "Colder weather for New Year after record high Christmas temperatures",
+   "title": "Snow forecast for London in New Year as weather turns colder in days",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-27T00:01:05Z",
-   "last_reported": "2026-12-27T13:09:15Z",
+   "last_reported": "2026-12-27T15:36:23Z",
    "outlets": 8,
    "countries": 2,
    "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 76,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 752411,
@@ -974,6 +1016,20 @@
    "status": "emerging"
   },
   {
+   "id": 748924,
+   "url": "https://athenaglauxintelligence.news/el/event/748924.html",
+   "title": "Canadian telecom Rogers warns of its second customer data breach this year",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-26T18:12:15Z",
+   "last_reported": "2026-12-27T15:37:46Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.6,
+   "risk_band": "elevated",
+   "confidence_pct": 72,
+   "status": "fading"
+  },
+  {
    "id": 748834,
    "url": "https://athenaglauxintelligence.news/el/event/748834.html",
    "title": "President Pezeshkian commends Malaysia’s support for Iran",
@@ -1049,12 +1105,12 @@
    "title": "Tinubu orders probe into Calabar, Bauchi stampedes",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-26T16:10:30Z",
-   "last_reported": "2026-12-27T14:25:48Z",
+   "last_reported": "2026-12-27T16:40:42Z",
    "outlets": 11,
    "countries": 1,
    "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 74,
+   "confidence_pct": 75,
    "status": "spreading"
   },
   {
@@ -1077,13 +1133,13 @@
    "title": "Bangladesh on edge over Sheikh Hasina's return bid; claims of Pakistani snipers at border",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-26T15:59:05Z",
-   "last_reported": "2026-12-27T14:40:51Z",
+   "last_reported": "2026-12-27T15:25:35Z",
    "outlets": 37,
    "countries": 18,
-   "risk_score": 5.7,
+   "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 747682,
@@ -1624,12 +1680,12 @@
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-26T11:00:00Z",
    "last_reported": "2026-12-27T14:43:25Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 5.6,
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "spreading"
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 743288,
@@ -7607,20 +7663,6 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 53,
-   "status": "spreading"
-  },
-  {
-   "id": 721863,
-   "url": "https://athenaglauxintelligence.news/el/event/721863.html",
-   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-24T04:31:26Z",
-   "last_reported": "2026-12-27T03:53:48Z",
-   "outlets": 49,
-   "countries": 24,
-   "risk_score": 6.3,
-   "risk_band": "high",
-   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -23288,62 +23330,6 @@
    "risk_band": "none detected",
    "confidence_pct": 44,
    "status": "fading"
-  },
-  {
-   "id": 664300,
-   "url": "https://athenaglauxintelligence.news/el/event/664300.html",
-   "title": "MDGIF, IPMAN sign MoU to deploy 300 CNG refuelling units nationwide",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-20T15:46:00Z",
-   "last_reported": "2026-12-24T03:26:56Z",
-   "outlets": 7,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 664273,
-   "url": "https://athenaglauxintelligence.news/el/event/664273.html",
-   "title": "Modi provided stable government amid most ‘negative Opposition’: BJP",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-20T15:43:54Z",
-   "last_reported": "2026-12-20T20:13:32Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 54,
-   "status": "emerging"
-  },
-  {
-   "id": 664292,
-   "url": "https://athenaglauxintelligence.news/el/event/664292.html",
-   "title": "Israel kills 55 Gazans in first 10 days of Eisenkot government",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-20T15:41:16Z",
-   "last_reported": "2026-12-22T03:19:47Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "fading"
-  },
-  {
-   "id": 664303,
-   "url": "https://athenaglauxintelligence.news/el/event/664303.html",
-   "title": "NNPC/Seplat JV donates airstrip, 3 aircraft to Nigerian Air Force",
-   "section": "Εμπόριο & Βιομηχανία",
-   "first_reported": "2026-12-20T15:40:43Z",
-   "last_reported": "2026-12-21T10:44:54Z",
-   "outlets": 8,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "peaking"
   }
  ]
 }
