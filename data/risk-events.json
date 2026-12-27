@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-27T18:49:38Z",
+ "generated": "2026-12-27T19:21:14Z",
  "window_days": 7,
  "language": "en",
- "count": 1668,
+ "count": 1676,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 763375,
+   "url": "https://athenaglauxintelligence.news/event/763375.html",
+   "title": "Where is Bogoljub Karić During the Election Voting: No One Spotted Him",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-27T17:35:14Z",
+   "last_reported": "2026-12-27T19:13:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
+   "status": "spreading"
+  },
   {
    "id": 762710,
    "url": "https://athenaglauxintelligence.news/event/762710.html",
@@ -22,14 +36,28 @@
    "status": "spreading"
   },
   {
+   "id": 761954,
+   "url": "https://athenaglauxintelligence.news/event/761954.html",
+   "title": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-27T15:10:33Z",
+   "last_reported": "2026-12-27T18:50:39Z",
+   "outlets": 12,
+   "countries": 6,
+   "risk_score": 4.0,
+   "risk_band": "moderate",
+   "confidence_pct": 89,
+   "status": "spreading"
+  },
+  {
    "id": 761652,
    "url": "https://athenaglauxintelligence.news/event/761652.html",
    "title": "Caribbean bloc offers to mediate between Cuba, US",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T14:49:02Z",
-   "last_reported": "2026-12-27T18:27:03Z",
-   "outlets": 16,
-   "countries": 14,
+   "last_reported": "2026-12-27T18:59:43Z",
+   "outlets": 18,
+   "countries": 15,
    "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 92,
@@ -42,12 +70,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-27T14:29:00Z",
    "last_reported": "2026-12-27T18:03:00Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 5.4,
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 66,
-   "status": "peaking"
+   "confidence_pct": 74,
+   "status": "spreading"
   },
   {
    "id": 761136,
@@ -78,6 +106,20 @@
    "status": "spreading"
   },
   {
+   "id": 760939,
+   "url": "https://athenaglauxintelligence.news/event/760939.html",
+   "title": "DB officer killed, five injured in Awami League attack in Jashore: Police",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-27T13:25:00Z",
+   "last_reported": "2026-12-27T14:52:28Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 64,
+   "status": "spreading"
+  },
+  {
    "id": 760526,
    "url": "https://athenaglauxintelligence.news/event/760526.html",
    "title": "Israel's central bank governor Amir Yaron announces his resignation",
@@ -86,10 +128,10 @@
    "last_reported": "2026-12-27T17:57:47Z",
    "outlets": 16,
    "countries": 10,
-   "risk_score": 2.2,
-   "risk_band": "moderate",
+   "risk_score": 1.9,
+   "risk_band": "low",
    "confidence_pct": 87,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 760459,
@@ -108,16 +150,16 @@
   {
    "id": 760294,
    "url": "https://athenaglauxintelligence.news/event/760294.html",
-   "title": "President Zardari terms Karachi ‘jugular vein’ of Sindh, says cannot be separated",
+   "title": "'Karachi jugular vein of Sindh': President Zardari breaks silence on ongoing provinces debate",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T12:39:38Z",
-   "last_reported": "2026-12-27T15:50:27Z",
+   "last_reported": "2026-12-27T17:02:32Z",
    "outlets": 4,
    "countries": 1,
-   "risk_score": 1.4,
+   "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 61,
-   "status": "spreading"
+   "confidence_pct": 59,
+   "status": "fading"
   },
   {
    "id": 760176,
@@ -210,12 +252,12 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-27T11:49:06Z",
    "last_reported": "2026-12-27T18:42:37Z",
-   "outlets": 25,
+   "outlets": 26,
    "countries": 11,
    "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 759662,
@@ -252,11 +294,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-27T11:18:00Z",
    "last_reported": "2026-12-27T18:31:00Z",
-   "outlets": 13,
-   "countries": 10,
-   "risk_score": 5.9,
-   "risk_band": "elevated",
-   "confidence_pct": 89,
+   "outlets": 15,
+   "countries": 12,
+   "risk_score": 7.9,
+   "risk_band": "high",
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -294,12 +336,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-27T11:00:00Z",
    "last_reported": "2026-12-27T16:14:50Z",
-   "outlets": 11,
-   "countries": 9,
-   "risk_score": 6.7,
+   "outlets": 13,
+   "countries": 10,
+   "risk_score": 6.1,
    "risk_band": "high",
-   "confidence_pct": 90,
-   "status": "peaking"
+   "confidence_pct": 91,
+   "status": "fading"
   },
   {
    "id": 759180,
@@ -377,13 +419,13 @@
    "title": "Presidential elections in Serbia: Turnout at 10 o'clock stands at only 5%.",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T10:08:00Z",
-   "last_reported": "2026-12-27T18:36:00Z",
-   "outlets": 8,
+   "last_reported": "2026-12-27T19:06:55Z",
+   "outlets": 9,
    "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 89,
-   "status": "spreading"
+   "confidence_pct": 91,
+   "status": "peaking"
   },
   {
    "id": 759179,
@@ -433,10 +475,10 @@
    "title": "Iran to continue nuclear activities 'stronger than before,' nuclear chief says - report",
    "section": "Energy & Environment",
    "first_reported": "2026-12-27T09:30:07Z",
-   "last_reported": "2026-12-27T17:59:00Z",
-   "outlets": 14,
+   "last_reported": "2026-12-27T18:57:00Z",
+   "outlets": 16,
    "countries": 11,
-   "risk_score": 2.2,
+   "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 87,
    "status": "fading"
@@ -458,7 +500,7 @@
   {
    "id": 758672,
    "url": "https://athenaglauxintelligence.news/event/758672.html",
-   "title": "Russian attacks kill at least 12 across Ukraine",
+   "title": "Russian attacks kill at least 13 across Ukraine",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T09:03:00Z",
    "last_reported": "2026-12-27T17:21:07Z",
@@ -506,10 +548,10 @@
    "last_reported": "2026-12-27T17:17:38Z",
    "outlets": 9,
    "countries": 6,
-   "risk_score": 5.9,
+   "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 758184,
@@ -554,6 +596,20 @@
    "status": "fading"
   },
   {
+   "id": 760010,
+   "url": "https://athenaglauxintelligence.news/event/760010.html",
+   "title": "13 Israeli police officers injured, 10 protesters arrested during anti-govt rally in Tel Aviv",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-27T07:58:57Z",
+   "last_reported": "2026-12-27T16:58:52Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.8,
+   "risk_band": "elevated",
+   "confidence_pct": 72,
+   "status": "emerging"
+  },
+  {
    "id": 757760,
    "url": "https://athenaglauxintelligence.news/event/757760.html",
    "title": "Helicopter crash kills 4 in eastern Nepal: police",
@@ -566,6 +622,20 @@
    "risk_band": "high",
    "confidence_pct": 89,
    "status": "spreading"
+  },
+  {
+   "id": 757752,
+   "url": "https://athenaglauxintelligence.news/event/757752.html",
+   "title": "Bauchi WOWICAN mourns victims of govt house stampede",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-27T07:46:10Z",
+   "last_reported": "2026-12-27T19:48:19Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.4,
+   "risk_band": "moderate",
+   "confidence_pct": 64,
+   "status": "peaking"
   },
   {
    "id": 758111,
@@ -612,16 +682,16 @@
   {
    "id": 758371,
    "url": "https://athenaglauxintelligence.news/event/758371.html",
-   "title": "Israeli airstrikes hit Lebanon’s eastern Bekaa Valley",
+   "title": "Israeli strikes hit eastern Lebanon",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T07:07:23Z",
-   "last_reported": "2026-12-27T16:40:55Z",
-   "outlets": 12,
-   "countries": 10,
+   "last_reported": "2026-12-27T18:53:39Z",
+   "outlets": 13,
+   "countries": 11,
    "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 92,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 758759,
@@ -671,13 +741,13 @@
    "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T06:09:42Z",
-   "last_reported": "2026-12-27T13:16:36Z",
+   "last_reported": "2026-12-27T19:06:15Z",
    "outlets": 9,
    "countries": 7,
-   "risk_score": 7.4,
+   "risk_score": 6.7,
    "risk_band": "high",
-   "confidence_pct": 85,
-   "status": "spreading"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 757209,
@@ -685,13 +755,13 @@
    "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T06:00:00Z",
-   "last_reported": "2026-12-27T17:15:28Z",
+   "last_reported": "2026-12-27T19:04:00Z",
    "outlets": 6,
    "countries": 5,
    "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 85,
-   "status": "peaking"
+   "confidence_pct": 84,
+   "status": "spreading"
   },
   {
    "id": 756516,
@@ -728,12 +798,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-27T05:11:54Z",
    "last_reported": "2026-12-27T19:10:43Z",
-   "outlets": 34,
+   "outlets": 35,
    "countries": 26,
-   "risk_score": 6.8,
+   "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 756482,
@@ -797,23 +867,23 @@
    "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T04:46:28Z",
-   "last_reported": "2026-12-27T18:18:58Z",
-   "outlets": 25,
-   "countries": 19,
+   "last_reported": "2026-12-27T19:02:19Z",
+   "outlets": 26,
+   "countries": 20,
    "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 755169,
    "url": "https://athenaglauxintelligence.news/event/755169.html",
-   "title": "21 killed in stampede at Cameroon stadium ahead of French rapper Tiakola's concert",
+   "title": "At least 21 killed, 31 injured in Cameroon concert stampede",
    "section": "Culture & People",
    "first_reported": "2026-12-27T04:02:05Z",
-   "last_reported": "2026-12-27T18:40:55Z",
-   "outlets": 51,
-   "countries": 34,
+   "last_reported": "2026-12-27T19:12:00Z",
+   "outlets": 54,
+   "countries": 35,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 87,
@@ -1060,7 +1130,7 @@
   {
    "id": 752646,
    "url": "https://athenaglauxintelligence.news/event/752646.html",
-   "title": "Snow forecast for London in New Year as weather turns colder in days",
+   "title": "Snow forecast for London in New Year as weather to turn colder in days",
    "section": "Economy & Markets",
    "first_reported": "2026-12-27T00:01:05Z",
    "last_reported": "2026-12-27T15:36:23Z",
@@ -1416,10 +1486,38 @@
    "last_reported": "2026-12-27T13:09:16Z",
    "outlets": 13,
    "countries": 10,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 89,
+   "status": "fading"
+  },
+  {
+   "id": 752182,
+   "url": "https://athenaglauxintelligence.news/event/752182.html",
+   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-26T17:02:56Z",
+   "last_reported": "2026-12-27T13:23:18Z",
+   "outlets": 27,
+   "countries": 24,
    "risk_score": 6.3,
    "risk_band": "high",
-   "confidence_pct": 90,
-   "status": "spreading"
+   "confidence_pct": 89,
+   "status": "peaking"
+  },
+  {
+   "id": 748826,
+   "url": "https://athenaglauxintelligence.news/event/748826.html",
+   "title": "Nature’s website is down as publisher probes a cybersecurity incident",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-26T16:30:25Z",
+   "last_reported": "2026-12-27T18:44:53Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 2.4,
+   "risk_band": "moderate",
+   "confidence_pct": 71,
+   "status": "fading"
   },
   {
    "id": 747570,
@@ -1472,21 +1570,21 @@
    "last_reported": "2026-12-27T18:02:17Z",
    "outlets": 38,
    "countries": 18,
-   "risk_score": 6.6,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 87,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 747682,
    "url": "https://athenaglauxintelligence.news/event/747682.html",
-   "title": "Hezbollah protest blocks airport and cancels more than 30 flights",
+   "title": "Beirut airport resumes flights after Hezbollah suspends 18-hour blockade",
    "section": "Trade & Industry",
    "first_reported": "2026-12-26T15:56:00Z",
-   "last_reported": "2026-12-27T11:09:22Z",
+   "last_reported": "2026-12-27T19:11:12Z",
    "outlets": 44,
    "countries": 28,
-   "risk_score": 5.3,
+   "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "fading"
@@ -1567,13 +1665,13 @@
    "title": "Saudi-led coalition says it ‘dealt with’ 4 ships smuggling supplies to Houthis in Yemen",
    "section": "Geopolitics",
    "first_reported": "2026-12-26T15:01:05Z",
-   "last_reported": "2026-12-27T17:29:11Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.8,
+   "last_reported": "2026-12-27T18:21:24Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 0.9,
    "risk_band": "low",
-   "confidence_pct": 71,
-   "status": "fading"
+   "confidence_pct": 77,
+   "status": "peaking"
   },
   {
    "id": 746545,
@@ -1861,13 +1959,27 @@
    "title": "Ousted PM Hasina faces arrest if she returns, Bangladesh prosecutor says",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-26T12:14:18Z",
-   "last_reported": "2026-12-27T18:30:00Z",
-   "outlets": 7,
-   "countries": 5,
+   "last_reported": "2026-12-27T19:15:10Z",
+   "outlets": 8,
+   "countries": 6,
    "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 83,
+   "confidence_pct": 85,
    "status": "spreading"
+  },
+  {
+   "id": 744326,
+   "url": "https://athenaglauxintelligence.news/event/744326.html",
+   "title": "Everything travellers in Europe need to know about the start of ETIAS in 2027",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-26T12:14:09Z",
+   "last_reported": "2026-12-27T19:04:16Z",
+   "outlets": 6,
+   "countries": 9,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 55,
+   "status": "fading"
   },
   {
    "id": 744154,
@@ -2114,9 +2226,9 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-26T09:59:58Z",
    "last_reported": "2026-12-27T18:36:02Z",
-   "outlets": 14,
+   "outlets": 15,
    "countries": 12,
-   "risk_score": 4.1,
+   "risk_score": 4.0,
    "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "peaking"
@@ -2298,10 +2410,10 @@
    "last_reported": "2026-12-27T17:44:18Z",
    "outlets": 77,
    "countries": 42,
-   "risk_score": 6.8,
+   "risk_score": 6.3,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 743891,
@@ -2486,6 +2598,20 @@
    "status": "fading"
   },
   {
+   "id": 740131,
+   "url": "https://athenaglauxintelligence.news/event/740131.html",
+   "title": "'Start from your place and march for Benapole': Hasina to supporters ahead of B'desh return",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-26T06:15:00Z",
+   "last_reported": "2026-12-27T14:33:53Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 66,
+   "status": "fading"
+  },
+  {
    "id": 740415,
    "url": "https://athenaglauxintelligence.news/event/740415.html",
    "title": "FOUR PEOPLE INJURED IN TWO TRAFFIC ACCIDENTS: Taken to the emergency center, most urgently called for heart patients",
@@ -2520,8 +2646,8 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-26T05:55:25Z",
    "last_reported": "2026-12-27T18:47:58Z",
-   "outlets": 8,
-   "countries": 8,
+   "outlets": 9,
+   "countries": 9,
    "risk_score": 1.3,
    "risk_band": "low",
    "confidence_pct": 85,
@@ -3644,7 +3770,7 @@
    "countries": 1,
    "risk_score": 0.7,
    "risk_band": "low",
-   "confidence_pct": 66,
+   "confidence_pct": 67,
    "status": "fading"
   },
   {
@@ -4888,7 +5014,7 @@
    "last_reported": "2026-12-27T12:23:42Z",
    "outlets": 7,
    "countries": 1,
-   "risk_score": 3.7,
+   "risk_score": 3.6,
    "risk_band": "moderate",
    "confidence_pct": 63,
    "status": "fading"
@@ -5325,6 +5451,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 64,
+   "status": "peaking"
+  },
+  {
+   "id": 718453,
+   "url": "https://athenaglauxintelligence.news/event/718453.html",
+   "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-24T23:02:13Z",
+   "last_reported": "2026-12-27T12:38:46Z",
+   "outlets": 17,
+   "countries": 11,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 90,
    "status": "peaking"
   },
   {
@@ -6044,15 +6184,15 @@
   {
    "id": 739646,
    "url": "https://athenaglauxintelligence.news/event/739646.html",
-   "title": "Dodik turned to students before the election, calling Saičić the future president of Serbia.",
+   "title": "Saicic is a great favourite in Serbia’s presidential election.",
    "section": "Geopolitics",
    "first_reported": "2026-12-24T16:39:57Z",
-   "last_reported": "2026-12-27T06:25:00Z",
-   "outlets": 4,
-   "countries": 3,
+   "last_reported": "2026-12-27T18:20:35Z",
+   "outlets": 5,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 76,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -8702,6 +8842,20 @@
    "status": "peaking"
   },
   {
+   "id": 760775,
+   "url": "https://athenaglauxintelligence.news/event/760775.html",
+   "title": "Toyota and Nissan are challenged to counter the invasion of Chinese cars.",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-23T23:24:21Z",
+   "last_reported": "2026-12-27T15:30:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 3.2,
+   "risk_band": "moderate",
+   "confidence_pct": 63,
+   "status": "fading"
+  },
+  {
    "id": 704145,
    "url": "https://athenaglauxintelligence.news/event/704145.html",
    "title": "U.S. stocks gain as chipmakers rebound despite sticky inflation",
@@ -10612,12 +10766,12 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-23T12:07:09Z",
    "last_reported": "2026-12-27T18:47:58Z",
-   "outlets": 20,
-   "countries": 17,
-   "risk_score": 7.0,
+   "outlets": 21,
+   "countries": 18,
+   "risk_score": 7.1,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 697556,
@@ -16855,13 +17009,13 @@
    "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-22T02:58:49Z",
-   "last_reported": "2026-12-27T14:36:39Z",
+   "last_reported": "2026-12-27T18:46:51Z",
    "outlets": 23,
    "countries": 11,
-   "risk_score": 3.9,
+   "risk_score": 3.5,
    "risk_band": "moderate",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 681564,
@@ -16869,7 +17023,7 @@
    "title": "ISS astronauts undertake second spacewalk to replace cooling pump",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-22T02:49:33Z",
-   "last_reported": "2026-12-27T17:30:00Z",
+   "last_reported": "2026-12-27T19:08:41Z",
    "outlets": 29,
    "countries": 16,
    "risk_score": 2.3,
@@ -23315,48 +23469,6 @@
    "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 91,
-   "status": "fading"
-  },
-  {
-   "id": 665729,
-   "url": "https://athenaglauxintelligence.news/event/665729.html",
-   "title": "FBI arrests Nigerian woman over alleged $2.56m bank fraud in US",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-20T19:20:43Z",
-   "last_reported": "2026-12-22T16:00:31Z",
-   "outlets": 7,
-   "countries": 2,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 74,
-   "status": "fading"
-  },
-  {
-   "id": 665641,
-   "url": "https://athenaglauxintelligence.news/event/665641.html",
-   "title": "Heatwave warnings issued for 5 Australian states ahead of Christmas",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-20T19:08:23Z",
-   "last_reported": "2026-12-22T03:10:47Z",
-   "outlets": 6,
-   "countries": 2,
-   "risk_score": 4.5,
-   "risk_band": "elevated",
-   "confidence_pct": 64,
-   "status": "fading"
-  },
-  {
-   "id": 673181,
-   "url": "https://athenaglauxintelligence.news/event/673181.html",
-   "title": "Minutes of the monetary policy meeting on 15 December 2026",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-20T19:02:32Z",
-   "last_reported": "2026-12-22T23:50:00Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 72,
    "status": "fading"
   }
  ]
