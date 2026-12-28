@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-28T04:09:35Z",
+ "generated": "2026-12-28T04:28:44Z",
  "window_days": 7,
  "language": "fr",
- "count": 1657,
+ "count": 1655,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -36,6 +36,20 @@
    "status": "spreading"
   },
   {
+   "id": 767119,
+   "url": "https://athenaglauxintelligence.news/fr/event/767119.html",
+   "title": "Hybe chairman questioned by prosecutors over alleged fraudulent trading",
+   "section": "Entreprises",
+   "first_reported": "2026-12-28T02:23:18Z",
+   "last_reported": "2026-12-28T04:24:17Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 2.5,
+   "risk_band": "moderate",
+   "confidence_pct": 51,
+   "status": "spreading"
+  },
+  {
    "id": 767042,
    "url": "https://athenaglauxintelligence.news/fr/event/767042.html",
    "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
@@ -55,12 +69,12 @@
    "title": "Japan education minister Seki announces resignation amid fundraiser scandal",
    "section": "Géopolitique",
    "first_reported": "2026-12-28T00:49:33Z",
-   "last_reported": "2026-12-28T02:59:20Z",
-   "outlets": 7,
-   "countries": 4,
+   "last_reported": "2026-12-28T03:36:59Z",
+   "outlets": 8,
+   "countries": 5,
    "risk_score": 4.5,
    "risk_band": "elevated",
-   "confidence_pct": 70,
+   "confidence_pct": 74,
    "status": "spreading"
   },
   {
@@ -122,15 +136,15 @@
   {
    "id": 766037,
    "url": "https://athenaglauxintelligence.news/fr/event/766037.html",
-   "title": "Report: Three Israeli strikes target Beirut overnight",
+   "title": "Hezbollah MP says chemicals at Beirut factory caused explosions, not IDF strikes",
    "section": "Géopolitique",
    "first_reported": "2026-12-27T23:42:45Z",
-   "last_reported": "2026-12-28T02:35:28Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 4.3,
-   "risk_band": "elevated",
-   "confidence_pct": 80,
+   "last_reported": "2026-12-28T04:19:39Z",
+   "outlets": 11,
+   "countries": 8,
+   "risk_score": 7.0,
+   "risk_band": "high",
+   "confidence_pct": 85,
    "status": "spreading"
   },
   {
@@ -206,16 +220,16 @@
   {
    "id": 764630,
    "url": "https://athenaglauxintelligence.news/fr/event/764630.html",
-   "title": "Russian drone attack kills one, injures another in Kovel; several trucks set ablaze",
+   "title": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere",
    "section": "Géopolitique",
    "first_reported": "2026-12-27T20:08:10Z",
-   "last_reported": "2026-12-28T04:01:07Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 4.8,
+   "last_reported": "2026-12-28T04:15:20Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 64,
-   "status": "peaking"
+   "confidence_pct": 80,
+   "status": "spreading"
   },
   {
    "id": 764608,
@@ -265,13 +279,13 @@
    "title": "US asked Iran for direct talks, says senior Iranian official",
    "section": "Géopolitique",
    "first_reported": "2026-12-27T18:27:09Z",
-   "last_reported": "2026-12-28T03:35:29Z",
+   "last_reported": "2026-12-28T04:17:02Z",
    "outlets": 23,
    "countries": 17,
    "risk_score": 5.0,
    "risk_band": "elevated",
-   "confidence_pct": 92,
-   "status": "peaking"
+   "confidence_pct": 91,
+   "status": "spreading"
   },
   {
    "id": 763573,
@@ -727,7 +741,7 @@
    "title": "Ukraine says hit Russian factory with domestic ballistic missile",
    "section": "Géopolitique",
    "first_reported": "2026-12-27T11:18:00Z",
-   "last_reported": "2026-12-27T23:05:52Z",
+   "last_reported": "2026-12-28T04:20:54Z",
    "outlets": 17,
    "countries": 13,
    "risk_score": 6.4,
@@ -860,6 +874,20 @@
    "risk_band": "none detected",
    "confidence_pct": 56,
    "status": "spreading"
+  },
+  {
+   "id": 759058,
+   "url": "https://athenaglauxintelligence.news/fr/event/759058.html",
+   "title": "Hours of waiting - and one turning: Behind the dramatic assassination of Hezbollah Chief",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-27T10:18:40Z",
+   "last_reported": "2026-12-28T04:01:58Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 65,
+   "status": "fading"
   },
   {
    "id": 759181,
@@ -1049,13 +1077,13 @@
    "title": "Saraswat Bank suspends digital banking services over cyber incident",
    "section": "Économie et marchés",
    "first_reported": "2026-12-27T08:38:24Z",
-   "last_reported": "2026-12-28T01:25:39Z",
-   "outlets": 8,
+   "last_reported": "2026-12-28T04:15:56Z",
+   "outlets": 9,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 80,
-   "status": "peaking"
+   "confidence_pct": 82,
+   "status": "spreading"
   },
   {
    "id": 758184,
@@ -1480,16 +1508,16 @@
   {
    "id": 755169,
    "url": "https://athenaglauxintelligence.news/fr/event/755169.html",
-   "title": "At least 21 killed, 31 injured in Cameroon concert stampede",
+   "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
    "section": "Culture et personnalités",
    "first_reported": "2026-12-27T04:02:05Z",
-   "last_reported": "2026-12-28T03:05:27Z",
+   "last_reported": "2026-12-28T04:01:28Z",
    "outlets": 60,
    "countries": 36,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 755006,
@@ -1581,7 +1609,7 @@
    "title": "New growth drivers lift China's industrial profits 14.8 pct in first 11 months",
    "section": "Entreprises",
    "first_reported": "2026-12-27T02:49:37Z",
-   "last_reported": "2026-12-28T00:20:06Z",
+   "last_reported": "2026-12-28T04:24:02Z",
    "outlets": 11,
    "countries": 7,
    "risk_score": 0.0,
@@ -2264,13 +2292,13 @@
   {
    "id": 747682,
    "url": "https://athenaglauxintelligence.news/fr/event/747682.html",
-   "title": "Beirut airport resumes flights after Hezbollah suspends 18-hour blockade",
+   "title": "Hezbollah protest blocks airport and cancels more than 30 flights",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-26T15:56:00Z",
-   "last_reported": "2026-12-27T19:11:12Z",
-   "outlets": 43,
+   "last_reported": "2026-12-28T03:30:00Z",
+   "outlets": 44,
    "countries": 28,
-   "risk_score": 5.7,
+   "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "fading"
@@ -2953,12 +2981,12 @@
    "title": "Trump calls Fed the ‘biggest’ US enemy over China or Russia",
    "section": "Économie et marchés",
    "first_reported": "2026-12-26T11:00:00Z",
-   "last_reported": "2026-12-28T03:07:33Z",
-   "outlets": 12,
-   "countries": 8,
+   "last_reported": "2026-12-28T03:55:21Z",
+   "outlets": 13,
+   "countries": 9,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -3037,9 +3065,9 @@
    "title": "Sheikh Hasina on her way to Bangladesh border — reports",
    "section": "Géopolitique",
    "first_reported": "2026-12-26T09:59:58Z",
-   "last_reported": "2026-12-28T03:53:59Z",
-   "outlets": 22,
-   "countries": 16,
+   "last_reported": "2026-12-28T04:10:46Z",
+   "outlets": 24,
+   "countries": 18,
    "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 88,
@@ -5809,13 +5837,13 @@
    "title": "Tokayev appoints ambassadors to Azerbaijan, Türkiye and North Macedonia",
    "section": "Géopolitique",
    "first_reported": "2026-12-25T04:54:07Z",
-   "last_reported": "2026-12-25T05:11:01Z",
+   "last_reported": "2026-12-28T04:08:19Z",
    "outlets": 4,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 66,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 721707,
@@ -9150,20 +9178,6 @@
    "status": "spreading"
   },
   {
-   "id": 721863,
-   "url": "https://athenaglauxintelligence.news/fr/event/721863.html",
-   "title": "Ousted former Bangladesh PM Hasina nears border for risky return",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-24T04:31:26Z",
-   "last_reported": "2026-12-28T03:57:25Z",
-   "outlets": 49,
-   "countries": 24,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "fading"
-  },
-  {
    "id": 707694,
    "url": "https://athenaglauxintelligence.news/fr/event/707694.html",
    "title": "Uzbekistan to increase electricity generation at thermal power plants to 16bn kWh during autumn-winter season",
@@ -11675,13 +11689,13 @@
    "title": "Israeli strikes on Gaza kill at least 11, including child",
    "section": "Géopolitique",
    "first_reported": "2026-12-23T12:07:09Z",
-   "last_reported": "2026-12-27T18:47:58Z",
+   "last_reported": "2026-12-28T04:04:18Z",
    "outlets": 21,
    "countries": 18,
-   "risk_score": 7.1,
+   "risk_score": 6.6,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 697556,
@@ -23161,48 +23175,6 @@
    "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 70,
-   "status": "fading"
-  },
-  {
-   "id": 668582,
-   "url": "https://athenaglauxintelligence.news/fr/event/668582.html",
-   "title": "Malaysia PM Anwar rejects calls to dissolve parliament",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-21T04:25:58Z",
-   "last_reported": "2026-12-22T18:25:55Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 73,
-   "status": "fading"
-  },
-  {
-   "id": 668658,
-   "url": "https://athenaglauxintelligence.news/fr/event/668658.html",
-   "title": "Ex-Deputy Prime Minister Khupe declared national heroine",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-21T04:21:14Z",
-   "last_reported": "2026-12-23T15:30:34Z",
-   "outlets": 7,
-   "countries": 3,
-   "risk_score": 4.9,
-   "risk_band": "elevated",
-   "confidence_pct": 81,
-   "status": "fading"
-  },
-  {
-   "id": 670795,
-   "url": "https://athenaglauxintelligence.news/fr/event/670795.html",
-   "title": "Warren Buffett to Jensen Huang: Business leaders who made global headlines in 2026",
-   "section": "Entreprises",
-   "first_reported": "2026-12-21T04:20:29Z",
-   "last_reported": "2026-12-23T22:31:20Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 1.2,
-   "risk_band": "low",
-   "confidence_pct": 73,
    "status": "fading"
   }
  ]
