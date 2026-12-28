@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-28T22:22:41Z",
+ "generated": "2026-12-28T22:53:19Z",
  "window_days": 7,
  "language": "en",
- "count": 1569,
+ "count": 1570,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -83,10 +83,10 @@
    "title": "Russia's Putin admits Finland missile incursion, blames technical fault",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T16:01:00Z",
-   "last_reported": "2026-12-28T22:21:39Z",
-   "outlets": 31,
-   "countries": 25,
-   "risk_score": 6.1,
+   "last_reported": "2026-12-28T22:24:30Z",
+   "outlets": 32,
+   "countries": 26,
+   "risk_score": 6.0,
    "risk_band": "high",
    "confidence_pct": 92,
    "status": "peaking"
@@ -118,6 +118,20 @@
    "risk_band": "elevated",
    "confidence_pct": 65,
    "status": "spreading"
+  },
+  {
+   "id": 775801,
+   "url": "https://athenaglauxintelligence.news/event/775801.html",
+   "title": "EU urges Trump to show restraint after US strikes on Cuba",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-28T15:32:02Z",
+   "last_reported": "2026-12-28T22:44:15Z",
+   "outlets": 11,
+   "countries": 9,
+   "risk_score": 2.4,
+   "risk_band": "moderate",
+   "confidence_pct": 91,
+   "status": "fading"
   },
   {
    "id": 775905,
@@ -201,6 +215,20 @@
    "risk_score": 2.0,
    "risk_band": "moderate",
    "confidence_pct": 67,
+   "status": "spreading"
+  },
+  {
+   "id": 775115,
+   "url": "https://athenaglauxintelligence.news/event/775115.html",
+   "title": "After the U.S. attack, President of Cuba takes part in a demonstration in front of the American embassy in Havana",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-28T14:05:35Z",
+   "last_reported": "2026-12-28T22:34:37Z",
+   "outlets": 9,
+   "countries": 8,
+   "risk_score": 4.0,
+   "risk_band": "moderate",
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -307,13 +335,13 @@
    "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
    "section": "Business",
    "first_reported": "2026-12-28T12:37:01Z",
-   "last_reported": "2026-12-28T18:48:05Z",
-   "outlets": 4,
-   "countries": 4,
+   "last_reported": "2026-12-28T21:51:32Z",
+   "outlets": 5,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 71,
-   "status": "peaking"
+   "confidence_pct": 75,
+   "status": "emerging"
   },
   {
    "id": 774248,
@@ -330,13 +358,27 @@
    "status": "peaking"
   },
   {
+   "id": 773837,
+   "url": "https://athenaglauxintelligence.news/event/773837.html",
+   "title": "Storm Batters US Northeast, Canceling Hundreds of Flights",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-28T12:20:31Z",
+   "last_reported": "2026-12-28T22:21:50Z",
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 5.6,
+   "risk_band": "elevated",
+   "confidence_pct": 84,
+   "status": "spreading"
+  },
+  {
    "id": 773702,
    "url": "https://athenaglauxintelligence.news/event/773702.html",
    "title": "Cuba severs diplomatic ties with US",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T12:13:00Z",
-   "last_reported": "2026-12-28T22:05:25Z",
-   "outlets": 38,
+   "last_reported": "2026-12-28T22:43:48Z",
+   "outlets": 39,
    "countries": 30,
    "risk_score": 6.2,
    "risk_band": "high",
@@ -406,9 +448,9 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-28T11:40:39Z",
    "last_reported": "2026-12-28T21:59:32Z",
-   "outlets": 23,
-   "countries": 16,
-   "risk_score": 7.8,
+   "outlets": 24,
+   "countries": 17,
+   "risk_score": 7.9,
    "risk_band": "high",
    "confidence_pct": 88,
    "status": "peaking"
@@ -419,12 +461,12 @@
    "title": "Just when you thought it was SAFE to dip your toes in the water - US strikes Cuba",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T11:36:48Z",
-   "last_reported": "2026-12-28T16:35:06Z",
+   "last_reported": "2026-12-28T22:09:50Z",
    "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.8,
+   "countries": 4,
+   "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 66,
+   "confidence_pct": 70,
    "status": "emerging"
   },
   {
@@ -685,7 +727,7 @@
    "title": "World condemns Trump's strikes on Cuba",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T10:02:20Z",
-   "last_reported": "2026-12-28T21:56:32Z",
+   "last_reported": "2026-12-28T22:45:38Z",
    "outlets": 59,
    "countries": 33,
    "risk_score": 5.7,
@@ -822,16 +864,16 @@
   {
    "id": 772466,
    "url": "https://athenaglauxintelligence.news/event/772466.html",
-   "title": "The 5 scenarios for what happens next after Trump strikes Cuba",
+   "title": "Trump’s Cuba strikes: The 5 scenarios for what happens next",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T09:35:35Z",
    "last_reported": "2026-12-28T21:57:40Z",
    "outlets": 20,
    "countries": 14,
-   "risk_score": 1.8,
+   "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 89,
-   "status": "peaking"
+   "confidence_pct": 88,
+   "status": "spreading"
   },
   {
    "id": 771712,
@@ -850,16 +892,16 @@
   {
    "id": 771623,
    "url": "https://athenaglauxintelligence.news/event/771623.html",
-   "title": "Cuba calls for emergency meeting of UN Security Council after US strikes",
+   "title": "UN Security Council to hold emergency meeting on Cuba on Dec 29",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T09:30:10Z",
-   "last_reported": "2026-12-28T21:57:48Z",
-   "outlets": 19,
-   "countries": 15,
-   "risk_score": 6.8,
+   "last_reported": "2026-12-28T22:34:00Z",
+   "outlets": 21,
+   "countries": 16,
+   "risk_score": 6.9,
    "risk_band": "high",
    "confidence_pct": 93,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 771631,
@@ -1592,16 +1634,16 @@
   {
    "id": 768720,
    "url": "https://athenaglauxintelligence.news/event/768720.html",
-   "title": "One Dead, About 10 Missing After Building Collapses in Germany",
+   "title": "Germany building collapse leaves two dead, several missing",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-28T03:47:49Z",
-   "last_reported": "2026-12-28T19:39:12Z",
+   "last_reported": "2026-12-28T22:43:53Z",
    "outlets": 25,
    "countries": 20,
-   "risk_score": 6.2,
-   "risk_band": "high",
+   "risk_score": 5.8,
+   "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 767770,
@@ -1702,15 +1744,29 @@
    "status": "spreading"
   },
   {
+   "id": 767788,
+   "url": "https://athenaglauxintelligence.news/event/767788.html",
+   "title": "Knesset bill would impose nationwide pork ban, ending bacon imports in Israel",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-28T03:15:00Z",
+   "last_reported": "2026-12-28T22:12:42Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 56,
+   "status": "fading"
+  },
+  {
    "id": 767658,
    "url": "https://athenaglauxintelligence.news/event/767658.html",
-   "title": "Trump says US launched strike against Cuba",
+   "title": "Trump gives shifting justifications for Cuba strikes",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T03:10:57Z",
-   "last_reported": "2026-12-28T17:47:24Z",
+   "last_reported": "2026-12-28T22:22:02Z",
    "outlets": 46,
    "countries": 31,
-   "risk_score": 4.4,
+   "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 89,
    "status": "fading"
@@ -2693,7 +2749,7 @@
    "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 93,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 763365,
@@ -2750,20 +2806,6 @@
    "risk_band": "high",
    "confidence_pct": 91,
    "status": "spreading"
-  },
-  {
-   "id": 762903,
-   "url": "https://athenaglauxintelligence.news/event/762903.html",
-   "title": "Bauchi Stampede: Tuggar calls for probe, stronger crowd-control measures",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-27T17:03:51Z",
-   "last_reported": "2026-12-28T14:45:47Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 4.9,
-   "risk_band": "elevated",
-   "confidence_pct": 63,
-   "status": "peaking"
   },
   {
    "id": 762879,
@@ -2855,7 +2897,7 @@
    "title": "Zelenskyy says Russia preparing new massive strike on Ukraine involving around 70 missiles",
    "section": "Geopolitics",
    "first_reported": "2026-12-27T15:59:49Z",
-   "last_reported": "2026-12-28T17:49:47Z",
+   "last_reported": "2026-12-28T22:10:19Z",
    "outlets": 8,
    "countries": 8,
    "risk_score": 0.0,
@@ -4020,10 +4062,10 @@
    "last_reported": "2026-12-28T18:36:40Z",
    "outlets": 14,
    "countries": 1,
-   "risk_score": 5.4,
+   "risk_score": 5.0,
    "risk_band": "elevated",
    "confidence_pct": 80,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 757415,
@@ -4360,6 +4402,20 @@
    "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "fading"
+  },
+  {
+   "id": 755430,
+   "url": "https://athenaglauxintelligence.news/event/755430.html",
+   "title": "Finland says Putin blamed violation of Finnish airspace by Russian Kh-101 missile on technical malfunction",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-27T04:15:00Z",
+   "last_reported": "2026-12-28T18:13:47Z",
+   "outlets": 25,
+   "countries": 16,
+   "risk_score": 3.4,
+   "risk_band": "moderate",
+   "confidence_pct": 91,
+   "status": "spreading"
   },
   {
    "id": 755044,
@@ -5585,13 +5641,13 @@
    "title": "Trump says he won't sign chip export control bill, but will allow it to become law",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-26T14:00:00Z",
-   "last_reported": "2026-12-28T15:13:10Z",
+   "last_reported": "2026-12-28T22:17:07Z",
    "outlets": 63,
    "countries": 37,
-   "risk_score": 2.5,
+   "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 86,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 745496,
@@ -8523,14 +8579,14 @@
    "id": 751544,
    "url": "https://athenaglauxintelligence.news/event/751544.html",
    "title": "Renault issues emergency recall of 2,200 Alpine cars",
-   "section": "Geopolitics",
+   "section": "Accidents & emergencies",
    "first_reported": "2026-12-25T09:20:10Z",
-   "last_reported": "2026-12-27T03:45:55Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-12-28T22:25:50Z",
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 3.6,
    "risk_band": "moderate",
-   "confidence_pct": 63,
+   "confidence_pct": 70,
    "status": "fading"
   },
   {
@@ -10860,7 +10916,7 @@
   {
    "id": 713475,
    "url": "https://athenaglauxintelligence.news/event/713475.html",
-   "title": "ExxonMobil Withdraws From Southwest of Crete Block and Shifts to Ionian Sea",
+   "title": "ExxonMobil Withdraws From Crete Block and Shifts to Ionian Sea",
    "section": "Business",
    "first_reported": "2026-12-24T14:00:38Z",
    "last_reported": "2026-12-28T15:04:29Z",
@@ -11672,7 +11728,7 @@
   {
    "id": 709047,
    "url": "https://athenaglauxintelligence.news/event/709047.html",
-   "title": "One person injured in west Belfast house fire",
+   "title": "One person dead following Belfast house fire",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-24T08:34:41Z",
    "last_reported": "2026-12-28T20:22:13Z",
@@ -21190,6 +21246,20 @@
    "status": "peaking"
   },
   {
+   "id": 681272,
+   "url": "https://athenaglauxintelligence.news/event/681272.html",
+   "title": "Sheikh Hasina unlikely to attempt second Bangladesh return: son",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-22T02:58:49Z",
+   "last_reported": "2026-12-28T20:28:14Z",
+   "outlets": 29,
+   "countries": 14,
+   "risk_score": 3.5,
+   "risk_band": "moderate",
+   "confidence_pct": 86,
+   "status": "fading"
+  },
+  {
    "id": 681564,
    "url": "https://athenaglauxintelligence.news/event/681564.html",
    "title": "ISS Astronauts Partially Repair Cooling System During 2nd Spacewalk",
@@ -21916,62 +21986,6 @@
    "risk_band": "none detected",
    "confidence_pct": 66,
    "status": "peaking"
-  },
-  {
-   "id": 679390,
-   "url": "https://athenaglauxintelligence.news/event/679390.html",
-   "title": "US approves $12bn Saudi missile warning system sale",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-21T22:42:18Z",
-   "last_reported": "2026-12-23T01:25:56Z",
-   "outlets": 29,
-   "countries": 25,
-   "risk_score": 4.8,
-   "risk_band": "elevated",
-   "confidence_pct": 88,
-   "status": "peaking"
-  },
-  {
-   "id": 679262,
-   "url": "https://athenaglauxintelligence.news/event/679262.html",
-   "title": "Trump imposes 100% tariff on anthracite coal imports",
-   "section": "Trade & Industry",
-   "first_reported": "2026-12-21T22:42:02Z",
-   "last_reported": "2026-12-25T19:13:10Z",
-   "outlets": 22,
-   "countries": 13,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 91,
-   "status": "fading"
-  },
-  {
-   "id": 679407,
-   "url": "https://athenaglauxintelligence.news/event/679407.html",
-   "title": "Rep. Lauren Boebert resigns early from House of Representatives",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-21T22:41:18Z",
-   "last_reported": "2026-12-22T16:29:28Z",
-   "outlets": 7,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 82,
-   "status": "peaking"
-  },
-  {
-   "id": 679246,
-   "url": "https://athenaglauxintelligence.news/event/679246.html",
-   "title": "Russian attack on Kyiv leaves two dead and 18 injured, causing widespread damage",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-21T22:37:00Z",
-   "last_reported": "2026-12-23T09:36:00Z",
-   "outlets": 12,
-   "countries": 8,
-   "risk_score": 6.1,
-   "risk_band": "high",
-   "confidence_pct": 89,
-   "status": "spreading"
   }
  ]
 }
