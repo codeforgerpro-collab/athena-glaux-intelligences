@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-29T19:47Z",
+ "generated": "2026-12-29T19:59Z",
  "source": "https://athenaglauxintelligence.news/questions-of-the-day.html",
  "note": "Public view: questions, allowed answers, settlement source and date. No forecasts - those are on Omphalos.",
  "summary": {
-  "running": 13,
+  "running": 15,
   "resolved": 5,
   "scored": 5,
   "hits": 1,
@@ -44,7 +44,7 @@
   },
   {
    "cat": "maritime",
-   "open": 3,
+   "open": 5,
    "next": 2,
    "resolved": 2,
    "scored": 2,
@@ -62,7 +62,7 @@
   },
   {
    "cat": "__all__",
-   "open": 13,
+   "open": 15,
    "next": 2,
    "resolved": 5,
    "scored": 5,
@@ -775,6 +775,78 @@
    },
    "date": "2027-01-23",
    "days": 25
+  },
+  {
+   "id": "QD-2026-023",
+   "area": {
+    "en": "Shipping and maritime chokepoints",
+    "el": "Ναυτιλία και θαλάσσια περάσματα",
+    "fr": "Transport maritime et détroits"
+   },
+   "question": {
+    "en": "Over the seven days ending 24 January 2027, will the average daily number of ships transiting the Bosporus, as published by IMF PortWatch (Daily Chokepoint Transit Calls), be more than 5% higher, within 5%, or more than 5% lower than the average of the seven days ending 27 December 2026 (47.6 ships a day)? (Up = more than 5% higher; Steady = within 5%; Down = more than 5% lower.)",
+    "el": "Τις επτά ημέρες έως τις 24 Ιανουαρίου 2027, ο μέσος ημερήσιος αριθμός πλοίων που διέρχονται από τον Βόσπορο, όπως δημοσιεύεται από το IMF PortWatch (Daily Chokepoint Transit Calls), θα είναι πάνω από 5% υψηλότερος, εντός 5% ή πάνω από 5% χαμηλότερος από τον μέσο όρο των επτά ημερών έως τις 27 Δεκεμβρίου 2026 (47,6 πλοία την ημέρα); (Άνοδος = πάνω από 5% υψηλότερος· Σταθερότητα = εντός 5%· Πτώση = πάνω από 5% χαμηλότερος.)",
+    "fr": "Sur les sept jours se terminant le 24 janvier 2027, le nombre moyen de navires transitant chaque jour par le Bosphore, tel que publié par IMF PortWatch (Daily Chokepoint Transit Calls), sera-t-il supérieur de plus de 5 %, à moins de 5 % près, ou inférieur de plus de 10 % à la moyenne des sept jours se terminant le 27 décembre 2026 (47,6 navires par jour) ? (Hausse = plus de 5 % au-dessus ; Stable = à moins de 5 % près ; Baisse = plus de 5 % en dessous.)"
+   },
+   "answers": [
+    "Up",
+    "Steady",
+    "Down",
+    "Other"
+   ],
+   "type": "multi",
+   "stakes": "medium",
+   "set_on": "2026-12-29",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "maritime",
+   "sealed_at": "2026-12-29T19:58Z",
+   "fingerprint": "dc4c64f74033d1cd6405c6d5300c51219b38e1388689d200acecab331b893448",
+   "revisions": 0,
+   "revised_at": null,
+   "source": {
+    "en": "IMF PortWatch, Daily Chokepoint Transit Calls (Bosporus Strait), seven days ending 24 January 2027, read on 3 February 2027",
+    "el": "IMF PortWatch, Daily Chokepoint Transit Calls (Bosporus Strait), επτά ημέρες έως τις 24 Ιανουαρίου 2027, ανάγνωση στις 3 Φεβρουαρίου 2027",
+    "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Bosporus Strait), sept jours se terminant le 24 janvier 2027, lu le 3 février 2027"
+   },
+   "date": "2027-02-03",
+   "days": 36
+  },
+  {
+   "id": "QD-2026-024",
+   "area": {
+    "en": "Shipping and maritime chokepoints",
+    "el": "Ναυτιλία και θαλάσσια περάσματα",
+    "fr": "Transport maritime et détroits"
+   },
+   "question": {
+    "en": "Over the seven days ending 24 January 2027, will the average daily number of ships transiting the Suez Canal, as published by IMF PortWatch (Daily Chokepoint Transit Calls), be more than 5% higher, within 5%, or more than 5% lower than the average of the seven days ending 27 December 2026 (44.7 ships a day)? (Up = more than 5% higher; Steady = within 5%; Down = more than 5% lower.)",
+    "el": "Τις επτά ημέρες έως τις 24 Ιανουαρίου 2027, ο μέσος ημερήσιος αριθμός πλοίων που διέρχονται από τη Διώρυγα του Σουέζ, όπως δημοσιεύεται από το IMF PortWatch (Daily Chokepoint Transit Calls), θα είναι πάνω από 5% υψηλότερος, εντός 5% ή πάνω από 5% χαμηλότερος από τον μέσο όρο των επτά ημερών έως τις 27 Δεκεμβρίου 2026 (44,7 πλοία την ημέρα); (Άνοδος = πάνω από 5% υψηλότερος· Σταθερότητα = εντός 5%· Πτώση = πάνω από 5% χαμηλότερος.)",
+    "fr": "Sur les sept jours se terminant le 24 janvier 2027, le nombre moyen de navires transitant chaque jour par le canal de Suez, tel que publié par IMF PortWatch (Daily Chokepoint Transit Calls), sera-t-il supérieur de plus de 5 %, à moins de 5 % près, ou inférieur de plus de 10 % à la moyenne des sept jours se terminant le 27 décembre 2026 (44,7 navires par jour) ? (Hausse = plus de 5 % au-dessus ; Stable = à moins de 5 % près ; Baisse = plus de 5 % en dessous.)"
+   },
+   "answers": [
+    "Up",
+    "Steady",
+    "Down",
+    "Other"
+   ],
+   "type": "multi",
+   "stakes": "medium",
+   "set_on": "2026-12-29",
+   "status": "open",
+   "grade": "after_repair",
+   "category": "maritime",
+   "sealed_at": "2026-12-29T19:58Z",
+   "fingerprint": "0770f2759767ab8d7b7844dfccdb7d094fb8f915cba48bd4d76b95e741eb1d35",
+   "revisions": 0,
+   "revised_at": null,
+   "source": {
+    "en": "IMF PortWatch, Daily Chokepoint Transit Calls (Suez Canal), seven days ending 24 January 2027, read on 3 February 2027",
+    "el": "IMF PortWatch, Daily Chokepoint Transit Calls (Suez Canal), επτά ημέρες έως τις 24 Ιανουαρίου 2027, ανάγνωση στις 3 Φεβρουαρίου 2027",
+    "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Suez Canal), sept jours se terminant le 24 janvier 2027, lu le 3 février 2027"
+   },
+   "date": "2027-02-03",
+   "days": 36
   }
  ]
 }
