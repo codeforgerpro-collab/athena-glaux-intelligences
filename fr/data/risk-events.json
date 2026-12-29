@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-29T09:05:09Z",
+ "generated": "2026-12-29T09:26:39Z",
  "window_days": 7,
  "language": "fr",
- "count": 1557,
+ "count": 1558,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -36,17 +36,31 @@
    "status": "spreading"
   },
   {
+   "id": 782994,
+   "url": "https://athenaglauxintelligence.news/fr/event/782994.html",
+   "title": "German rescuers race to find six in rubble of collapsed building",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-29T07:25:01Z",
+   "last_reported": "2026-12-29T08:31:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 3.7,
+   "risk_band": "moderate",
+   "confidence_pct": 66,
+   "status": "spreading"
+  },
+  {
    "id": 782842,
    "url": "https://athenaglauxintelligence.news/fr/event/782842.html",
    "title": "Saudi Prince Alwaleed’s firm sells $2 billion of global stocks",
    "section": "Économie et marchés",
    "first_reported": "2026-12-29T06:53:52Z",
-   "last_reported": "2026-12-29T08:36:01Z",
-   "outlets": 3,
-   "countries": 2,
+   "last_reported": "2026-12-29T09:15:48Z",
+   "outlets": 4,
+   "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 63,
+   "confidence_pct": 69,
    "status": "spreading"
   },
   {
@@ -75,20 +89,6 @@
    "risk_score": 5.0,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "spreading"
-  },
-  {
-   "id": 781877,
-   "url": "https://athenaglauxintelligence.news/fr/event/781877.html",
-   "title": "Cuba Defiant As Trump Threatens More US Attacks",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-29T05:24:53Z",
-   "last_reported": "2026-12-29T06:58:51Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 4.9,
-   "risk_band": "elevated",
-   "confidence_pct": 79,
    "status": "spreading"
   },
   {
@@ -125,12 +125,12 @@
    "title": "Indian seafarer killed in drone strike on Antigua and Barbuda-flagged vessel",
    "section": "Géopolitique",
    "first_reported": "2026-12-29T05:00:11Z",
-   "last_reported": "2026-12-29T08:28:45Z",
-   "outlets": 9,
-   "countries": 5,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
-   "confidence_pct": 87,
+   "last_reported": "2026-12-29T09:10:33Z",
+   "outlets": 12,
+   "countries": 7,
+   "risk_score": 6.3,
+   "risk_band": "high",
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -229,6 +229,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 62,
+   "status": "peaking"
+  },
+  {
+   "id": 781877,
+   "url": "https://athenaglauxintelligence.news/fr/event/781877.html",
+   "title": "Cuba Defiant As Trump Threatens More US Attacks",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-29T03:00:00Z",
+   "last_reported": "2026-12-29T06:58:51Z",
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 83,
    "status": "peaking"
   },
   {
@@ -411,20 +425,6 @@
    "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 87,
-   "status": "spreading"
-  },
-  {
-   "id": 779416,
-   "url": "https://athenaglauxintelligence.news/fr/event/779416.html",
-   "title": "Anti-war protests sweep US cities over attack on Cuba",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-28T23:50:04Z",
-   "last_reported": "2026-12-29T08:01:08Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 70,
    "status": "spreading"
   },
   {
@@ -808,16 +808,16 @@
   {
    "id": 778243,
    "url": "https://athenaglauxintelligence.news/fr/event/778243.html",
-   "title": "SERBIA'S AMBASSADOR IS STATING AFTER THE ATTACK ON CUBA: This is what is happening to our citizens who are there",
+   "title": "US advises citizens to reconsider travel to Cuba",
    "section": "Géopolitique",
    "first_reported": "2026-12-28T17:50:17Z",
-   "last_reported": "2026-12-29T06:01:00Z",
-   "outlets": 9,
-   "countries": 7,
-   "risk_score": 1.7,
+   "last_reported": "2026-12-29T09:07:51Z",
+   "outlets": 10,
+   "countries": 8,
+   "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 87,
-   "status": "spreading"
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 776728,
@@ -839,13 +839,13 @@
    "title": "Ukraine strikes Russian Pantsir-S2 system near Adler, drone hub in Donetsk",
    "section": "Géopolitique",
    "first_reported": "2026-12-28T17:23:00Z",
-   "last_reported": "2026-12-29T04:50:00Z",
-   "outlets": 4,
+   "last_reported": "2026-12-29T09:09:38Z",
+   "outlets": 5,
    "countries": 2,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 72,
-   "status": "emerging"
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 76,
+   "status": "fading"
   },
   {
    "id": 776503,
@@ -914,6 +914,20 @@
    "countries": 3,
    "risk_score": 4.9,
    "risk_band": "elevated",
+   "confidence_pct": 72,
+   "status": "fading"
+  },
+  {
+   "id": 776460,
+   "url": "https://athenaglauxintelligence.news/fr/event/776460.html",
+   "title": "Donald Tusk criticises the Slovak Prime Minister's meeting with Vladimir Putin. There's an answer from the Kremlin.",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-28T16:45:14Z",
+   "last_reported": "2026-12-29T08:06:00Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 1.9,
+   "risk_band": "low",
    "confidence_pct": 72,
    "status": "fading"
   },
@@ -993,13 +1007,13 @@
    "title": "African Union calls for restraint after US strikes on Cuba",
    "section": "Géopolitique",
    "first_reported": "2026-12-28T15:51:00Z",
-   "last_reported": "2026-12-29T07:02:39Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 81,
-   "status": "fading"
+   "last_reported": "2026-12-29T09:08:33Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 84,
+   "status": "peaking"
   },
   {
    "id": 776029,
@@ -1021,12 +1035,12 @@
    "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
    "section": "Géopolitique",
    "first_reported": "2026-12-28T15:42:46Z",
-   "last_reported": "2026-12-29T06:31:11Z",
-   "outlets": 29,
-   "countries": 17,
-   "risk_score": 6.2,
-   "risk_band": "high",
-   "confidence_pct": 91,
+   "last_reported": "2026-12-29T08:00:50Z",
+   "outlets": 30,
+   "countries": 18,
+   "risk_score": 6.0,
+   "risk_band": "elevated",
+   "confidence_pct": 90,
    "status": "peaking"
   },
   {
@@ -1035,7 +1049,7 @@
    "title": "Philippines urges restraint, respect for int'l law over U.S. strikes on Cuba",
    "section": "Géopolitique",
    "first_reported": "2026-12-28T15:32:02Z",
-   "last_reported": "2026-12-29T08:29:34Z",
+   "last_reported": "2026-12-29T09:00:46Z",
    "outlets": 23,
    "countries": 20,
    "risk_score": 3.2,
@@ -1119,12 +1133,12 @@
    "title": "Poundstretcher ‘nearing administration’ with thousands of jobs at risk",
    "section": "Entreprises",
    "first_reported": "2026-12-28T14:34:10Z",
-   "last_reported": "2026-12-29T09:03:56Z",
-   "outlets": 5,
+   "last_reported": "2026-12-29T09:07:13Z",
+   "outlets": 9,
    "countries": 1,
-   "risk_score": 1.2,
+   "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 61,
+   "confidence_pct": 70,
    "status": "spreading"
   },
   {
@@ -1148,11 +1162,11 @@
    "section": "Économie et marchés",
    "first_reported": "2026-12-28T14:15:09Z",
    "last_reported": "2026-12-29T05:14:00Z",
-   "outlets": 3,
-   "countries": 3,
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 64,
+   "confidence_pct": 71,
    "status": "fading"
   },
   {
@@ -1224,20 +1238,6 @@
    "risk_band": "none detected",
    "confidence_pct": 56,
    "status": "emerging"
-  },
-  {
-   "id": 774613,
-   "url": "https://athenaglauxintelligence.news/fr/event/774613.html",
-   "title": "Around 40 rally outside US embassy in solidarity with Cuba",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-28T13:41:37Z",
-   "last_reported": "2026-12-29T08:22:39Z",
-   "outlets": 9,
-   "countries": 8,
-   "risk_score": 4.1,
-   "risk_band": "elevated",
-   "confidence_pct": 84,
-   "status": "spreading"
   },
   {
    "id": 774614,
@@ -1372,12 +1372,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-28T12:34:00Z",
    "last_reported": "2026-12-29T09:00:00Z",
-   "outlets": 13,
-   "countries": 10,
-   "risk_score": 2.7,
+   "outlets": 14,
+   "countries": 11,
+   "risk_score": 2.5,
    "risk_band": "moderate",
-   "confidence_pct": 89,
-   "status": "peaking"
+   "confidence_pct": 90,
+   "status": "fading"
   },
   {
    "id": 773837,
@@ -1497,10 +1497,10 @@
    "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
    "section": "Géopolitique",
    "first_reported": "2026-12-28T11:43:06Z",
-   "last_reported": "2026-12-29T06:18:53Z",
-   "outlets": 34,
+   "last_reported": "2026-12-29T09:07:18Z",
+   "outlets": 35,
    "countries": 23,
-   "risk_score": 6.6,
+   "risk_score": 6.4,
    "risk_band": "high",
    "confidence_pct": 92,
    "status": "fading"
@@ -1582,12 +1582,12 @@
    "section": "Économie et marchés",
    "first_reported": "2026-12-28T11:18:26Z",
    "last_reported": "2026-12-29T09:00:29Z",
-   "outlets": 12,
-   "countries": 8,
+   "outlets": 13,
+   "countries": 9,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 772861,
@@ -1630,6 +1630,20 @@
    "risk_band": "high",
    "confidence_pct": 79,
    "status": "emerging"
+  },
+  {
+   "id": 772919,
+   "url": "https://athenaglauxintelligence.news/fr/event/772919.html",
+   "title": "Global banks focusing tech resources on cyber defenses as AI fuels hacking threats",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-28T11:03:10Z",
+   "last_reported": "2026-12-29T09:10:11Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 2.3,
+   "risk_band": "moderate",
+   "confidence_pct": 61,
+   "status": "fading"
   },
   {
    "id": 772920,
@@ -1833,7 +1847,7 @@
    "title": "Cambodia voices concern over U.S. military strikes on Cuba",
    "section": "Géopolitique",
    "first_reported": "2026-12-28T10:05:27Z",
-   "last_reported": "2026-12-29T08:57:24Z",
+   "last_reported": "2026-12-29T09:16:09Z",
    "outlets": 15,
    "countries": 12,
    "risk_score": 2.2,
@@ -1861,13 +1875,13 @@
    "title": "Awami League's central office in Gulistan being demolished",
    "section": "Géopolitique",
    "first_reported": "2026-12-28T09:55:00Z",
-   "last_reported": "2026-12-29T04:05:59Z",
+   "last_reported": "2026-12-29T09:14:40Z",
    "outlets": 4,
    "countries": 2,
-   "risk_score": 2.2,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 60,
-   "status": "fading"
+   "confidence_pct": 61,
+   "status": "peaking"
   },
   {
    "id": 771975,
@@ -2108,6 +2122,20 @@
    "status": "peaking"
   },
   {
+   "id": 771477,
+   "url": "https://athenaglauxintelligence.news/fr/event/771477.html",
+   "title": "Authorities Promise Residents $180 Amid Ongoing Emergency in Russian Arctic Town",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-28T09:18:20Z",
+   "last_reported": "2026-12-29T09:07:25Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.2,
+   "risk_band": "moderate",
+   "confidence_pct": 61,
+   "status": "fading"
+  },
+  {
    "id": 773021,
    "url": "https://athenaglauxintelligence.news/fr/event/773021.html",
    "title": "China's biggest state banks plan up to 15% cybersecurity budget rise amid AI hacking fears",
@@ -2212,12 +2240,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-28T08:49:46Z",
    "last_reported": "2026-12-29T08:39:00Z",
-   "outlets": 11,
+   "outlets": 12,
    "countries": 10,
-   "risk_score": 3.0,
+   "risk_score": 2.8,
    "risk_band": "moderate",
-   "confidence_pct": 87,
-   "status": "peaking"
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 771676,
@@ -2422,12 +2450,12 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-12-28T07:51:10Z",
    "last_reported": "2026-12-29T08:59:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.5,
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 63,
-   "status": "peaking"
+   "confidence_pct": 70,
+   "status": "spreading"
   },
   {
    "id": 770610,
@@ -2502,16 +2530,16 @@
   {
    "id": 771022,
    "url": "https://athenaglauxintelligence.news/fr/event/771022.html",
-   "title": "Miami Cubans Celebrate US Strike on Havana",
+   "title": "Thousands of Cubans march in Havana to oppose US attack",
    "section": "Géopolitique",
    "first_reported": "2026-12-28T07:23:47Z",
-   "last_reported": "2026-12-29T03:37:38Z",
-   "outlets": 72,
+   "last_reported": "2026-12-29T09:00:00Z",
+   "outlets": 74,
    "countries": 41,
-   "risk_score": 5.7,
+   "risk_score": 5.4,
    "risk_band": "elevated",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 773269,
@@ -2544,15 +2572,15 @@
   {
    "id": 774668,
    "url": "https://athenaglauxintelligence.news/fr/event/774668.html",
-   "title": "‘Locked and loaded’: Trump’s statement in full after US strikes on Cuba",
+   "title": "Trump Hints at Further Military Action Against Cuba After Strikes",
    "section": "Géopolitique",
    "first_reported": "2026-12-28T07:19:09Z",
-   "last_reported": "2026-12-29T07:16:32Z",
+   "last_reported": "2026-12-29T09:05:53Z",
    "outlets": 23,
    "countries": 14,
    "risk_score": 6.2,
    "risk_band": "high",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -2603,13 +2631,13 @@
    "title": "Flight operations at Srinagar airport suspended for 3rd consecutive day",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-28T06:36:10Z",
-   "last_reported": "2026-12-28T15:58:00Z",
+   "last_reported": "2026-12-29T08:51:19Z",
    "outlets": 7,
    "countries": 3,
-   "risk_score": 1.7,
+   "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 78,
-   "status": "peaking"
+   "confidence_pct": 79,
+   "status": "fading"
   },
   {
    "id": 769552,
@@ -2883,9 +2911,9 @@
    "title": "Trump’s Taiwan remarks raise concerns over US policy shift",
    "section": "Géopolitique",
    "first_reported": "2026-12-28T05:00:11Z",
-   "last_reported": "2026-12-29T08:32:05Z",
-   "outlets": 22,
-   "countries": 14,
+   "last_reported": "2026-12-29T09:14:55Z",
+   "outlets": 23,
+   "countries": 15,
    "risk_score": 7.5,
    "risk_band": "high",
    "confidence_pct": 88,
@@ -3038,12 +3066,12 @@
    "section": "Accidents et urgences",
    "first_reported": "2026-12-28T03:47:49Z",
    "last_reported": "2026-12-29T09:00:27Z",
-   "outlets": 27,
+   "outlets": 29,
    "countries": 22,
    "risk_score": 6.2,
    "risk_band": "high",
-   "confidence_pct": 91,
-   "status": "peaking"
+   "confidence_pct": 90,
+   "status": "spreading"
   },
   {
    "id": 767770,
@@ -3200,6 +3228,20 @@
    "status": "peaking"
   },
   {
+   "id": 767446,
+   "url": "https://athenaglauxintelligence.news/fr/event/767446.html",
+   "title": "China has a trade advantage — but not because of subsidies",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-28T03:09:54Z",
+   "last_reported": "2026-12-29T09:14:43Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 60,
+   "status": "fading"
+  },
+  {
    "id": 767829,
    "url": "https://athenaglauxintelligence.news/fr/event/767829.html",
    "title": "Tehran Warns Baghdad Against Confronting Factions",
@@ -3331,13 +3373,13 @@
    "title": "WTI climbs to near $81.00 amid Strait of Hormuz attacks, port blockade",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-28T02:32:56Z",
-   "last_reported": "2026-12-29T06:30:00Z",
+   "last_reported": "2026-12-29T08:41:48Z",
    "outlets": 3,
    "countries": 4,
    "risk_score": 2.0,
-   "risk_band": "low",
+   "risk_band": "moderate",
    "confidence_pct": 74,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 767125,
@@ -4292,6 +4334,20 @@
    "status": "fading"
   },
   {
+   "id": 777691,
+   "url": "https://athenaglauxintelligence.news/fr/event/777691.html",
+   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-27T18:59:19Z",
+   "last_reported": "2026-12-29T09:11:20Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 74,
+   "status": "peaking"
+  },
+  {
    "id": 763746,
    "url": "https://athenaglauxintelligence.news/fr/event/763746.html",
    "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
@@ -4941,13 +4997,13 @@
    "title": "Iran condemns US ‘military aggression’ against Cuba",
    "section": "Géopolitique",
    "first_reported": "2026-12-27T12:15:24Z",
-   "last_reported": "2026-12-28T23:25:59Z",
+   "last_reported": "2026-12-29T09:17:20Z",
    "outlets": 48,
    "countries": 30,
-   "risk_score": 3.8,
+   "risk_score": 3.6,
    "risk_band": "moderate",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 774827,
@@ -21736,6 +21792,20 @@
    "status": "emerging"
   },
   {
+   "id": 714780,
+   "url": "https://athenaglauxintelligence.news/fr/event/714780.html",
+   "title": "Top EU court rules against sanctions on Saudi man",
+   "section": "Accidents et urgences",
+   "first_reported": "2026-12-22T09:33:13Z",
+   "last_reported": "2026-12-29T09:05:00Z",
+   "outlets": 82,
+   "countries": 45,
+   "risk_score": 3.9,
+   "risk_band": "moderate",
+   "confidence_pct": 85,
+   "status": "peaking"
+  },
+  {
    "id": 689997,
    "url": "https://athenaglauxintelligence.news/fr/event/689997.html",
    "title": "Türkiye continues to leave its mark on world culture, arts: Erdogan",
@@ -21748,62 +21818,6 @@
    "risk_band": "none detected",
    "confidence_pct": 63,
    "status": "peaking"
-  },
-  {
-   "id": 684696,
-   "url": "https://athenaglauxintelligence.news/fr/event/684696.html",
-   "title": "Bitcoin nears its worst quarter since 2022 crypto collapse",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-22T09:24:08Z",
-   "last_reported": "2026-12-22T22:41:37Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.1,
-   "risk_band": "low",
-   "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 684435,
-   "url": "https://athenaglauxintelligence.news/fr/event/684435.html",
-   "title": "Malaysian Defence Minister Khaled Nordin confirms he will resign on Dec 24",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-22T09:23:25Z",
-   "last_reported": "2026-12-23T10:29:58Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 73,
-   "status": "fading"
-  },
-  {
-   "id": 684383,
-   "url": "https://athenaglauxintelligence.news/fr/event/684383.html",
-   "title": "EIG’s MidOcean boosts Gorgon LNG stake",
-   "section": "Énergie et environnement",
-   "first_reported": "2026-12-22T09:17:20Z",
-   "last_reported": "2026-12-25T13:02:13Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 686187,
-   "url": "https://athenaglauxintelligence.news/fr/event/686187.html",
-   "title": "UK-based Persia International Bank makes petition to enter into administration",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-22T09:10:00Z",
-   "last_reported": "2026-12-22T14:25:40Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 3.7,
-   "risk_band": "moderate",
-   "confidence_pct": 70,
-   "status": "spreading"
   }
  ]
 }
