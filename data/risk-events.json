@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-29T21:26:10Z",
+ "generated": "2026-12-29T21:38:31Z",
  "window_days": 7,
  "language": "en",
- "count": 1593,
+ "count": 1595,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -19,6 +19,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 72,
+   "status": "spreading"
+  },
+  {
+   "id": 790890,
+   "url": "https://athenaglauxintelligence.news/event/790890.html",
+   "title": "An earthquake struck Bosnia and Herzegovina! The intensity of the tremor reached 3.3 on the Richter scale",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-29T19:10:00Z",
+   "last_reported": "2026-12-29T20:41:43Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 64,
    "status": "spreading"
   },
   {
@@ -55,13 +69,27 @@
    "title": "Foreign minister says Ukraine will receive additional Patriot missiles",
    "section": "Geopolitics",
    "first_reported": "2026-12-29T17:16:00Z",
-   "last_reported": "2026-12-29T20:22:19Z",
-   "outlets": 4,
+   "last_reported": "2026-12-29T21:06:48Z",
+   "outlets": 5,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 75,
-   "status": "spreading"
+   "confidence_pct": 79,
+   "status": "peaking"
+  },
+  {
+   "id": 789698,
+   "url": "https://athenaglauxintelligence.news/event/789698.html",
+   "title": "Palestinian Christian leaders urge EU to halt illegal Israeli settlement expansion around Bethlehem",
+   "section": "Business",
+   "first_reported": "2026-12-29T17:05:22Z",
+   "last_reported": "2026-12-29T21:26:43Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 64,
+   "status": "peaking"
   },
   {
    "id": 789218,
@@ -98,11 +126,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-29T15:41:53Z",
    "last_reported": "2026-12-29T21:21:00Z",
-   "outlets": 8,
+   "outlets": 9,
    "countries": 8,
-   "risk_score": 1.8,
+   "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -708,6 +736,34 @@
    "status": "peaking"
   },
   {
+   "id": 784177,
+   "url": "https://athenaglauxintelligence.news/event/784177.html",
+   "title": "Driver rescued alive after four days buried under snow in Kashmir",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-29T09:32:57Z",
+   "last_reported": "2026-12-29T21:17:55Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 60,
+   "status": "emerging"
+  },
+  {
+   "id": 784167,
+   "url": "https://athenaglauxintelligence.news/event/784167.html",
+   "title": "Forafric Global completes $8.9mn acquisition of Moroccan defence company AL NASR",
+   "section": "Business",
+   "first_reported": "2026-12-29T09:31:58Z",
+   "last_reported": "2026-12-29T20:02:45Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 72,
+   "status": "fading"
+  },
+  {
    "id": 784099,
    "url": "https://athenaglauxintelligence.news/event/784099.html",
    "title": "Attack on Pashinyan’s wife was ‘planned carefully for months’: Anna Hakobyan speaks out",
@@ -864,15 +920,15 @@
   {
    "id": 783222,
    "url": "https://athenaglauxintelligence.news/event/783222.html",
-   "title": "‘Hezbollah recruited Assad’s chemical weapons experts to rebuild military capabilities’",
+   "title": "Report shows how Hezbollah exploited Assad's fall to rebuild its military",
    "section": "Geopolitics",
    "first_reported": "2026-12-29T07:44:00Z",
-   "last_reported": "2026-12-29T13:37:24Z",
-   "outlets": 9,
+   "last_reported": "2026-12-29T21:01:15Z",
+   "outlets": 10,
    "countries": 4,
-   "risk_score": 4.7,
+   "risk_score": 5.1,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "fading"
   },
   {
@@ -1021,13 +1077,13 @@
    "title": "Slovakia does not support EU statement on Cuba",
    "section": "Geopolitics",
    "first_reported": "2026-12-29T06:30:00Z",
-   "last_reported": "2026-12-29T15:11:33Z",
-   "outlets": 7,
+   "last_reported": "2026-12-29T20:58:54Z",
+   "outlets": 8,
    "countries": 6,
-   "risk_score": 1.6,
-   "risk_band": "low",
+   "risk_score": 2.8,
+   "risk_band": "moderate",
    "confidence_pct": 82,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 785024,
@@ -1070,6 +1126,20 @@
    "risk_band": "none detected",
    "confidence_pct": 65,
    "status": "spreading"
+  },
+  {
+   "id": 781983,
+   "url": "https://athenaglauxintelligence.news/event/781983.html",
+   "title": "Weather on New Year’s Eve: Rain, storm and thunderstorm forecast in the north",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-29T05:59:49Z",
+   "last_reported": "2026-12-29T21:20:10Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 4.0,
+   "risk_band": "elevated",
+   "confidence_pct": 62,
+   "status": "peaking"
   },
   {
    "id": 782363,
@@ -1634,15 +1704,15 @@
   {
    "id": 779751,
    "url": "https://athenaglauxintelligence.news/event/779751.html",
-   "title": "Gallego says Cuba strikes give China justification to attack Taiwan",
+   "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
    "section": "Geopolitics",
    "first_reported": "2026-12-29T00:30:25Z",
-   "last_reported": "2026-12-29T16:10:24Z",
-   "outlets": 3,
+   "last_reported": "2026-12-29T21:31:47Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 2.8,
+   "risk_score": 2.5,
    "risk_band": "moderate",
-   "confidence_pct": 65,
+   "confidence_pct": 70,
    "status": "fading"
   },
   {
@@ -1934,10 +2004,10 @@
    "last_reported": "2026-12-29T19:44:26Z",
    "outlets": 14,
    "countries": 12,
-   "risk_score": 3.3,
+   "risk_score": 3.2,
    "risk_band": "moderate",
-   "confidence_pct": 93,
-   "status": "spreading"
+   "confidence_pct": 92,
+   "status": "fading"
   },
   {
    "id": 778882,
@@ -2007,6 +2077,20 @@
    "risk_score": 0.8,
    "risk_band": "low",
    "confidence_pct": 57,
+   "status": "peaking"
+  },
+  {
+   "id": 778495,
+   "url": "https://athenaglauxintelligence.news/event/778495.html",
+   "title": "Cubans crave change but fear upheaval after US strikes",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-28T21:18:09Z",
+   "last_reported": "2026-12-29T21:34:32Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 3.5,
+   "risk_band": "moderate",
+   "confidence_pct": 66,
    "status": "peaking"
   },
   {
@@ -2223,14 +2307,14 @@
    "id": 778060,
    "url": "https://athenaglauxintelligence.news/event/778060.html",
    "title": "New York mayor, US senators challenge Trump over Cuba strikes",
-   "section": "Technology & Cyber",
+   "section": "Geopolitics",
    "first_reported": "2026-12-28T20:16:25Z",
-   "last_reported": "2026-12-29T15:53:48Z",
-   "outlets": 3,
-   "countries": 2,
+   "last_reported": "2026-12-29T21:15:00Z",
+   "outlets": 4,
+   "countries": 3,
    "risk_score": 0.9,
    "risk_band": "low",
-   "confidence_pct": 60,
+   "confidence_pct": 69,
    "status": "fading"
   },
   {
@@ -2239,13 +2323,13 @@
    "title": "Wyoming declares a state of emergency after AI-assisted cyberattacks",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-28T20:11:43Z",
-   "last_reported": "2026-12-29T18:00:01Z",
-   "outlets": 5,
+   "last_reported": "2026-12-29T21:19:00Z",
+   "outlets": 6,
    "countries": 3,
-   "risk_score": 6.4,
-   "risk_band": "high",
-   "confidence_pct": 75,
-   "status": "peaking"
+   "risk_score": 5.6,
+   "risk_band": "elevated",
+   "confidence_pct": 79,
+   "status": "fading"
   },
   {
    "id": 778212,
@@ -2267,13 +2351,13 @@
    "title": "17:54 Lukashenko congratulates Serbian President-elect Radomir Saicic President",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T20:00:00Z",
-   "last_reported": "2026-12-29T18:43:37Z",
-   "outlets": 3,
+   "last_reported": "2026-12-29T21:32:28Z",
+   "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "fading"
+   "confidence_pct": 72,
+   "status": "peaking"
   },
   {
    "id": 778148,
@@ -2729,13 +2813,13 @@
    "title": "Nigeria truck crash kills 41, injures 71",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-28T16:41:21Z",
-   "last_reported": "2026-12-29T19:54:40Z",
-   "outlets": 24,
+   "last_reported": "2026-12-29T20:11:08Z",
+   "outlets": 25,
    "countries": 19,
    "risk_score": 6.2,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 776175,
@@ -2792,20 +2876,6 @@
    "risk_band": "moderate",
    "confidence_pct": 93,
    "status": "spreading"
-  },
-  {
-   "id": 775615,
-   "url": "https://athenaglauxintelligence.news/event/775615.html",
-   "title": "FCTA on alert as 3 die, 21 suspected cholera cases recorded in Abuja",
-   "section": "Health & Science",
-   "first_reported": "2026-12-28T15:59:15Z",
-   "last_reported": "2026-12-29T14:47:21Z",
-   "outlets": 10,
-   "countries": 1,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 73,
-   "status": "peaking"
   },
   {
    "id": 778594,
@@ -3326,20 +3396,6 @@
    "status": "peaking"
   },
   {
-   "id": 774613,
-   "url": "https://athenaglauxintelligence.news/event/774613.html",
-   "title": "Protests erupt worldwide in solidarity with Cuba against US strikes",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-28T13:41:37Z",
-   "last_reported": "2026-12-29T19:11:38Z",
-   "outlets": 14,
-   "countries": 12,
-   "risk_score": 4.6,
-   "risk_band": "elevated",
-   "confidence_pct": 88,
-   "status": "spreading"
-  },
-  {
    "id": 774614,
    "url": "https://athenaglauxintelligence.news/event/774614.html",
    "title": "Singapore 'deeply concerned' by US military strikes on Cuba, urges restraint",
@@ -3646,6 +3702,20 @@
    "risk_band": "high",
    "confidence_pct": 90,
    "status": "peaking"
+  },
+  {
+   "id": 773590,
+   "url": "https://athenaglauxintelligence.news/event/773590.html",
+   "title": "Andy Burnham says UK has not seen ‘evidence to justify’ US strikes in Cuba",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-28T12:04:26Z",
+   "last_reported": "2026-12-29T21:02:10Z",
+   "outlets": 29,
+   "countries": 19,
+   "risk_score": 3.7,
+   "risk_band": "moderate",
+   "confidence_pct": 90,
+   "status": "spreading"
   },
   {
    "id": 773607,
@@ -7484,20 +7554,6 @@
    "status": "emerging"
   },
   {
-   "id": 762149,
-   "url": "https://athenaglauxintelligence.news/event/762149.html",
-   "title": "Cholera kills seven, 201 hospitalised in Nasarawa",
-   "section": "Health & Science",
-   "first_reported": "2026-12-27T15:42:14Z",
-   "last_reported": "2026-12-29T17:01:52Z",
-   "outlets": 10,
-   "countries": 2,
-   "risk_score": 4.9,
-   "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "fading"
-  },
-  {
    "id": 762126,
    "url": "https://athenaglauxintelligence.news/event/762126.html",
    "title": "Body found in search for woman who fell into river in Co Mayo",
@@ -10303,9 +10359,9 @@
    "title": "Zelensky warns of \"massive\" Russian attack before New Year",
    "section": "Geopolitics",
    "first_reported": "2026-12-26T14:45:32Z",
-   "last_reported": "2026-12-28T01:34:00Z",
-   "outlets": 20,
-   "countries": 14,
+   "last_reported": "2026-12-29T20:48:25Z",
+   "outlets": 21,
+   "countries": 15,
    "risk_score": 2.7,
    "risk_band": "moderate",
    "confidence_pct": 92,
@@ -12893,7 +12949,7 @@
    "title": "Tinubu condoles with Chad as Boko Haram kills 56 soldiers",
    "section": "Geopolitics",
    "first_reported": "2026-12-25T12:40:22Z",
-   "last_reported": "2026-12-29T15:32:04Z",
+   "last_reported": "2026-12-29T21:29:58Z",
    "outlets": 72,
    "countries": 39,
    "risk_score": 7.0,
@@ -18745,7 +18801,7 @@
    "title": "The Sydney Hobart Yacht Race explained",
    "section": "Geopolitics",
    "first_reported": "2026-12-23T18:00:00Z",
-   "last_reported": "2026-12-28T22:49:32Z",
+   "last_reported": "2026-12-29T21:32:04Z",
    "outlets": 3,
    "countries": 1,
    "risk_score": 1.7,
@@ -22280,34 +22336,6 @@
    "risk_band": "none detected",
    "confidence_pct": 59,
    "status": "fading"
-  },
-  {
-   "id": 691681,
-   "url": "https://athenaglauxintelligence.news/event/691681.html",
-   "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-22T21:30:01Z",
-   "last_reported": "2026-12-24T19:42:50Z",
-   "outlets": 16,
-   "countries": 12,
-   "risk_score": 7.0,
-   "risk_band": "high",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
-   "id": 690896,
-   "url": "https://athenaglauxintelligence.news/event/690896.html",
-   "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-22T21:28:03Z",
-   "last_reported": "2026-12-23T22:54:56Z",
-   "outlets": 21,
-   "countries": 16,
-   "risk_score": 6.1,
-   "risk_band": "high",
-   "confidence_pct": 89,
-   "status": "peaking"
   }
  ]
 }
