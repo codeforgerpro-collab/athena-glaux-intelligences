@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-29T22:09:30Z",
+ "generated": "2026-12-29T22:36:39Z",
  "window_days": 7,
  "language": "en",
- "count": 1595,
+ "count": 1590,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 792553,
+   "url": "https://athenaglauxintelligence.news/event/792553.html",
+   "title": "Hacker has stolen code from two Google Al models",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-29T21:40:10Z",
+   "last_reported": "2026-12-29T22:24:59Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.4,
+   "risk_band": "elevated",
+   "confidence_pct": 77,
+   "status": "spreading"
+  },
   {
    "id": 791241,
    "url": "https://athenaglauxintelligence.news/event/791241.html",
@@ -52,16 +66,16 @@
   {
    "id": 790031,
    "url": "https://athenaglauxintelligence.news/event/790031.html",
-   "title": "SpaceX announced the development of a network Lunarlink to communicate with the moon",
+   "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-29T17:40:18Z",
-   "last_reported": "2026-12-29T20:57:07Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2026-12-29T22:09:47Z",
+   "outlets": 5,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 71,
-   "status": "peaking"
+   "confidence_pct": 83,
+   "status": "spreading"
   },
   {
    "id": 789707,
@@ -134,20 +148,6 @@
    "status": "spreading"
   },
   {
-   "id": 788389,
-   "url": "https://athenaglauxintelligence.news/event/788389.html",
-   "title": "Hezbollah suspects Israeli ‘sabotage’ behind south Beirut blasts: source",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-29T15:35:35Z",
-   "last_reported": "2026-12-29T21:39:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 4.0,
-   "risk_band": "elevated",
-   "confidence_pct": 66,
-   "status": "peaking"
-  },
-  {
    "id": 788376,
    "url": "https://athenaglauxintelligence.news/event/788376.html",
    "title": "Zelenskyy: War will end when US takes Ukraine’s side",
@@ -167,13 +167,13 @@
    "title": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-29T15:25:59Z",
-   "last_reported": "2026-12-29T21:50:36Z",
-   "outlets": 19,
-   "countries": 13,
+   "last_reported": "2026-12-29T22:26:46Z",
+   "outlets": 20,
+   "countries": 14,
    "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 789065,
@@ -615,13 +615,13 @@
    "title": "Owerri plane crash: Soneye questions landing clearance, says visibility was extremely poor",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-29T10:35:00Z",
-   "last_reported": "2026-12-29T21:22:01Z",
-   "outlets": 3,
+   "last_reported": "2026-12-29T23:25:56Z",
+   "outlets": 4,
    "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 58,
-   "status": "emerging"
+   "risk_score": 2.0,
+   "risk_band": "moderate",
+   "confidence_pct": 62,
+   "status": "peaking"
   },
   {
    "id": 784680,
@@ -724,7 +724,7 @@
   {
    "id": 784336,
    "url": "https://athenaglauxintelligence.news/event/784336.html",
-   "title": "BJP appoints Sapam Ranjan Singh as Manipur BJP chief, Biren Singh as campaign committee’s chairman",
+   "title": "BJP appoints Biren Singh as campaign committee’s chairman, Sapam Ranjan Singh as Manipur BJP chief",
    "section": "Geopolitics",
    "first_reported": "2026-12-29T09:39:00Z",
    "last_reported": "2026-12-29T16:03:46Z",
@@ -932,20 +932,6 @@
    "status": "fading"
   },
   {
-   "id": 783129,
-   "url": "https://athenaglauxintelligence.news/event/783129.html",
-   "title": "Smith leads Australia fightback with New Zealand series on the line",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-29T07:37:59Z",
-   "last_reported": "2026-12-29T17:26:01Z",
-   "outlets": 7,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 80,
-   "status": "emerging"
-  },
-  {
    "id": 784092,
    "url": "https://athenaglauxintelligence.news/event/784092.html",
    "title": "Tehran sees ‘misunderstandings’ with Baghdad as Iraq moves to disarm Iran-allied groups",
@@ -1072,20 +1058,6 @@
    "status": "spreading"
   },
   {
-   "id": 783689,
-   "url": "https://athenaglauxintelligence.news/event/783689.html",
-   "title": "Slovakia does not support EU statement on Cuba",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-29T06:30:00Z",
-   "last_reported": "2026-12-29T20:58:54Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 2.8,
-   "risk_band": "moderate",
-   "confidence_pct": 82,
-   "status": "fading"
-  },
-  {
    "id": 785024,
    "url": "https://athenaglauxintelligence.news/event/785024.html",
    "title": "Uzbekistan introduces changes to standardization and technical regulation requirements",
@@ -1162,11 +1134,11 @@
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-29T05:28:22Z",
    "last_reported": "2026-12-29T22:56:14Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 2.4,
-   "risk_band": "moderate",
-   "confidence_pct": 76,
+   "outlets": 15,
+   "countries": 13,
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -2029,10 +2001,10 @@
    "title": "UN chief urges end to military action in Cuba after US strikes",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T23:00:42Z",
-   "last_reported": "2026-12-29T19:44:26Z",
-   "outlets": 14,
+   "last_reported": "2026-12-29T22:32:24Z",
+   "outlets": 15,
    "countries": 12,
-   "risk_score": 3.2,
+   "risk_score": 3.6,
    "risk_band": "moderate",
    "confidence_pct": 92,
    "status": "fading"
@@ -2111,14 +2083,14 @@
    "id": 778495,
    "url": "https://athenaglauxintelligence.news/event/778495.html",
    "title": "Cubans crave change but fear upheaval after US strikes",
-   "section": "Trade & Industry",
+   "section": "Geopolitics",
    "first_reported": "2026-12-28T21:18:09Z",
    "last_reported": "2026-12-29T21:51:21Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 3.2,
-   "risk_band": "moderate",
-   "confidence_pct": 72,
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 5.3,
+   "risk_band": "elevated",
+   "confidence_pct": 76,
    "status": "spreading"
   },
   {
@@ -2138,15 +2110,15 @@
   {
    "id": 778377,
    "url": "https://athenaglauxintelligence.news/event/778377.html",
-   "title": "Israeli forces kill Palestinian child, wound another in occupied West Bank",
+   "title": "Israeli soldiers kill 16-year-old Palestinian in West Bank, withhold body",
    "section": "Economy & Markets",
    "first_reported": "2026-12-28T21:12:32Z",
-   "last_reported": "2026-12-29T08:13:04Z",
-   "outlets": 5,
-   "countries": 4,
+   "last_reported": "2026-12-29T21:20:57Z",
+   "outlets": 7,
+   "countries": 5,
    "risk_score": 4.5,
    "risk_band": "elevated",
-   "confidence_pct": 76,
+   "confidence_pct": 81,
    "status": "peaking"
   },
   {
@@ -2248,6 +2220,20 @@
    "status": "peaking"
   },
   {
+   "id": 788042,
+   "url": "https://athenaglauxintelligence.news/event/788042.html",
+   "title": "Last stock week on Wall Street: Shares fall, US government bonds rise",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-28T20:52:29Z",
+   "last_reported": "2026-12-29T21:59:41Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 69,
+   "status": "peaking"
+  },
+  {
    "id": 778215,
    "url": "https://athenaglauxintelligence.news/event/778215.html",
    "title": "AFL star Jarman Impey dies in boating tragedy",
@@ -2309,13 +2295,13 @@
    "title": "China urges US to lift Cuba embargo, sanctions — UN envoy",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T20:29:14Z",
-   "last_reported": "2026-12-29T18:00:02Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 2.2,
+   "last_reported": "2026-12-29T22:04:02Z",
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 3.1,
    "risk_band": "moderate",
-   "confidence_pct": 78,
-   "status": "spreading"
+   "confidence_pct": 82,
+   "status": "fading"
   },
   {
    "id": 778241,
@@ -2547,13 +2533,13 @@
    "title": "US extends ban on American commercial flights over Cuba",
    "section": "Trade & Industry",
    "first_reported": "2026-12-28T18:44:18Z",
-   "last_reported": "2026-12-29T19:19:00Z",
-   "outlets": 10,
-   "countries": 9,
-   "risk_score": 2.6,
+   "last_reported": "2026-12-29T22:26:38Z",
+   "outlets": 12,
+   "countries": 10,
+   "risk_score": 2.8,
    "risk_band": "moderate",
-   "confidence_pct": 89,
-   "status": "fading"
+   "confidence_pct": 90,
+   "status": "peaking"
   },
   {
    "id": 777388,
@@ -2715,13 +2701,13 @@
    "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T17:31:25Z",
-   "last_reported": "2026-12-29T11:37:02Z",
-   "outlets": 11,
+   "last_reported": "2026-12-29T22:11:00Z",
+   "outlets": 12,
    "countries": 10,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 88,
-   "status": "spreading"
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 89,
+   "status": "fading"
   },
   {
    "id": 776919,
@@ -3037,13 +3023,13 @@
    "title": "Russia, Ukraine to exchange 1,400 prisoners of war on News Years Eve",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T15:23:00Z",
-   "last_reported": "2026-12-29T19:45:34Z",
-   "outlets": 31,
+   "last_reported": "2026-12-29T22:12:01Z",
+   "outlets": 32,
    "countries": 18,
-   "risk_score": 7.9,
+   "risk_score": 7.0,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 775497,
@@ -3443,13 +3429,13 @@
    "title": "Burnham says Britain cannot support U.S. strikes on Cuba",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T13:35:15Z",
-   "last_reported": "2026-12-29T20:37:10Z",
+   "last_reported": "2026-12-29T21:20:00Z",
    "outlets": 22,
    "countries": 18,
-   "risk_score": 3.1,
+   "risk_score": 3.4,
    "risk_band": "moderate",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 774496,
@@ -3527,13 +3513,13 @@
    "title": "Press conference organized by Trump on the United States campaign against Cuba",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T12:59:12Z",
-   "last_reported": "2026-12-29T18:19:19Z",
-   "outlets": 16,
+   "last_reported": "2026-12-29T22:30:20Z",
+   "outlets": 17,
    "countries": 10,
-   "risk_score": 5.2,
+   "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 774880,
@@ -3583,13 +3569,13 @@
    "title": "Suspicion that the explosion in Leverkusen was intentionally caused",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-28T12:42:36Z",
-   "last_reported": "2026-12-29T21:05:39Z",
-   "outlets": 7,
-   "countries": 7,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 88,
-   "status": "peaking"
+   "last_reported": "2026-12-29T22:43:12Z",
+   "outlets": 8,
+   "countries": 8,
+   "risk_score": 5.8,
+   "risk_band": "elevated",
+   "confidence_pct": 90,
+   "status": "spreading"
   },
   {
    "id": 774114,
@@ -3723,13 +3709,13 @@
    "title": "FAA Extends Cuba Airspace Ban for US Airlines After Military Strikes",
    "section": "Trade & Industry",
    "first_reported": "2026-12-28T12:11:39Z",
-   "last_reported": "2026-12-29T19:31:30Z",
-   "outlets": 32,
-   "countries": 19,
-   "risk_score": 2.7,
+   "last_reported": "2026-12-29T22:33:44Z",
+   "outlets": 33,
+   "countries": 20,
+   "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 89,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 775104,
@@ -3771,20 +3757,6 @@
    "risk_score": 1.6,
    "risk_band": "low",
    "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 773489,
-   "url": "https://athenaglauxintelligence.news/event/773489.html",
-   "title": "Macron and UN say US strikes on Cuba violated international law",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-28T11:57:00Z",
-   "last_reported": "2026-12-29T21:55:18Z",
-   "outlets": 39,
-   "countries": 25,
-   "risk_score": 3.1,
-   "risk_band": "moderate",
-   "confidence_pct": 90,
    "status": "fading"
   },
   {
@@ -3944,16 +3916,16 @@
   {
    "id": 772945,
    "url": "https://athenaglauxintelligence.news/event/772945.html",
-   "title": "Araghchi: US attack on Cuba requires global condemnation",
+   "title": "U.S. military strikes on Cuba draw international condemnation",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T11:04:54Z",
-   "last_reported": "2026-12-29T18:01:22Z",
-   "outlets": 25,
-   "countries": 19,
-   "risk_score": 4.3,
+   "last_reported": "2026-12-29T22:24:42Z",
+   "outlets": 26,
+   "countries": 20,
+   "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 772935,
@@ -4017,10 +3989,10 @@
    "title": "More than 100 international law experts say US military strikes on Cuba 'manifestly unlawful'",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T10:47:48Z",
-   "last_reported": "2026-12-29T17:09:00Z",
-   "outlets": 35,
-   "countries": 22,
-   "risk_score": 4.7,
+   "last_reported": "2026-12-29T22:08:37Z",
+   "outlets": 67,
+   "countries": 37,
+   "risk_score": 4.5,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "peaking"
@@ -4563,8 +4535,8 @@
    "title": "Russia and China condemn US strikes on Cuba at emergency UN Security Council meeting",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T09:30:10Z",
-   "last_reported": "2026-12-29T21:06:00Z",
-   "outlets": 76,
+   "last_reported": "2026-12-29T22:15:00Z",
+   "outlets": 78,
    "countries": 45,
    "risk_score": 7.2,
    "risk_band": "high",
@@ -5890,13 +5862,13 @@
   {
    "id": 770159,
    "url": "https://athenaglauxintelligence.news/event/770159.html",
-   "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+   "title": "Hezbollah suspects Israeli ‘sabotage’ behind south Beirut blasts: source",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T03:30:29Z",
-   "last_reported": "2026-12-29T14:15:40Z",
-   "outlets": 14,
-   "countries": 10,
-   "risk_score": 4.5,
+   "last_reported": "2026-12-29T21:39:00Z",
+   "outlets": 17,
+   "countries": 12,
+   "risk_score": 4.9,
    "risk_band": "elevated",
    "confidence_pct": 85,
    "status": "spreading"
@@ -6264,20 +6236,6 @@
    "risk_band": "elevated",
    "confidence_pct": 84,
    "status": "fading"
-  },
-  {
-   "id": 767001,
-   "url": "https://athenaglauxintelligence.news/event/767001.html",
-   "title": "ASX to open higher; Wall Street slips as US strikes Cuba; Big Tech pulls back",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-28T02:05:18Z",
-   "last_reported": "2026-12-28T23:52:13Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 45,
-   "status": "spreading"
   },
   {
    "id": 767940,
@@ -12860,6 +12818,20 @@
    "status": "fading"
   },
   {
+   "id": 727444,
+   "url": "https://athenaglauxintelligence.news/event/727444.html",
+   "title": "Devon Faces $50MM Court Order in Wastewater Row",
+   "section": "Business",
+   "first_reported": "2026-12-25T14:00:00Z",
+   "last_reported": "2026-12-29T22:07:07Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 1.1,
+   "risk_band": "low",
+   "confidence_pct": 53,
+   "status": "fading"
+  },
+  {
    "id": 726953,
    "url": "https://athenaglauxintelligence.news/event/726953.html",
    "title": "Coinbase says hackers exploited bug to steal corporate cash",
@@ -13803,13 +13775,13 @@
    "title": "Iran Says 3 Oil Tankers Struck Mines in Strait of Hormuz",
    "section": "Trade & Industry",
    "first_reported": "2026-12-25T07:58:05Z",
-   "last_reported": "2026-12-29T19:25:14Z",
-   "outlets": 22,
+   "last_reported": "2026-12-29T21:52:00Z",
+   "outlets": 23,
    "countries": 12,
-   "risk_score": 2.9,
+   "risk_score": 2.8,
    "risk_band": "moderate",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 723830,
@@ -14223,9 +14195,9 @@
    "title": "Astronauts conduct third spacewalk to fix International Space Station pump",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-25T03:52:24Z",
-   "last_reported": "2026-12-29T21:03:34Z",
-   "outlets": 15,
-   "countries": 10,
+   "last_reported": "2026-12-29T22:19:40Z",
+   "outlets": 16,
+   "countries": 11,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 93,
@@ -15259,10 +15231,10 @@
    "title": "In Kiev there were explosions",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-24T17:17:00Z",
-   "last_reported": "2026-12-29T00:53:26Z",
+   "last_reported": "2026-12-29T22:23:17Z",
    "outlets": 13,
    "countries": 8,
-   "risk_score": 5.9,
+   "risk_score": 6.0,
    "risk_band": "elevated",
    "confidence_pct": 88,
    "status": "fading"
@@ -22293,48 +22265,6 @@
    "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 72,
-   "status": "peaking"
-  },
-  {
-   "id": 691188,
-   "url": "https://athenaglauxintelligence.news/event/691188.html",
-   "title": "Australia cyberattack a boon for Woolworths supermarket rival Coles",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-22T22:25:12Z",
-   "last_reported": "2026-12-23T07:00:00Z",
-   "outlets": 6,
-   "countries": 3,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 71,
-   "status": "peaking"
-  },
-  {
-   "id": 691155,
-   "url": "https://athenaglauxintelligence.news/event/691155.html",
-   "title": "Russia unveils statue for North Korean troops fighting Kyiv",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-22T22:24:34Z",
-   "last_reported": "2026-12-24T04:05:40Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 75,
-   "status": "fading"
-  },
-  {
-   "id": 691138,
-   "url": "https://athenaglauxintelligence.news/event/691138.html",
-   "title": "Venezuela Grants Shell Offshore Gas License in Plataforma Deltana",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-22T22:10:44Z",
-   "last_reported": "2026-12-23T16:00:00Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 73,
    "status": "peaking"
   }
  ]
