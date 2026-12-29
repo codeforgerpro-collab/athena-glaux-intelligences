@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T18:46Z",
+ "generated": "2026-12-29T19:18Z",
  "source": "https://athenaglauxintelligence.news/questions-of-the-day.html",
  "note": "Public view: questions, allowed answers, settlement source and date. No forecasts - those are on Omphalos.",
  "summary": {
-  "running": 15,
-  "resolved": 3,
-  "scored": 3,
+  "running": 13,
+  "resolved": 5,
+  "scored": 5,
   "hits": 1,
-  "ratio": null,
+  "ratio": 0.2,
   "min_resolved": 5,
-  "chance": null,
+  "chance": 0.3,
   "range": null,
-  "early": false,
+  "early": true,
   "next_days": 2
  },
  "categories": [
@@ -44,10 +44,10 @@
   },
   {
    "cat": "maritime",
-   "open": 5,
+   "open": 3,
    "next": 2,
-   "resolved": 0,
-   "scored": 0,
+   "resolved": 2,
+   "scored": 2,
    "hits": 0,
    "ratio": null
   },
@@ -62,12 +62,12 @@
   },
   {
    "cat": "__all__",
-   "open": 15,
+   "open": 13,
    "next": 2,
-   "resolved": 3,
-   "scored": 3,
+   "resolved": 5,
+   "scored": 5,
    "hits": 1,
-   "ratio": null
+   "ratio": 0.2
   }
  ],
  "questions": [
@@ -289,7 +289,7 @@
    "type": "multi",
    "stakes": "medium",
    "set_on": "2026-12-05",
-   "status": "open",
+   "status": "resolved",
    "grade": "after_repair",
    "category": "maritime",
    "sealed_at": "2026-12-05T10:34Z",
@@ -306,7 +306,8 @@
     "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Bosporus Strait), sept jours se terminant le 27 décembre 2026, lu le 6 janvier 2027"
    },
    "date": "2027-01-06",
-   "days": 8
+   "days": 8,
+   "outcome": "Up"
   },
   {
    "id": "QD-2026-007",
@@ -329,7 +330,7 @@
    "type": "multi",
    "stakes": "medium",
    "set_on": "2026-12-05",
-   "status": "open",
+   "status": "resolved",
    "grade": "after_repair",
    "category": "maritime",
    "sealed_at": "2026-12-05T10:34Z",
@@ -346,7 +347,8 @@
     "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Suez Canal), sept jours se terminant le 27 décembre 2026, lu le 6 janvier 2027"
    },
    "date": "2027-01-06",
-   "days": 8
+   "days": 8,
+   "outcome": "Up"
   },
   {
    "id": "QD-2026-008",
