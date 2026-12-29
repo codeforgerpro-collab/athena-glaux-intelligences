@@ -1,22 +1,70 @@
 {
  "name": "ATHENA Forecast Desk - public record",
- "generated": "2026-12-29T12:28:43Z",
+ "generated": "2026-12-29T13:15:23Z",
  "page": "https://athenaglauxintelligence.news/forecast-desk.html",
  "scorecard": "https://athenaglauxintelligence.news/forecast-scorecard.html",
  "desk": "https://forecast.athenaglauxintelligence.news/",
  "events": 130,
- "events_closed": 44,
+ "events_closed": 50,
  "questions": 422,
- "questions_resolved": 215,
- "scored": 215,
+ "questions_resolved": 221,
+ "scored": 221,
  "right_side": 153,
  "brier": {
-  "desk_day_one": 0.1884,
-  "desk_latest": 0.183,
-  "base_rate": 0.1916,
+  "desk_day_one": 0.1901,
+  "desk_latest": 0.1873,
+  "base_rate": 0.1932,
   "coin_flip": 0.25
  },
  "latest_resolved": [
+  {
+   "question": "Will Ukraine agree to a ceasefire proposed by Zelensky over the holidays by 26 December 2026?",
+   "event": "Geopolitics: Russian strikes kill at least seven in Ukraine: officials",
+   "resolved": "2026-12-29T12:33:42Z",
+   "sealed_p_yes": 0.5,
+   "outcome": "yes",
+   "brier": 0.25
+  },
+  {
+   "question": "Will the US Senator Rubio's push for international scrutiny of Sudan's drone use lead to a reduction in civilian casualties from drone strikes in Darfur by 25 December 2026?",
+   "event": "Geopolitics: Sudan: Humanitarian needs soar as fighting escalates in Blue Nile State",
+   "resolved": "2026-12-29T12:33:42Z",
+   "sealed_p_yes": 0.5,
+   "outcome": "no",
+   "brier": 0.25
+  },
+  {
+   "question": "Will the United States provide direct military support to Saudi Arabia in response to the Houthi attack on Riyadh by 24 December 2026?",
+   "event": "Geopolitics: Saudi Arabia’s Kingdom Tower hit in Houthi attack; 13 injured in Riyadh",
+   "resolved": "2026-12-29T12:33:42Z",
+   "sealed_p_yes": 0.5,
+   "outcome": "no",
+   "brier": 0.25
+  },
+  {
+   "question": "Will Egypt take formal action against Russia in response to accusations of involvement in attacks on commercial vessels in the Black Sea by 24 December 2026?",
+   "event": "Geopolitics: 15 sailors, including 10 Egyptians, rescued after cargo ship runs aground off Istanbul",
+   "resolved": "2026-12-29T12:33:42Z",
+   "sealed_p_yes": 0.5,
+   "outcome": "no",
+   "brier": 0.25
+  },
+  {
+   "question": "Will the U.S. engage in direct military combat with Iran following the recent tanker attacks by 22 December 2026?",
+   "event": "Geopolitics: LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ agai",
+   "resolved": "2026-12-29T12:33:42Z",
+   "sealed_p_yes": 0.5,
+   "outcome": "yes",
+   "brier": 0.25
+  },
+  {
+   "question": "Will Saudi Arabia and Iran engage in direct military conflict following the Houthi attack on a Saudi landmark skyscraper by 22 December 2026?",
+   "event": "Geopolitics: Saudi Arabia's landmark skyscraper hit by Houthis",
+   "resolved": "2026-12-29T12:33:42Z",
+   "sealed_p_yes": 0.5,
+   "outcome": "no",
+   "brier": 0.25
+  },
   {
    "question": "Will the ECB (Eurosystem/ECB staff projections) raise its inflation projection for the euro area 2026 above 3% in its December 2026 round (17 December 2026)?",
    "event": "Official figures · ECB (Eurosystem/ECB staff projections), December 2026 round (source: The Oracle Hunters)",
@@ -32,54 +80,6 @@
    "sealed_p_yes": 0.263,
    "outcome": "no",
    "brier": 0.069
-  },
-  {
-   "question": "Will the ECB (Eurosystem/ECB staff projections) raise its inflation projection for the euro area 2027 above 2.5% in its December 2026 round (17 December 2026)?",
-   "event": "Official figures · ECB (Eurosystem/ECB staff projections), December 2026 round (source: The Oracle Hunters)",
-   "resolved": "2026-12-29T07:06:12Z",
-   "sealed_p_yes": 0.558,
-   "outcome": "yes",
-   "brier": 0.195
-  },
-  {
-   "question": "Will the ECB (Eurosystem/ECB staff projections) lower its inflation projection for the euro area 2027 below 2.5% in its December 2026 round (17 December 2026)?",
-   "event": "Official figures · ECB (Eurosystem/ECB staff projections), December 2026 round (source: The Oracle Hunters)",
-   "resolved": "2026-12-29T07:06:12Z",
-   "sealed_p_yes": 0.233,
-   "outcome": "no",
-   "brier": 0.054
-  },
-  {
-   "question": "Will the ECB (Eurosystem/ECB staff projections) raise its inflation projection for the euro area 2028 above 2.1% in its December 2026 round (17 December 2026)?",
-   "event": "Official figures · ECB (Eurosystem/ECB staff projections), December 2026 round (source: The Oracle Hunters)",
-   "resolved": "2026-12-29T07:06:12Z",
-   "sealed_p_yes": 0.429,
-   "outcome": "yes",
-   "brier": 0.327
-  },
-  {
-   "question": "Will the ECB (Eurosystem/ECB staff projections) lower its inflation projection for the euro area 2028 below 2.1% in its December 2026 round (17 December 2026)?",
-   "event": "Official figures · ECB (Eurosystem/ECB staff projections), December 2026 round (source: The Oracle Hunters)",
-   "resolved": "2026-12-29T07:06:12Z",
-   "sealed_p_yes": 0.429,
-   "outcome": "no",
-   "brier": 0.184
-  },
-  {
-   "question": "Will the ECB (Eurosystem/ECB staff projections) raise its real GDP growth projection for the euro area 2026 above 0.9% in its December 2026 round (17 December 2026)?",
-   "event": "Official figures · ECB (Eurosystem/ECB staff projections), December 2026 round (source: The Oracle Hunters)",
-   "resolved": "2026-12-29T07:06:12Z",
-   "sealed_p_yes": 0.543,
-   "outcome": "yes",
-   "brier": 0.208
-  },
-  {
-   "question": "Will the ECB (Eurosystem/ECB staff projections) lower its real GDP growth projection for the euro area 2026 below 0.9% in its December 2026 round (17 December 2026)?",
-   "event": "Official figures · ECB (Eurosystem/ECB staff projections), December 2026 round (source: The Oracle Hunters)",
-   "resolved": "2026-12-29T07:06:12Z",
-   "sealed_p_yes": 0.304,
-   "outcome": "no",
-   "brier": 0.093
   }
  ],
  "note": "Sealed day-one calls, scored after each question resolves. Few resolved questions are an early sign, not proof."
