@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-30T06:47Z",
+ "generated": "2026-12-30T07:13Z",
  "source": "https://athenaglauxintelligence.news/questions-of-the-day.html",
  "note": "Public view: questions, allowed answers, settlement source and date. No forecasts - those are on Omphalos.",
  "summary": {
-  "running": 15,
-  "resolved": 5,
-  "scored": 5,
-  "hits": 1,
-  "ratio": 0.2,
+  "running": 13,
+  "resolved": 7,
+  "scored": 7,
+  "hits": 2,
+  "ratio": 0.2857142857142857,
   "min_resolved": 5,
-  "chance": 0.3,
+  "chance": 0.2857142857142857,
   "range": null,
   "early": true,
   "next_days": 1
@@ -44,11 +44,11 @@
   },
   {
    "cat": "maritime",
-   "open": 5,
+   "open": 3,
    "next": 1,
-   "resolved": 2,
-   "scored": 2,
-   "hits": 0,
+   "resolved": 4,
+   "scored": 4,
+   "hits": 1,
    "ratio": null
   },
   {
@@ -62,12 +62,12 @@
   },
   {
    "cat": "__all__",
-   "open": 15,
+   "open": 13,
    "next": 1,
-   "resolved": 5,
-   "scored": 5,
-   "hits": 1,
-   "ratio": 0.2
+   "resolved": 7,
+   "scored": 7,
+   "hits": 2,
+   "ratio": 0.2857142857142857
   }
  ],
  "questions": [
@@ -371,7 +371,7 @@
    "type": "multi",
    "stakes": "medium",
    "set_on": "2026-12-05",
-   "status": "open",
+   "status": "resolved",
    "grade": "after_repair",
    "category": "maritime",
    "sealed_at": "2026-12-05T20:02Z",
@@ -388,7 +388,8 @@
     "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Bab el-Mandeb Strait), sept jours se terminant le 27 décembre 2026, lu le 6 janvier 2027"
    },
    "date": "2027-01-06",
-   "days": 7
+   "days": 7,
+   "outcome": "Up"
   },
   {
    "id": "QD-2026-009",
@@ -411,7 +412,7 @@
    "type": "multi",
    "stakes": "medium",
    "set_on": "2026-12-05",
-   "status": "open",
+   "status": "resolved",
    "grade": "after_repair",
    "category": "maritime",
    "sealed_at": "2026-12-05T20:02Z",
@@ -428,7 +429,8 @@
     "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Panama Canal), sept jours se terminant le 27 décembre 2026, lu le 6 janvier 2027"
    },
    "date": "2027-01-06",
-   "days": 7
+   "days": 7,
+   "outcome": "Up"
   },
   {
    "id": "QD-2026-010",
@@ -804,6 +806,10 @@
    "fingerprint": "dc4c64f74033d1cd6405c6d5300c51219b38e1388689d200acecab331b893448",
    "revisions": 0,
    "revised_at": null,
+   "anchored": false,
+   "anchor_height": null,
+   "anchor_time": null,
+   "proof": "QD-2026-023.dc4c64f74033.txt.ots",
    "source": {
     "en": "IMF PortWatch, Daily Chokepoint Transit Calls (Bosporus Strait), seven days ending 24 January 2027, read on 3 February 2027",
     "el": "IMF PortWatch, Daily Chokepoint Transit Calls (Bosporus Strait), επτά ημέρες έως τις 24 Ιανουαρίου 2027, ανάγνωση στις 3 Φεβρουαρίου 2027",
@@ -840,6 +846,10 @@
    "fingerprint": "0770f2759767ab8d7b7844dfccdb7d094fb8f915cba48bd4d76b95e741eb1d35",
    "revisions": 0,
    "revised_at": null,
+   "anchored": false,
+   "anchor_height": null,
+   "anchor_time": null,
+   "proof": "QD-2026-024.0770f2759767.txt.ots",
    "source": {
     "en": "IMF PortWatch, Daily Chokepoint Transit Calls (Suez Canal), seven days ending 24 January 2027, read on 3 February 2027",
     "el": "IMF PortWatch, Daily Chokepoint Transit Calls (Suez Canal), επτά ημέρες έως τις 24 Ιανουαρίου 2027, ανάγνωση στις 3 Φεβρουαρίου 2027",
