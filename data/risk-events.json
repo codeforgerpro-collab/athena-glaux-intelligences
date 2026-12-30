@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-30T22:50:57Z",
+ "generated": "2026-12-30T23:22:42Z",
  "window_days": 7,
  "language": "en",
- "count": 1600,
+ "count": 1599,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -19,6 +19,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 59,
+   "status": "spreading"
+  },
+  {
+   "id": 803218,
+   "url": "https://athenaglauxintelligence.news/event/803218.html",
+   "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-30T22:00:00Z",
+   "last_reported": "2026-12-30T22:25:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 67,
    "status": "spreading"
   },
   {
@@ -52,16 +66,16 @@
   {
    "id": 801580,
    "url": "https://athenaglauxintelligence.news/event/801580.html",
-   "title": "More than 25 feared dead after Mediterranean migrant shipwreck, charity says",
+   "title": "4,400 migrants dead, missing at sea in 2026 – UN",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-30T18:12:07Z",
-   "last_reported": "2026-12-30T19:54:58Z",
+   "last_reported": "2026-12-31T00:13:54Z",
    "outlets": 5,
    "countries": 5,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 76,
-   "status": "spreading"
+   "risk_score": 6.2,
+   "risk_band": "high",
+   "confidence_pct": 77,
+   "status": "fading"
   },
   {
    "id": 802065,
@@ -195,13 +209,13 @@
    "title": "Cuba vows never to ‘kneel’ before US in wake of airstrike",
    "section": "Geopolitics",
    "first_reported": "2026-12-30T14:30:11Z",
-   "last_reported": "2026-12-30T21:53:00Z",
-   "outlets": 19,
-   "countries": 14,
-   "risk_score": 6.7,
-   "risk_band": "high",
+   "last_reported": "2026-12-30T23:11:23Z",
+   "outlets": 20,
+   "countries": 15,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 799686,
@@ -237,13 +251,13 @@
    "title": "Ukrainian Navy hits another Russian Su-34 aircraft",
    "section": "Geopolitics",
    "first_reported": "2026-12-30T14:05:00Z",
-   "last_reported": "2026-12-30T19:31:00Z",
-   "outlets": 4,
+   "last_reported": "2026-12-30T22:53:00Z",
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 1.1,
+   "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 75,
-   "status": "spreading"
+   "confidence_pct": 79,
+   "status": "fading"
   },
   {
    "id": 799634,
@@ -291,15 +305,15 @@
    "id": 802928,
    "url": "https://athenaglauxintelligence.news/event/802928.html",
    "title": "Snapchat owner will pay up to 472 million euros in child security agreement",
-   "section": "Economy & Markets",
+   "section": "Business",
    "first_reported": "2026-12-30T13:36:07Z",
-   "last_reported": "2026-12-30T22:09:07Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 65,
-   "status": "peaking"
+   "last_reported": "2026-12-30T22:10:00Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 2.1,
+   "risk_band": "moderate",
+   "confidence_pct": 72,
+   "status": "spreading"
   },
   {
    "id": 799144,
@@ -341,6 +355,20 @@
    "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 78,
+   "status": "emerging"
+  },
+  {
+   "id": 798878,
+   "url": "https://athenaglauxintelligence.news/event/798878.html",
+   "title": "UN: At least 4,400 people died or disappeared this year during sea migration",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-30T13:01:17Z",
+   "last_reported": "2026-12-30T22:53:24Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 6.8,
+   "risk_band": "high",
+   "confidence_pct": 65,
    "status": "emerging"
   },
   {
@@ -420,12 +448,12 @@
    "section": "Economy & Markets",
    "first_reported": "2026-12-30T12:08:41Z",
    "last_reported": "2026-12-30T23:00:24Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.1,
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 66,
-   "status": "emerging"
+   "confidence_pct": 72,
+   "status": "peaking"
   },
   {
    "id": 798319,
@@ -461,13 +489,13 @@
    "title": "Snap to pay up to $500M US, overhaul platform in U.S. teen safety harm settlement",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-30T11:41:03Z",
-   "last_reported": "2026-12-30T22:36:38Z",
-   "outlets": 35,
-   "countries": 19,
-   "risk_score": 1.7,
+   "last_reported": "2026-12-30T22:56:39Z",
+   "outlets": 39,
+   "countries": 20,
+   "risk_score": 2.0,
    "risk_band": "low",
-   "confidence_pct": 85,
-   "status": "fading"
+   "confidence_pct": 86,
+   "status": "peaking"
   },
   {
    "id": 798569,
@@ -965,12 +993,12 @@
    "title": "5 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan",
    "section": "Geopolitics",
    "first_reported": "2026-12-30T06:15:04Z",
-   "last_reported": "2026-12-30T16:36:15Z",
-   "outlets": 6,
+   "last_reported": "2026-12-30T23:10:51Z",
+   "outlets": 7,
    "countries": 2,
-   "risk_score": 5.7,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 71,
+   "confidence_pct": 72,
    "status": "fading"
   },
   {
@@ -1217,13 +1245,13 @@
    "title": "‘Humans are so stupid’, Meta’s AI chief says in audio leaked to NYT",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-30T04:01:22Z",
-   "last_reported": "2026-12-30T20:56:52Z",
-   "outlets": 4,
+   "last_reported": "2026-12-30T22:00:00Z",
+   "outlets": 5,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 72,
-   "status": "fading"
+   "confidence_pct": 76,
+   "status": "peaking"
   },
   {
    "id": 793797,
@@ -1371,13 +1399,13 @@
    "title": "Lok Sabha Winter Session ends at 141% productivity",
    "section": "Economy & Markets",
    "first_reported": "2026-12-30T03:07:45Z",
-   "last_reported": "2026-12-30T14:40:38Z",
-   "outlets": 7,
+   "last_reported": "2026-12-30T23:13:07Z",
+   "outlets": 8,
    "countries": 1,
-   "risk_score": 1.4,
+   "risk_score": 1.3,
    "risk_band": "low",
-   "confidence_pct": 63,
-   "status": "emerging"
+   "confidence_pct": 64,
+   "status": "fading"
   },
   {
    "id": 794711,
@@ -1427,13 +1455,13 @@
    "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-30T02:57:25Z",
-   "last_reported": "2026-12-30T20:57:54Z",
+   "last_reported": "2026-12-30T22:38:00Z",
    "outlets": 47,
    "countries": 28,
-   "risk_score": 6.5,
+   "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 89,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 794432,
@@ -1830,15 +1858,15 @@
   {
    "id": 792382,
    "url": "https://athenaglauxintelligence.news/event/792382.html",
-   "title": "Schumer flummoxes Democrats with committee choices for Fetterman and El-Sayed: ‘Why?’",
+   "title": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role",
    "section": "Geopolitics",
    "first_reported": "2026-12-29T21:45:48Z",
-   "last_reported": "2026-12-30T22:10:27Z",
+   "last_reported": "2026-12-30T22:52:56Z",
    "outlets": 9,
    "countries": 5,
-   "risk_score": 4.6,
+   "risk_score": 5.1,
    "risk_band": "elevated",
-   "confidence_pct": 88,
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -1886,16 +1914,16 @@
   {
    "id": 792553,
    "url": "https://athenaglauxintelligence.news/event/792553.html",
-   "title": "Google: Gemini 4 AI code stolen in Christmas intrusion",
+   "title": "A hacker stole Google’s Gemini 4 AI code on Christmas",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-29T21:40:00Z",
-   "last_reported": "2026-12-30T22:21:41Z",
-   "outlets": 60,
+   "last_reported": "2026-12-30T22:29:01Z",
+   "outlets": 61,
    "countries": 36,
-   "risk_score": 6.1,
+   "risk_score": 6.6,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 792196,
@@ -2012,16 +2040,16 @@
   {
    "id": 791424,
    "url": "https://athenaglauxintelligence.news/event/791424.html",
-   "title": "Tanker Hit at Saudi Arabia's Jazan Refinery Amid Rising Houthi Attacks",
+   "title": "Second Tanker Hit at Port of Jazan, Saudi Arabia",
    "section": "Trade & Industry",
    "first_reported": "2026-12-29T20:14:35Z",
-   "last_reported": "2026-12-30T19:20:26Z",
-   "outlets": 22,
-   "countries": 15,
-   "risk_score": 5.5,
+   "last_reported": "2026-12-30T22:30:00Z",
+   "outlets": 24,
+   "countries": 16,
+   "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 791498,
@@ -2085,9 +2113,9 @@
    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
    "section": "Geopolitics",
    "first_reported": "2026-12-29T19:51:57Z",
-   "last_reported": "2026-12-30T22:18:39Z",
-   "outlets": 18,
-   "countries": 13,
+   "last_reported": "2026-12-30T23:19:58Z",
+   "outlets": 20,
+   "countries": 15,
    "risk_score": 3.5,
    "risk_band": "moderate",
    "confidence_pct": 91,
@@ -2197,13 +2225,13 @@
    "title": "UNIFIL concludes mandate in Lebanon, begins one-year withdrawal process",
    "section": "Geopolitics",
    "first_reported": "2026-12-29T18:19:41Z",
-   "last_reported": "2026-12-30T22:35:09Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 1.9,
+   "last_reported": "2026-12-30T23:07:44Z",
+   "outlets": 10,
+   "countries": 7,
+   "risk_score": 1.8,
    "risk_band": "low",
-   "confidence_pct": 81,
-   "status": "peaking"
+   "confidence_pct": 91,
+   "status": "spreading"
   },
   {
    "id": 790332,
@@ -2575,7 +2603,7 @@
    "title": "Israel's national security adviser Nitzan Alon to meet U.S. Vice President Vance",
    "section": "Geopolitics",
    "first_reported": "2026-12-29T16:14:51Z",
-   "last_reported": "2026-12-30T13:22:31Z",
+   "last_reported": "2026-12-30T23:11:33Z",
    "outlets": 8,
    "countries": 5,
    "risk_score": 5.4,
@@ -3107,13 +3135,13 @@
    "title": "Musk's SpaceX used Claude to train Grok for over a year, Anthropic raised alarm",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-29T13:00:00Z",
-   "last_reported": "2026-12-30T22:26:00Z",
-   "outlets": 13,
+   "last_reported": "2026-12-30T22:53:54Z",
+   "outlets": 14,
    "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 87,
-   "status": "fading"
+   "confidence_pct": 88,
+   "status": "peaking"
   },
   {
    "id": 786389,
@@ -3163,13 +3191,13 @@
    "title": "German police seek man over explosion at building collapse that killed 8",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-29T12:35:58Z",
-   "last_reported": "2026-12-30T21:18:31Z",
-   "outlets": 40,
+   "last_reported": "2026-12-30T23:14:59Z",
+   "outlets": 41,
    "countries": 24,
-   "risk_score": 6.4,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 786002,
@@ -3275,12 +3303,12 @@
    "title": "UN receives bodies of six killed in Israeli clash in Syria",
    "section": "Geopolitics",
    "first_reported": "2026-12-29T12:10:46Z",
-   "last_reported": "2026-12-30T21:59:51Z",
+   "last_reported": "2026-12-30T22:52:13Z",
    "outlets": 5,
    "countries": 3,
-   "risk_score": 5.3,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 75,
+   "confidence_pct": 76,
    "status": "spreading"
   },
   {
@@ -7878,15 +7906,15 @@
   {
    "id": 773354,
    "url": "https://athenaglauxintelligence.news/event/773354.html",
-   "title": "Gaza war death toll reaches 75,000: health ministry",
+   "title": "Gaza war death toll reaches 75,000",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T11:40:39Z",
-   "last_reported": "2026-12-30T13:30:38Z",
-   "outlets": 48,
-   "countries": 31,
+   "last_reported": "2026-12-30T23:12:25Z",
+   "outlets": 51,
+   "countries": 32,
    "risk_score": 7.3,
    "risk_band": "high",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "fading"
   },
   {
@@ -8203,13 +8231,13 @@
    "title": "Deaths rise to 17 in Bangladesh from unrest over Sheikh Hasina's failed return attempt",
    "section": "Geopolitics",
    "first_reported": "2026-12-28T10:37:07Z",
-   "last_reported": "2026-12-30T21:21:21Z",
-   "outlets": 56,
-   "countries": 30,
-   "risk_score": 5.6,
+   "last_reported": "2026-12-30T23:12:21Z",
+   "outlets": 58,
+   "countries": 32,
+   "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 772537,
@@ -9712,15 +9740,15 @@
   {
    "id": 769168,
    "url": "https://athenaglauxintelligence.news/event/769168.html",
-   "title": "Dominican Republic Extends Passport Waiver",
+   "title": "The Dominican Republic's dollar price today, Wednesday, December 30: how much USD costs to DOS, buy and sell",
    "section": "Trade & Industry",
    "first_reported": "2026-12-28T05:39:56Z",
-   "last_reported": "2026-12-29T12:13:39Z",
+   "last_reported": "2026-12-30T22:51:49Z",
    "outlets": 4,
    "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 74,
+   "confidence_pct": 72,
    "status": "fading"
   },
   {
@@ -22363,48 +22391,6 @@
    "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 77,
-   "status": "fading"
-  },
-  {
-   "id": 704145,
-   "url": "https://athenaglauxintelligence.news/event/704145.html",
-   "title": "U.S. stocks gain as chipmakers rebound despite sticky inflation",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-23T23:19:23Z",
-   "last_reported": "2026-12-24T02:18:01Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.3,
-   "risk_band": "low",
-   "confidence_pct": 65,
-   "status": "peaking"
-  },
-  {
-   "id": 703987,
-   "url": "https://athenaglauxintelligence.news/event/703987.html",
-   "title": "Donald Trump to decide if Australian lamb should have higher tariffs",
-   "section": "Trade & Industry",
-   "first_reported": "2026-12-23T22:57:50Z",
-   "last_reported": "2026-12-24T02:12:45Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 3.5,
-   "risk_band": "moderate",
-   "confidence_pct": 68,
-   "status": "spreading"
-  },
-  {
-   "id": 703990,
-   "url": "https://athenaglauxintelligence.news/event/703990.html",
-   "title": "Guinea-Bissau’s transitional president pardons military officers convicted of 2022 coup attempt",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-23T22:56:53Z",
-   "last_reported": "2026-12-24T16:39:15Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 3.6,
-   "risk_band": "moderate",
-   "confidence_pct": 76,
    "status": "fading"
   }
  ]
