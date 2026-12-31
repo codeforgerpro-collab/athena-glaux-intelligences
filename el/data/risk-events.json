@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-31T18:09:30Z",
+ "generated": "2026-12-31T18:34:40Z",
  "window_days": 7,
  "language": "el",
- "count": 1626,
+ "count": 1623,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -13,12 +13,12 @@
    "title": "France ID card website offline after data breach: ministry",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2026-12-31T15:57:46Z",
-   "last_reported": "2026-12-31T17:16:43Z",
-   "outlets": 7,
+   "last_reported": "2026-12-31T18:12:23Z",
+   "outlets": 8,
    "countries": 6,
-   "risk_score": 5.7,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 88,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -27,7 +27,7 @@
    "title": "Israel aims to revive India-Middle East-Europe economic corridor plan",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-31T14:46:28Z",
-   "last_reported": "2026-12-31T16:50:22Z",
+   "last_reported": "2026-12-31T18:31:27Z",
    "outlets": 4,
    "countries": 4,
    "risk_score": 0.0,
@@ -41,13 +41,13 @@
    "title": "Libyan Red Crescent rescues Sudanese migrants after deadly incident at sea",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-31T14:30:08Z",
-   "last_reported": "2026-12-31T17:18:58Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 1.4,
+   "last_reported": "2026-12-31T18:19:09Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 1.5,
    "risk_band": "low",
-   "confidence_pct": 67,
-   "status": "spreading"
+   "confidence_pct": 76,
+   "status": "peaking"
   },
   {
    "id": 811663,
@@ -69,7 +69,7 @@
    "title": "Sabotage ruled out as cause of flooding on warship under construction – MoD",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-31T14:19:14Z",
-   "last_reported": "2026-12-31T15:04:20Z",
+   "last_reported": "2026-12-31T18:24:45Z",
    "outlets": 4,
    "countries": 1,
    "risk_score": 4.6,
@@ -195,13 +195,13 @@
    "title": "Trump signs US aviation safety bill after fatal air collision",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-31T12:11:00Z",
-   "last_reported": "2026-12-31T16:47:03Z",
-   "outlets": 7,
+   "last_reported": "2026-12-31T17:24:38Z",
+   "outlets": 8,
    "countries": 6,
-   "risk_score": 6.8,
+   "risk_score": 6.7,
    "risk_band": "high",
-   "confidence_pct": 82,
-   "status": "peaking"
+   "confidence_pct": 83,
+   "status": "spreading"
   },
   {
    "id": 810196,
@@ -360,16 +360,16 @@
   {
    "id": 809256,
    "url": "https://athenaglauxintelligence.news/el/event/809256.html",
-   "title": "Ukraine went to Sudan to hunt Wagner but ended up helping RSF take El Fasher - WSJ",
+   "title": "Ukrainian forces helped Sudan's RSF capture El-Fasher: report",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-31T10:21:36Z",
-   "last_reported": "2026-12-31T13:34:11Z",
-   "outlets": 3,
+   "last_reported": "2026-12-31T18:00:59Z",
+   "outlets": 4,
    "countries": 1,
    "risk_score": 4.5,
    "risk_band": "elevated",
-   "confidence_pct": 66,
-   "status": "peaking"
+   "confidence_pct": 71,
+   "status": "emerging"
   },
   {
    "id": 809102,
@@ -412,6 +412,20 @@
    "risk_band": "none detected",
    "confidence_pct": 91,
    "status": "fading"
+  },
+  {
+   "id": 808859,
+   "url": "https://athenaglauxintelligence.news/el/event/808859.html",
+   "title": "‘Deeply saddened’: PM Modi expresses grief over J-K avalanche, announces ex-gratia of ₹ 2 lakh",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-31T09:38:08Z",
+   "last_reported": "2026-12-31T14:21:53Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 4.2,
+   "risk_band": "elevated",
+   "confidence_pct": 55,
+   "status": "peaking"
   },
   {
    "id": 808815,
@@ -520,7 +534,7 @@
    "last_reported": "2026-12-31T18:01:29Z",
    "outlets": 13,
    "countries": 9,
-   "risk_score": 3.6,
+   "risk_score": 2.3,
    "risk_band": "moderate",
    "confidence_pct": 82,
    "status": "peaking"
@@ -644,12 +658,12 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-31T05:31:33Z",
    "last_reported": "2026-12-31T17:35:07Z",
-   "outlets": 9,
-   "countries": 5,
-   "risk_score": 6.1,
-   "risk_band": "high",
-   "confidence_pct": 88,
-   "status": "spreading"
+   "outlets": 10,
+   "countries": 6,
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 90,
+   "status": "fading"
   },
   {
    "id": 806427,
@@ -783,13 +797,13 @@
    "title": "US calls on Americans to consider leaving Cuba",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-31T04:14:33Z",
-   "last_reported": "2026-12-31T14:17:42Z",
-   "outlets": 23,
-   "countries": 14,
-   "risk_score": 4.1,
-   "risk_band": "elevated",
-   "confidence_pct": 90,
-   "status": "peaking"
+   "last_reported": "2026-12-31T18:25:50Z",
+   "outlets": 24,
+   "countries": 15,
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 89,
+   "status": "fading"
   },
   {
    "id": 805894,
@@ -811,13 +825,13 @@
    "title": "3 Israeli army commanders questioned over Gaza human shields",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-31T04:00:04Z",
-   "last_reported": "2026-12-31T17:43:11Z",
+   "last_reported": "2026-12-31T17:44:12Z",
    "outlets": 9,
    "countries": 5,
-   "risk_score": 3.4,
+   "risk_score": 3.3,
    "risk_band": "moderate",
-   "confidence_pct": 87,
-   "status": "peaking"
+   "confidence_pct": 88,
+   "status": "spreading"
   },
   {
    "id": 805790,
@@ -1091,10 +1105,10 @@
    "title": "Al Jazeera cameraman killed in drone attack in Sudan’s Gedaref",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-31T00:40:46Z",
-   "last_reported": "2026-12-31T17:14:22Z",
+   "last_reported": "2026-12-31T19:21:10Z",
    "outlets": 33,
    "countries": 21,
-   "risk_score": 6.7,
+   "risk_score": 6.6,
    "risk_band": "high",
    "confidence_pct": 91,
    "status": "peaking"
@@ -1413,13 +1427,13 @@
    "title": "Man shoots dead 9-year-old Roma girl in Hungary, shocking nation",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-30T21:00:41Z",
-   "last_reported": "2026-12-31T17:32:14Z",
-   "outlets": 18,
-   "countries": 17,
+   "last_reported": "2026-12-31T18:22:20Z",
+   "outlets": 19,
+   "countries": 18,
    "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 802858,
@@ -1511,13 +1525,13 @@
    "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-30T19:13:38Z",
-   "last_reported": "2026-12-31T17:47:02Z",
-   "outlets": 17,
+   "last_reported": "2026-12-31T18:01:22Z",
+   "outlets": 18,
    "countries": 15,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 94,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 801994,
@@ -1665,13 +1679,13 @@
    "title": "Oil prices rise 5% on fears of new US attacks on Iran",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-30T17:47:13Z",
-   "last_reported": "2026-12-31T09:59:56Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.5,
+   "last_reported": "2026-12-31T18:01:27Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 69,
-   "status": "peaking"
+   "confidence_pct": 75,
+   "status": "fading"
   },
   {
    "id": 801319,
@@ -1805,13 +1819,13 @@
    "title": "Fourth stage of major prisoner swap: another 350 Ukrainian defenders return home",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-30T15:59:00Z",
-   "last_reported": "2026-12-31T16:03:24Z",
+   "last_reported": "2026-12-31T18:07:07Z",
    "outlets": 13,
    "countries": 9,
-   "risk_score": 3.7,
-   "risk_band": "moderate",
+   "risk_score": 4.3,
+   "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 800777,
@@ -2026,15 +2040,15 @@
   {
    "id": 807222,
    "url": "https://athenaglauxintelligence.news/el/event/807222.html",
-   "title": "Hezbollah protesters block roads near Lebanon’s central bank",
+   "title": "Hezbollah Supporters Block Beirut Roads in Fresh Disarmament Protest",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-30T14:58:42Z",
-   "last_reported": "2026-12-31T12:26:52Z",
-   "outlets": 7,
+   "last_reported": "2026-12-31T18:11:01Z",
+   "outlets": 8,
    "countries": 6,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 80,
+   "risk_score": 2.0,
+   "risk_band": "low",
+   "confidence_pct": 83,
    "status": "fading"
   },
   {
@@ -2141,13 +2155,13 @@
    "title": "Ukrainian Navy hits another Russian Su-34 aircraft",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-30T14:05:00Z",
-   "last_reported": "2026-12-31T14:26:57Z",
-   "outlets": 6,
-   "countries": 3,
-   "risk_score": 1.9,
-   "risk_band": "low",
-   "confidence_pct": 78,
-   "status": "peaking"
+   "last_reported": "2026-12-31T18:30:00Z",
+   "outlets": 7,
+   "countries": 4,
+   "risk_score": 2.2,
+   "risk_band": "moderate",
+   "confidence_pct": 83,
+   "status": "fading"
   },
   {
    "id": 799445,
@@ -2570,20 +2584,6 @@
    "status": "peaking"
   },
   {
-   "id": 798098,
-   "url": "https://athenaglauxintelligence.news/el/event/798098.html",
-   "title": "Judge blocks new psychiatric exam for Lindsay Clancy ahead of murder retrial",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-30T11:31:13Z",
-   "last_reported": "2026-12-31T07:17:00Z",
-   "outlets": 10,
-   "countries": 5,
-   "risk_score": 3.9,
-   "risk_band": "moderate",
-   "confidence_pct": 86,
-   "status": "fading"
-  },
-  {
    "id": 798058,
    "url": "https://athenaglauxintelligence.news/el/event/798058.html",
    "title": "The Central Bank raises 3 billion dinars in small monetary categories by 2027.",
@@ -2813,7 +2813,7 @@
    "title": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-30T10:00:00Z",
-   "last_reported": "2026-12-31T17:31:06Z",
+   "last_reported": "2026-12-31T17:55:40Z",
    "outlets": 4,
    "countries": 2,
    "risk_score": 0.0,
@@ -2855,13 +2855,13 @@
    "title": "Russia-Ukraine New Year’s Truce Appears to Hold",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-30T09:49:02Z",
-   "last_reported": "2026-12-31T17:16:19Z",
-   "outlets": 10,
-   "countries": 9,
-   "risk_score": 5.4,
+   "last_reported": "2026-12-31T18:25:50Z",
+   "outlets": 11,
+   "countries": 10,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 88,
-   "status": "fading"
+   "confidence_pct": 87,
+   "status": "peaking"
   },
   {
    "id": 797205,
@@ -3127,6 +3127,20 @@
    "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 86,
+   "status": "fading"
+  },
+  {
+   "id": 796128,
+   "url": "https://athenaglauxintelligence.news/el/event/796128.html",
+   "title": "Police impose strict ban on aerial firing ahead of new year",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-30T07:59:51Z",
+   "last_reported": "2026-12-31T15:08:14Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 2.8,
+   "risk_band": "moderate",
+   "confidence_pct": 57,
    "status": "fading"
   },
   {
@@ -4698,6 +4712,20 @@
    "status": "peaking"
   },
   {
+   "id": 791515,
+   "url": "https://athenaglauxintelligence.news/el/event/791515.html",
+   "title": "231,829 pass HSC supplementary exams; 23 get GPA-5",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2026-12-29T20:23:37Z",
+   "last_reported": "2026-12-31T15:30:00Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 51,
+   "status": "fading"
+  },
+  {
    "id": 791398,
    "url": "https://athenaglauxintelligence.news/el/event/791398.html",
    "title": "Xpeng expects its robots to out-earn its cars in three to four years",
@@ -4952,16 +4980,16 @@
   {
    "id": 790788,
    "url": "https://athenaglauxintelligence.news/el/event/790788.html",
-   "title": "Guterres pays tribute to peacekeepers as UN mission in Lebanon ends after nearly 50 years",
+   "title": "Guterres praises UN force in Lebanon as its mandate ends",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-29T18:19:41Z",
    "last_reported": "2026-12-31T18:02:34Z",
    "outlets": 22,
    "countries": 14,
-   "risk_score": 2.8,
+   "risk_score": 3.2,
    "risk_band": "moderate",
-   "confidence_pct": 91,
-   "status": "peaking"
+   "confidence_pct": 90,
+   "status": "fading"
   },
   {
    "id": 790332,
@@ -14822,12 +14850,12 @@
   {
    "id": 763139,
    "url": "https://athenaglauxintelligence.news/el/event/763139.html",
-   "title": "Somalia reacts with 'deep concern' to Trump's ban on money transfers",
+   "title": "Trump halts US money transfers to Somalia",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-27T17:32:06Z",
-   "last_reported": "2026-12-31T11:40:10Z",
-   "outlets": 40,
-   "countries": 23,
+   "last_reported": "2026-12-31T18:25:50Z",
+   "outlets": 41,
+   "countries": 24,
    "risk_score": 2.2,
    "risk_band": "moderate",
    "confidence_pct": 92,
@@ -22511,13 +22539,13 @@
    "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-24T21:04:00Z",
-   "last_reported": "2026-12-30T14:02:16Z",
-   "outlets": 53,
+   "last_reported": "2026-12-31T18:13:48Z",
+   "outlets": 54,
    "countries": 32,
-   "risk_score": 6.2,
-   "risk_band": "high",
+   "risk_score": 5.8,
+   "risk_band": "elevated",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 717279,
@@ -22700,76 +22728,6 @@
    "risk_band": "high",
    "confidence_pct": 92,
    "status": "fading"
-  },
-  {
-   "id": 716068,
-   "url": "https://athenaglauxintelligence.news/el/event/716068.html",
-   "title": "Iraq denies reported strike in pro-Iran group's stronghold",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-24T18:31:49Z",
-   "last_reported": "2026-12-25T09:58:12Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 5.1,
-   "risk_band": "elevated",
-   "confidence_pct": 73,
-   "status": "peaking"
-  },
-  {
-   "id": 716643,
-   "url": "https://athenaglauxintelligence.news/el/event/716643.html",
-   "title": "Vučić calls for a boycott of the presidential elections in Serbia: \"On Sunday, you have a smarter job than losing your dignity.",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-24T18:31:00Z",
-   "last_reported": "2026-12-27T09:54:00Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 0.8,
-   "risk_band": "low",
-   "confidence_pct": 82,
-   "status": "peaking"
-  },
-  {
-   "id": 716086,
-   "url": "https://athenaglauxintelligence.news/el/event/716086.html",
-   "title": "Safety reassurances issued as festive swims cancelled over new guidance",
-   "section": "Επιχειρήσεις",
-   "first_reported": "2026-12-24T18:29:53Z",
-   "last_reported": "2026-12-26T00:06:36Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 4.1,
-   "risk_band": "elevated",
-   "confidence_pct": 57,
-   "status": "peaking"
-  },
-  {
-   "id": 716115,
-   "url": "https://athenaglauxintelligence.news/el/event/716115.html",
-   "title": "Removal of Diesel Cargo From Capsized Tanker Med Emre Completed",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-24T18:25:44Z",
-   "last_reported": "2026-12-26T08:19:50Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "fading"
-  },
-  {
-   "id": 715963,
-   "url": "https://athenaglauxintelligence.news/el/event/715963.html",
-   "title": "Iran disputes French account of Macron-Pezeshkian call, rejects cyberattack allegations",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-24T18:12:00Z",
-   "last_reported": "2026-12-25T17:12:59Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 75,
-   "status": "peaking"
   }
  ]
 }
