@@ -1,85 +1,85 @@
 {
  "name": "ATHENA Forecast Desk - public record",
- "generated": "2026-12-31T09:38:49Z",
+ "generated": "2026-12-31T11:29:50Z",
  "page": "https://athenaglauxintelligence.news/forecast-desk.html",
  "scorecard": "https://athenaglauxintelligence.news/forecast-scorecard.html",
  "desk": "https://forecast.athenaglauxintelligence.news/",
- "events": 145,
- "events_closed": 54,
- "questions": 459,
- "questions_resolved": 232,
- "scored": 232,
- "right_side": 160,
+ "events": 154,
+ "events_closed": 64,
+ "questions": 489,
+ "questions_resolved": 255,
+ "scored": 255,
+ "right_side": 176,
  "brier": {
-  "desk_day_one": 0.1905,
-  "desk_latest": 0.1897,
-  "base_rate": 0.1935,
+  "desk_day_one": 0.1863,
+  "desk_latest": 0.1888,
+  "base_rate": 0.189,
   "coin_flip": 0.25
  },
  "latest_resolved": [
   {
-   "question": "Will Bab el-Mandeb be back to Elevated or better on the Maritime desk by 29 December 2026?",
-   "event": "Red Sea shipping: Bab el-Mandeb - 21 days",
-   "resolved": "2026-12-30T07:14:38Z",
-   "sealed_p_yes": 0.125,
-   "outcome": "no",
-   "brier": 0.016
-  },
-  {
-   "question": "Will the Kerch Strait be back to Elevated or better on the Maritime desk by 29 December 2026?",
-   "event": "Black Sea shipping: Odesa, Novorossiysk, Kerch Strait - 21 days",
-   "resolved": "2026-12-30T07:14:38Z",
-   "sealed_p_yes": 0.125,
-   "outcome": "no",
-   "brier": 0.016
-  },
-  {
-   "question": "Will Rotterdam be rated Elevated or worse on the Maritime desk by 29 December 2026?",
-   "event": "Northern Europe shipping: Rotterdam, Antwerp, Hamburg, Dover, Danish Straits - 21 days",
-   "resolved": "2026-12-30T07:14:38Z",
-   "sealed_p_yes": 0.42,
-   "outcome": "no",
-   "brier": 0.176
-  },
-  {
-   "question": "Will the Strait of Dover be rated Watch or worse on the Maritime desk by 29 December 2026?",
-   "event": "Northern Europe shipping: Rotterdam, Antwerp, Hamburg, Dover, Danish Straits - 21 days",
-   "resolved": "2026-12-30T07:14:38Z",
-   "sealed_p_yes": 0.705,
-   "outcome": "no",
-   "brier": 0.496
-  },
-  {
-   "question": "Will the Strait of Gibraltar be rated Watch or worse on the Maritime desk by 29 December 2026?",
-   "event": "Atlantic and Americas shipping: Panama, Houston, Santos, Cape of Good Hope, Gibraltar - 21 days",
-   "resolved": "2026-12-30T07:14:38Z",
-   "sealed_p_yes": 0.705,
-   "outcome": "no",
-   "brier": 0.496
-  },
-  {
-   "question": "Will Santos be rated Watch or worse on the Maritime desk by 06 January 2027?",
-   "event": "Atlantic and Americas shipping: Panama, Houston, Santos, Cape of Good Hope, Gibraltar - 14 days",
-   "resolved": "2026-12-30T07:14:38Z",
-   "sealed_p_yes": 0.586,
+   "question": "Will S&P 500 close above 7200 on 2026-12-29?",
+   "event": "Global markets: US 10-year yield, VIX, S&P 500, Nasdaq, US dollar - 21 days",
+   "resolved": "2026-12-31T09:39:52Z",
+   "sealed_p_yes": 0.723,
    "outcome": "yes",
-   "brier": 0.172
+   "brier": 0.077
   },
   {
-   "question": "Will the Strait of Malacca be back to Normal or better on the Maritime desk by 19 January 2027?",
-   "event": "East Asia shipping: Taiwan Strait, Shanghai, Ningbo, Busan, Singapore, Malacca - 21 days, to 19 Jan 2027",
-   "resolved": "2026-12-30T07:14:38Z",
-   "sealed_p_yes": 0.45,
+   "question": "Will Nasdaq Composite close above 23800 on 2026-12-29?",
+   "event": "Global markets: US 10-year yield, VIX, S&P 500, Nasdaq, US dollar - 21 days",
+   "resolved": "2026-12-31T09:39:52Z",
+   "sealed_p_yes": 0.669,
    "outcome": "yes",
-   "brier": 0.303
+   "brier": 0.11
   },
   {
-   "question": "Will the Strait of Malacca be back to Normal or better on the Maritime desk by 28 January 2027?",
-   "event": "East Asia shipping: Taiwan Strait, Shanghai, Ningbo, Busan, Singapore, Malacca - 30 days, to 28 Jan 2027",
-   "resolved": "2026-12-30T07:14:38Z",
-   "sealed_p_yes": 0.494,
+   "question": "Will EUR/CNY close above 7.25 on 2026-12-29?",
+   "event": "East Asian currencies: yuan, yen and won against the euro - 21 days",
+   "resolved": "2026-12-31T09:39:52Z",
+   "sealed_p_yes": 0.23,
+   "outcome": "no",
+   "brier": 0.053
+  },
+  {
+   "question": "Will EUR/JPY close above 174 on 2026-12-29?",
+   "event": "East Asian currencies: yuan, yen and won against the euro - 21 days",
+   "resolved": "2026-12-31T09:39:52Z",
+   "sealed_p_yes": 0.218,
+   "outcome": "no",
+   "brier": 0.048
+  },
+  {
+   "question": "Will EUR/KRW close above 1430 on 2026-12-29?",
+   "event": "East Asian currencies: yuan, yen and won against the euro - 21 days",
+   "resolved": "2026-12-31T09:39:52Z",
+   "sealed_p_yes": 0.08,
+   "outcome": "no",
+   "brier": 0.006
+  },
+  {
+   "question": "Will EUR/GBP close above 0.835 on 2026-12-29?",
+   "event": "Northern European currencies: pound, Norwegian krone and Swedish krona against the euro - 21 days",
+   "resolved": "2026-12-31T09:39:52Z",
+   "sealed_p_yes": 0.529,
+   "outcome": "no",
+   "brier": 0.28
+  },
+  {
+   "question": "Will EUR/NOK close above 10.7 on 2026-12-29?",
+   "event": "Northern European currencies: pound, Norwegian krone and Swedish krona against the euro - 21 days",
+   "resolved": "2026-12-31T09:39:52Z",
+   "sealed_p_yes": 0.402,
+   "outcome": "no",
+   "brier": 0.162
+  },
+  {
+   "question": "Will EUR/SEK close above 11.2 on 2026-12-29?",
+   "event": "Northern European currencies: pound, Norwegian krone and Swedish krona against the euro - 21 days",
+   "resolved": "2026-12-31T09:39:52Z",
+   "sealed_p_yes": 0.563,
    "outcome": "yes",
-   "brier": 0.256
+   "brier": 0.191
   }
  ],
  "note": "Sealed day-one calls, scored after each question resolves. Few resolved questions are an early sign, not proof."
