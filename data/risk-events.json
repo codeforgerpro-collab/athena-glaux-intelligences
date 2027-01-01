@@ -1,24 +1,52 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2027-01-01T13:31:25Z",
+ "generated": "2027-01-01T13:56:47Z",
  "window_days": 7,
  "language": "en",
- "count": 1672,
+ "count": 1683,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 823660,
+   "url": "https://athenaglauxintelligence.news/event/823660.html",
+   "title": "National cybersecurity capabilities must be aligned with modern requirements, PM says",
+   "section": "Economy & Markets",
+   "first_reported": "2027-01-01T12:58:38Z",
+   "last_reported": "2027-01-01T13:27:42Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 1.2,
+   "risk_band": "low",
+   "confidence_pct": 54,
+   "status": "spreading"
+  },
+  {
+   "id": 823481,
+   "url": "https://athenaglauxintelligence.news/event/823481.html",
+   "title": "Sri Lanka records highest annual tourist arrivals in 2026",
+   "section": "Geopolitics",
+   "first_reported": "2027-01-01T12:40:16Z",
+   "last_reported": "2027-01-01T13:35:47Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.2,
+   "risk_band": "moderate",
+   "confidence_pct": 58,
+   "status": "spreading"
+  },
   {
    "id": 823057,
    "url": "https://athenaglauxintelligence.news/event/823057.html",
    "title": "Eisenkot Keeps Military Pressure on Gaza, Lebanon with Eye on Diplomacy",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T11:49:42Z",
-   "last_reported": "2027-01-01T12:30:20Z",
-   "outlets": 5,
-   "countries": 5,
+   "last_reported": "2027-01-01T13:36:41Z",
+   "outlets": 6,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 84,
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -36,15 +64,29 @@
    "status": "spreading"
   },
   {
+   "id": 822925,
+   "url": "https://athenaglauxintelligence.news/event/822925.html",
+   "title": "India's forex reserves rise $1.56 billion to $702.43 billion: RBI data",
+   "section": "Economy & Markets",
+   "first_reported": "2027-01-01T11:31:17Z",
+   "last_reported": "2027-01-01T13:43:59Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 75,
+   "status": "spreading"
+  },
+  {
    "id": 822944,
    "url": "https://athenaglauxintelligence.news/event/822944.html",
    "title": "Binance Wallet suspends crypto relay services after security incident",
    "section": "Economy & Markets",
    "first_reported": "2027-01-01T11:08:36Z",
-   "last_reported": "2027-01-01T11:55:15Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 1.1,
+   "last_reported": "2027-01-01T13:32:21Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 1.2,
    "risk_band": "low",
    "confidence_pct": 76,
    "status": "spreading"
@@ -55,12 +97,12 @@
    "title": "Pope warns against 'worship of power' in New Year homily",
    "section": "Technology & Cyber",
    "first_reported": "2027-01-01T09:53:14Z",
-   "last_reported": "2027-01-01T12:17:10Z",
-   "outlets": 15,
-   "countries": 11,
+   "last_reported": "2027-01-01T13:25:57Z",
+   "outlets": 16,
+   "countries": 12,
    "risk_score": 2.2,
    "risk_band": "moderate",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -125,13 +167,13 @@
    "title": "Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi",
    "section": "Energy & Environment",
    "first_reported": "2027-01-01T08:32:30Z",
-   "last_reported": "2027-01-01T11:50:58Z",
-   "outlets": 11,
-   "countries": 10,
-   "risk_score": 6.1,
-   "risk_band": "high",
-   "confidence_pct": 89,
-   "status": "spreading"
+   "last_reported": "2027-01-01T13:45:31Z",
+   "outlets": 12,
+   "countries": 11,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 90,
+   "status": "fading"
   },
   {
    "id": 821669,
@@ -146,6 +188,20 @@
    "risk_band": "high",
    "confidence_pct": 88,
    "status": "spreading"
+  },
+  {
+   "id": 821947,
+   "url": "https://athenaglauxintelligence.news/event/821947.html",
+   "title": "RBI to issue new ₹10, ₹20 notes with enhanced security features, ₹100 notes to get varnish coating",
+   "section": "Economy & Markets",
+   "first_reported": "2027-01-01T08:10:32Z",
+   "last_reported": "2027-01-01T13:38:02Z",
+   "outlets": 6,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 76,
+   "status": "fading"
   },
   {
    "id": 821672,
@@ -181,13 +237,13 @@
    "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
    "section": "Accidents & emergencies",
    "first_reported": "2027-01-01T07:33:42Z",
-   "last_reported": "2027-01-01T13:10:09Z",
-   "outlets": 10,
-   "countries": 9,
-   "risk_score": 6.6,
+   "last_reported": "2027-01-01T13:47:51Z",
+   "outlets": 12,
+   "countries": 11,
+   "risk_score": 6.7,
    "risk_band": "high",
-   "confidence_pct": 91,
-   "status": "peaking"
+   "confidence_pct": 92,
+   "status": "spreading"
   },
   {
    "id": 821318,
@@ -195,12 +251,12 @@
    "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
    "section": "Technology & Cyber",
    "first_reported": "2027-01-01T07:04:31Z",
-   "last_reported": "2027-01-01T11:00:00Z",
-   "outlets": 6,
-   "countries": 6,
+   "last_reported": "2027-01-01T13:42:56Z",
+   "outlets": 7,
+   "countries": 7,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 82,
+   "confidence_pct": 84,
    "status": "peaking"
   },
   {
@@ -209,13 +265,13 @@
    "title": "Gross GST collections rise 24% to over ₹2.16 trillion in December",
    "section": "Business",
    "first_reported": "2027-01-01T07:01:43Z",
-   "last_reported": "2027-01-01T10:49:34Z",
-   "outlets": 6,
+   "last_reported": "2027-01-01T13:41:47Z",
+   "outlets": 7,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 64,
-   "status": "spreading"
+   "confidence_pct": 63,
+   "status": "peaking"
   },
   {
    "id": 820939,
@@ -223,13 +279,13 @@
    "title": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
    "section": "Business",
    "first_reported": "2027-01-01T06:26:21Z",
-   "last_reported": "2027-01-01T13:18:17Z",
-   "outlets": 12,
-   "countries": 8,
-   "risk_score": 2.0,
-   "risk_band": "low",
+   "last_reported": "2027-01-01T13:40:00Z",
+   "outlets": 13,
+   "countries": 9,
+   "risk_score": 2.2,
+   "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 820906,
@@ -400,6 +456,20 @@
    "status": "emerging"
   },
   {
+   "id": 819408,
+   "url": "https://athenaglauxintelligence.news/event/819408.html",
+   "title": "Israel says 2 Hamas elites killed in Gaza",
+   "section": "Geopolitics",
+   "first_reported": "2027-01-01T03:00:22Z",
+   "last_reported": "2027-01-01T12:45:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.6,
+   "risk_band": "elevated",
+   "confidence_pct": 63,
+   "status": "emerging"
+  },
+  {
    "id": 818943,
    "url": "https://athenaglauxintelligence.news/event/818943.html",
    "title": "Indian shares to open lower as Mideast worries push oil above $90",
@@ -442,15 +512,29 @@
    "status": "peaking"
   },
   {
+   "id": 819931,
+   "url": "https://athenaglauxintelligence.news/event/819931.html",
+   "title": "Trump: \"Nothing direct against Iran is planned, but Tehran behaves badly\"",
+   "section": "Geopolitics",
+   "first_reported": "2027-01-01T02:11:00Z",
+   "last_reported": "2027-01-01T12:13:02Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 3.1,
+   "risk_band": "moderate",
+   "confidence_pct": 71,
+   "status": "emerging"
+  },
+  {
    "id": 818490,
    "url": "https://athenaglauxintelligence.news/event/818490.html",
    "title": "Trump: No attacks imminent but Iran is 'misbehaving'",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T02:06:02Z",
-   "last_reported": "2027-01-01T12:29:04Z",
+   "last_reported": "2027-01-01T13:30:00Z",
    "outlets": 42,
    "countries": 28,
-   "risk_score": 5.5,
+   "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "peaking"
@@ -531,7 +615,7 @@
    "title": "FCTA ushers in 2027 with fireworks display at Abuja City Gate",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T01:17:53Z",
-   "last_reported": "2027-01-01T08:43:53Z",
+   "last_reported": "2027-01-01T13:53:25Z",
    "outlets": 6,
    "countries": 2,
    "risk_score": 2.3,
@@ -602,11 +686,11 @@
    "section": "Trade & Industry",
    "first_reported": "2027-01-01T00:01:00Z",
    "last_reported": "2027-01-01T13:21:51Z",
-   "outlets": 11,
+   "outlets": 12,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 78,
+   "confidence_pct": 79,
    "status": "peaking"
   },
   {
@@ -727,13 +811,13 @@
    "title": "Trump lifts customs duties on Canadian cars to 35%",
    "section": "Trade & Industry",
    "first_reported": "2026-12-31T22:19:50Z",
-   "last_reported": "2027-01-01T06:48:47Z",
-   "outlets": 13,
-   "countries": 10,
-   "risk_score": 4.0,
-   "risk_band": "moderate",
+   "last_reported": "2027-01-01T13:37:29Z",
+   "outlets": 14,
+   "countries": 11,
+   "risk_score": 4.1,
+   "risk_band": "elevated",
    "confidence_pct": 90,
-   "status": "emerging"
+   "status": "fading"
   },
   {
    "id": 816451,
@@ -881,7 +965,7 @@
    "title": "New Year Starts in California with More Drenching Rains and Blizzard Conditions in the Mountains",
    "section": "Energy & Environment",
    "first_reported": "2026-12-31T19:37:44Z",
-   "last_reported": "2027-01-01T13:06:55Z",
+   "last_reported": "2027-01-01T13:40:16Z",
    "outlets": 4,
    "countries": 4,
    "risk_score": 4.2,
@@ -934,16 +1018,16 @@
   {
    "id": 814307,
    "url": "https://athenaglauxintelligence.news/event/814307.html",
-   "title": "Low on missiles, Ukraine’s F-16 pilots shoot Russia’s down with guns—but two jets have a Norwegian secret",
+   "title": "Ukraine is negotiating with US for 100 new F-16s, set to receive Gripen jets in February – Zelenskyy",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T19:11:04Z",
-   "last_reported": "2027-01-01T11:36:23Z",
+   "last_reported": "2027-01-01T13:00:00Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 2.9,
+   "risk_score": 2.8,
    "risk_band": "moderate",
    "confidence_pct": 67,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 815970,
@@ -993,10 +1077,10 @@
    "title": "– 5726 violations – 5726 violations of the ceasefire",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T18:37:00Z",
-   "last_reported": "2027-01-01T12:52:59Z",
-   "outlets": 27,
+   "last_reported": "2027-01-01T13:26:36Z",
+   "outlets": 28,
    "countries": 20,
-   "risk_score": 4.9,
+   "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 92,
    "status": "peaking"
@@ -1021,13 +1105,13 @@
    "title": "Budget extension: BPP warns MDAs against procurement violations",
    "section": "Economy & Markets",
    "first_reported": "2026-12-31T18:23:52Z",
-   "last_reported": "2027-01-01T04:24:53Z",
-   "outlets": 4,
+   "last_reported": "2027-01-01T13:56:17Z",
+   "outlets": 5,
    "countries": 1,
-   "risk_score": 2.2,
+   "risk_score": 3.2,
    "risk_band": "moderate",
-   "confidence_pct": 59,
-   "status": "emerging"
+   "confidence_pct": 63,
+   "status": "fading"
   },
   {
    "id": 814452,
@@ -1114,6 +1198,20 @@
    "status": "emerging"
   },
   {
+   "id": 813467,
+   "url": "https://athenaglauxintelligence.news/event/813467.html",
+   "title": "Iran Denies US Claim It Provided Military Aid to Cuba",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-31T17:16:35Z",
+   "last_reported": "2027-01-01T13:21:11Z",
+   "outlets": 18,
+   "countries": 13,
+   "risk_score": 2.5,
+   "risk_band": "moderate",
+   "confidence_pct": 93,
+   "status": "spreading"
+  },
+  {
    "id": 813364,
    "url": "https://athenaglauxintelligence.news/event/813364.html",
    "title": "Zelensky dismisses Zaluzhnyi as Ukraine’s ambassador to the UK",
@@ -1133,7 +1231,7 @@
    "title": "Virginia declares state of emergency over escalating cyberattacks",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-31T17:07:36Z",
-   "last_reported": "2027-01-01T12:26:44Z",
+   "last_reported": "2027-01-01T13:51:00Z",
    "outlets": 16,
    "countries": 10,
    "risk_score": 6.5,
@@ -1343,7 +1441,7 @@
    "title": "Houthi militia attack on mosque in Yemen's Taiz leaves multiple casualties",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T14:57:15Z",
-   "last_reported": "2027-01-01T12:58:10Z",
+   "last_reported": "2027-01-01T13:40:34Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 5.4,
@@ -1450,6 +1548,20 @@
    "status": "peaking"
   },
   {
+   "id": 811749,
+   "url": "https://athenaglauxintelligence.news/event/811749.html",
+   "title": "Egypt Rejects Ethiopia Dragging It into Dispute with Sudan",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-31T14:27:25Z",
+   "last_reported": "2027-01-01T13:00:48Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 84,
+   "status": "fading"
+  },
+  {
    "id": 810995,
    "url": "https://athenaglauxintelligence.news/event/810995.html",
    "title": "DHQ deploys more troops over entry of expelled Arabs from Niger",
@@ -1466,16 +1578,16 @@
   {
    "id": 811697,
    "url": "https://athenaglauxintelligence.news/event/811697.html",
-   "title": "Zelenskyy speaks to Polish PM about priorities for next year",
+   "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T14:20:00Z",
    "last_reported": "2027-01-01T12:51:00Z",
    "outlets": 4,
    "countries": 3,
-   "risk_score": 2.0,
+   "risk_score": 1.9,
    "risk_band": "low",
-   "confidence_pct": 75,
-   "status": "peaking"
+   "confidence_pct": 76,
+   "status": "spreading"
   },
   {
    "id": 811663,
@@ -1546,6 +1658,20 @@
    "risk_band": "low",
    "confidence_pct": 76,
    "status": "peaking"
+  },
+  {
+   "id": 811447,
+   "url": "https://athenaglauxintelligence.news/event/811447.html",
+   "title": "Sudan’s Burhan says attacks on eastern border launched from Ethiopian territory",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-31T14:05:44Z",
+   "last_reported": "2027-01-01T14:38:07Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 5.4,
+   "risk_band": "elevated",
+   "confidence_pct": 81,
+   "status": "spreading"
   },
   {
    "id": 811473,
@@ -1682,10 +1808,10 @@
    "last_reported": "2027-01-01T13:10:48Z",
    "outlets": 9,
    "countries": 2,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 76,
-   "status": "fading"
+   "risk_score": 6.0,
+   "risk_band": "high",
+   "confidence_pct": 77,
+   "status": "peaking"
   },
   {
    "id": 810791,
@@ -1844,15 +1970,15 @@
   {
    "id": 810197,
    "url": "https://athenaglauxintelligence.news/event/810197.html",
-   "title": "Victims of devastating Swiss bar fire gather to remember dead, one year on",
+   "title": "Switzerland remembers 41 victims of Crans-Montana bar fire",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-31T11:53:05Z",
    "last_reported": "2027-01-01T13:25:24Z",
-   "outlets": 8,
+   "outlets": 9,
    "countries": 7,
    "risk_score": 6.3,
    "risk_band": "high",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -1861,13 +1987,13 @@
    "title": "Palestinian reports: nine people killed in Gaza - the IDF announced that a terrorist was thrown into Israel on 7 October",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T11:53:00Z",
-   "last_reported": "2027-01-01T13:01:36Z",
-   "outlets": 4,
+   "last_reported": "2027-01-01T13:30:57Z",
+   "outlets": 5,
    "countries": 3,
-   "risk_score": 4.9,
+   "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 77,
-   "status": "fading"
+   "confidence_pct": 81,
+   "status": "peaking"
   },
   {
    "id": 809875,
@@ -1903,13 +2029,13 @@
    "title": "Edinburgh crowds ring in new year with spectacular fireworks display",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T11:33:36Z",
-   "last_reported": "2027-01-01T12:33:21Z",
-   "outlets": 15,
-   "countries": 11,
-   "risk_score": 1.3,
+   "last_reported": "2027-01-01T11:47:07Z",
+   "outlets": 14,
+   "countries": 10,
+   "risk_score": 1.1,
    "risk_band": "low",
-   "confidence_pct": 89,
-   "status": "peaking"
+   "confidence_pct": 88,
+   "status": "fading"
   },
   {
    "id": 809706,
@@ -2100,12 +2226,12 @@
    "section": "Trade & Industry",
    "first_reported": "2026-12-31T10:15:06Z",
    "last_reported": "2027-01-01T13:17:16Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 6.2,
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 6.5,
    "risk_band": "high",
-   "confidence_pct": 66,
-   "status": "peaking"
+   "confidence_pct": 74,
+   "status": "fading"
   },
   {
    "id": 809029,
@@ -2176,6 +2302,20 @@
    "risk_band": "high",
    "confidence_pct": 91,
    "status": "spreading"
+  },
+  {
+   "id": 808852,
+   "url": "https://athenaglauxintelligence.news/event/808852.html",
+   "title": "Tragedy in Kashmir: Fears of at least 65 avalanche dead – Investigations continue",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-31T09:43:55Z",
+   "last_reported": "2027-01-01T13:12:39Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 65,
+   "status": "fading"
   },
   {
    "id": 809638,
@@ -2584,6 +2724,20 @@
    "status": "fading"
   },
   {
+   "id": 807112,
+   "url": "https://athenaglauxintelligence.news/event/807112.html",
+   "title": "Bangladesh security forces detain Sheikh Hasina’s relatives in home district",
+   "section": "Technology & Cyber",
+   "first_reported": "2026-12-31T06:25:06Z",
+   "last_reported": "2027-01-01T13:34:23Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.2,
+   "risk_band": "low",
+   "confidence_pct": 59,
+   "status": "fading"
+  },
+  {
    "id": 810159,
    "url": "https://athenaglauxintelligence.news/event/810159.html",
    "title": "Ukraine reports six civilians killed during new year truce with Russia",
@@ -2595,6 +2749,20 @@
    "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 91,
+   "status": "spreading"
+  },
+  {
+   "id": 806802,
+   "url": "https://athenaglauxintelligence.news/event/806802.html",
+   "title": "Istanbul Gaza march: Thousands rally for Palestine on New Year's Day",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-31T05:45:53Z",
+   "last_reported": "2027-01-01T13:40:41Z",
+   "outlets": 14,
+   "countries": 8,
+   "risk_score": 4.1,
+   "risk_band": "elevated",
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -2631,13 +2799,13 @@
    "title": "’Neighbour wants puppet govt’: Maldives President Muizzu jabs India",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T05:21:00Z",
-   "last_reported": "2027-01-01T13:02:14Z",
-   "outlets": 7,
+   "last_reported": "2027-01-01T13:37:39Z",
+   "outlets": 8,
    "countries": 3,
    "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 76,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 806260,
@@ -2645,13 +2813,13 @@
    "title": "Flood, avalanche warnings posted as California braces for year-end storms",
    "section": "Energy & Environment",
    "first_reported": "2026-12-31T05:05:37Z",
-   "last_reported": "2026-12-31T09:53:14Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 5.8,
+   "last_reported": "2027-01-01T13:50:42Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 65,
-   "status": "emerging"
+   "confidence_pct": 75,
+   "status": "fading"
   },
   {
    "id": 806338,
@@ -2729,13 +2897,13 @@
    "title": "Delimitation panel chief writes to speakers of Lok Sabha, state assemblies to nominate associate members",
    "section": "Trade & Industry",
    "first_reported": "2026-12-31T04:39:52Z",
-   "last_reported": "2027-01-01T12:55:29Z",
+   "last_reported": "2027-01-01T13:31:50Z",
    "outlets": 3,
    "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 58,
-   "status": "peaking"
+   "risk_score": 2.4,
+   "risk_band": "moderate",
+   "confidence_pct": 52,
+   "status": "spreading"
   },
   {
    "id": 806094,
@@ -2743,12 +2911,12 @@
    "title": "China extends tariff suspension on certain Canadian imports through 2028",
    "section": "Trade & Industry",
    "first_reported": "2026-12-31T04:39:04Z",
-   "last_reported": "2027-01-01T07:08:12Z",
-   "outlets": 5,
-   "countries": 2,
-   "risk_score": 3.2,
+   "last_reported": "2027-01-01T13:44:50Z",
+   "outlets": 6,
+   "countries": 3,
+   "risk_score": 3.3,
    "risk_band": "moderate",
-   "confidence_pct": 64,
+   "confidence_pct": 72,
    "status": "fading"
   },
   {
@@ -3009,13 +3177,13 @@
    "title": "Survivors, bereaved brace for anniversary of Swiss fire tragedy",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-31T02:27:00Z",
-   "last_reported": "2027-01-01T12:25:55Z",
+   "last_reported": "2027-01-01T13:49:01Z",
    "outlets": 11,
    "countries": 9,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
+   "risk_score": 6.2,
+   "risk_band": "high",
    "confidence_pct": 89,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 804910,
@@ -3379,20 +3547,6 @@
    "risk_score": 4.8,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
-   "id": 803890,
-   "url": "https://athenaglauxintelligence.news/event/803890.html",
-   "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to American automakers",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-30T23:45:17Z",
-   "last_reported": "2027-01-01T05:07:16Z",
-   "outlets": 11,
-   "countries": 10,
-   "risk_score": 3.6,
-   "risk_band": "moderate",
-   "confidence_pct": 83,
    "status": "fading"
   },
   {
@@ -6686,6 +6840,20 @@
    "status": "peaking"
   },
   {
+   "id": 792991,
+   "url": "https://athenaglauxintelligence.news/event/792991.html",
+   "title": "Today's dollars in Colombia: opening quote of January 1",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-29T23:00:05Z",
+   "last_reported": "2027-01-01T13:16:11Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 68,
+   "status": "peaking"
+  },
+  {
    "id": 793045,
    "url": "https://athenaglauxintelligence.news/event/793045.html",
    "title": "Industrial output up in Nov.; retail sales, facility investment down",
@@ -7836,15 +8004,15 @@
   {
    "id": 813177,
    "url": "https://athenaglauxintelligence.news/event/813177.html",
-   "title": "Current accounts, such as protecting against banking blocks in case of disservices or hacker attacks",
+   "title": "Worrying about hacker attacks: banking services restricted in Italy and the Netherlands",
    "section": "Economy & Markets",
    "first_reported": "2026-12-29T16:36:42Z",
-   "last_reported": "2026-12-31T16:58:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 4.6,
+   "last_reported": "2027-01-01T13:13:11Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 66,
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -8050,12 +8218,12 @@
    "section": "Business",
    "first_reported": "2026-12-29T15:57:00Z",
    "last_reported": "2027-01-01T12:38:40Z",
-   "outlets": 15,
-   "countries": 11,
+   "outlets": 16,
+   "countries": 12,
    "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 789818,
@@ -9323,10 +9491,10 @@
    "title": "Niger extends deadline for expelled Mahamid Arabs’ departure",
    "section": "Geopolitics",
    "first_reported": "2026-12-29T10:18:53Z",
-   "last_reported": "2027-01-01T03:15:02Z",
+   "last_reported": "2027-01-01T12:59:00Z",
    "outlets": 9,
    "countries": 7,
-   "risk_score": 2.5,
+   "risk_score": 2.4,
    "risk_band": "moderate",
    "confidence_pct": 86,
    "status": "fading"
@@ -9600,15 +9768,15 @@
   {
    "id": 784228,
    "url": "https://athenaglauxintelligence.news/event/784228.html",
-   "title": "Palestinian martyrs and injured in Israeli shelling on the Gaza Strip",
+   "title": "19 martyrs within 12 hours of 2027... Intensive shelling on dispersed areas in Gaza",
    "section": "Geopolitics",
    "first_reported": "2026-12-29T09:25:54Z",
    "last_reported": "2027-01-01T13:08:57Z",
    "outlets": 4,
    "countries": 3,
-   "risk_score": 5.3,
+   "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 71,
+   "confidence_pct": 72,
    "status": "fading"
   },
   {
@@ -12120,15 +12288,15 @@
   {
    "id": 809475,
    "url": "https://athenaglauxintelligence.news/event/809475.html",
-   "title": "Trump unveils 15 per cent tariff on copper imports",
+   "title": "Copper Fund Jumps 10.11% on US Import Tariff",
    "section": "Trade & Industry",
    "first_reported": "2026-12-28T20:10:13Z",
-   "last_reported": "2027-01-01T06:24:34Z",
-   "outlets": 42,
-   "countries": 23,
-   "risk_score": 4.8,
+   "last_reported": "2027-01-01T13:37:31Z",
+   "outlets": 43,
+   "countries": 24,
+   "risk_score": 4.7,
    "risk_band": "elevated",
-   "confidence_pct": 88,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -17538,15 +17706,15 @@
   {
    "id": 763701,
    "url": "https://athenaglauxintelligence.news/event/763701.html",
-   "title": "Death toll from factory explosion in Serbia rises to 21",
+   "title": "Serbia factory blast death toll rises to 21 as sabotage questions persist",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-27T18:39:52Z",
    "last_reported": "2027-01-01T13:31:24Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 5.3,
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 80,
+   "confidence_pct": 82,
    "status": "fading"
   },
   {
@@ -20747,13 +20915,13 @@
    "title": "Raul Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
    "section": "Geopolitics",
    "first_reported": "2026-12-26T15:35:04Z",
-   "last_reported": "2027-01-01T12:40:14Z",
-   "outlets": 29,
-   "countries": 24,
-   "risk_score": 5.8,
+   "last_reported": "2027-01-01T13:34:01Z",
+   "outlets": 32,
+   "countries": 26,
+   "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 747100,
@@ -23399,20 +23567,6 @@
    "risk_score": 1.1,
    "risk_band": "low",
    "confidence_pct": 53,
-   "status": "fading"
-  },
-  {
-   "id": 726953,
-   "url": "https://athenaglauxintelligence.news/event/726953.html",
-   "title": "Coinbase says hackers exploited bug to steal corporate cash",
-   "section": "Economy & Markets",
-   "first_reported": "2026-12-25T13:31:41Z",
-   "last_reported": "2026-12-27T15:38:13Z",
-   "outlets": 20,
-   "countries": 13,
-   "risk_score": 5.1,
-   "risk_band": "elevated",
-   "confidence_pct": 90,
    "status": "fading"
   }
  ]
