@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2027-01-01T15:18:27Z",
+ "generated": "2027-01-01T15:48:59Z",
  "window_days": 7,
  "language": "el",
- "count": 1689,
+ "count": 1691,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -19,6 +19,20 @@
    "risk_score": 1.9,
    "risk_band": "low",
    "confidence_pct": 59,
+   "status": "spreading"
+  },
+  {
+   "id": 823733,
+   "url": "https://athenaglauxintelligence.news/el/event/823733.html",
+   "title": "Outmatched by US airpower, Cuba bets on Castro's guerilla playbook",
+   "section": "Γεωπολιτική",
+   "first_reported": "2027-01-01T12:52:09Z",
+   "last_reported": "2027-01-01T15:45:12Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 3.6,
+   "risk_band": "moderate",
+   "confidence_pct": 70,
    "status": "spreading"
   },
   {
@@ -48,6 +62,20 @@
    "risk_band": "none detected",
    "confidence_pct": 55,
    "status": "spreading"
+  },
+  {
+   "id": 823413,
+   "url": "https://athenaglauxintelligence.news/el/event/823413.html",
+   "title": "Two supertankers explode east of the Hormuz Strait, north of Ghanam Island",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2027-01-01T12:29:52Z",
+   "last_reported": "2027-01-01T15:14:13Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 4.0,
+   "risk_band": "moderate",
+   "confidence_pct": 65,
+   "status": "peaking"
   },
   {
    "id": 823057,
@@ -162,6 +190,20 @@
    "status": "spreading"
   },
   {
+   "id": 822208,
+   "url": "https://athenaglauxintelligence.news/el/event/822208.html",
+   "title": "EU banned Russian-captured gas. In ten months, it paid 7.5 billion euros for it",
+   "section": "Ενέργεια & Περιβάλλον",
+   "first_reported": "2027-01-01T09:26:35Z",
+   "last_reported": "2027-01-01T14:52:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 67,
+   "status": "emerging"
+  },
+  {
    "id": 821976,
    "url": "https://athenaglauxintelligence.news/el/event/821976.html",
    "title": "Lithuania assumes EU Council presidency, pledges to strengthen bloc’s security",
@@ -173,6 +215,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 66,
+   "status": "peaking"
+  },
+  {
+   "id": 822747,
+   "url": "https://athenaglauxintelligence.news/el/event/822747.html",
+   "title": "Coal India's nine-month supplies cross record 600 MT, Dec hits new high",
+   "section": "Επιχειρήσεις",
+   "first_reported": "2027-01-01T08:50:31Z",
+   "last_reported": "2027-01-01T15:27:26Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 2.0,
+   "risk_band": "low",
+   "confidence_pct": 53,
    "status": "peaking"
   },
   {
@@ -307,13 +363,13 @@
    "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
    "section": "Τεχνολογία & Κυβερνοασφάλεια",
    "first_reported": "2027-01-01T07:04:31Z",
-   "last_reported": "2027-01-01T14:11:33Z",
-   "outlets": 8,
-   "countries": 8,
+   "last_reported": "2027-01-01T15:02:04Z",
+   "outlets": 9,
+   "countries": 9,
    "risk_score": 2.0,
    "risk_band": "moderate",
-   "confidence_pct": 85,
-   "status": "peaking"
+   "confidence_pct": 87,
+   "status": "spreading"
   },
   {
    "id": 821185,
@@ -750,20 +806,6 @@
    "status": "peaking"
   },
   {
-   "id": 820203,
-   "url": "https://athenaglauxintelligence.news/el/event/820203.html",
-   "title": "EU bans Russian LNG as tension with US, Qatar rises",
-   "section": "Ενέργεια & Περιβάλλον",
-   "first_reported": "2026-12-31T23:55:29Z",
-   "last_reported": "2027-01-01T14:52:27Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 77,
-   "status": "fading"
-  },
-  {
    "id": 817086,
    "url": "https://athenaglauxintelligence.news/el/event/817086.html",
    "title": "22: 33 They report explosions in southern Iran",
@@ -988,6 +1030,20 @@
    "status": "fading"
   },
   {
+   "id": 814774,
+   "url": "https://athenaglauxintelligence.news/el/event/814774.html",
+   "title": "Chania: The first cruise ship of 2027 arrived at the port of Souda",
+   "section": "Εμπόριο & Βιομηχανία",
+   "first_reported": "2026-12-31T19:49:00Z",
+   "last_reported": "2027-01-01T15:16:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 70,
+   "status": "peaking"
+  },
+  {
    "id": 814776,
    "url": "https://athenaglauxintelligence.news/el/event/814776.html",
    "title": "UAE petrol and diesel prices for January 2027 announced",
@@ -1088,14 +1144,14 @@
   {
    "id": 815970,
    "url": "https://athenaglauxintelligence.news/el/event/815970.html",
-   "title": "The EU's ban on imports of Russian liquefied natural gas enters into force",
+   "title": "Full ban on Russian liquefied natural gas imports takes effect in EU",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2026-12-31T19:02:45Z",
-   "last_reported": "2027-01-01T14:58:39Z",
-   "outlets": 14,
-   "countries": 12,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
+   "last_reported": "2027-01-01T15:23:11Z",
+   "outlets": 23,
+   "countries": 21,
+   "risk_score": 1.5,
+   "risk_band": "low",
    "confidence_pct": 90,
    "status": "spreading"
   },
@@ -1217,13 +1273,27 @@
    "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-31T17:32:00Z",
-   "last_reported": "2027-01-01T12:16:53Z",
+   "last_reported": "2027-01-01T15:21:46Z",
    "outlets": 9,
    "countries": 5,
-   "risk_score": 6.0,
+   "risk_score": 5.5,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "fading"
+  },
+  {
+   "id": 813401,
+   "url": "https://athenaglauxintelligence.news/el/event/813401.html",
+   "title": "Former Trump staffer says JD Vance must pipe up on Cuba strikes or step down",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-31T17:30:50Z",
+   "last_reported": "2027-01-01T15:31:16Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 59,
+   "status": "fading"
   },
   {
    "id": 813321,
@@ -1252,6 +1322,20 @@
    "risk_band": "none detected",
    "confidence_pct": 59,
    "status": "emerging"
+  },
+  {
+   "id": 813268,
+   "url": "https://athenaglauxintelligence.news/el/event/813268.html",
+   "title": "UN force says begins ‘orderly’ withdrawal from Lebanon",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-31T17:19:57Z",
+   "last_reported": "2027-01-01T15:38:00Z",
+   "outlets": 4,
+   "countries": 5,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 83,
+   "status": "spreading"
   },
   {
    "id": 813264,
@@ -1400,8 +1484,8 @@
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-31T16:23:09Z",
    "last_reported": "2027-01-01T15:01:43Z",
-   "outlets": 25,
-   "countries": 19,
+   "outlets": 26,
+   "countries": 20,
    "risk_score": 6.9,
    "risk_band": "high",
    "confidence_pct": 91,
@@ -2094,20 +2178,6 @@
    "status": "peaking"
   },
   {
-   "id": 810197,
-   "url": "https://athenaglauxintelligence.news/el/event/810197.html",
-   "title": "Switzerland remembers 41 victims of Crans-Montana bar fire",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-31T11:53:05Z",
-   "last_reported": "2027-01-01T14:41:30Z",
-   "outlets": 10,
-   "countries": 7,
-   "risk_score": 6.4,
-   "risk_band": "high",
-   "confidence_pct": 90,
-   "status": "peaking"
-  },
-  {
    "id": 809937,
    "url": "https://athenaglauxintelligence.news/el/event/809937.html",
    "title": "Palestinian reports: nine people killed in Gaza - the IDF announced that a terrorist was thrown into Israel on 7 October",
@@ -2211,13 +2281,13 @@
    "title": "'Canada will fight back': Mark Carney warns Trump over auto tariffs, cars may get costlier in US",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-31T11:00:18Z",
-   "last_reported": "2027-01-01T09:50:57Z",
-   "outlets": 7,
-   "countries": 7,
-   "risk_score": 2.2,
+   "last_reported": "2027-01-01T15:07:29Z",
+   "outlets": 8,
+   "countries": 8,
+   "risk_score": 2.5,
    "risk_band": "moderate",
-   "confidence_pct": 85,
-   "status": "peaking"
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 809768,
@@ -2906,6 +2976,20 @@
    "status": "spreading"
   },
   {
+   "id": 806977,
+   "url": "https://athenaglauxintelligence.news/el/event/806977.html",
+   "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-31T05:42:04Z",
+   "last_reported": "2027-01-01T15:30:12Z",
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 4.2,
+   "risk_band": "elevated",
+   "confidence_pct": 85,
+   "status": "peaking"
+  },
+  {
    "id": 806610,
    "url": "https://athenaglauxintelligence.news/el/event/806610.html",
    "title": "Russian drone kills 16-year-old son of Ukrainian soldier in Kharkiv during ceasefire",
@@ -3328,15 +3412,15 @@
   {
    "id": 805357,
    "url": "https://athenaglauxintelligence.news/el/event/805357.html",
-   "title": "Survivors, bereaved brace for anniversary of Swiss fire tragedy",
+   "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-31T02:27:00Z",
-   "last_reported": "2027-01-01T13:49:01Z",
-   "outlets": 12,
-   "countries": 10,
-   "risk_score": 6.2,
+   "last_reported": "2027-01-01T15:08:50Z",
+   "outlets": 19,
+   "countries": 13,
+   "risk_score": 6.8,
    "risk_band": "high",
-   "confidence_pct": 89,
+   "confidence_pct": 91,
    "status": "spreading"
   },
   {
@@ -6534,16 +6618,16 @@
   {
    "id": 799864,
    "url": "https://athenaglauxintelligence.news/el/event/799864.html",
-   "title": "Trump expects the Castro family to leave Cuba.",
+   "title": "Trump predicts Castros will leave Cuba",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-30T03:58:56Z",
-   "last_reported": "2027-01-01T14:24:47Z",
-   "outlets": 24,
-   "countries": 17,
+   "last_reported": "2027-01-01T15:30:23Z",
+   "outlets": 25,
+   "countries": 18,
    "risk_score": 2.8,
    "risk_band": "moderate",
-   "confidence_pct": 92,
-   "status": "spreading"
+   "confidence_pct": 93,
+   "status": "peaking"
   },
   {
    "id": 794858,
@@ -8385,13 +8469,13 @@
    "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-29T15:57:00Z",
-   "last_reported": "2027-01-01T13:46:23Z",
-   "outlets": 17,
-   "countries": 13,
-   "risk_score": 2.5,
+   "last_reported": "2027-01-01T15:12:27Z",
+   "outlets": 19,
+   "countries": 15,
+   "risk_score": 2.3,
    "risk_band": "moderate",
-   "confidence_pct": 88,
-   "status": "peaking"
+   "confidence_pct": 89,
+   "status": "fading"
   },
   {
    "id": 789818,
@@ -20215,7 +20299,7 @@
    "title": "VP Sotto: I will not be a burden to Marcos",
    "section": "Επιχειρήσεις",
    "first_reported": "2026-12-27T02:05:33Z",
-   "last_reported": "2026-12-31T08:05:22Z",
+   "last_reported": "2027-01-01T14:00:00Z",
    "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
@@ -23596,62 +23680,6 @@
    "risk_band": "none detected",
    "confidence_pct": 70,
    "status": "fading"
-  },
-  {
-   "id": 728484,
-   "url": "https://athenaglauxintelligence.news/el/event/728484.html",
-   "title": "Japan's defence minister admits failures over soldier's death",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-25T15:44:35Z",
-   "last_reported": "2026-12-26T16:37:55Z",
-   "outlets": 8,
-   "countries": 8,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "peaking"
-  },
-  {
-   "id": 728460,
-   "url": "https://athenaglauxintelligence.news/el/event/728460.html",
-   "title": "Syria's Assad-era deputy defence minister, son arrested",
-   "section": "Γεωπολιτική",
-   "first_reported": "2026-12-25T15:42:21Z",
-   "last_reported": "2026-12-26T10:26:42Z",
-   "outlets": 8,
-   "countries": 5,
-   "risk_score": 3.8,
-   "risk_band": "moderate",
-   "confidence_pct": 85,
-   "status": "fading"
-  },
-  {
-   "id": 728444,
-   "url": "https://athenaglauxintelligence.news/el/event/728444.html",
-   "title": "Pakistan shuts down Al Jazeera over mine attack coverage",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
-   "first_reported": "2026-12-25T15:40:30Z",
-   "last_reported": "2026-12-28T12:26:04Z",
-   "outlets": 41,
-   "countries": 24,
-   "risk_score": 4.4,
-   "risk_band": "elevated",
-   "confidence_pct": 87,
-   "status": "fading"
-  },
-  {
-   "id": 728481,
-   "url": "https://athenaglauxintelligence.news/el/event/728481.html",
-   "title": "West Melton fire fighting continues into the New Year",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-25T15:33:41Z",
-   "last_reported": "2027-01-01T00:57:07Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 4.0,
-   "risk_band": "moderate",
-   "confidence_pct": 45,
-   "status": "peaking"
   }
  ]
 }
