@@ -1,15 +1,15 @@
 {
- "generated": "2027-01-01T18:50Z",
+ "generated": "2027-01-01T19:14Z",
  "source": "https://athenaglauxintelligence.news/questions-of-the-day.html",
  "note": "Public view: questions, allowed answers, settlement source and date. No forecasts - those are on Omphalos.",
  "summary": {
-  "running": 13,
-  "resolved": 7,
-  "scored": 7,
-  "hits": 2,
-  "ratio": 0.2857142857142857,
+  "running": 12,
+  "resolved": 8,
+  "scored": 8,
+  "hits": 3,
+  "ratio": 0.375,
   "min_resolved": 5,
-  "chance": 0.2857142857142857,
+  "chance": 0.3125,
   "range": null,
   "early": true,
   "next_days": -1
@@ -17,11 +17,11 @@
  "categories": [
   {
    "cat": "geopolitics",
-   "open": 3,
+   "open": 2,
    "next": 30,
-   "resolved": 1,
-   "scored": 1,
-   "hits": 1,
+   "resolved": 2,
+   "scored": 2,
+   "hits": 2,
    "ratio": null
   },
   {
@@ -62,12 +62,12 @@
   },
   {
    "cat": "__all__",
-   "open": 13,
+   "open": 12,
    "next": -1,
-   "resolved": 7,
-   "scored": 7,
-   "hits": 2,
-   "ratio": 0.2857142857142857
+   "resolved": 8,
+   "scored": 8,
+   "hits": 3,
+   "ratio": 0.375
   }
  ],
  "questions": [
@@ -567,7 +567,7 @@
    "type": "binary",
    "stakes": "medium",
    "set_on": "2026-12-11",
-   "status": "open",
+   "status": "resolved",
    "grade": "after_repair",
    "category": "geopolitics",
    "sealed_at": "2026-12-11T17:04Z",
@@ -584,7 +584,8 @@
     "fr": "Annonces officielles des gouvernements russe et ukrainien"
    },
    "date": "2027-01-31",
-   "days": 30
+   "days": 30,
+   "outcome": "Yes"
   },
   {
    "id": "QD-2026-014",
