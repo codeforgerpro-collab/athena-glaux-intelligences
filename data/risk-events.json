@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2027-01-01T19:53:38Z",
+ "generated": "2027-01-01T20:18:13Z",
  "window_days": 7,
  "language": "en",
- "count": 1699,
+ "count": 1703,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -42,11 +42,11 @@
    "section": "Accidents & emergencies",
    "first_reported": "2027-01-01T17:49:29Z",
    "last_reported": "2027-01-01T20:42:19Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 5.9,
-   "risk_band": "elevated",
-   "confidence_pct": 84,
+   "outlets": 9,
+   "countries": 8,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -97,12 +97,12 @@
    "title": "Cuba says drones built at bombed military site were strictly for defense",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T16:20:02Z",
-   "last_reported": "2027-01-01T19:27:19Z",
-   "outlets": 18,
-   "countries": 14,
+   "last_reported": "2027-01-01T19:54:57Z",
+   "outlets": 19,
+   "countries": 15,
    "risk_score": 6.7,
    "risk_band": "high",
-   "confidence_pct": 92,
+   "confidence_pct": 93,
    "status": "spreading"
   },
   {
@@ -122,16 +122,16 @@
   {
    "id": 824831,
    "url": "https://athenaglauxintelligence.news/event/824831.html",
-   "title": "China vows continued energy assistance to Cuba",
+   "title": "The film will expand support for Cuba following the American air strike.",
    "section": "Energy & Environment",
    "first_reported": "2027-01-01T15:01:30Z",
-   "last_reported": "2027-01-01T16:40:52Z",
-   "outlets": 3,
+   "last_reported": "2027-01-01T19:24:09Z",
+   "outlets": 4,
    "countries": 3,
-   "risk_score": 4.9,
+   "risk_score": 4.6,
    "risk_band": "elevated",
    "confidence_pct": 67,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 824635,
@@ -174,6 +174,20 @@
    "risk_band": "none detected",
    "confidence_pct": 59,
    "status": "emerging"
+  },
+  {
+   "id": 824448,
+   "url": "https://athenaglauxintelligence.news/event/824448.html",
+   "title": "Syria is frustrating a terrorist scheme aimed at the New Year celebration in Tartus.",
+   "section": "Geopolitics",
+   "first_reported": "2027-01-01T14:07:31Z",
+   "last_reported": "2027-01-01T19:50:46Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 4.1,
+   "risk_band": "elevated",
+   "confidence_pct": 76,
+   "status": "spreading"
   },
   {
    "id": 824156,
@@ -237,10 +251,10 @@
    "title": "Storm Erik caused a collapse of electrical power in France: Around 52,000 households left without electricity",
    "section": "Energy & Environment",
    "first_reported": "2027-01-01T13:43:16Z",
-   "last_reported": "2027-01-01T19:17:00Z",
-   "outlets": 12,
-   "countries": 9,
-   "risk_score": 6.3,
+   "last_reported": "2027-01-01T19:37:28Z",
+   "outlets": 13,
+   "countries": 10,
+   "risk_score": 6.4,
    "risk_band": "high",
    "confidence_pct": 92,
    "status": "peaking"
@@ -708,6 +722,20 @@
    "status": "spreading"
   },
   {
+   "id": 821416,
+   "url": "https://athenaglauxintelligence.news/event/821416.html",
+   "title": "Gargash urges Iran to pursue diplomacy, says escalation has failed to resolve crisis",
+   "section": "Geopolitics",
+   "first_reported": "2027-01-01T07:21:31Z",
+   "last_reported": "2027-01-01T18:20:35Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 5.9,
+   "risk_band": "elevated",
+   "confidence_pct": 77,
+   "status": "emerging"
+  },
+  {
    "id": 821302,
    "url": "https://athenaglauxintelligence.news/event/821302.html",
    "title": "Macau gambling hub records slowest post-Covid growth",
@@ -1002,6 +1030,20 @@
    "status": "peaking"
   },
   {
+   "id": 818819,
+   "url": "https://athenaglauxintelligence.news/event/818819.html",
+   "title": "ATF price cut by ₹19.68 per litre; no change in LPG rates",
+   "section": "Trade & Industry",
+   "first_reported": "2027-01-01T02:42:06Z",
+   "last_reported": "2027-01-01T19:56:57Z",
+   "outlets": 4,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 64,
+   "status": "fading"
+  },
+  {
    "id": 819063,
    "url": "https://athenaglauxintelligence.news/event/819063.html",
    "title": "AI chip boom drives South Korea’s exports to 53-year high",
@@ -1035,13 +1077,13 @@
    "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T02:06:02Z",
-   "last_reported": "2027-01-01T18:16:15Z",
-   "outlets": 48,
+   "last_reported": "2027-01-01T19:54:44Z",
+   "outlets": 49,
    "countries": 30,
-   "risk_score": 6.9,
+   "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 818449,
@@ -1175,13 +1217,13 @@
    "title": "US planning commission approves Trump's DC golf course project despite public opposition",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T00:31:16Z",
-   "last_reported": "2027-01-01T07:13:41Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2027-01-01T19:43:00Z",
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 63,
-   "status": "emerging"
+   "confidence_pct": 72,
+   "status": "fading"
   },
   {
    "id": 817486,
@@ -2111,15 +2153,15 @@
    "id": 811891,
    "url": "https://athenaglauxintelligence.news/event/811891.html",
    "title": "Israel aims to revive India-Middle East-Europe economic corridor plan",
-   "section": "Trade & Industry",
+   "section": "Geopolitics",
    "first_reported": "2026-12-31T14:46:28Z",
-   "last_reported": "2027-01-01T00:38:51Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 2.0,
+   "last_reported": "2027-01-01T18:34:04Z",
+   "outlets": 7,
+   "countries": 6,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 79,
-   "status": "emerging"
+   "confidence_pct": 82,
+   "status": "fading"
   },
   {
    "id": 811906,
@@ -2225,13 +2267,13 @@
    "title": "Coalition clears 26 drifting mines from southern Red Sea",
    "section": "Trade & Industry",
    "first_reported": "2026-12-31T14:19:37Z",
-   "last_reported": "2027-01-01T12:28:36Z",
+   "last_reported": "2027-01-01T19:54:59Z",
    "outlets": 16,
    "countries": 10,
-   "risk_score": 2.7,
+   "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 811678,
@@ -3298,6 +3340,20 @@
    "status": "spreading"
   },
   {
+   "id": 809644,
+   "url": "https://athenaglauxintelligence.news/event/809644.html",
+   "title": "Nigeria: Cuba - Tinubu Orders Recall of Jimoh Ibrahim From UN Over Anti-U.S. Comments",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-31T07:38:31Z",
+   "last_reported": "2027-01-01T13:17:51Z",
+   "outlets": 15,
+   "countries": 3,
+   "risk_score": 4.3,
+   "risk_band": "elevated",
+   "confidence_pct": 82,
+   "status": "peaking"
+  },
+  {
    "id": 811480,
    "url": "https://athenaglauxintelligence.news/event/811480.html",
    "title": "Climber dies in snowy mountain fall as emergency rescue teams called to scene",
@@ -3975,7 +4031,7 @@
    "title": "Brazil’s former environment minister says not ‘tired’ after Lula comment",
    "section": "Energy & Environment",
    "first_reported": "2026-12-31T01:36:03Z",
-   "last_reported": "2026-12-31T20:56:00Z",
+   "last_reported": "2027-01-01T20:14:08Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
@@ -4714,14 +4770,14 @@
   {
    "id": 825356,
    "url": "https://athenaglauxintelligence.news/event/825356.html",
-   "title": "China LNG Imports Set For 8-Year Low",
+   "title": "EU ban on Russian LNG imports comes into effect",
    "section": "Energy & Environment",
    "first_reported": "2026-12-30T18:24:18Z",
-   "last_reported": "2027-01-01T16:28:06Z",
-   "outlets": 16,
-   "countries": 12,
-   "risk_score": 2.6,
-   "risk_band": "moderate",
+   "last_reported": "2027-01-01T20:04:23Z",
+   "outlets": 17,
+   "countries": 13,
+   "risk_score": 2.0,
+   "risk_band": "low",
    "confidence_pct": 86,
    "status": "fading"
   },
@@ -5599,12 +5655,12 @@
    "title": "Storm Eric leaves 400,000 households without power in France",
    "section": "Energy & Environment",
    "first_reported": "2026-12-30T12:55:25Z",
-   "last_reported": "2027-01-01T18:04:09Z",
-   "outlets": 18,
-   "countries": 11,
-   "risk_score": 5.1,
+   "last_reported": "2027-01-01T20:04:00Z",
+   "outlets": 20,
+   "countries": 12,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
