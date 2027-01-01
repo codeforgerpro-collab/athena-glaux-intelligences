@@ -1,38 +1,66 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2027-01-01T04:43:45Z",
+ "generated": "2027-01-01T05:15:08Z",
  "window_days": 7,
  "language": "fr",
- "count": 1646,
+ "count": 1643,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 819541,
+   "url": "https://athenaglauxintelligence.news/fr/event/819541.html",
+   "title": "Chemist Warehouse confirms 4300 customers impacted by breach",
+   "section": "Technologie et cyber",
+   "first_reported": "2027-01-01T03:57:42Z",
+   "last_reported": "2027-01-01T05:10:10Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 4.8,
+   "risk_band": "elevated",
+   "confidence_pct": 71,
+   "status": "spreading"
+  },
   {
    "id": 818490,
    "url": "https://athenaglauxintelligence.news/fr/event/818490.html",
    "title": "Trump: No attacks imminent but Iran is 'misbehaving'",
    "section": "Géopolitique",
    "first_reported": "2027-01-01T02:06:02Z",
-   "last_reported": "2027-01-01T04:17:13Z",
-   "outlets": 17,
+   "last_reported": "2027-01-01T04:44:46Z",
+   "outlets": 19,
    "countries": 13,
-   "risk_score": 5.3,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 91,
+   "confidence_pct": 90,
+   "status": "spreading"
+  },
+  {
+   "id": 818527,
+   "url": "https://athenaglauxintelligence.news/fr/event/818527.html",
+   "title": "New Year: about 20 injured in the explosion of a bonfire in Oise",
+   "section": "Accidents et urgences",
+   "first_reported": "2027-01-01T02:01:56Z",
+   "last_reported": "2027-01-01T04:53:44Z",
+   "outlets": 9,
+   "countries": 7,
+   "risk_score": 5.8,
+   "risk_band": "elevated",
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
    "id": 817946,
    "url": "https://athenaglauxintelligence.news/fr/event/817946.html",
    "title": "Taiwan’s leader says relations with US remain ‘strong and robust’",
-   "section": "Géopolitique",
+   "section": "Commerce et industrie",
    "first_reported": "2027-01-01T00:35:59Z",
-   "last_reported": "2027-01-01T03:35:12Z",
+   "last_reported": "2027-01-01T04:23:15Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 72,
+   "confidence_pct": 70,
    "status": "spreading"
   },
   {
@@ -41,27 +69,13 @@
    "title": "The Traitors contestants include poker player, former RAF pilot and wrestler",
    "section": "Commerce et industrie",
    "first_reported": "2027-01-01T00:01:00Z",
-   "last_reported": "2027-01-01T00:10:00Z",
-   "outlets": 8,
+   "last_reported": "2027-01-01T05:00:00Z",
+   "outlets": 9,
    "countries": 2,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 76,
-   "status": "spreading"
-  },
-  {
-   "id": 818527,
-   "url": "https://athenaglauxintelligence.news/fr/event/818527.html",
-   "title": "New Year: about 20 injured in the explosion of a bonfire in Oise",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-31T23:36:17Z",
-   "last_reported": "2027-01-01T04:29:44Z",
-   "outlets": 8,
-   "countries": 6,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
-   "confidence_pct": 88,
-   "status": "spreading"
+   "confidence_pct": 77,
+   "status": "fading"
   },
   {
    "id": 818594,
@@ -69,12 +83,12 @@
    "title": "Trump taps EPA's Lee Zeldin as acting US' UN envoy",
    "section": "Géopolitique",
    "first_reported": "2026-12-31T23:19:00Z",
-   "last_reported": "2027-01-01T04:22:08Z",
-   "outlets": 5,
-   "countries": 4,
+   "last_reported": "2027-01-01T05:00:10Z",
+   "outlets": 6,
+   "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 79,
+   "confidence_pct": 81,
    "status": "spreading"
   },
   {
@@ -279,13 +293,13 @@
    "title": "Ukraine Must Continue Wartime Mobilization, Budanov Says",
    "section": "Géopolitique",
    "first_reported": "2026-12-31T18:58:49Z",
-   "last_reported": "2027-01-01T03:25:00Z",
+   "last_reported": "2027-01-01T04:21:00Z",
    "outlets": 4,
    "countries": 2,
    "risk_score": 5.4,
    "risk_band": "elevated",
    "confidence_pct": 72,
-   "status": "emerging"
+   "status": "peaking"
   },
   {
    "id": 814383,
@@ -369,6 +383,20 @@
    "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 71,
+   "status": "emerging"
+  },
+  {
+   "id": 813366,
+   "url": "https://athenaglauxintelligence.news/fr/event/813366.html",
+   "title": "Saintcom's claim on the seizure of $475 million from Iran's digital assets",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-31T17:20:00Z",
+   "last_reported": "2027-01-01T04:38:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 59,
    "status": "emerging"
   },
   {
@@ -700,12 +728,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-31T13:00:00Z",
    "last_reported": "2027-01-01T04:36:01Z",
-   "outlets": 7,
-   "countries": 3,
-   "risk_score": 6.0,
-   "risk_band": "elevated",
-   "confidence_pct": 72,
-   "status": "spreading"
+   "outlets": 8,
+   "countries": 4,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 77,
+   "status": "peaking"
   },
   {
    "id": 810242,
@@ -848,6 +876,20 @@
    "status": "spreading"
   },
   {
+   "id": 809768,
+   "url": "https://athenaglauxintelligence.news/fr/event/809768.html",
+   "title": "Hormuz, AI And Power: My 2026 In Ten Numbers",
+   "section": "Technologie et cyber",
+   "first_reported": "2026-12-31T11:00:00Z",
+   "last_reported": "2027-01-01T03:39:29Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 62,
+   "status": "fading"
+  },
+  {
    "id": 809360,
    "url": "https://athenaglauxintelligence.news/fr/event/809360.html",
    "title": "Palestinian keffiyehs on Galata Bridge, Maiden's Tower ahead of Istanbul march",
@@ -904,20 +946,6 @@
    "status": "peaking"
   },
   {
-   "id": 809505,
-   "url": "https://athenaglauxintelligence.news/fr/event/809505.html",
-   "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-31T10:23:48Z",
-   "last_reported": "2027-01-01T03:41:35Z",
-   "outlets": 43,
-   "countries": 26,
-   "risk_score": 7.3,
-   "risk_band": "high",
-   "confidence_pct": 91,
-   "status": "spreading"
-  },
-  {
    "id": 809146,
    "url": "https://athenaglauxintelligence.news/fr/event/809146.html",
    "title": "11 killed, five wounded in renewed clashes in Tonj East and Tonj South",
@@ -965,13 +993,13 @@
    "title": "S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
    "section": "Technologie et cyber",
    "first_reported": "2026-12-31T10:06:27Z",
-   "last_reported": "2027-01-01T02:46:45Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 1.5,
+   "last_reported": "2027-01-01T05:12:16Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 58,
-   "status": "spreading"
+   "confidence_pct": 67,
+   "status": "peaking"
   },
   {
    "id": 808992,
@@ -1562,6 +1590,20 @@
    "status": "fading"
   },
   {
+   "id": 806090,
+   "url": "https://athenaglauxintelligence.news/fr/event/806090.html",
+   "title": "New Year Weather Brings Greece Spring-Like Temperatures up to 20°C",
+   "section": "Économie et marchés",
+   "first_reported": "2026-12-31T04:00:35Z",
+   "last_reported": "2027-01-01T04:18:00Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 65,
+   "status": "fading"
+  },
+  {
    "id": 805846,
    "url": "https://athenaglauxintelligence.news/fr/event/805846.html",
    "title": "Israeli Army Officers Questioned Over Gaza Human Shield Allegations",
@@ -1679,13 +1721,13 @@
    "title": "Survivors, bereaved brace for anniversary of Swiss fire tragedy",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-31T02:27:00Z",
-   "last_reported": "2027-01-01T02:53:04Z",
-   "outlets": 9,
+   "last_reported": "2027-01-01T04:36:48Z",
+   "outlets": 10,
    "countries": 8,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
+   "risk_score": 6.1,
+   "risk_band": "high",
    "confidence_pct": 89,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 804910,
@@ -1996,20 +2038,6 @@
    "status": "spreading"
   },
   {
-   "id": 803890,
-   "url": "https://athenaglauxintelligence.news/fr/event/803890.html",
-   "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to American automakers",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-30T23:45:17Z",
-   "last_reported": "2027-01-01T02:03:26Z",
-   "outlets": 10,
-   "countries": 9,
-   "risk_score": 1.9,
-   "risk_band": "low",
-   "confidence_pct": 83,
-   "status": "fading"
-  },
-  {
    "id": 803777,
    "url": "https://athenaglauxintelligence.news/fr/event/803777.html",
    "title": "AI threatens encryption standards in wide use by businesses, NSA warns",
@@ -2236,16 +2264,16 @@
   {
    "id": 802532,
    "url": "https://athenaglauxintelligence.news/fr/event/802532.html",
-   "title": "Ukraine and Russia, exchange of 700 prisoners of war",
+   "title": "A new American-American mediation between Russia and Ukraine is successful in launching 700 prisoners.",
    "section": "Géopolitique",
    "first_reported": "2026-12-30T20:12:36Z",
-   "last_reported": "2026-12-31T22:43:18Z",
-   "outlets": 24,
-   "countries": 18,
-   "risk_score": 7.2,
+   "last_reported": "2027-01-01T04:34:01Z",
+   "outlets": 25,
+   "countries": 19,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 93,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 802696,
@@ -2323,9 +2351,9 @@
    "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
    "section": "Géopolitique",
    "first_reported": "2026-12-30T19:13:38Z",
-   "last_reported": "2027-01-01T03:01:45Z",
-   "outlets": 23,
-   "countries": 18,
+   "last_reported": "2027-01-01T04:17:15Z",
+   "outlets": 24,
+   "countries": 19,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 93,
@@ -2995,12 +3023,12 @@
    "title": "New York increases Times Square New Year's Eve security amid overseas conflicts",
    "section": "Géopolitique",
    "first_reported": "2026-12-30T14:27:03Z",
-   "last_reported": "2026-12-31T06:29:03Z",
-   "outlets": 5,
+   "last_reported": "2027-01-01T04:53:11Z",
+   "outlets": 6,
    "countries": 5,
    "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 77,
+   "confidence_pct": 80,
    "status": "fading"
   },
   {
@@ -10519,7 +10547,7 @@
    "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 778212,
@@ -11994,15 +12022,15 @@
   {
    "id": 774214,
    "url": "https://athenaglauxintelligence.news/fr/event/774214.html",
-   "title": "Gold and silver prices decline in commodity markets",
+   "title": "Gold, silver prices on December 31: Yellow metal edges lower, silver hits ₹1.45 lakh on New Year's Eve; check latest rates here",
    "section": "Économie et marchés",
    "first_reported": "2026-12-28T12:43:54Z",
-   "last_reported": "2026-12-30T04:17:00Z",
-   "outlets": 5,
+   "last_reported": "2027-01-01T04:57:53Z",
+   "outlets": 6,
    "countries": 3,
-   "risk_score": 1.7,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 78,
+   "confidence_pct": 79,
    "status": "fading"
   },
   {
@@ -12022,15 +12050,15 @@
   {
    "id": 774114,
    "url": "https://athenaglauxintelligence.news/fr/event/774114.html",
-   "title": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
+   "title": "Anthony Davis Going to Warriors, Draymond Green to Wizards in Blockbuster Trade",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-28T12:38:31Z",
-   "last_reported": "2026-12-30T08:25:36Z",
-   "outlets": 14,
-   "countries": 10,
+   "last_reported": "2027-01-01T04:56:45Z",
+   "outlets": 15,
+   "countries": 11,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 84,
+   "confidence_pct": 83,
    "status": "fading"
   },
   {
@@ -14378,12 +14406,12 @@
    "section": "Technologie et cyber",
    "first_reported": "2026-12-28T04:08:19Z",
    "last_reported": "2027-01-01T04:32:01Z",
-   "outlets": 11,
-   "countries": 8,
+   "outlets": 13,
+   "countries": 10,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 88,
-   "status": "fading"
+   "confidence_pct": 86,
+   "status": "peaking"
   },
   {
    "id": 767854,
@@ -19064,16 +19092,16 @@
   {
    "id": 762629,
    "url": "https://athenaglauxintelligence.news/fr/event/762629.html",
-   "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+   "title": "Raul Castro sends New Year greetings to Cuban people",
    "section": "Géopolitique",
    "first_reported": "2026-12-26T15:35:04Z",
-   "last_reported": "2027-01-01T02:21:48Z",
-   "outlets": 13,
-   "countries": 9,
-   "risk_score": 5.1,
+   "last_reported": "2027-01-01T04:51:57Z",
+   "outlets": 14,
+   "countries": 10,
+   "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 92,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 747100,
@@ -22980,76 +23008,6 @@
    "risk_band": "elevated",
    "confidence_pct": 72,
    "status": "fading"
-  },
-  {
-   "id": 722382,
-   "url": "https://athenaglauxintelligence.news/fr/event/722382.html",
-   "title": "Milei says he predicts 'inevitable end' of inflation in Argentina",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-25T05:14:49Z",
-   "last_reported": "2026-12-26T12:54:31Z",
-   "outlets": 7,
-   "countries": 7,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 85,
-   "status": "fading"
-  },
-  {
-   "id": 722437,
-   "url": "https://athenaglauxintelligence.news/fr/event/722437.html",
-   "title": "At a fire in a restaurant in Bentbaš, Sarajevo, at least three people died.",
-   "section": "Accidents et urgences",
-   "first_reported": "2026-12-25T05:04:00Z",
-   "last_reported": "2026-12-28T16:08:57Z",
-   "outlets": 19,
-   "countries": 9,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
-   "confidence_pct": 91,
-   "status": "fading"
-  },
-  {
-   "id": 722231,
-   "url": "https://athenaglauxintelligence.news/fr/event/722231.html",
-   "title": "China Plans to Boost Spending Next Year to Prop Up Economy",
-   "section": "Économie et marchés",
-   "first_reported": "2026-12-25T05:00:16Z",
-   "last_reported": "2026-12-25T08:15:59Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 1.0,
-   "risk_band": "low",
-   "confidence_pct": 69,
-   "status": "spreading"
-  },
-  {
-   "id": 721825,
-   "url": "https://athenaglauxintelligence.news/fr/event/721825.html",
-   "title": "Tokayev appoints ambassadors to Azerbaijan, Türkiye and North Macedonia",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-25T04:54:07Z",
-   "last_reported": "2026-12-28T04:08:19Z",
-   "outlets": 4,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "fading"
-  },
-  {
-   "id": 721707,
-   "url": "https://athenaglauxintelligence.news/fr/event/721707.html",
-   "title": "Thai November exports rise 29.7% on year, highest growth in over 5 years",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-25T04:49:41Z",
-   "last_reported": "2026-12-25T11:48:50Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.9,
-   "risk_band": "low",
-   "confidence_pct": 67,
-   "status": "peaking"
   }
  ]
 }
