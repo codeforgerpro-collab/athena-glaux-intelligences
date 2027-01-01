@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2027-01-01T23:02:21Z",
+ "generated": "2027-01-01T23:45:52Z",
  "window_days": 7,
  "language": "fr",
  "count": 1715,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 828080,
+   "url": "https://athenaglauxintelligence.news/fr/event/828080.html",
+   "title": "Axios: 'Usa and Israel have launched an attack on Iran'. In the sight Mojtaba Khamenei",
+   "section": "Géopolitique",
+   "first_reported": "2027-01-01T23:22:00Z",
+   "last_reported": "2027-01-01T23:38:44Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 4.1,
+   "risk_band": "elevated",
+   "confidence_pct": 72,
+   "status": "spreading"
+  },
   {
    "id": 827419,
    "url": "https://athenaglauxintelligence.news/fr/event/827419.html",
@@ -55,10 +69,10 @@
    "title": "New Year Ceasefire Between Russia And Ukraine Ends",
    "section": "Géopolitique",
    "first_reported": "2027-01-01T19:36:46Z",
-   "last_reported": "2027-01-01T22:33:02Z",
-   "outlets": 14,
-   "countries": 12,
-   "risk_score": 1.9,
+   "last_reported": "2027-01-01T23:05:24Z",
+   "outlets": 16,
+   "countries": 14,
+   "risk_score": 2.0,
    "risk_band": "low",
    "confidence_pct": 93,
    "status": "spreading"
@@ -69,12 +83,12 @@
    "title": "3 explosions shaking the city of the Iranian scene",
    "section": "Accidents et urgences",
    "first_reported": "2027-01-01T19:24:00Z",
-   "last_reported": "2027-01-01T22:56:06Z",
-   "outlets": 6,
-   "countries": 6,
-   "risk_score": 4.1,
+   "last_reported": "2027-01-01T23:37:08Z",
+   "outlets": 24,
+   "countries": 20,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 85,
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -136,16 +150,16 @@
   {
    "id": 825976,
    "url": "https://athenaglauxintelligence.news/fr/event/825976.html",
-   "title": "Truck explosion in New York injures at least 8",
+   "title": "8 people were injured by a truck explosion in New York",
    "section": "Accidents et urgences",
    "first_reported": "2027-01-01T17:49:29Z",
-   "last_reported": "2027-01-01T22:45:02Z",
-   "outlets": 17,
-   "countries": 14,
+   "last_reported": "2027-01-01T23:06:33Z",
+   "outlets": 18,
+   "countries": 15,
    "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 90,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 826079,
@@ -216,6 +230,20 @@
    "risk_band": "high",
    "confidence_pct": 88,
    "status": "fading"
+  },
+  {
+   "id": 825855,
+   "url": "https://athenaglauxintelligence.news/fr/event/825855.html",
+   "title": "UK pulls diplomatic staff from Iran on security grounds",
+   "section": "Géopolitique",
+   "first_reported": "2027-01-01T16:08:00Z",
+   "last_reported": "2027-01-01T22:47:15Z",
+   "outlets": 19,
+   "countries": 12,
+   "risk_score": 3.6,
+   "risk_band": "moderate",
+   "confidence_pct": 91,
+   "status": "spreading"
   },
   {
    "id": 825229,
@@ -374,13 +402,13 @@
   {
    "id": 824504,
    "url": "https://athenaglauxintelligence.news/fr/event/824504.html",
-   "title": "Storm Erik caused a collapse of electrical power in France: Around 52,000 households left without electricity",
+   "title": "Storm in France: 400,000 households without electricity",
    "section": "Énergie et environnement",
    "first_reported": "2027-01-01T13:43:16Z",
-   "last_reported": "2027-01-01T21:40:16Z",
-   "outlets": 17,
-   "countries": 14,
-   "risk_score": 6.4,
+   "last_reported": "2027-01-01T22:59:54Z",
+   "outlets": 20,
+   "countries": 16,
+   "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 93,
    "status": "peaking"
@@ -419,12 +447,12 @@
    "title": "At least 8 injured after truck explodes in New York City",
    "section": "Accidents et urgences",
    "first_reported": "2027-01-01T13:08:17Z",
-   "last_reported": "2027-01-01T21:59:14Z",
-   "outlets": 9,
+   "last_reported": "2027-01-01T23:11:15Z",
+   "outlets": 10,
    "countries": 8,
-   "risk_score": 5.8,
+   "risk_score": 5.9,
    "risk_band": "elevated",
-   "confidence_pct": 89,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -825,7 +853,7 @@
    "title": "Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi",
    "section": "Énergie et environnement",
    "first_reported": "2027-01-01T08:32:30Z",
-   "last_reported": "2027-01-01T17:35:33Z",
+   "last_reported": "2027-01-01T22:59:28Z",
    "outlets": 15,
    "countries": 13,
    "risk_score": 6.1,
@@ -895,12 +923,12 @@
    "title": "Abelardo De La Espriella confirms that bombing at La Guajira first leaves 29 dead",
    "section": "Géopolitique",
    "first_reported": "2027-01-01T07:37:10Z",
-   "last_reported": "2027-01-01T22:14:34Z",
-   "outlets": 16,
-   "countries": 11,
-   "risk_score": 7.3,
+   "last_reported": "2027-01-01T22:18:00Z",
+   "outlets": 17,
+   "countries": 12,
+   "risk_score": 7.4,
    "risk_band": "high",
-   "confidence_pct": 89,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -986,6 +1014,20 @@
    "risk_band": "none detected",
    "confidence_pct": 64,
    "status": "fading"
+  },
+  {
+   "id": 821094,
+   "url": "https://athenaglauxintelligence.news/fr/event/821094.html",
+   "title": "Iran to host regional summit as US weighs new attacks",
+   "section": "Géopolitique",
+   "first_reported": "2027-01-01T06:49:49Z",
+   "last_reported": "2027-01-01T22:48:00Z",
+   "outlets": 11,
+   "countries": 8,
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 91,
+   "status": "spreading"
   },
   {
    "id": 820939,
@@ -1133,13 +1175,13 @@
    "title": "Ukraine, Türkiye, Bulgaria and Romania to discuss Black Sea security on Jan 7",
    "section": "Géopolitique",
    "first_reported": "2027-01-01T04:45:00Z",
-   "last_reported": "2027-01-01T23:00:00Z",
-   "outlets": 6,
+   "last_reported": "2027-01-01T23:10:00Z",
+   "outlets": 8,
    "countries": 2,
-   "risk_score": 2.0,
+   "risk_score": 3.9,
    "risk_band": "moderate",
-   "confidence_pct": 76,
-   "status": "peaking"
+   "confidence_pct": 82,
+   "status": "spreading"
   },
   {
    "id": 819999,
@@ -1296,32 +1338,18 @@
    "status": "fading"
   },
   {
-   "id": 819931,
-   "url": "https://athenaglauxintelligence.news/fr/event/819931.html",
-   "title": "Trump: \"Nothing direct against Iran is planned, but Tehran behaves badly\"",
-   "section": "Géopolitique",
-   "first_reported": "2027-01-01T02:11:00Z",
-   "last_reported": "2027-01-01T12:13:02Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 3.1,
-   "risk_band": "moderate",
-   "confidence_pct": 71,
-   "status": "emerging"
-  },
-  {
    "id": 818490,
    "url": "https://athenaglauxintelligence.news/fr/event/818490.html",
    "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
    "section": "Géopolitique",
    "first_reported": "2027-01-01T02:06:02Z",
-   "last_reported": "2027-01-01T19:54:44Z",
-   "outlets": 50,
-   "countries": 30,
+   "last_reported": "2027-01-01T23:35:09Z",
+   "outlets": 56,
+   "countries": 33,
    "risk_score": 6.3,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "spreading"
   },
   {
    "id": 818449,
@@ -1399,12 +1427,12 @@
    "title": "Two Israeli cities preparing for a renewed war with Iran",
    "section": "Géopolitique",
    "first_reported": "2027-01-01T01:23:00Z",
-   "last_reported": "2027-01-01T18:36:04Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 4.6,
+   "last_reported": "2027-01-01T23:11:23Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 5.9,
    "risk_band": "elevated",
-   "confidence_pct": 75,
+   "confidence_pct": 81,
    "status": "fading"
   },
   {
@@ -1511,12 +1539,12 @@
    "title": "Explosions reported in Iran’s Mashhad",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-31T23:16:33Z",
-   "last_reported": "2027-01-01T22:58:00Z",
-   "outlets": 18,
-   "countries": 13,
-   "risk_score": 4.8,
+   "last_reported": "2027-01-01T23:23:45Z",
+   "outlets": 37,
+   "countries": 26,
+   "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 88,
+   "confidence_pct": 86,
    "status": "spreading"
   },
   {
@@ -1814,6 +1842,20 @@
    "status": "fading"
   },
   {
+   "id": 814481,
+   "url": "https://athenaglauxintelligence.news/fr/event/814481.html",
+   "title": "US, Israel launch fresh strikes on Iran -- report",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-31T19:30:26Z",
+   "last_reported": "2027-01-01T23:43:51Z",
+   "outlets": 19,
+   "countries": 14,
+   "risk_score": 7.9,
+   "risk_band": "high",
+   "confidence_pct": 89,
+   "status": "spreading"
+  },
+  {
    "id": 814372,
    "url": "https://athenaglauxintelligence.news/fr/event/814372.html",
    "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
@@ -2058,12 +2100,12 @@
    "section": "Géopolitique",
    "first_reported": "2026-12-31T17:17:01Z",
    "last_reported": "2027-01-01T22:55:24Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 5.3,
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 83,
-   "status": "fading"
+   "confidence_pct": 86,
+   "status": "peaking"
   },
   {
    "id": 813467,
@@ -2897,10 +2939,10 @@
    "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-31T12:14:16Z",
-   "last_reported": "2027-01-01T16:36:22Z",
-   "outlets": 18,
-   "countries": 15,
-   "risk_score": 4.1,
+   "last_reported": "2027-01-01T23:18:48Z",
+   "outlets": 19,
+   "countries": 16,
+   "risk_score": 4.6,
    "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "fading"
@@ -3779,13 +3821,13 @@
    "title": "US reports no long-range strikes in Ukraine's New Year truce as Kyiv reports 5,726 violations",
    "section": "Géopolitique",
    "first_reported": "2026-12-31T06:21:55Z",
-   "last_reported": "2027-01-01T21:54:32Z",
+   "last_reported": "2027-01-01T23:02:04Z",
    "outlets": 53,
    "countries": 31,
-   "risk_score": 4.1,
+   "risk_score": 4.3,
    "risk_band": "elevated",
    "confidence_pct": 92,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 806802,
@@ -5823,10 +5865,10 @@
    "title": "US raises tariffs on Canadian autos",
    "section": "Commerce et industrie",
    "first_reported": "2026-12-30T13:50:52Z",
-   "last_reported": "2027-01-01T19:49:05Z",
-   "outlets": 70,
-   "countries": 40,
-   "risk_score": 5.2,
+   "last_reported": "2027-01-02T00:06:30Z",
+   "outlets": 71,
+   "countries": 41,
+   "risk_score": 5.1,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "fading"
@@ -8035,13 +8077,13 @@
    "title": "Ukraine says three people killed during new year truce with Russia",
    "section": "Géopolitique",
    "first_reported": "2026-12-29T22:49:00Z",
-   "last_reported": "2027-01-01T21:09:14Z",
-   "outlets": 28,
-   "countries": 22,
+   "last_reported": "2027-01-01T23:00:22Z",
+   "outlets": 29,
+   "countries": 23,
    "risk_score": 2.9,
    "risk_band": "moderate",
    "confidence_pct": 93,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 793183,
@@ -8284,16 +8326,16 @@
   {
    "id": 792211,
    "url": "https://athenaglauxintelligence.news/fr/event/792211.html",
-   "title": "Winter storm hits California",
+   "title": "New year storm hits California",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-29T21:40:27Z",
-   "last_reported": "2027-01-01T21:46:06Z",
-   "outlets": 17,
-   "countries": 14,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 91,
-   "status": "fading"
+   "last_reported": "2027-01-01T22:25:28Z",
+   "outlets": 18,
+   "countries": 15,
+   "risk_score": 6.0,
+   "risk_band": "high",
+   "confidence_pct": 92,
+   "status": "peaking"
   },
   {
    "id": 792553,
@@ -9337,13 +9379,13 @@
    "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
    "section": "Entreprises",
    "first_reported": "2026-12-29T15:57:00Z",
-   "last_reported": "2027-01-01T17:31:41Z",
-   "outlets": 22,
-   "countries": 17,
-   "risk_score": 2.5,
+   "last_reported": "2027-01-01T22:09:04Z",
+   "outlets": 23,
+   "countries": 18,
+   "risk_score": 2.2,
    "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 789818,
@@ -23974,48 +24016,6 @@
    "risk_band": "elevated",
    "confidence_pct": 76,
    "status": "peaking"
-  },
-  {
-   "id": 735412,
-   "url": "https://athenaglauxintelligence.news/fr/event/735412.html",
-   "title": "Top headlines in major S. Korean newspapers",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-25T23:35:34Z",
-   "last_reported": "2027-01-01T00:02:31Z",
-   "outlets": 4,
-   "countries": 4,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 76,
-   "status": "fading"
-  },
-  {
-   "id": 735105,
-   "url": "https://athenaglauxintelligence.news/fr/event/735105.html",
-   "title": "Important Russian weapons facilities under fire. Ukraine launched missiles",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-25T23:30:00Z",
-   "last_reported": "2026-12-27T09:47:00Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 66,
-   "status": "peaking"
-  },
-  {
-   "id": 734540,
-   "url": "https://athenaglauxintelligence.news/fr/event/734540.html",
-   "title": "Hizbullah is up and running international airport roads in Beirut.",
-   "section": "Commerce et industrie",
-   "first_reported": "2026-12-25T23:05:43Z",
-   "last_reported": "2026-12-27T05:35:27Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 84,
-   "status": "fading"
   }
  ]
 }
