@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2027-01-01T14:57:11Z",
+ "generated": "2027-01-01T15:18:27Z",
  "window_days": 7,
  "language": "fr",
- "count": 1687,
+ "count": 1689,
  "licence": "https://athenaglauxintelligence.news/fr/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 823958,
+   "url": "https://athenaglauxintelligence.news/fr/event/823958.html",
+   "title": "Gurez avalanche: Omar orders probe into rejected safety proposal; death toll rises to 47",
+   "section": "Accidents et urgences",
+   "first_reported": "2027-01-01T13:21:10Z",
+   "last_reported": "2027-01-01T14:57:50Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 59,
+   "status": "spreading"
+  },
   {
    "id": 823481,
    "url": "https://athenaglauxintelligence.news/fr/event/823481.html",
@@ -83,12 +97,12 @@
    "title": "Cheltenham cancelled and cars stuck in snow as Storm Eric hits",
    "section": "Énergie et environnement",
    "first_reported": "2027-01-01T11:17:29Z",
-   "last_reported": "2027-01-01T14:19:03Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 4.8,
+   "last_reported": "2027-01-01T15:00:23Z",
+   "outlets": 12,
+   "countries": 7,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 75,
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -196,9 +210,9 @@
    "section": "Énergie et environnement",
    "first_reported": "2027-01-01T08:32:30Z",
    "last_reported": "2027-01-01T14:31:22Z",
-   "outlets": 13,
+   "outlets": 14,
    "countries": 12,
-   "risk_score": 5.9,
+   "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 90,
    "status": "fading"
@@ -266,12 +280,12 @@
    "section": "Accidents et urgences",
    "first_reported": "2027-01-01T07:33:42Z",
    "last_reported": "2027-01-01T14:06:43Z",
-   "outlets": 14,
-   "countries": 12,
+   "outlets": 15,
+   "countries": 13,
    "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 92,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 823660,
@@ -386,6 +400,20 @@
    "status": "fading"
   },
   {
+   "id": 821033,
+   "url": "https://athenaglauxintelligence.news/fr/event/821033.html",
+   "title": "The latest in the series \"A\" pays 3m euros to CSKA for Zwarz",
+   "section": "Économie et marchés",
+   "first_reported": "2027-01-01T05:33:00Z",
+   "last_reported": "2027-01-01T14:44:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 67,
+   "status": "emerging"
+  },
+  {
    "id": 820825,
    "url": "https://athenaglauxintelligence.news/fr/event/820825.html",
    "title": "Timipre Sylva: I left APC over irreconcilable differences with leadership",
@@ -489,13 +517,13 @@
    "title": "Israel says 2 Hamas elites killed in Gaza",
    "section": "Géopolitique",
    "first_reported": "2027-01-01T03:00:22Z",
-   "last_reported": "2027-01-01T12:45:00Z",
-   "outlets": 3,
-   "countries": 3,
+   "last_reported": "2027-01-01T14:50:57Z",
+   "outlets": 4,
+   "countries": 4,
    "risk_score": 5.6,
    "risk_band": "elevated",
-   "confidence_pct": 63,
-   "status": "emerging"
+   "confidence_pct": 72,
+   "status": "peaking"
   },
   {
    "id": 818943,
@@ -559,13 +587,13 @@
    "title": "Trump: No attacks imminent but Iran is 'misbehaving'",
    "section": "Géopolitique",
    "first_reported": "2027-01-01T02:06:02Z",
-   "last_reported": "2027-01-01T14:02:07Z",
-   "outlets": 43,
-   "countries": 29,
+   "last_reported": "2027-01-01T14:58:50Z",
+   "outlets": 44,
+   "countries": 30,
    "risk_score": 5.2,
    "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 818449,
@@ -587,13 +615,13 @@
    "title": "France New Year bonfire blast injures 23: authorities",
    "section": "Accidents et urgences",
    "first_reported": "2027-01-01T02:01:56Z",
-   "last_reported": "2027-01-01T13:00:22Z",
-   "outlets": 31,
-   "countries": 18,
-   "risk_score": 5.8,
-   "risk_band": "elevated",
-   "confidence_pct": 91,
-   "status": "fading"
+   "last_reported": "2027-01-01T15:07:02Z",
+   "outlets": 32,
+   "countries": 19,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 92,
+   "status": "peaking"
   },
   {
    "id": 817809,
@@ -728,12 +756,12 @@
    "section": "Énergie et environnement",
    "first_reported": "2026-12-31T23:55:29Z",
    "last_reported": "2027-01-01T14:52:27Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 0.9,
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 1.0,
    "risk_band": "low",
-   "confidence_pct": 71,
-   "status": "peaking"
+   "confidence_pct": 77,
+   "status": "fading"
   },
   {
    "id": 817086,
@@ -1063,13 +1091,13 @@
    "title": "The EU's ban on imports of Russian liquefied natural gas enters into force",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-31T19:02:45Z",
-   "last_reported": "2027-01-01T14:44:06Z",
-   "outlets": 13,
-   "countries": 11,
+   "last_reported": "2027-01-01T14:58:39Z",
+   "outlets": 14,
+   "countries": 12,
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 90,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 815201,
@@ -1371,10 +1399,10 @@
    "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
    "section": "Géopolitique",
    "first_reported": "2026-12-31T16:23:09Z",
-   "last_reported": "2027-01-01T14:29:08Z",
-   "outlets": 23,
-   "countries": 18,
-   "risk_score": 6.8,
+   "last_reported": "2027-01-01T15:01:43Z",
+   "outlets": 25,
+   "countries": 19,
+   "risk_score": 6.9,
    "risk_band": "high",
    "confidence_pct": 91,
    "status": "peaking"
@@ -2304,6 +2332,20 @@
    "status": "emerging"
   },
   {
+   "id": 809115,
+   "url": "https://athenaglauxintelligence.news/fr/event/809115.html",
+   "title": "Castro addresses Cuban people for first time since US strikes",
+   "section": "Santé et science",
+   "first_reported": "2026-12-31T10:20:37Z",
+   "last_reported": "2027-01-01T11:50:04Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
    "id": 817063,
    "url": "https://athenaglauxintelligence.news/fr/event/817063.html",
    "title": "Government announced high prices of gasoline and ACPM: this will cost 2027",
@@ -2474,15 +2516,15 @@
   {
    "id": 808613,
    "url": "https://athenaglauxintelligence.news/fr/event/808613.html",
-   "title": "Boy, 17, dies after crashing car into bus in Dudley",
+   "title": "Dudley fatal crash - Everything we know after teen died and eight injured",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-31T09:12:53Z",
-   "last_reported": "2026-12-31T14:43:48Z",
+   "last_reported": "2027-01-01T15:02:13Z",
    "outlets": 5,
    "countries": 2,
-   "risk_score": 5.0,
+   "risk_score": 4.8,
    "risk_band": "elevated",
-   "confidence_pct": 70,
+   "confidence_pct": 69,
    "status": "fading"
   },
   {
@@ -2876,6 +2918,20 @@
    "risk_band": "high",
    "confidence_pct": 92,
    "status": "peaking"
+  },
+  {
+   "id": 806428,
+   "url": "https://athenaglauxintelligence.news/fr/event/806428.html",
+   "title": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador",
+   "section": "Géopolitique",
+   "first_reported": "2026-12-31T05:28:08Z",
+   "last_reported": "2027-01-01T14:56:18Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.9,
+   "risk_band": "low",
+   "confidence_pct": 63,
+   "status": "fading"
   },
   {
    "id": 806427,
@@ -7279,13 +7335,13 @@
    "title": "Winter storm hits California",
    "section": "Énergie et environnement",
    "first_reported": "2026-12-29T21:40:27Z",
-   "last_reported": "2027-01-01T13:39:52Z",
-   "outlets": 15,
-   "countries": 12,
-   "risk_score": 5.6,
+   "last_reported": "2027-01-01T14:22:06Z",
+   "outlets": 16,
+   "countries": 13,
+   "risk_score": 6.0,
    "risk_band": "elevated",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 792553,
@@ -7755,10 +7811,10 @@
    "title": "MSF condemns Israel’s appointment to UNICEF executive board",
    "section": "Entreprises",
    "first_reported": "2026-12-29T18:22:46Z",
-   "last_reported": "2026-12-31T16:55:05Z",
+   "last_reported": "2027-01-01T14:51:36Z",
    "outlets": 7,
    "countries": 4,
-   "risk_score": 4.5,
+   "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 83,
    "status": "fading"
@@ -13002,10 +13058,10 @@
   {
    "id": 776367,
    "url": "https://athenaglauxintelligence.news/fr/event/776367.html",
-   "title": "Yemeni army says airstrikes killed at least 142 Houthi fighters in Taiz",
+   "title": "Yemeni army claims 863 Houthis ‘neutralized’ in 1,237 military operations",
    "section": "Géopolitique",
    "first_reported": "2026-12-28T16:50:56Z",
-   "last_reported": "2026-12-31T10:18:03Z",
+   "last_reported": "2027-01-01T15:14:37Z",
    "outlets": 8,
    "countries": 6,
    "risk_score": 6.0,
@@ -19890,16 +19946,16 @@
   {
    "id": 755509,
    "url": "https://athenaglauxintelligence.news/fr/event/755509.html",
-   "title": "Memorial commemorates the fire of Crans-Montana",
+   "title": "One year after the fire in Crans-Montana",
    "section": "Accidents et urgences",
    "first_reported": "2026-12-27T04:30:00Z",
-   "last_reported": "2027-01-01T12:39:51Z",
-   "outlets": 8,
+   "last_reported": "2027-01-01T14:26:51Z",
+   "outlets": 9,
    "countries": 7,
-   "risk_score": 1.1,
+   "risk_score": 1.2,
    "risk_band": "low",
-   "confidence_pct": 87,
-   "status": "fading"
+   "confidence_pct": 88,
+   "status": "peaking"
   },
   {
    "id": 755504,
@@ -23595,34 +23651,6 @@
    "risk_score": 4.0,
    "risk_band": "moderate",
    "confidence_pct": 45,
-   "status": "peaking"
-  },
-  {
-   "id": 728385,
-   "url": "https://athenaglauxintelligence.news/fr/event/728385.html",
-   "title": "Iberia Communicates to its Clients a Cyber Attack to the Missing Luggage Management System",
-   "section": "Technologie et cyber",
-   "first_reported": "2026-12-25T15:01:10Z",
-   "last_reported": "2026-12-26T17:08:59Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 5.7,
-   "risk_band": "elevated",
-   "confidence_pct": 71,
-   "status": "peaking"
-  },
-  {
-   "id": 728650,
-   "url": "https://athenaglauxintelligence.news/fr/event/728650.html",
-   "title": "Iran vows to destroy US AI infrastructure in Middle East if war resumes",
-   "section": "Géopolitique",
-   "first_reported": "2026-12-25T14:58:00Z",
-   "last_reported": "2026-12-26T16:56:38Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 6.5,
-   "risk_band": "high",
-   "confidence_pct": 80,
    "status": "peaking"
   }
  ]
