@@ -1,12 +1,68 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2027-01-01T16:52:31Z",
+ "generated": "2027-01-01T17:23:17Z",
  "window_days": 7,
  "language": "en",
- "count": 1697,
+ "count": 1700,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 825270,
+   "url": "https://athenaglauxintelligence.news/event/825270.html",
+   "title": "Mamelodi Sundowns mourn Brazilian forward Arthur Sales",
+   "section": "Business",
+   "first_reported": "2027-01-01T16:35:54Z",
+   "last_reported": "2027-01-01T17:16:13Z",
+   "outlets": 5,
+   "countries": 6,
+   "risk_score": 6.2,
+   "risk_band": "high",
+   "confidence_pct": 81,
+   "status": "spreading"
+  },
+  {
+   "id": 824831,
+   "url": "https://athenaglauxintelligence.news/event/824831.html",
+   "title": "China vows continued energy assistance to Cuba",
+   "section": "Energy & Environment",
+   "first_reported": "2027-01-01T15:01:30Z",
+   "last_reported": "2027-01-01T16:40:52Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 4.9,
+   "risk_band": "elevated",
+   "confidence_pct": 67,
+   "status": "spreading"
+  },
+  {
+   "id": 824635,
+   "url": "https://athenaglauxintelligence.news/event/824635.html",
+   "title": "Israeli forces fire toward farmland, advance with tanks in southeastern Syria",
+   "section": "Accidents & emergencies",
+   "first_reported": "2027-01-01T14:58:25Z",
+   "last_reported": "2027-01-01T17:00:53Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 4.5,
+   "risk_band": "elevated",
+   "confidence_pct": 78,
+   "status": "spreading"
+  },
+  {
+   "id": 824156,
+   "url": "https://athenaglauxintelligence.news/event/824156.html",
+   "title": "US says it redirected 323 vessels, disabled 17 others under naval blockade of Iran in 2026",
+   "section": "Geopolitics",
+   "first_reported": "2027-01-01T14:03:10Z",
+   "last_reported": "2027-01-01T17:19:48Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 5.4,
+   "risk_band": "elevated",
+   "confidence_pct": 76,
+   "status": "spreading"
+  },
   {
    "id": 824122,
    "url": "https://athenaglauxintelligence.news/event/824122.html",
@@ -20,6 +76,20 @@
    "risk_band": "elevated",
    "confidence_pct": 65,
    "status": "spreading"
+  },
+  {
+   "id": 823985,
+   "url": "https://athenaglauxintelligence.news/event/823985.html",
+   "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
+   "section": "Economy & Markets",
+   "first_reported": "2027-01-01T13:45:15Z",
+   "last_reported": "2027-01-01T17:10:01Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.6,
+   "risk_band": "moderate",
+   "confidence_pct": 69,
+   "status": "peaking"
   },
   {
    "id": 824504,
@@ -265,10 +335,10 @@
    "title": "Pope warns against 'worship of power' in New Year homily",
    "section": "Technology & Cyber",
    "first_reported": "2027-01-01T09:53:14Z",
-   "last_reported": "2027-01-01T16:24:00Z",
-   "outlets": 19,
-   "countries": 14,
-   "risk_score": 2.2,
+   "last_reported": "2027-01-01T17:14:16Z",
+   "outlets": 20,
+   "countries": 15,
+   "risk_score": 2.1,
    "risk_band": "moderate",
    "confidence_pct": 87,
    "status": "fading"
@@ -517,12 +587,12 @@
    "title": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
    "section": "Business",
    "first_reported": "2027-01-01T06:26:21Z",
-   "last_reported": "2027-01-01T13:40:00Z",
-   "outlets": 13,
-   "countries": 9,
+   "last_reported": "2027-01-01T16:51:00Z",
+   "outlets": 16,
+   "countries": 11,
    "risk_score": 2.2,
    "risk_band": "moderate",
-   "confidence_pct": 88,
+   "confidence_pct": 89,
    "status": "peaking"
   },
   {
@@ -1030,6 +1100,20 @@
    "status": "fading"
   },
   {
+   "id": 816301,
+   "url": "https://athenaglauxintelligence.news/event/816301.html",
+   "title": "Tajikistan assumes chairmanship of CSTO",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-31T22:30:00Z",
+   "last_reported": "2027-01-01T16:52:44Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 68,
+   "status": "peaking"
+  },
+  {
    "id": 816229,
    "url": "https://athenaglauxintelligence.news/event/816229.html",
    "title": "The EU is opposed to any unilateral change in status quo in Taiwan Strait",
@@ -1064,12 +1148,12 @@
    "section": "Technology & Cyber",
    "first_reported": "2026-12-31T21:35:30Z",
    "last_reported": "2027-01-01T16:40:05Z",
-   "outlets": 4,
-   "countries": 2,
+   "outlets": 5,
+   "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 65,
-   "status": "peaking"
+   "confidence_pct": 73,
+   "status": "fading"
   },
   {
    "id": 816052,
@@ -1204,12 +1288,12 @@
    "section": "Energy & Environment",
    "first_reported": "2026-12-31T19:37:44Z",
    "last_reported": "2027-01-01T16:45:51Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 4.6,
+   "outlets": 6,
+   "countries": 6,
+   "risk_score": 4.3,
    "risk_band": "elevated",
-   "confidence_pct": 82,
-   "status": "peaking"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 814732,
@@ -1442,11 +1526,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-31T17:19:57Z",
    "last_reported": "2027-01-01T17:44:18Z",
-   "outlets": 5,
-   "countries": 6,
+   "outlets": 7,
+   "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 87,
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -1940,6 +2024,20 @@
    "status": "fading"
   },
   {
+   "id": 811645,
+   "url": "https://athenaglauxintelligence.news/event/811645.html",
+   "title": "CIA concluded Cuba's drones weren't capable of reaching the U.S., officials tell CBS News",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-31T14:15:06Z",
+   "last_reported": "2027-01-01T16:34:03Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 70,
+   "status": "fading"
+  },
+  {
    "id": 811500,
    "url": "https://athenaglauxintelligence.news/event/811500.html",
    "title": "Israel approves 3,455 new West Bank settlement units, demolishes 53 Palestinian buildings in 3 weeks",
@@ -1974,11 +2072,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-31T14:05:44Z",
    "last_reported": "2027-01-01T16:14:06Z",
-   "outlets": 7,
-   "countries": 6,
-   "risk_score": 5.6,
+   "outlets": 8,
+   "countries": 7,
+   "risk_score": 6.0,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -2211,10 +2309,10 @@
    "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-31T12:14:16Z",
-   "last_reported": "2027-01-01T10:31:00Z",
+   "last_reported": "2027-01-01T16:36:22Z",
    "outlets": 18,
    "countries": 15,
-   "risk_score": 4.2,
+   "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 87,
    "status": "fading"
@@ -2309,13 +2407,13 @@
    "title": "Taiwan’s Lai Calls for Peace with China as Xi Urges Reunification",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T11:44:36Z",
-   "last_reported": "2027-01-01T15:48:22Z",
-   "outlets": 14,
-   "countries": 9,
-   "risk_score": 1.2,
+   "last_reported": "2027-01-01T16:46:39Z",
+   "outlets": 15,
+   "countries": 10,
+   "risk_score": 1.3,
    "risk_band": "low",
    "confidence_pct": 91,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 809851,
@@ -3048,14 +3146,14 @@
   {
    "id": 807112,
    "url": "https://athenaglauxintelligence.news/event/807112.html",
-   "title": "Bangladesh security forces detain Sheikh Hasina’s relatives in home district",
-   "section": "Technology & Cyber",
+   "title": "'Baseless': India slams Pakistan over Sheikh Hasina allegation",
+   "section": "Geopolitics",
    "first_reported": "2026-12-31T06:25:06Z",
    "last_reported": "2027-01-01T16:34:55Z",
    "outlets": 4,
    "countries": 2,
-   "risk_score": 1.2,
-   "risk_band": "low",
+   "risk_score": 2.4,
+   "risk_band": "moderate",
    "confidence_pct": 64,
    "status": "peaking"
   },
@@ -4354,12 +4452,12 @@
    "section": "Energy & Environment",
    "first_reported": "2026-12-30T18:24:18Z",
    "last_reported": "2027-01-01T16:28:06Z",
-   "outlets": 16,
+   "outlets": 15,
    "countries": 12,
    "risk_score": 2.8,
    "risk_band": "moderate",
-   "confidence_pct": 86,
-   "status": "spreading"
+   "confidence_pct": 85,
+   "status": "peaking"
   },
   {
    "id": 801679,
@@ -7979,13 +8077,13 @@
    "title": "Kering CEO Luca de Meo apologises for calling Gucci luxury shoppers ‘cows’",
    "section": "Business",
    "first_reported": "2026-12-29T18:33:40Z",
-   "last_reported": "2026-12-31T14:00:00Z",
-   "outlets": 48,
+   "last_reported": "2027-01-01T17:11:25Z",
+   "outlets": 49,
    "countries": 24,
-   "risk_score": 2.0,
-   "risk_band": "moderate",
+   "risk_score": 1.9,
+   "risk_band": "low",
    "confidence_pct": 88,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 790461,
@@ -8595,13 +8693,13 @@
    "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
    "section": "Business",
    "first_reported": "2026-12-29T15:57:00Z",
-   "last_reported": "2027-01-01T16:13:38Z",
-   "outlets": 20,
-   "countries": 16,
-   "risk_score": 2.3,
+   "last_reported": "2027-01-01T16:53:08Z",
+   "outlets": 21,
+   "countries": 17,
+   "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 789818,
@@ -15170,20 +15268,6 @@
    "status": "peaking"
   },
   {
-   "id": 771900,
-   "url": "https://athenaglauxintelligence.news/event/771900.html",
-   "title": "Italy approves new Ukraine aid decree amid pledge to halt arms shipments",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-28T09:45:53Z",
-   "last_reported": "2026-12-29T17:10:02Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 2.0,
-   "risk_band": "moderate",
-   "confidence_pct": 85,
-   "status": "peaking"
-  },
-  {
    "id": 771852,
    "url": "https://athenaglauxintelligence.news/event/771852.html",
    "title": "MTN seals N754bn Mafab spectrum deal, secures NCC approval",
@@ -15194,6 +15278,20 @@
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
+   "confidence_pct": 85,
+   "status": "peaking"
+  },
+  {
+   "id": 771900,
+   "url": "https://athenaglauxintelligence.news/event/771900.html",
+   "title": "Italy approves new Ukraine aid decree amid pledge to halt arms shipments",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-28T09:45:53Z",
+   "last_reported": "2026-12-29T17:10:02Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
    "confidence_pct": 85,
    "status": "peaking"
   },
@@ -23707,62 +23805,6 @@
    "risk_score": 6.4,
    "risk_band": "high",
    "confidence_pct": 86,
-   "status": "spreading"
-  },
-  {
-   "id": 730341,
-   "url": "https://athenaglauxintelligence.news/event/730341.html",
-   "title": "US European Command Reports No Major Long-Range Strikes During Christmas Truce",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-25T17:23:00Z",
-   "last_reported": "2026-12-26T23:02:32Z",
-   "outlets": 8,
-   "countries": 4,
-   "risk_score": 1.6,
-   "risk_band": "low",
-   "confidence_pct": 86,
-   "status": "peaking"
-  },
-  {
-   "id": 729834,
-   "url": "https://athenaglauxintelligence.news/event/729834.html",
-   "title": "UAE expresses solidarity with DR Congo after deadly floods",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-25T17:09:44Z",
-   "last_reported": "2026-12-26T21:51:36Z",
-   "outlets": 5,
-   "countries": 5,
-   "risk_score": 5.9,
-   "risk_band": "elevated",
-   "confidence_pct": 82,
-   "status": "fading"
-  },
-  {
-   "id": 731123,
-   "url": "https://athenaglauxintelligence.news/event/731123.html",
-   "title": "Pakistan’s strength lies in diversity and minority rights, says Field Marshal at Christmas gathering",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-25T16:57:21Z",
-   "last_reported": "2026-12-26T00:16:28Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 55,
-   "status": "emerging"
-  },
-  {
-   "id": 730089,
-   "url": "https://athenaglauxintelligence.news/event/730089.html",
-   "title": "Christmas without electricity for 115,000 households and businesses due to bad weather in the US",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-25T16:55:47Z",
-   "last_reported": "2026-12-26T06:11:52Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 83,
    "status": "spreading"
   }
  ]
