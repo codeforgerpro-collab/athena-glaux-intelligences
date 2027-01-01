@@ -1,22 +1,22 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2027-01-01T04:11:40Z",
+ "generated": "2027-01-01T04:43:45Z",
  "window_days": 7,
  "language": "en",
- "count": 1644,
+ "count": 1646,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
   {
    "id": 818490,
    "url": "https://athenaglauxintelligence.news/event/818490.html",
-   "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+   "title": "Trump: No attacks imminent but Iran is 'misbehaving'",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T02:06:02Z",
-   "last_reported": "2027-01-01T03:46:33Z",
-   "outlets": 13,
-   "countries": 11,
-   "risk_score": 4.1,
+   "last_reported": "2027-01-01T04:17:13Z",
+   "outlets": 17,
+   "countries": 13,
+   "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "spreading"
@@ -50,12 +50,26 @@
    "status": "spreading"
   },
   {
+   "id": 818527,
+   "url": "https://athenaglauxintelligence.news/event/818527.html",
+   "title": "New Year: about 20 injured in the explosion of a bonfire in Oise",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-31T23:36:17Z",
+   "last_reported": "2027-01-01T04:29:44Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 5.8,
+   "risk_band": "elevated",
+   "confidence_pct": 88,
+   "status": "spreading"
+  },
+  {
    "id": 818594,
    "url": "https://athenaglauxintelligence.news/event/818594.html",
    "title": "Trump taps EPA's Lee Zeldin as acting US' UN envoy",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T23:19:00Z",
-   "last_reported": "2027-01-01T03:08:33Z",
+   "last_reported": "2027-01-01T04:22:08Z",
    "outlets": 5,
    "countries": 4,
    "risk_score": 0.0,
@@ -307,13 +321,13 @@
    "title": "Budget extension: BPP warns MDAs against procurement violations",
    "section": "Economy & Markets",
    "first_reported": "2026-12-31T18:23:52Z",
-   "last_reported": "2027-01-01T00:36:42Z",
-   "outlets": 3,
+   "last_reported": "2027-01-01T04:24:53Z",
+   "outlets": 4,
    "countries": 1,
    "risk_score": 2.2,
    "risk_band": "moderate",
-   "confidence_pct": 53,
-   "status": "fading"
+   "confidence_pct": 59,
+   "status": "emerging"
   },
   {
    "id": 813713,
@@ -377,12 +391,12 @@
    "title": "Virginia Governor Declares State of Emergency Over Escalating Cyberattacks",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-31T17:07:36Z",
-   "last_reported": "2027-01-01T02:39:09Z",
-   "outlets": 10,
+   "last_reported": "2027-01-01T04:33:00Z",
+   "outlets": 11,
    "countries": 6,
    "risk_score": 6.3,
    "risk_band": "high",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "peaking"
   },
   {
@@ -412,6 +426,20 @@
    "risk_band": "none detected",
    "confidence_pct": 71,
    "status": "emerging"
+  },
+  {
+   "id": 813466,
+   "url": "https://athenaglauxintelligence.news/event/813466.html",
+   "title": "New Year's Nightmare in California: Floods, landslides and tornadoes – evacuated areas, collapsed historic pier",
+   "section": "Energy & Environment",
+   "first_reported": "2026-12-31T16:27:00Z",
+   "last_reported": "2027-01-01T04:01:43Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.2,
+   "risk_band": "elevated",
+   "confidence_pct": 70,
+   "status": "fading"
   },
   {
    "id": 812768,
@@ -447,12 +475,12 @@
    "title": "US seizes nearly $475M in Iran-linked cryptocurrency",
    "section": "Economy & Markets",
    "first_reported": "2026-12-31T15:50:35Z",
-   "last_reported": "2027-01-01T03:06:14Z",
-   "outlets": 9,
-   "countries": 6,
+   "last_reported": "2027-01-01T04:22:10Z",
+   "outlets": 10,
+   "countries": 7,
    "risk_score": 1.7,
    "risk_band": "low",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "peaking"
   },
   {
@@ -554,6 +582,20 @@
    "status": "fading"
   },
   {
+   "id": 811870,
+   "url": "https://athenaglauxintelligence.news/event/811870.html",
+   "title": "Who pays the money hackers steal? The Central Bank responds to “F”",
+   "section": "Economy & Markets",
+   "first_reported": "2026-12-31T14:16:46Z",
+   "last_reported": "2027-01-01T04:08:00Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.0,
+   "risk_band": "elevated",
+   "confidence_pct": 65,
+   "status": "fading"
+  },
+  {
    "id": 811429,
    "url": "https://athenaglauxintelligence.news/event/811429.html",
    "title": "UAE Lottery website to be offline for weeks over security issue",
@@ -566,20 +608,6 @@
    "risk_band": "none detected",
    "confidence_pct": 49,
    "status": "spreading"
-  },
-  {
-   "id": 811534,
-   "url": "https://athenaglauxintelligence.news/event/811534.html",
-   "title": "Once best friend, now accused in murder of JNU roommate",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-31T13:51:08Z",
-   "last_reported": "2027-01-01T01:41:09Z",
-   "outlets": 3,
-   "countries": 1,
-   "risk_score": 1.8,
-   "risk_band": "low",
-   "confidence_pct": 58,
-   "status": "fading"
   },
   {
    "id": 811388,
@@ -640,16 +668,16 @@
   {
    "id": 812320,
    "url": "https://athenaglauxintelligence.news/event/812320.html",
-   "title": "Gurez tragedy brings back memories of past avalanches that wreaked havoc in Himalayas",
+   "title": "Gurez avalanche LIVE: Gulmarg Gondola shut on New Year amid red alert for avalanche; Army team reaches for rescue ops",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-31T13:13:07Z",
-   "last_reported": "2027-01-01T01:52:34Z",
+   "last_reported": "2027-01-01T04:09:35Z",
    "outlets": 5,
    "countries": 1,
-   "risk_score": 4.5,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 67,
-   "status": "peaking"
+   "confidence_pct": 65,
+   "status": "spreading"
   },
   {
    "id": 810791,
@@ -671,7 +699,7 @@
    "title": "Former Howard minister Nick Minchin has doubts about 9/11 Pentagon plane attack",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T13:00:00Z",
-   "last_reported": "2027-01-01T03:16:44Z",
+   "last_reported": "2027-01-01T04:36:01Z",
    "outlets": 7,
    "countries": 3,
    "risk_score": 6.0,
@@ -719,6 +747,20 @@
    "risk_score": 6.3,
    "risk_band": "high",
    "confidence_pct": 85,
+   "status": "fading"
+  },
+  {
+   "id": 811804,
+   "url": "https://athenaglauxintelligence.news/event/811804.html",
+   "title": "PPC: Prices in green and blue tariffs unchanged for January 2027",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-31T12:10:48Z",
+   "last_reported": "2027-01-01T04:01:29Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 3.4,
+   "risk_band": "moderate",
+   "confidence_pct": 65,
    "status": "fading"
   },
   {
@@ -1338,6 +1380,20 @@
    "status": "emerging"
   },
   {
+   "id": 806410,
+   "url": "https://athenaglauxintelligence.news/event/806410.html",
+   "title": "In apparent swipe at India, President Muizzu accuses ‘neighbour’ of trying to control Maldives",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-31T05:21:00Z",
+   "last_reported": "2027-01-01T04:17:22Z",
+   "outlets": 6,
+   "countries": 2,
+   "risk_score": 1.2,
+   "risk_band": "low",
+   "confidence_pct": 71,
+   "status": "peaking"
+  },
+  {
    "id": 807138,
    "url": "https://athenaglauxintelligence.news/event/807138.html",
    "title": "Oil prices surge 6% as Trump weighs renewed strikes on Iran",
@@ -1564,13 +1620,13 @@
   {
    "id": 805987,
    "url": "https://athenaglauxintelligence.news/event/805987.html",
-   "title": "Rio de Janeiro Nightlife Tonight: Free New Year’s Eve Shows on 13 Stages — December 31, 2026",
-   "section": "Energy & Environment",
+   "title": "Welcome, 2027! Rio celebrates new year with 12 minutes of fires in Copacabana",
+   "section": "Economy & Markets",
    "first_reported": "2026-12-31T03:00:01Z",
-   "last_reported": "2027-01-01T03:03:34Z",
+   "last_reported": "2027-01-01T04:09:54Z",
    "outlets": 5,
    "countries": 3,
-   "risk_score": 3.7,
+   "risk_score": 3.1,
    "risk_band": "moderate",
    "confidence_pct": 72,
    "status": "spreading"
@@ -3051,10 +3107,10 @@
    "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35pct",
    "section": "Trade & Industry",
    "first_reported": "2026-12-30T13:50:52Z",
-   "last_reported": "2027-01-01T04:04:21Z",
-   "outlets": 44,
-   "countries": 24,
-   "risk_score": 5.2,
+   "last_reported": "2027-01-01T04:09:57Z",
+   "outlets": 45,
+   "countries": 25,
+   "risk_score": 5.3,
    "risk_band": "elevated",
    "confidence_pct": 92,
    "status": "fading"
@@ -3891,13 +3947,13 @@
    "title": "JNU student murder: Accused roommate sent to 14 days' judicial custody",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-30T08:51:39Z",
-   "last_reported": "2026-12-31T14:00:55Z",
+   "last_reported": "2027-01-01T04:14:59Z",
    "outlets": 7,
    "countries": 2,
-   "risk_score": 5.4,
+   "risk_score": 5.1,
    "risk_band": "elevated",
-   "confidence_pct": 71,
-   "status": "spreading"
+   "confidence_pct": 72,
+   "status": "peaking"
   },
   {
    "id": 796552,
@@ -4028,16 +4084,16 @@
   {
    "id": 796128,
    "url": "https://athenaglauxintelligence.news/event/796128.html",
-   "title": "Police impose strict ban on aerial firing ahead of new year",
+   "title": "Two killed, 23 injured in Karachi aerial firing; 111 arrested",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-30T07:59:51Z",
-   "last_reported": "2026-12-31T15:08:14Z",
+   "last_reported": "2027-01-01T04:12:34Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 2.8,
-   "risk_band": "moderate",
-   "confidence_pct": 57,
-   "status": "fading"
+   "risk_score": 4.1,
+   "risk_band": "elevated",
+   "confidence_pct": 55,
+   "status": "peaking"
   },
   {
    "id": 795942,
@@ -4661,12 +4717,12 @@
    "title": "Sensex, Nifty snap 10-year winning run",
    "section": "Economy & Markets",
    "first_reported": "2026-12-30T04:22:45Z",
-   "last_reported": "2026-12-31T12:58:01Z",
-   "outlets": 4,
+   "last_reported": "2027-01-01T04:14:26Z",
+   "outlets": 6,
    "countries": 1,
    "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 58,
+   "confidence_pct": 64,
    "status": "spreading"
   },
   {
@@ -7220,7 +7276,7 @@
   {
    "id": 792291,
    "url": "https://athenaglauxintelligence.news/event/792291.html",
-   "title": "Edinburgh's Hogmanay: Around 55,000 revellers pour into city centre to bring in 2027",
+   "title": "Edinburgh's Hogmanay: Around 55,000 revellers bring in 2027 at sold-out party",
    "section": "Energy & Environment",
    "first_reported": "2026-12-29T12:30:01Z",
    "last_reported": "2026-12-31T21:06:14Z",
@@ -7825,7 +7881,7 @@
    "title": "65 killed as Kashmir avalanche buries entire village in Gurez valley",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-29T09:53:52Z",
-   "last_reported": "2026-12-31T20:28:53Z",
+   "last_reported": "2027-01-01T04:13:41Z",
    "outlets": 41,
    "countries": 24,
    "risk_score": 6.4,
@@ -14318,15 +14374,15 @@
   {
    "id": 767936,
    "url": "https://athenaglauxintelligence.news/event/767936.html",
-   "title": "New year meteor shower could bring 100 shooting stars an hour",
+   "title": "New Year to begin with intense Quadrantid meteor shower",
    "section": "Technology & Cyber",
    "first_reported": "2026-12-28T04:08:19Z",
-   "last_reported": "2026-12-31T13:00:00Z",
-   "outlets": 10,
-   "countries": 7,
+   "last_reported": "2027-01-01T04:32:01Z",
+   "outlets": 11,
+   "countries": 8,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "fading"
   },
   {
@@ -22994,34 +23050,6 @@
    "risk_band": "low",
    "confidence_pct": 67,
    "status": "peaking"
-  },
-  {
-   "id": 721448,
-   "url": "https://athenaglauxintelligence.news/event/721448.html",
-   "title": "Ukrainian suspect extradited to South Korea over ransomware attacks on universities, companies",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-25T04:27:02Z",
-   "last_reported": "2026-12-27T04:19:23Z",
-   "outlets": 4,
-   "countries": 1,
-   "risk_score": 4.8,
-   "risk_band": "elevated",
-   "confidence_pct": 61,
-   "status": "fading"
-  },
-  {
-   "id": 722235,
-   "url": "https://athenaglauxintelligence.news/event/722235.html",
-   "title": "New UK record minimum temperature reached on Christmas Day",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-25T04:17:40Z",
-   "last_reported": "2026-12-26T16:34:44Z",
-   "outlets": 9,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 75,
-   "status": "fading"
   }
  ]
 }
