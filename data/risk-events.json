@@ -1,9 +1,9 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2026-12-31T23:28:22Z",
+ "generated": "2026-12-31T23:59:05Z",
  "window_days": 7,
  "language": "en",
- "count": 1640,
+ "count": 1638,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
@@ -19,6 +19,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 91,
+   "status": "spreading"
+  },
+  {
+   "id": 814732,
+   "url": "https://athenaglauxintelligence.news/event/814732.html",
+   "title": "Saraki urges Nigerians to prioritise peace, unity, hard work in 2027",
+   "section": "Business",
+   "first_reported": "2026-12-31T19:32:13Z",
+   "last_reported": "2027-01-01T00:04:29Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 60,
    "status": "spreading"
   },
   {
@@ -195,12 +209,12 @@
    "title": "US seizes nearly $475M in Iran-linked cryptocurrency",
    "section": "Economy & Markets",
    "first_reported": "2026-12-31T15:50:35Z",
-   "last_reported": "2026-12-31T21:43:16Z",
-   "outlets": 6,
+   "last_reported": "2026-12-31T22:43:25Z",
+   "outlets": 7,
    "countries": 5,
-   "risk_score": 4.5,
-   "risk_band": "elevated",
-   "confidence_pct": 84,
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 86,
    "status": "peaking"
   },
   {
@@ -209,12 +223,12 @@
    "title": "Shettima promises Mambilla hydropower project take-off in 2027",
    "section": "Trade & Industry",
    "first_reported": "2026-12-31T15:27:40Z",
-   "last_reported": "2026-12-31T21:48:45Z",
-   "outlets": 3,
+   "last_reported": "2027-01-01T00:12:15Z",
+   "outlets": 4,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 54,
+   "confidence_pct": 59,
    "status": "peaking"
   },
   {
@@ -593,7 +607,7 @@
    "risk_score": 6.9,
    "risk_band": "high",
    "confidence_pct": 91,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 809146,
@@ -728,11 +742,11 @@
    "section": "Economy & Markets",
    "first_reported": "2026-12-31T09:07:47Z",
    "last_reported": "2026-12-31T22:43:32Z",
-   "outlets": 6,
+   "outlets": 7,
    "countries": 1,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 69,
+   "confidence_pct": 71,
    "status": "spreading"
   },
   {
@@ -825,10 +839,10 @@
    "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T08:10:48Z",
-   "last_reported": "2026-12-31T16:37:03Z",
+   "last_reported": "2026-12-31T23:52:09Z",
    "outlets": 19,
    "countries": 15,
-   "risk_score": 6.9,
+   "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 91,
    "status": "fading"
@@ -846,6 +860,20 @@
    "risk_band": "none detected",
    "confidence_pct": 72,
    "status": "peaking"
+  },
+  {
+   "id": 807867,
+   "url": "https://athenaglauxintelligence.news/event/807867.html",
+   "title": "Turkey Defends Libya Memorandum in UN Letter, Accuses Greece of Maximalist Claims",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-31T07:52:32Z",
+   "last_reported": "2026-12-31T23:19:35Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 58,
+   "status": "fading"
   },
   {
    "id": 807812,
@@ -1483,13 +1511,13 @@
    "title": "Tinubu celebrates Uba Sani@56",
    "section": "Business",
    "first_reported": "2026-12-31T00:33:25Z",
-   "last_reported": "2026-12-31T20:21:33Z",
+   "last_reported": "2027-01-01T00:20:16Z",
    "outlets": 8,
    "countries": 1,
-   "risk_score": 3.9,
+   "risk_score": 3.5,
    "risk_band": "moderate",
    "confidence_pct": 69,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 804331,
@@ -1665,7 +1693,7 @@
    "title": "Iran media broadcasts video that depicts Trump's assassination",
    "section": "Geopolitics",
    "first_reported": "2026-12-30T22:15:29Z",
-   "last_reported": "2026-12-31T06:07:24Z",
+   "last_reported": "2026-12-31T23:59:02Z",
    "outlets": 4,
    "countries": 3,
    "risk_score": 3.2,
@@ -2645,9 +2673,9 @@
    "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35pct",
    "section": "Trade & Industry",
    "first_reported": "2026-12-30T13:50:52Z",
-   "last_reported": "2026-12-31T23:21:48Z",
-   "outlets": 18,
-   "countries": 10,
+   "last_reported": "2026-12-31T23:53:26Z",
+   "outlets": 22,
+   "countries": 11,
    "risk_score": 5.4,
    "risk_band": "elevated",
    "confidence_pct": 91,
@@ -4000,15 +4028,15 @@
   {
    "id": 797784,
    "url": "https://athenaglauxintelligence.news/event/797784.html",
-   "title": "Prime Minister Muhammad Shehbaz Sharif chairs a meeting regarding ongoing reforms in FBR.",
+   "title": "Prime Minister Muhammad Shehbaz Sharif addresses the inaugural ceremony of Bano Shaheen Programme.",
    "section": "Geopolitics",
    "first_reported": "2026-12-30T05:38:57Z",
-   "last_reported": "2026-12-31T13:40:40Z",
+   "last_reported": "2026-12-31T18:59:02Z",
    "outlets": 3,
    "countries": 1,
-   "risk_score": 1.5,
-   "risk_band": "low",
-   "confidence_pct": 54,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 56,
    "status": "fading"
   },
   {
@@ -22909,62 +22937,6 @@
    "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 91,
-   "status": "fading"
-  },
-  {
-   "id": 719155,
-   "url": "https://athenaglauxintelligence.news/event/719155.html",
-   "title": "Iraq reports over $700 million in losses from oil tanker attacks",
-   "section": "Energy & Environment",
-   "first_reported": "2026-12-24T23:50:38Z",
-   "last_reported": "2026-12-26T09:31:28Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 76,
-   "status": "peaking"
-  },
-  {
-   "id": 718625,
-   "url": "https://athenaglauxintelligence.news/event/718625.html",
-   "title": "Prevented attack on a weapons factory in the heart of Europe?! Caught Russian spies in Germany",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-24T23:36:59Z",
-   "last_reported": "2026-12-25T07:15:00Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 62,
-   "status": "peaking"
-  },
-  {
-   "id": 719061,
-   "url": "https://athenaglauxintelligence.news/event/719061.html",
-   "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-24T23:34:03Z",
-   "last_reported": "2026-12-26T06:38:49Z",
-   "outlets": 49,
-   "countries": 31,
-   "risk_score": 4.2,
-   "risk_band": "elevated",
-   "confidence_pct": 90,
-   "status": "fading"
-  },
-  {
-   "id": 719075,
-   "url": "https://athenaglauxintelligence.news/event/719075.html",
-   "title": "China warns of global economic chaos over US chip law",
-   "section": "Technology & Cyber",
-   "first_reported": "2026-12-24T23:33:13Z",
-   "last_reported": "2026-12-26T11:30:35Z",
-   "outlets": 21,
-   "countries": 16,
-   "risk_score": 2.9,
-   "risk_band": "moderate",
-   "confidence_pct": 87,
    "status": "fading"
   }
  ]
