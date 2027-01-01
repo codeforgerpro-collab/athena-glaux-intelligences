@@ -1,12 +1,26 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2027-01-01T21:37:33Z",
+ "generated": "2027-01-01T22:08:03Z",
  "window_days": 7,
  "language": "en",
- "count": 1700,
+ "count": 1707,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
+  {
+   "id": 827345,
+   "url": "https://athenaglauxintelligence.news/event/827345.html",
+   "title": "Traitors exec highlights ‘boldness’ of the murder-in-plain-sight cliffhanger",
+   "section": "Accidents & emergencies",
+   "first_reported": "2027-01-01T21:05:59Z",
+   "last_reported": "2027-01-01T21:54:29Z",
+   "outlets": 4,
+   "countries": 1,
+   "risk_score": 1.0,
+   "risk_band": "low",
+   "confidence_pct": 58,
+   "status": "spreading"
+  },
   {
    "id": 826936,
    "url": "https://athenaglauxintelligence.news/event/826936.html",
@@ -36,6 +50,34 @@
    "status": "spreading"
   },
   {
+   "id": 826385,
+   "url": "https://athenaglauxintelligence.news/event/826385.html",
+   "title": "Yemen: Eleven people killed and 17 injured in an air raid against the Huthi",
+   "section": "Accidents & emergencies",
+   "first_reported": "2027-01-01T18:44:56Z",
+   "last_reported": "2027-01-01T21:41:22Z",
+   "outlets": 5,
+   "countries": 3,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 77,
+   "status": "spreading"
+  },
+  {
+   "id": 826336,
+   "url": "https://athenaglauxintelligence.news/event/826336.html",
+   "title": "The Traitors shares Welsh players' secret minutes into show before 'genius' twist",
+   "section": "Economy & Markets",
+   "first_reported": "2027-01-01T18:33:00Z",
+   "last_reported": "2027-01-01T21:11:46Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 58,
+   "status": "spreading"
+  },
+  {
    "id": 826371,
    "url": "https://athenaglauxintelligence.news/event/826371.html",
    "title": "Trump contacted Eisencott about Iran - Sixth meeting today of the national security team in Mar-a-Lago",
@@ -55,12 +97,26 @@
    "title": "Truck explosion in New York injures at least 8",
    "section": "Accidents & emergencies",
    "first_reported": "2027-01-01T17:49:29Z",
-   "last_reported": "2027-01-01T20:42:19Z",
-   "outlets": 12,
-   "countries": 11,
-   "risk_score": 6.5,
+   "last_reported": "2027-01-01T21:58:57Z",
+   "outlets": 15,
+   "countries": 13,
+   "risk_score": 6.6,
    "risk_band": "high",
    "confidence_pct": 89,
+   "status": "spreading"
+  },
+  {
+   "id": 826079,
+   "url": "https://athenaglauxintelligence.news/event/826079.html",
+   "title": "UK withdraws embassy staff from Iran",
+   "section": "Geopolitics",
+   "first_reported": "2027-01-01T17:45:46Z",
+   "last_reported": "2027-01-01T21:19:49Z",
+   "outlets": 14,
+   "countries": 11,
+   "risk_score": 1.4,
+   "risk_band": "low",
+   "confidence_pct": 94,
    "status": "spreading"
   },
   {
@@ -294,8 +350,8 @@
    "section": "Accidents & emergencies",
    "first_reported": "2027-01-01T13:08:17Z",
    "last_reported": "2027-01-01T21:59:14Z",
-   "outlets": 8,
-   "countries": 7,
+   "outlets": 9,
+   "countries": 8,
    "risk_score": 5.8,
    "risk_band": "elevated",
    "confidence_pct": 89,
@@ -503,13 +559,13 @@
    "title": "Cuba says drones built at bombed military site were strictly for defense",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T10:04:00Z",
-   "last_reported": "2027-01-01T21:01:33Z",
-   "outlets": 22,
-   "countries": 16,
-   "risk_score": 6.4,
-   "risk_band": "high",
+   "last_reported": "2027-01-01T21:51:58Z",
+   "outlets": 25,
+   "countries": 18,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 822194,
@@ -612,16 +668,16 @@
   {
    "id": 821976,
    "url": "https://athenaglauxintelligence.news/event/821976.html",
-   "title": "Ukraine to be among Lithuania’s priorities during its EU presidency – Zelensky",
+   "title": "Lithuania takes over EU presidency, with focus on defense and expansion",
    "section": "Business",
    "first_reported": "2027-01-01T08:50:52Z",
-   "last_reported": "2027-01-01T17:23:00Z",
-   "outlets": 6,
+   "last_reported": "2027-01-01T21:26:00Z",
+   "outlets": 7,
    "countries": 5,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 80,
-   "status": "spreading"
+   "confidence_pct": 82,
+   "status": "fading"
   },
   {
    "id": 822747,
@@ -741,12 +797,12 @@
    "title": "Abelardo De La Espriella confirms that bombing at La Guajira first leaves 29 dead",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T07:37:10Z",
-   "last_reported": "2027-01-01T21:42:25Z",
-   "outlets": 9,
-   "countries": 6,
-   "risk_score": 6.1,
+   "last_reported": "2027-01-01T21:46:00Z",
+   "outlets": 15,
+   "countries": 10,
+   "risk_score": 7.3,
    "risk_band": "high",
-   "confidence_pct": 87,
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -1198,6 +1254,20 @@
    "status": "spreading"
   },
   {
+   "id": 818216,
+   "url": "https://athenaglauxintelligence.news/event/818216.html",
+   "title": "Tornado hits Altadena, California, flipping RV with wildfire survivor inside",
+   "section": "Energy & Environment",
+   "first_reported": "2027-01-01T01:35:07Z",
+   "last_reported": "2027-01-01T16:25:45Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 5.2,
+   "risk_band": "elevated",
+   "confidence_pct": 74,
+   "status": "peaking"
+  },
+  {
    "id": 818292,
    "url": "https://athenaglauxintelligence.news/event/818292.html",
    "title": "Trump's description of Taiwan's semi-conductor industry is not true.",
@@ -1252,6 +1322,20 @@
    "risk_band": "high",
    "confidence_pct": 72,
    "status": "peaking"
+  },
+  {
+   "id": 817969,
+   "url": "https://athenaglauxintelligence.news/event/817969.html",
+   "title": "Gaza families plead for crossings to reopen as 5,200 sick children await treatment abroad",
+   "section": "Health & Science",
+   "first_reported": "2027-01-01T00:53:39Z",
+   "last_reported": "2027-01-01T10:29:57Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 1.6,
+   "risk_band": "low",
+   "confidence_pct": 63,
+   "status": "emerging"
   },
   {
    "id": 817793,
@@ -1791,13 +1875,13 @@
    "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-31T17:32:00Z",
-   "last_reported": "2027-01-01T17:22:30Z",
-   "outlets": 10,
-   "countries": 5,
-   "risk_score": 5.8,
+   "last_reported": "2027-01-01T21:54:56Z",
+   "outlets": 11,
+   "countries": 6,
+   "risk_score": 5.5,
    "risk_band": "elevated",
-   "confidence_pct": 88,
-   "status": "peaking"
+   "confidence_pct": 90,
+   "status": "fading"
   },
   {
    "id": 813401,
@@ -1861,13 +1945,13 @@
    "title": "Colombia: Two Military Dead in Drone Attack Charged With Explosives · Global Voices",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T17:17:01Z",
-   "last_reported": "2027-01-01T12:44:55Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 5.5,
+   "last_reported": "2027-01-01T21:39:04Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 5.3,
    "risk_band": "elevated",
-   "confidence_pct": 78,
-   "status": "peaking"
+   "confidence_pct": 83,
+   "status": "fading"
   },
   {
    "id": 813467,
@@ -2002,11 +2086,11 @@
    "section": "Geopolitics",
    "first_reported": "2026-12-31T16:26:03Z",
    "last_reported": "2027-01-01T20:56:00Z",
-   "outlets": 5,
-   "countries": 3,
+   "outlets": 6,
+   "countries": 4,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 76,
+   "confidence_pct": 81,
    "status": "spreading"
   },
   {
@@ -2498,6 +2582,20 @@
    "risk_band": "none detected",
    "confidence_pct": 84,
    "status": "fading"
+  },
+  {
+   "id": 811023,
+   "url": "https://athenaglauxintelligence.news/event/811023.html",
+   "title": "BBC Traitors full TV schedule and when episodes are available on iPlayer",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-31T13:22:02Z",
+   "last_reported": "2027-01-01T21:41:19Z",
+   "outlets": 5,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 67,
+   "status": "peaking"
   },
   {
    "id": 810944,
@@ -3527,13 +3625,13 @@
    "title": "US reports no long-range strikes in Ukraine's New Year truce as Kyiv reports 5,726 violations",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T06:21:55Z",
-   "last_reported": "2027-01-01T19:34:06Z",
-   "outlets": 52,
+   "last_reported": "2027-01-01T21:54:32Z",
+   "outlets": 53,
    "countries": 31,
-   "risk_score": 4.5,
+   "risk_score": 4.1,
    "risk_band": "elevated",
    "confidence_pct": 92,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 806802,
@@ -4404,20 +4502,6 @@
    "status": "fading"
   },
   {
-   "id": 803561,
-   "url": "https://athenaglauxintelligence.news/event/803561.html",
-   "title": "Australia's Starc faces race against time ahead of fourth test against New Zealand",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-30T23:00:00Z",
-   "last_reported": "2027-01-01T06:04:30Z",
-   "outlets": 3,
-   "countries": 4,
-   "risk_score": 2.6,
-   "risk_band": "moderate",
-   "confidence_pct": 68,
-   "status": "peaking"
-  },
-  {
    "id": 803551,
    "url": "https://athenaglauxintelligence.news/event/803551.html",
    "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
@@ -4429,6 +4513,20 @@
    "risk_score": 1.8,
    "risk_band": "low",
    "confidence_pct": 88,
+   "status": "peaking"
+  },
+  {
+   "id": 803561,
+   "url": "https://athenaglauxintelligence.news/event/803561.html",
+   "title": "Australia's Starc faces race against time ahead of fourth test against New Zealand",
+   "section": "Accidents & emergencies",
+   "first_reported": "2026-12-30T23:00:00Z",
+   "last_reported": "2027-01-01T06:04:30Z",
+   "outlets": 3,
+   "countries": 4,
+   "risk_score": 2.6,
+   "risk_band": "moderate",
+   "confidence_pct": 68,
    "status": "peaking"
   },
   {
@@ -4829,9 +4927,9 @@
    "title": "EU ban on Russian LNG imports comes into effect",
    "section": "Energy & Environment",
    "first_reported": "2026-12-30T18:24:18Z",
-   "last_reported": "2027-01-01T21:13:44Z",
-   "outlets": 18,
-   "countries": 13,
+   "last_reported": "2027-01-01T22:02:10Z",
+   "outlets": 21,
+   "countries": 16,
    "risk_score": 2.6,
    "risk_band": "moderate",
    "confidence_pct": 86,
@@ -8049,7 +8147,7 @@
    "title": "Winter storm hits California",
    "section": "Energy & Environment",
    "first_reported": "2026-12-29T21:40:27Z",
-   "last_reported": "2027-01-01T15:32:13Z",
+   "last_reported": "2027-01-01T21:46:06Z",
    "outlets": 17,
    "countries": 14,
    "risk_score": 6.0,
@@ -8480,16 +8578,16 @@
   {
    "id": 789946,
    "url": "https://athenaglauxintelligence.news/event/789946.html",
-   "title": "Kering CEO Luca de Meo apologises for calling Gucci luxury shoppers ‘cows’",
+   "title": "GUCCI IN TROUBLE AFTER BOSS SAYS WEALTHY CUSTOMERS ARE MILKED LIKE COWS",
    "section": "Business",
    "first_reported": "2026-12-29T18:33:40Z",
-   "last_reported": "2027-01-01T17:11:25Z",
-   "outlets": 49,
-   "countries": 24,
-   "risk_score": 1.9,
-   "risk_band": "low",
+   "last_reported": "2027-01-01T21:57:33Z",
+   "outlets": 51,
+   "countries": 26,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
    "confidence_pct": 88,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 790461,
