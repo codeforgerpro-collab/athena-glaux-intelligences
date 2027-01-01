@@ -1,21 +1,35 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2027-01-01T18:17:09Z",
+ "generated": "2027-01-01T18:35:33Z",
  "window_days": 7,
  "language": "en",
- "count": 1694,
+ "count": 1696,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
   {
+   "id": 825783,
+   "url": "https://athenaglauxintelligence.news/event/825783.html",
+   "title": "Trump announced he will raise tariffs on certain Canadian passenger vehicles from 25 percent to 35 percent",
+   "section": "Trade & Industry",
+   "first_reported": "2027-01-01T16:44:00Z",
+   "last_reported": "2027-01-01T18:12:47Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 3.8,
+   "risk_band": "moderate",
+   "confidence_pct": 70,
+   "status": "spreading"
+  },
+  {
    "id": 825270,
    "url": "https://athenaglauxintelligence.news/event/825270.html",
    "title": "Mamelodi Sundowns forward Arthur Sales dies aged 24 after training-ground injury",
-   "section": "Business",
+   "section": "Accidents & emergencies",
    "first_reported": "2027-01-01T16:35:54Z",
-   "last_reported": "2027-01-01T17:53:17Z",
-   "outlets": 12,
-   "countries": 12,
+   "last_reported": "2027-01-01T18:27:09Z",
+   "outlets": 15,
+   "countries": 13,
    "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 87,
@@ -56,11 +70,11 @@
    "section": "Geopolitics",
    "first_reported": "2027-01-01T14:03:10Z",
    "last_reported": "2027-01-01T18:11:32Z",
-   "outlets": 6,
-   "countries": 4,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 81,
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 6.3,
+   "risk_band": "high",
+   "confidence_pct": 85,
    "status": "spreading"
   },
   {
@@ -391,13 +405,13 @@
    "title": "IDF slays two Hamas terrorists in central Gaza, including Oct. 7 attacker",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T09:25:42Z",
-   "last_reported": "2027-01-01T17:36:45Z",
-   "outlets": 3,
+   "last_reported": "2027-01-01T18:15:13Z",
+   "outlets": 4,
    "countries": 2,
-   "risk_score": 2.5,
-   "risk_band": "moderate",
-   "confidence_pct": 66,
-   "status": "emerging"
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 68,
+   "status": "peaking"
   },
   {
    "id": 821976,
@@ -496,6 +510,20 @@
    "risk_band": "none detected",
    "confidence_pct": 78,
    "status": "spreading"
+  },
+  {
+   "id": 821766,
+   "url": "https://athenaglauxintelligence.news/event/821766.html",
+   "title": "Gaza receives 2027 bloody Israeli massacres. 19 dead.",
+   "section": "Geopolitics",
+   "first_reported": "2027-01-01T07:52:21Z",
+   "last_reported": "2027-01-01T18:20:35Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 5.4,
+   "risk_band": "elevated",
+   "confidence_pct": 67,
+   "status": "emerging"
   },
   {
    "id": 821672,
@@ -853,10 +881,10 @@
    "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T02:06:02Z",
-   "last_reported": "2027-01-01T17:26:05Z",
-   "outlets": 46,
+   "last_reported": "2027-01-01T18:13:41Z",
+   "outlets": 47,
    "countries": 30,
-   "risk_score": 6.8,
+   "risk_score": 6.7,
    "risk_band": "high",
    "confidence_pct": 91,
    "status": "peaking"
@@ -1203,13 +1231,13 @@
    "title": "Meloni and Macron commemorate the victims of Crans-Montana",
    "section": "Accidents & emergencies",
    "first_reported": "2026-12-31T20:34:54Z",
-   "last_reported": "2027-01-01T07:55:28Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 2.0,
+   "last_reported": "2027-01-01T18:20:06Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 64,
-   "status": "peaking"
+   "confidence_pct": 72,
+   "status": "fading"
   },
   {
    "id": 815199,
@@ -1718,16 +1746,16 @@
   {
    "id": 814705,
    "url": "https://athenaglauxintelligence.news/event/814705.html",
-   "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+   "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T16:23:09Z",
-   "last_reported": "2027-01-01T15:45:09Z",
-   "outlets": 27,
+   "last_reported": "2027-01-01T18:28:11Z",
+   "outlets": 29,
    "countries": 20,
-   "risk_score": 6.9,
+   "risk_score": 6.0,
    "risk_band": "high",
-   "confidence_pct": 91,
-   "status": "peaking"
+   "confidence_pct": 90,
+   "status": "fading"
   },
   {
    "id": 812768,
@@ -1875,13 +1903,13 @@
    "title": "Yemeni army says at least 120 Houthi fighters killed in Taiz amid efforts to lift siege",
    "section": "Geopolitics",
    "first_reported": "2026-12-31T14:57:15Z",
-   "last_reported": "2027-01-01T13:56:00Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 5.5,
+   "last_reported": "2027-01-01T18:19:04Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 5.2,
    "risk_band": "elevated",
-   "confidence_pct": 79,
-   "status": "spreading"
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 811382,
@@ -2903,6 +2931,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 60,
+   "status": "fading"
+  },
+  {
+   "id": 808410,
+   "url": "https://athenaglauxintelligence.news/event/808410.html",
+   "title": "India's steel demand to grow 7% in 2027, outpace production growth: BigMint",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-31T08:43:16Z",
+   "last_reported": "2027-01-01T17:49:15Z",
+   "outlets": 3,
+   "countries": 1,
+   "risk_score": 0.7,
+   "risk_band": "low",
+   "confidence_pct": 54,
    "status": "fading"
   },
   {
@@ -4466,11 +4508,11 @@
    "section": "Energy & Environment",
    "first_reported": "2026-12-30T18:24:18Z",
    "last_reported": "2027-01-01T16:28:06Z",
-   "outlets": 16,
+   "outlets": 15,
    "countries": 12,
    "risk_score": 2.6,
    "risk_band": "moderate",
-   "confidence_pct": 85,
+   "confidence_pct": 86,
    "status": "fading"
   },
   {
@@ -5333,13 +5375,13 @@
    "title": "Storm Eric leaves 400,000 households without power in France",
    "section": "Energy & Environment",
    "first_reported": "2026-12-30T12:55:25Z",
-   "last_reported": "2027-01-01T17:24:00Z",
-   "outlets": 16,
-   "countries": 9,
-   "risk_score": 4.7,
+   "last_reported": "2027-01-01T18:04:09Z",
+   "outlets": 18,
+   "countries": 11,
+   "risk_score": 5.1,
    "risk_band": "elevated",
-   "confidence_pct": 86,
-   "status": "fading"
+   "confidence_pct": 87,
+   "status": "spreading"
   },
   {
    "id": 798786,
@@ -6859,13 +6901,13 @@
    "title": "Trump predicts Castros will leave Cuba",
    "section": "Geopolitics",
    "first_reported": "2026-12-30T03:58:56Z",
-   "last_reported": "2027-01-01T15:30:23Z",
-   "outlets": 25,
-   "countries": 18,
+   "last_reported": "2027-01-01T18:20:35Z",
+   "outlets": 27,
+   "countries": 19,
    "risk_score": 2.8,
    "risk_band": "moderate",
    "confidence_pct": 93,
-   "status": "peaking"
+   "status": "spreading"
   },
   {
    "id": 794858,
@@ -23708,20 +23750,6 @@
    "risk_band": "elevated",
    "confidence_pct": 76,
    "status": "spreading"
-  },
-  {
-   "id": 731619,
-   "url": "https://athenaglauxintelligence.news/event/731619.html",
-   "title": "AI detected: astronauts took a nuclear explosion and did not notice it.",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-25T18:31:15Z",
-   "last_reported": "2026-12-27T06:08:42Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 3.6,
-   "risk_band": "moderate",
-   "confidence_pct": 71,
-   "status": "fading"
   }
  ]
 }
