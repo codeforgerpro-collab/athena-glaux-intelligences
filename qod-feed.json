@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T21:16Z",
+ "generated": "2027-01-02T22:08Z",
  "source": "https://athenaglauxintelligence.news/questions-of-the-day.html",
  "note": "Public view: questions, allowed answers, settlement source and date. No forecasts - those are on Omphalos.",
  "summary": {
@@ -12,13 +12,13 @@
   "chance": 0.3125,
   "range": null,
   "early": true,
-  "next_days": -2
+  "next_days": -3
  },
  "categories": [
   {
    "cat": "geopolitics",
    "open": 2,
-   "next": 29,
+   "next": 28,
    "resolved": 2,
    "scored": 2,
    "hits": 2,
@@ -27,7 +27,7 @@
   {
    "cat": "economy",
    "open": 5,
-   "next": 4,
+   "next": 3,
    "resolved": 2,
    "scored": 2,
    "hits": 0,
@@ -36,7 +36,7 @@
   {
    "cat": "politics",
    "open": 1,
-   "next": 29,
+   "next": 28,
    "resolved": 0,
    "scored": 0,
    "hits": 0,
@@ -45,7 +45,7 @@
   {
    "cat": "maritime",
    "open": 3,
-   "next": -2,
+   "next": -3,
    "resolved": 4,
    "scored": 4,
    "hits": 1,
@@ -54,7 +54,7 @@
   {
    "cat": "elections",
    "open": 1,
-   "next": 113,
+   "next": 112,
    "resolved": 0,
    "scored": 0,
    "hits": 0,
@@ -63,7 +63,7 @@
   {
    "cat": "__all__",
    "open": 12,
-   "next": -2,
+   "next": -3,
    "resolved": 8,
    "scored": 8,
    "hits": 3,
@@ -109,7 +109,7 @@
     "fr": "Communiqué du FOMC, Réserve fédérale, 9 décembre 2026"
    },
    "date": "2026-12-09",
-   "days": -24,
+   "days": -25,
    "outcome": "Raise"
   },
   {
@@ -150,7 +150,7 @@
     "fr": "Communiqué de la BCE « Décisions de politique monétaire », 17 décembre 2026"
    },
    "date": "2026-12-17",
-   "days": -16,
+   "days": -17,
    "outcome": "Raise"
   },
   {
@@ -189,7 +189,7 @@
     "fr": "Avis et alertes d'incident de l'UKMTO"
    },
    "date": "2026-12-31",
-   "days": -2
+   "days": -3
   },
   {
    "id": "QD-2026-004",
@@ -227,7 +227,7 @@
     "fr": "Déclarations officielles des ministères de la Défense, commandements ou gouvernements des États membres de l'OTAN"
    },
    "date": "2026-12-31",
-   "days": -2,
+   "days": -3,
    "outcome": "Yes"
   },
   {
@@ -266,7 +266,7 @@
     "fr": "Eurostat, estimation rapide de l'inflation IPCH de la zone euro pour décembre 2026 (6 janvier 2027)"
    },
    "date": "2027-01-06",
-   "days": 4
+   "days": 3
   },
   {
    "id": "QD-2026-006",
@@ -306,7 +306,7 @@
     "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Bosporus Strait), sept jours se terminant le 27 décembre 2026, lu le 6 janvier 2027"
    },
    "date": "2027-01-06",
-   "days": 4,
+   "days": 3,
    "outcome": "Up"
   },
   {
@@ -347,7 +347,7 @@
     "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Suez Canal), sept jours se terminant le 27 décembre 2026, lu le 6 janvier 2027"
    },
    "date": "2027-01-06",
-   "days": 4,
+   "days": 3,
    "outcome": "Up"
   },
   {
@@ -388,7 +388,7 @@
     "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Bab el-Mandeb Strait), sept jours se terminant le 27 décembre 2026, lu le 6 janvier 2027"
    },
    "date": "2027-01-06",
-   "days": 4,
+   "days": 3,
    "outcome": "Up"
   },
   {
@@ -429,7 +429,7 @@
     "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Panama Canal), sept jours se terminant le 27 décembre 2026, lu le 6 janvier 2027"
    },
    "date": "2027-01-06",
-   "days": 4,
+   "days": 3,
    "outcome": "Up"
   },
   {
@@ -470,7 +470,7 @@
     "fr": "BRI, taux directeurs des banques centrales (WS_CBPOL, quotidien), valeurs du 11 décembre 2026 et du 31 janvier 2027, lu le 10 février 2027"
    },
    "date": "2027-02-10",
-   "days": 39
+   "days": 38
   },
   {
    "id": "QD-2026-011",
@@ -508,7 +508,7 @@
     "fr": "Eurostat, taux de variation annuel de l'IPCH (prc_hicp_minr), Greece, décembre 2026, première publication"
    },
    "date": "2027-01-23",
-   "days": 21
+   "days": 20
   },
   {
    "id": "QD-2026-012",
@@ -546,7 +546,7 @@
     "fr": "Déclarations officielles des ministères de la Défense, commandements ou gouvernements des États membres de l'OTAN"
    },
    "date": "2027-01-31",
-   "days": 29
+   "days": 28
   },
   {
    "id": "QD-2026-013",
@@ -584,7 +584,7 @@
     "fr": "Annonces officielles des gouvernements russe et ukrainien"
    },
    "date": "2027-01-31",
-   "days": 29,
+   "days": 28,
    "outcome": "Yes"
   },
   {
@@ -623,7 +623,7 @@
     "fr": "Annonces officielles des gouvernements, chefs d'État et parlements des États membres de l'UE"
    },
    "date": "2027-01-31",
-   "days": 29
+   "days": 28
   },
   {
    "id": "QD-2026-015",
@@ -661,7 +661,7 @@
     "fr": "Ministère finlandais de la Justice, résultat confirmé des élections législatives du 18 avril 2027 (vaalit.fi)"
    },
    "date": "2027-04-25",
-   "days": 113
+   "days": 112
   },
   {
    "id": "QD-2026-020",
@@ -701,7 +701,7 @@
     "fr": "BRI, taux directeurs des banques centrales (WS_CBPOL, quotidien), valeurs du 11 décembre 2026 et du 31 janvier 2027, lu le 10 février 2027"
    },
    "date": "2027-02-10",
-   "days": 39
+   "days": 38
   },
   {
    "id": "QD-2026-021",
@@ -739,7 +739,7 @@
     "fr": "Communiqués du ministère japonais de la Défense et de l'état-major interarmées sud-coréen"
    },
    "date": "2027-01-31",
-   "days": 29
+   "days": 28
   },
   {
    "id": "QD-2026-022",
@@ -777,7 +777,7 @@
     "fr": "Eurostat, taux de variation annuel de l'IPCH (prc_hicp_minr), Cyprus, décembre 2026, première publication"
    },
    "date": "2027-01-23",
-   "days": 21
+   "days": 20
   },
   {
    "id": "QD-2026-023",
@@ -817,7 +817,7 @@
     "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Bosporus Strait), sept jours se terminant le 24 janvier 2027, lu le 3 février 2027"
    },
    "date": "2027-02-03",
-   "days": 32
+   "days": 31
   },
   {
    "id": "QD-2026-024",
@@ -857,7 +857,7 @@
     "fr": "IMF PortWatch, Daily Chokepoint Transit Calls (Suez Canal), sept jours se terminant le 24 janvier 2027, lu le 3 février 2027"
    },
    "date": "2027-02-03",
-   "days": 32
+   "days": 31
   }
  ]
 }
