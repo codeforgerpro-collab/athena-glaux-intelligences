@@ -1,24 +1,38 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2027-01-01T23:45:52Z",
+ "generated": "2027-01-02T00:06:39Z",
  "window_days": 7,
  "language": "el",
- "count": 1715,
+ "count": 1724,
  "licence": "https://athenaglauxintelligence.news/el/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
   {
    "id": 828080,
    "url": "https://athenaglauxintelligence.news/el/event/828080.html",
-   "title": "Axios: 'Usa and Israel have launched an attack on Iran'. In the sight Mojtaba Khamenei",
+   "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
    "section": "Γεωπολιτική",
    "first_reported": "2027-01-01T23:22:00Z",
-   "last_reported": "2027-01-01T23:38:44Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 4.1,
+   "last_reported": "2027-01-01T23:48:45Z",
+   "outlets": 5,
+   "countries": 4,
+   "risk_score": 4.3,
    "risk_band": "elevated",
-   "confidence_pct": 72,
+   "confidence_pct": 79,
+   "status": "spreading"
+  },
+  {
+   "id": 827844,
+   "url": "https://athenaglauxintelligence.news/el/event/827844.html",
+   "title": "Explosions in Iran, Trump confirms new attack with missiles and drones",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2027-01-01T22:31:58Z",
+   "last_reported": "2027-01-01T23:27:43Z",
+   "outlets": 10,
+   "countries": 10,
+   "risk_score": 4.7,
+   "risk_band": "elevated",
+   "confidence_pct": 87,
    "status": "spreading"
   },
   {
@@ -69,12 +83,26 @@
    "title": "New Year Ceasefire Between Russia And Ukraine Ends",
    "section": "Γεωπολιτική",
    "first_reported": "2027-01-01T19:36:46Z",
-   "last_reported": "2027-01-01T23:05:24Z",
-   "outlets": 16,
-   "countries": 14,
+   "last_reported": "2027-01-01T23:37:25Z",
+   "outlets": 17,
+   "countries": 15,
    "risk_score": 2.0,
    "risk_band": "low",
    "confidence_pct": 93,
+   "status": "spreading"
+  },
+  {
+   "id": 827006,
+   "url": "https://athenaglauxintelligence.news/el/event/827006.html",
+   "title": "Israel and the United States Announce Operation True Alliance Against Iran",
+   "section": "Γεωπολιτική",
+   "first_reported": "2027-01-01T19:28:00Z",
+   "last_reported": "2027-01-01T23:35:11Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 66,
    "status": "spreading"
   },
   {
@@ -84,11 +112,11 @@
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2027-01-01T19:24:00Z",
    "last_reported": "2027-01-01T23:37:08Z",
-   "outlets": 24,
+   "outlets": 27,
    "countries": 20,
    "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 89,
+   "confidence_pct": 88,
    "status": "spreading"
   },
   {
@@ -109,15 +137,15 @@
    "id": 826385,
    "url": "https://athenaglauxintelligence.news/el/event/826385.html",
    "title": "Yemen: Eleven people killed and 17 injured in an air raid against the Huthi",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "section": "Γεωπολιτική",
    "first_reported": "2027-01-01T18:44:56Z",
-   "last_reported": "2027-01-01T21:41:22Z",
-   "outlets": 5,
-   "countries": 3,
-   "risk_score": 6.1,
+   "last_reported": "2027-01-01T23:46:31Z",
+   "outlets": 6,
+   "countries": 4,
+   "risk_score": 6.5,
    "risk_band": "high",
-   "confidence_pct": 77,
-   "status": "spreading"
+   "confidence_pct": 81,
+   "status": "peaking"
   },
   {
    "id": 826336,
@@ -154,8 +182,8 @@
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2027-01-01T17:49:29Z",
    "last_reported": "2027-01-01T23:06:33Z",
-   "outlets": 18,
-   "countries": 15,
+   "outlets": 19,
+   "countries": 16,
    "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 90,
@@ -167,13 +195,13 @@
    "title": "UK withdraws embassy staff from Iran",
    "section": "Γεωπολιτική",
    "first_reported": "2027-01-01T17:45:46Z",
-   "last_reported": "2027-01-01T21:19:49Z",
-   "outlets": 15,
-   "countries": 12,
-   "risk_score": 1.5,
+   "last_reported": "2027-01-01T23:44:15Z",
+   "outlets": 17,
+   "countries": 13,
+   "risk_score": 1.4,
    "risk_band": "low",
-   "confidence_pct": 94,
-   "status": "peaking"
+   "confidence_pct": 93,
+   "status": "fading"
   },
   {
    "id": 825576,
@@ -209,13 +237,13 @@
    "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
    "section": "Γεωπολιτική",
    "first_reported": "2027-01-01T16:38:11Z",
-   "last_reported": "2027-01-01T20:18:19Z",
-   "outlets": 5,
-   "countries": 4,
-   "risk_score": 2.1,
+   "last_reported": "2027-01-01T23:53:16Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 2.0,
    "risk_band": "moderate",
-   "confidence_pct": 77,
-   "status": "spreading"
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 825270,
@@ -406,8 +434,8 @@
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2027-01-01T13:43:16Z",
    "last_reported": "2027-01-01T22:59:54Z",
-   "outlets": 20,
-   "countries": 16,
+   "outlets": 21,
+   "countries": 17,
    "risk_score": 6.5,
    "risk_band": "high",
    "confidence_pct": 93,
@@ -792,6 +820,20 @@
    "status": "peaking"
   },
   {
+   "id": 821977,
+   "url": "https://athenaglauxintelligence.news/el/event/821977.html",
+   "title": "Media: Trump decides to launch new airstrikes against Iran",
+   "section": "Γεωπολιτική",
+   "first_reported": "2027-01-01T09:05:40Z",
+   "last_reported": "2027-01-01T23:50:51Z",
+   "outlets": 7,
+   "countries": 5,
+   "risk_score": 5.6,
+   "risk_band": "elevated",
+   "confidence_pct": 87,
+   "status": "spreading"
+  },
+  {
    "id": 821976,
    "url": "https://athenaglauxintelligence.news/el/event/821976.html",
    "title": "Lithuania takes over EU presidency, with focus on defense and expansion",
@@ -850,13 +892,13 @@
   {
    "id": 821757,
    "url": "https://athenaglauxintelligence.news/el/event/821757.html",
-   "title": "Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi",
+   "title": "Floods in Central Sulawesi province in Indonesia killed 5 people, about 12 missing.",
    "section": "Ενέργεια & Περιβάλλον",
    "first_reported": "2027-01-01T08:32:30Z",
    "last_reported": "2027-01-01T22:59:28Z",
-   "outlets": 15,
-   "countries": 13,
-   "risk_score": 6.1,
+   "outlets": 17,
+   "countries": 14,
+   "risk_score": 6.0,
    "risk_band": "high",
    "confidence_pct": 91,
    "status": "peaking"
@@ -1112,6 +1154,20 @@
    "risk_band": "none detected",
    "confidence_pct": 67,
    "status": "emerging"
+  },
+  {
+   "id": 820398,
+   "url": "https://athenaglauxintelligence.news/el/event/820398.html",
+   "title": "Avalanche buried village in the Himalayas and causes at least 30 dead",
+   "section": "Δυστυχήματα & έκτακτες ανάγκες",
+   "first_reported": "2027-01-01T05:27:10Z",
+   "last_reported": "2027-01-01T23:31:00Z",
+   "outlets": 7,
+   "countries": 7,
+   "risk_score": 6.1,
+   "risk_band": "high",
+   "confidence_pct": 88,
+   "status": "peaking"
   },
   {
    "id": 820825,
@@ -1380,6 +1436,20 @@
    "status": "fading"
   },
   {
+   "id": 818444,
+   "url": "https://athenaglauxintelligence.news/el/event/818444.html",
+   "title": "Trump expected to authorize new strikes on Iran as Tehran warns of retaliation",
+   "section": "Γεωπολιτική",
+   "first_reported": "2027-01-01T01:44:44Z",
+   "last_reported": "2027-01-01T23:43:42Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 75,
+   "status": "spreading"
+  },
+  {
    "id": 817809,
    "url": "https://athenaglauxintelligence.news/el/event/817809.html",
    "title": "CBN projects N21.18tn fresh borrowing in 2027",
@@ -1540,10 +1610,10 @@
    "section": "Δυστυχήματα & έκτακτες ανάγκες",
    "first_reported": "2026-12-31T23:16:33Z",
    "last_reported": "2027-01-01T23:23:45Z",
-   "outlets": 37,
-   "countries": 26,
-   "risk_score": 5.6,
-   "risk_band": "elevated",
+   "outlets": 41,
+   "countries": 28,
+   "risk_score": 6.2,
+   "risk_band": "high",
    "confidence_pct": 86,
    "status": "spreading"
   },
@@ -1657,6 +1727,20 @@
    "risk_score": 3.4,
    "risk_band": "moderate",
    "confidence_pct": 66,
+   "status": "peaking"
+  },
+  {
+   "id": 816226,
+   "url": "https://athenaglauxintelligence.news/el/event/816226.html",
+   "title": "Trump to discuss Iran situation with national security advisers",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-31T22:21:25Z",
+   "last_reported": "2027-01-01T22:45:39Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 4.5,
+   "risk_band": "elevated",
+   "confidence_pct": 77,
    "status": "peaking"
   },
   {
@@ -1847,10 +1931,10 @@
    "title": "US, Israel launch fresh strikes on Iran -- report",
    "section": "Γεωπολιτική",
    "first_reported": "2026-12-31T19:30:26Z",
-   "last_reported": "2027-01-01T23:43:51Z",
-   "outlets": 19,
-   "countries": 14,
-   "risk_score": 7.9,
+   "last_reported": "2027-01-01T23:57:25Z",
+   "outlets": 26,
+   "countries": 19,
+   "risk_score": 7.4,
    "risk_band": "high",
    "confidence_pct": 89,
    "status": "spreading"
@@ -1912,6 +1996,20 @@
    "status": "peaking"
   },
   {
+   "id": 814273,
+   "url": "https://athenaglauxintelligence.news/el/event/814273.html",
+   "title": "Israeli information: The Peace Council demands that Tel Aviv stop the assassinations in Gaza for two weeks.",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-31T19:02:44Z",
+   "last_reported": "2027-01-02T00:02:39Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 3.6,
+   "risk_band": "moderate",
+   "confidence_pct": 71,
+   "status": "fading"
+  },
+  {
    "id": 815201,
    "url": "https://athenaglauxintelligence.news/el/event/815201.html",
    "title": "Ukraine Must Continue Wartime Mobilization, Budanov Says",
@@ -1952,6 +2050,20 @@
    "risk_band": "low",
    "confidence_pct": 66,
    "status": "peaking"
+  },
+  {
+   "id": 813932,
+   "url": "https://athenaglauxintelligence.news/el/event/813932.html",
+   "title": "Urgent: Trump announces new U.S. strikes on Iran",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-31T18:24:20Z",
+   "last_reported": "2027-01-01T23:44:57Z",
+   "outlets": 17,
+   "countries": 11,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 93,
+   "status": "spreading"
   },
   {
    "id": 813724,
@@ -2012,15 +2124,15 @@
   {
    "id": 813692,
    "url": "https://athenaglauxintelligence.news/el/event/813692.html",
-   "title": "Jeffries won’t commit to China select panel in new Congress",
-   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "title": "US House speaker to decide early in next Congress on future of China Select Committee",
+   "section": "Γεωπολιτική",
    "first_reported": "2026-12-31T17:49:32Z",
-   "last_reported": "2027-01-01T18:07:01Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 65,
+   "last_reported": "2027-01-01T23:56:30Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 2.7,
+   "risk_band": "moderate",
+   "confidence_pct": 72,
    "status": "fading"
   },
   {
@@ -3443,7 +3555,7 @@
    "title": "CBN Extends Payment Data Localisation Deadline to September 30, 2027",
    "section": "Οικονομία & Αγορές",
    "first_reported": "2026-12-31T09:07:47Z",
-   "last_reported": "2027-01-01T15:48:10Z",
+   "last_reported": "2027-01-02T00:40:26Z",
    "outlets": 15,
    "countries": 2,
    "risk_score": 0.9,
@@ -3760,6 +3872,20 @@
    "status": "peaking"
   },
   {
+   "id": 807164,
+   "url": "https://athenaglauxintelligence.news/el/event/807164.html",
+   "title": "Firearm licence renewal deadline extended to January 31",
+   "section": "Γεωπολιτική",
+   "first_reported": "2026-12-31T06:48:46Z",
+   "last_reported": "2027-01-01T23:45:10Z",
+   "outlets": 3,
+   "countries": 2,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 58,
+   "status": "fading"
+  },
+  {
    "id": 807145,
    "url": "https://athenaglauxintelligence.news/el/event/807145.html",
    "title": "Sri Lanka Braces for ‘Worst-Case’ Water Crisis ahead of prolonged drought",
@@ -3989,7 +4115,7 @@
    "title": "Delimitation panel chief writes to speakers of Lok Sabha, state assemblies to nominate associate members",
    "section": "Εμπόριο & Βιομηχανία",
    "first_reported": "2026-12-31T04:39:52Z",
-   "last_reported": "2027-01-01T13:40:34Z",
+   "last_reported": "2027-01-02T00:00:46Z",
    "outlets": 4,
    "countries": 2,
    "risk_score": 2.4,
@@ -5115,7 +5241,7 @@
    "risk_score": 2.6,
    "risk_band": "moderate",
    "confidence_pct": 86,
-   "status": "spreading"
+   "status": "peaking"
   },
   {
    "id": 801679,
@@ -8770,6 +8896,20 @@
    "risk_band": "moderate",
    "confidence_pct": 88,
    "status": "peaking"
+  },
+  {
+   "id": 790520,
+   "url": "https://athenaglauxintelligence.news/el/event/790520.html",
+   "title": "Artificial intelligence could detect heart inflammation years before heart attack",
+   "section": "Τεχνολογία & Κυβερνοασφάλεια",
+   "first_reported": "2026-12-29T18:33:04Z",
+   "last_reported": "2026-12-31T17:42:53Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 0.0,
+   "risk_band": "none detected",
+   "confidence_pct": 74,
+   "status": "fading"
   },
   {
    "id": 790461,
@@ -24002,20 +24142,6 @@
    "risk_band": "elevated",
    "confidence_pct": 91,
    "status": "fading"
-  },
-  {
-   "id": 735955,
-   "url": "https://athenaglauxintelligence.news/el/event/735955.html",
-   "title": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
-   "section": "Δυστυχήματα & έκτακτες ανάγκες",
-   "first_reported": "2026-12-25T23:53:00Z",
-   "last_reported": "2026-12-26T16:48:21Z",
-   "outlets": 8,
-   "countries": 3,
-   "risk_score": 5.5,
-   "risk_band": "elevated",
-   "confidence_pct": 76,
-   "status": "peaking"
   }
  ]
 }
