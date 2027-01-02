@@ -1,26 +1,12 @@
 {
  "publisher": "ATHENA Glaux Intelligence",
- "generated": "2027-01-02T20:02:33Z",
+ "generated": "2027-01-02T20:33:55Z",
  "window_days": 7,
  "language": "en",
- "count": 1804,
+ "count": 1808,
  "licence": "https://athenaglauxintelligence.news/terms.html",
  "note": "Risk scores describe how widely and how seriously a story is reported; they are not a probability. Cite ATHENA Glaux Intelligence and link to each story page.",
  "events": [
-  {
-   "id": 837017,
-   "url": "https://athenaglauxintelligence.news/event/837017.html",
-   "title": "Iran’s supreme leader Khamenei killed in strike, Trump says",
-   "section": "Geopolitics",
-   "first_reported": "2027-01-02T18:10:45Z",
-   "last_reported": "2027-01-02T19:59:02Z",
-   "outlets": 14,
-   "countries": 12,
-   "risk_score": 7.2,
-   "risk_band": "high",
-   "confidence_pct": 92,
-   "status": "spreading"
-  },
   {
    "id": 836650,
    "url": "https://athenaglauxintelligence.news/event/836650.html",
@@ -92,17 +78,31 @@
    "status": "spreading"
   },
   {
+   "id": 835572,
+   "url": "https://athenaglauxintelligence.news/event/835572.html",
+   "title": "Iran intends to rebuild nuclear weapon facilities, CIA director says",
+   "section": "Geopolitics",
+   "first_reported": "2027-01-02T15:46:36Z",
+   "last_reported": "2027-01-02T20:00:49Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 6.4,
+   "risk_band": "high",
+   "confidence_pct": 77,
+   "status": "peaking"
+  },
+  {
    "id": 835582,
    "url": "https://athenaglauxintelligence.news/event/835582.html",
    "title": "Iran preparing chemical, biological attacks on US targets, says CIA",
    "section": "Geopolitics",
    "first_reported": "2027-01-02T15:34:33Z",
-   "last_reported": "2027-01-02T19:53:44Z",
-   "outlets": 8,
-   "countries": 7,
-   "risk_score": 5.0,
+   "last_reported": "2027-01-02T20:17:23Z",
+   "outlets": 9,
+   "countries": 8,
+   "risk_score": 5.9,
    "risk_band": "elevated",
-   "confidence_pct": 89,
+   "confidence_pct": 90,
    "status": "spreading"
   },
   {
@@ -151,14 +151,14 @@
    "id": 836267,
    "url": "https://athenaglauxintelligence.news/event/836267.html",
    "title": "Death toll from US-Israeli strikes on Iran rises to 216, with 1,029 others injured",
-   "section": "Accidents & emergencies",
+   "section": "Geopolitics",
    "first_reported": "2027-01-02T14:55:00Z",
-   "last_reported": "2027-01-02T19:10:00Z",
-   "outlets": 3,
-   "countries": 2,
-   "risk_score": 5.5,
+   "last_reported": "2027-01-02T20:03:17Z",
+   "outlets": 4,
+   "countries": 3,
+   "risk_score": 5.8,
    "risk_band": "elevated",
-   "confidence_pct": 59,
+   "confidence_pct": 68,
    "status": "spreading"
   },
   {
@@ -173,6 +173,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 87,
+   "status": "spreading"
+  },
+  {
+   "id": 837017,
+   "url": "https://athenaglauxintelligence.news/event/837017.html",
+   "title": "Trump says Iran’s supreme leader Mojtaba Khamenei has been killed; Iran denies claim",
+   "section": "Geopolitics",
+   "first_reported": "2027-01-02T14:36:35Z",
+   "last_reported": "2027-01-02T20:24:54Z",
+   "outlets": 28,
+   "countries": 20,
+   "risk_score": 7.8,
+   "risk_band": "high",
+   "confidence_pct": 91,
    "status": "spreading"
   },
   {
@@ -246,6 +260,20 @@
    "status": "peaking"
   },
   {
+   "id": 834449,
+   "url": "https://athenaglauxintelligence.news/event/834449.html",
+   "title": "Israeli Prime Minister on Attacks on Iran: This Is Only the Beginning",
+   "section": "Geopolitics",
+   "first_reported": "2027-01-02T12:44:59Z",
+   "last_reported": "2027-01-02T19:56:10Z",
+   "outlets": 5,
+   "countries": 5,
+   "risk_score": 5.5,
+   "risk_band": "elevated",
+   "confidence_pct": 81,
+   "status": "spreading"
+  },
+  {
    "id": 834061,
    "url": "https://athenaglauxintelligence.news/event/834061.html",
    "title": "Iran says 161 killed, 765 injured in US-Israeli strikes",
@@ -258,6 +286,20 @@
    "risk_band": "critical",
    "confidence_pct": 89,
    "status": "spreading"
+  },
+  {
+   "id": 834029,
+   "url": "https://athenaglauxintelligence.news/event/834029.html",
+   "title": "Israeli army says over 450 targets struck in first 24 hours of operation against Iran",
+   "section": "Geopolitics",
+   "first_reported": "2027-01-02T11:40:20Z",
+   "last_reported": "2027-01-02T19:56:59Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 2.8,
+   "risk_band": "moderate",
+   "confidence_pct": 69,
+   "status": "peaking"
   },
   {
    "id": 834020,
@@ -433,13 +475,13 @@
    "title": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy",
    "section": "Geopolitics",
    "first_reported": "2027-01-02T10:02:41Z",
-   "last_reported": "2027-01-02T19:31:44Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 1.7,
+   "last_reported": "2027-01-02T20:23:43Z",
+   "outlets": 4,
+   "countries": 4,
+   "risk_score": 1.6,
    "risk_band": "low",
-   "confidence_pct": 71,
-   "status": "emerging"
+   "confidence_pct": 78,
+   "status": "peaking"
   },
   {
    "id": 833787,
@@ -447,12 +489,12 @@
    "title": "Greece to Hold Emergency Security Meeting, Weigh Patriot Missile Deployment to Cyprus",
    "section": "Geopolitics",
    "first_reported": "2027-01-02T10:00:46Z",
-   "last_reported": "2027-01-02T18:28:29Z",
-   "outlets": 3,
+   "last_reported": "2027-01-02T20:07:52Z",
+   "outlets": 4,
    "countries": 1,
-   "risk_score": 4.0,
+   "risk_score": 5.9,
    "risk_band": "elevated",
-   "confidence_pct": 59,
+   "confidence_pct": 63,
    "status": "peaking"
   },
   {
@@ -517,12 +559,12 @@
    "title": "US military says struck more than 1,000 targets across Iran",
    "section": "Geopolitics",
    "first_reported": "2027-01-02T09:06:03Z",
-   "last_reported": "2027-01-02T19:22:06Z",
-   "outlets": 8,
+   "last_reported": "2027-01-02T19:51:13Z",
+   "outlets": 9,
    "countries": 4,
-   "risk_score": 4.9,
-   "risk_band": "elevated",
-   "confidence_pct": 84,
+   "risk_score": 6.7,
+   "risk_band": "high",
+   "confidence_pct": 85,
    "status": "peaking"
   },
   {
@@ -598,7 +640,7 @@
   {
    "id": 832579,
    "url": "https://athenaglauxintelligence.news/event/832579.html",
-   "title": "Explosions rock Erbil airport as Iraq shuts airspace for 24 hours",
+   "title": "Kurdistan CT: Erbil Province Hit By Five Ballistic Missiles, 18 Drones.",
    "section": "Geopolitics",
    "first_reported": "2027-01-02T08:38:16Z",
    "last_reported": "2027-01-02T19:56:33Z",
@@ -607,7 +649,7 @@
    "risk_score": 3.9,
    "risk_band": "moderate",
    "confidence_pct": 68,
-   "status": "emerging"
+   "status": "peaking"
   },
   {
    "id": 832591,
@@ -685,13 +727,13 @@
    "title": "US and Israel resume strikes on Iran",
    "section": "Geopolitics",
    "first_reported": "2027-01-02T08:06:05Z",
-   "last_reported": "2027-01-02T15:37:49Z",
-   "outlets": 8,
+   "last_reported": "2027-01-02T19:24:21Z",
+   "outlets": 9,
    "countries": 7,
-   "risk_score": 2.3,
+   "risk_score": 2.1,
    "risk_band": "moderate",
-   "confidence_pct": 87,
-   "status": "peaking"
+   "confidence_pct": 89,
+   "status": "fading"
   },
   {
    "id": 832298,
@@ -755,12 +797,12 @@
    "title": "Iran rejects Trump's claims of assassination plots, chemical weapons development",
    "section": "Geopolitics",
    "first_reported": "2027-01-02T07:46:34Z",
-   "last_reported": "2027-01-02T18:16:45Z",
-   "outlets": 8,
-   "countries": 7,
+   "last_reported": "2027-01-02T20:22:03Z",
+   "outlets": 9,
+   "countries": 8,
    "risk_score": 6.8,
    "risk_band": "high",
-   "confidence_pct": 88,
+   "confidence_pct": 89,
    "status": "spreading"
   },
   {
@@ -884,10 +926,10 @@
    "last_reported": "2027-01-02T19:59:27Z",
    "outlets": 7,
    "countries": 4,
-   "risk_score": 6.2,
+   "risk_score": 6.3,
    "risk_band": "high",
    "confidence_pct": 83,
-   "status": "emerging"
+   "status": "peaking"
   },
   {
    "id": 831747,
@@ -1038,10 +1080,10 @@
    "last_reported": "2027-01-02T17:15:01Z",
    "outlets": 4,
    "countries": 4,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 71,
-   "status": "spreading"
+   "risk_score": 1.8,
+   "risk_band": "low",
+   "confidence_pct": 68,
+   "status": "fading"
   },
   {
    "id": 833766,
@@ -1175,12 +1217,12 @@
    "title": "Cape Town Ulama Board condemns US-Israel strikes on Iran as ‘state terrorism’",
    "section": "Geopolitics",
    "first_reported": "2027-01-02T04:03:12Z",
-   "last_reported": "2027-01-02T17:00:00Z",
-   "outlets": 7,
-   "countries": 5,
+   "last_reported": "2027-01-02T20:23:20Z",
+   "outlets": 8,
+   "countries": 6,
    "risk_score": 4.6,
    "risk_band": "elevated",
-   "confidence_pct": 85,
+   "confidence_pct": 87,
    "status": "fading"
   },
   {
@@ -1217,12 +1259,12 @@
    "title": "With strikes on Cuba and Iran, Trump looks past risks to his legacy",
    "section": "Geopolitics",
    "first_reported": "2027-01-02T03:44:44Z",
-   "last_reported": "2027-01-02T11:09:50Z",
-   "outlets": 10,
+   "last_reported": "2027-01-02T20:24:47Z",
+   "outlets": 11,
    "countries": 8,
    "risk_score": 4.9,
    "risk_band": "elevated",
-   "confidence_pct": 87,
+   "confidence_pct": 88,
    "status": "fading"
   },
   {
@@ -1329,9 +1371,9 @@
    "title": "Trump vows to continue war on Iran until 'total victory'",
    "section": "Geopolitics",
    "first_reported": "2027-01-02T02:21:00Z",
-   "last_reported": "2027-01-02T19:20:36Z",
-   "outlets": 31,
-   "countries": 19,
+   "last_reported": "2027-01-02T20:27:26Z",
+   "outlets": 33,
+   "countries": 20,
    "risk_score": 7.5,
    "risk_band": "high",
    "confidence_pct": 92,
@@ -1416,10 +1458,10 @@
    "last_reported": "2027-01-02T17:06:22Z",
    "outlets": 7,
    "countries": 6,
-   "risk_score": 2.1,
-   "risk_band": "moderate",
-   "confidence_pct": 87,
-   "status": "spreading"
+   "risk_score": 1.9,
+   "risk_band": "low",
+   "confidence_pct": 86,
+   "status": "fading"
   },
   {
    "id": 829504,
@@ -1746,16 +1788,16 @@
   {
    "id": 832082,
    "url": "https://athenaglauxintelligence.news/event/832082.html",
-   "title": "Syria suspends Damascus airport flights for 24 hours, closes southern airspace",
+   "title": "Damascus Suspends Flights for 24 Hours Amid Regional Escalation and Israeli Incursions in Southern Syria",
    "section": "Trade & Industry",
    "first_reported": "2027-01-02T00:11:00Z",
-   "last_reported": "2027-01-02T18:01:29Z",
-   "outlets": 7,
-   "countries": 5,
+   "last_reported": "2027-01-02T20:14:14Z",
+   "outlets": 8,
+   "countries": 6,
    "risk_score": 0.0,
    "risk_band": "none detected",
-   "confidence_pct": 82,
-   "status": "fading"
+   "confidence_pct": 83,
+   "status": "peaking"
   },
   {
    "id": 828858,
@@ -1819,9 +1861,9 @@
    "title": "Iran reports 97 killed, 389 injured in US-Israel strikes: media",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T23:38:22Z",
-   "last_reported": "2027-01-02T15:54:47Z",
-   "outlets": 26,
-   "countries": 18,
+   "last_reported": "2027-01-02T20:23:05Z",
+   "outlets": 27,
+   "countries": 19,
    "risk_score": 5.7,
    "risk_band": "elevated",
    "confidence_pct": 88,
@@ -1862,12 +1904,12 @@
    "section": "Trade & Industry",
    "first_reported": "2027-01-01T23:19:59Z",
    "last_reported": "2027-01-02T19:21:59Z",
-   "outlets": 51,
-   "countries": 36,
-   "risk_score": 4.3,
+   "outlets": 52,
+   "countries": 37,
+   "risk_score": 4.6,
    "risk_band": "elevated",
-   "confidence_pct": 89,
-   "status": "fading"
+   "confidence_pct": 88,
+   "status": "spreading"
   },
   {
    "id": 828000,
@@ -1987,13 +2029,13 @@
    "title": "5 Injured As JetBlue Plane Slides Off US Runway After Gear Failure",
    "section": "Trade & Industry",
    "first_reported": "2027-01-01T22:35:17Z",
-   "last_reported": "2027-01-02T17:23:39Z",
-   "outlets": 10,
+   "last_reported": "2027-01-02T20:28:16Z",
+   "outlets": 11,
    "countries": 6,
-   "risk_score": 4.5,
+   "risk_score": 4.2,
    "risk_band": "elevated",
    "confidence_pct": 87,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 827797,
@@ -2057,9 +2099,9 @@
    "title": "SAD and Israel with a new attack on Iran",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T21:48:36Z",
-   "last_reported": "2027-01-02T19:52:20Z",
-   "outlets": 32,
-   "countries": 23,
+   "last_reported": "2027-01-02T20:15:35Z",
+   "outlets": 33,
+   "countries": 24,
    "risk_score": 5.6,
    "risk_band": "elevated",
    "confidence_pct": 92,
@@ -2127,13 +2169,13 @@
    "title": "HM, Saudi Crown Prince discuss regional escalation",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T19:53:12Z",
-   "last_reported": "2027-01-02T18:00:00Z",
-   "outlets": 4,
-   "countries": 3,
-   "risk_score": 2.3,
+   "last_reported": "2027-01-02T20:25:35Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 2.8,
    "risk_band": "moderate",
-   "confidence_pct": 69,
-   "status": "peaking"
+   "confidence_pct": 82,
+   "status": "spreading"
   },
   {
    "id": 826722,
@@ -2166,15 +2208,15 @@
   {
    "id": 827006,
    "url": "https://athenaglauxintelligence.news/event/827006.html",
-   "title": "Operation True Alliance. How U.S. and Israel Attacked Iran",
+   "title": "Iranian missile fire breaks siren record in central Israel on first day of Operation True Alliance",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T19:28:00Z",
-   "last_reported": "2027-01-02T18:28:58Z",
+   "last_reported": "2027-01-02T20:06:52Z",
    "outlets": 20,
    "countries": 14,
-   "risk_score": 5.3,
+   "risk_score": 5.7,
    "risk_band": "elevated",
-   "confidence_pct": 91,
+   "confidence_pct": 92,
    "status": "spreading"
   },
   {
@@ -2323,13 +2365,13 @@
    "title": "Britain Withdraws Embassy Staff From Tehran",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T17:45:46Z",
-   "last_reported": "2027-01-02T13:54:40Z",
+   "last_reported": "2027-01-02T20:27:00Z",
    "outlets": 21,
    "countries": 15,
-   "risk_score": 1.6,
+   "risk_score": 1.5,
    "risk_band": "low",
    "confidence_pct": 93,
-   "status": "peaking"
+   "status": "fading"
   },
   {
    "id": 825927,
@@ -2407,12 +2449,12 @@
    "title": "Eisencott: US-Israeli bombings target Iran's nuclear and military capabilities",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T16:52:51Z",
-   "last_reported": "2027-01-02T15:00:00Z",
-   "outlets": 3,
+   "last_reported": "2027-01-02T20:12:00Z",
+   "outlets": 4,
    "countries": 2,
-   "risk_score": 2.5,
-   "risk_band": "moderate",
-   "confidence_pct": 67,
+   "risk_score": 5.1,
+   "risk_band": "elevated",
+   "confidence_pct": 73,
    "status": "fading"
   },
   {
@@ -2428,6 +2470,20 @@
    "risk_band": "high",
    "confidence_pct": 70,
    "status": "peaking"
+  },
+  {
+   "id": 825537,
+   "url": "https://athenaglauxintelligence.news/event/825537.html",
+   "title": "Turkish foreign minister holds emergency meeting with R4 counterparts on regional developments",
+   "section": "Geopolitics",
+   "first_reported": "2027-01-01T16:47:26Z",
+   "last_reported": "2027-01-02T20:07:01Z",
+   "outlets": 10,
+   "countries": 4,
+   "risk_score": 4.1,
+   "risk_band": "elevated",
+   "confidence_pct": 90,
+   "status": "fading"
   },
   {
    "id": 825783,
@@ -2925,13 +2981,13 @@
    "title": "Indian troops search for survivors after deadly Kashmir avalanches",
    "section": "Accidents & emergencies",
    "first_reported": "2027-01-01T12:46:49Z",
-   "last_reported": "2027-01-02T11:58:37Z",
+   "last_reported": "2027-01-02T20:03:21Z",
    "outlets": 7,
    "countries": 7,
-   "risk_score": 6.2,
-   "risk_band": "high",
-   "confidence_pct": 85,
-   "status": "spreading"
+   "risk_score": 5.7,
+   "risk_band": "elevated",
+   "confidence_pct": 84,
+   "status": "fading"
   },
   {
    "id": 823481,
@@ -2960,6 +3016,20 @@
    "risk_band": "none detected",
    "confidence_pct": 55,
    "status": "spreading"
+  },
+  {
+   "id": 823426,
+   "url": "https://athenaglauxintelligence.news/event/823426.html",
+   "title": "Fidel Castro’s Daughter Wants US Pressure to Topple Havana",
+   "section": "Geopolitics",
+   "first_reported": "2027-01-01T12:29:14Z",
+   "last_reported": "2027-01-02T19:30:12Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 3.0,
+   "risk_band": "moderate",
+   "confidence_pct": 70,
+   "status": "fading"
   },
   {
    "id": 823225,
@@ -3024,12 +3094,12 @@
    "section": "Geopolitics",
    "first_reported": "2027-01-01T11:48:26Z",
    "last_reported": "2027-01-02T18:36:47Z",
-   "outlets": 43,
+   "outlets": 44,
    "countries": 27,
-   "risk_score": 7.2,
+   "risk_score": 6.8,
    "risk_band": "high",
    "confidence_pct": 89,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 823987,
@@ -3510,16 +3580,16 @@
   {
    "id": 821780,
    "url": "https://athenaglauxintelligence.news/event/821780.html",
-   "title": "EUCOM assesses Ukraine-Russia New Year’s Ceasefire",
+   "title": "Zelensky talked with Trump on 'third phase' of Ukraine, Russia ceasefire",
    "section": "Geopolitics",
    "first_reported": "2027-01-01T08:29:00Z",
-   "last_reported": "2027-01-02T17:55:10Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 0.0,
-   "risk_band": "none detected",
-   "confidence_pct": 69,
-   "status": "fading"
+   "last_reported": "2027-01-02T19:33:00Z",
+   "outlets": 8,
+   "countries": 6,
+   "risk_score": 2.3,
+   "risk_band": "moderate",
+   "confidence_pct": 89,
+   "status": "spreading"
   },
   {
    "id": 821665,
@@ -4070,16 +4140,16 @@
   {
    "id": 820776,
    "url": "https://athenaglauxintelligence.news/event/820776.html",
-   "title": "Indian airlines cancel 202 flights to Gulf region and beyond",
+   "title": "Over 200 Flights Cancelled, 31,700 Passengers Affected As US-Iran War Resumes",
    "section": "Trade & Industry",
    "first_reported": "2027-01-01T02:55:23Z",
-   "last_reported": "2027-01-02T17:05:34Z",
-   "outlets": 12,
+   "last_reported": "2027-01-02T19:51:50Z",
+   "outlets": 14,
    "countries": 4,
-   "risk_score": 5.1,
+   "risk_score": 4.7,
    "risk_band": "elevated",
    "confidence_pct": 84,
-   "status": "spreading"
+   "status": "fading"
   },
   {
    "id": 818871,
@@ -6974,10 +7044,10 @@
    "last_reported": "2027-01-02T19:09:26Z",
    "outlets": 19,
    "countries": 7,
-   "risk_score": 4.0,
-   "risk_band": "moderate",
+   "risk_score": 4.2,
+   "risk_band": "elevated",
    "confidence_pct": 86,
-   "status": "fading"
+   "status": "peaking"
   },
   {
    "id": 811480,
@@ -15394,20 +15464,6 @@
    "status": "fading"
   },
   {
-   "id": 781666,
-   "url": "https://athenaglauxintelligence.news/event/781666.html",
-   "title": "Geopolitical tensions shaped O&G in 2026, but industry players not lifted",
-   "section": "Trade & Industry",
-   "first_reported": "2026-12-29T05:00:00Z",
-   "last_reported": "2026-12-30T00:00:18Z",
-   "outlets": 3,
-   "countries": 3,
-   "risk_score": 3.1,
-   "risk_band": "moderate",
-   "confidence_pct": 64,
-   "status": "fading"
-  },
-  {
    "id": 782472,
    "url": "https://athenaglauxintelligence.news/event/782472.html",
    "title": "Jizzakh Region Targets US$6.3 Billion in Investment for 2027",
@@ -15419,6 +15475,20 @@
    "risk_score": 0.0,
    "risk_band": "none detected",
    "confidence_pct": 55,
+   "status": "fading"
+  },
+  {
+   "id": 781666,
+   "url": "https://athenaglauxintelligence.news/event/781666.html",
+   "title": "Geopolitical tensions shaped O&G in 2026, but industry players not lifted",
+   "section": "Trade & Industry",
+   "first_reported": "2026-12-29T05:00:00Z",
+   "last_reported": "2026-12-30T00:00:18Z",
+   "outlets": 3,
+   "countries": 3,
+   "risk_score": 3.1,
+   "risk_band": "moderate",
+   "confidence_pct": 64,
    "status": "fading"
   },
   {
@@ -19566,20 +19636,6 @@
    "status": "peaking"
   },
   {
-   "id": 771900,
-   "url": "https://athenaglauxintelligence.news/event/771900.html",
-   "title": "Italy approves new Ukraine aid decree amid pledge to halt arms shipments",
-   "section": "Geopolitics",
-   "first_reported": "2026-12-28T09:45:53Z",
-   "last_reported": "2026-12-29T17:10:02Z",
-   "outlets": 6,
-   "countries": 5,
-   "risk_score": 2.0,
-   "risk_band": "moderate",
-   "confidence_pct": 85,
-   "status": "peaking"
-  },
-  {
    "id": 771852,
    "url": "https://athenaglauxintelligence.news/event/771852.html",
    "title": "MTN seals N754bn Mafab spectrum deal, secures NCC approval",
@@ -19590,6 +19646,20 @@
    "countries": 3,
    "risk_score": 0.0,
    "risk_band": "none detected",
+   "confidence_pct": 85,
+   "status": "peaking"
+  },
+  {
+   "id": 771900,
+   "url": "https://athenaglauxintelligence.news/event/771900.html",
+   "title": "Italy approves new Ukraine aid decree amid pledge to halt arms shipments",
+   "section": "Geopolitics",
+   "first_reported": "2026-12-28T09:45:53Z",
+   "last_reported": "2026-12-29T17:10:02Z",
+   "outlets": 6,
+   "countries": 5,
+   "risk_score": 2.0,
+   "risk_band": "moderate",
    "confidence_pct": 85,
    "status": "peaking"
   },
@@ -25247,20 +25317,6 @@
    "risk_score": 2.5,
    "risk_band": "moderate",
    "confidence_pct": 70,
-   "status": "fading"
-  },
-  {
-   "id": 750178,
-   "url": "https://athenaglauxintelligence.news/event/750178.html",
-   "title": "Nigeria: Stampede - Falana Urges Govt to Ban Mass Palliative Distribution",
-   "section": "Accidents & emergencies",
-   "first_reported": "2026-12-26T20:12:05Z",
-   "last_reported": "2026-12-28T10:38:29Z",
-   "outlets": 8,
-   "countries": 1,
-   "risk_score": 3.6,
-   "risk_band": "moderate",
-   "confidence_pct": 79,
    "status": "fading"
   }
  ]
